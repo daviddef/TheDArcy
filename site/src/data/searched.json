@@ -4905,6 +4905,95 @@
         "tna",
         "archive-org"
       ]
+    },
+    {
+      "src": "Worthington C. Ford, British Officers Serving in America, 1754–1774 (1894) — page 32, read on the page image",
+      "url": "https://archive.org/details/britishofficerss00ford/page/32/mode/1up",
+      "what": "The date of the Ensign Robert D'Arcy that this table prints under the 95th Regiment",
+      "when": "29 Nov 2026",
+      "outcome": "yield",
+      "got": "**A correction: the table does print a date.** The line reads «D'Arcy, Robert · Ensign · 95 · **22 April, 1762**». This log said on 8 November that no commission date is printed; that came from machine text that had split the date column from the names. The same table dates two other ensigns of the 95th (Henry Lyons and Donald McDonald) to the same day, and two promotions to lieutenant in the regiment to that day as well. **Not claimed:** that he is Major-General Robert D'Arcy. A birth about 1750–51, worked back from the General's burial age, would make him about eleven, and this archive holds only that he was born by 1758. Nor does it say whose son the ensign was. The table is a compilation of 1894, not the commission.",
+      "nobody": true,
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "archive-org"
+      ]
+    },
+    {
+      "src": "A List of the General and Field Officers (the Army Lists of 1767 and 1771–1776), Internet Archive — the half-pay roll of the 95th Foot",
+      "url": "https://archive.org/details/listofgeneralfie1767grea/page/202/mode/1up",
+      "what": "Whether a D'Arcy of the 95th Regiment, an ensign or a lieutenant, is on half pay after the regiment was reduced in 1763",
+      "when": "29 Nov 2026",
+      "outcome": "null",
+      "got": "**No D'Arcy on the 95th's half-pay roll.** The 1767 list (page 202) and the 1771 list (page 198) were read on the page images: a lieutenant-colonel, captains, lieutenants, a chaplain (and in 1767 an adjutant), with no D'Arcy. **The control:** Henry Lyons and Donald McDonald, ensigns of the same date as the Ensign Robert D'Arcy in Ford's table, are both there as lieutenants. The machine text of the lists of 1767, 1771, 1772, 1773, 1774, 1775 and 1776 was searched for D'Arcy, Darcy, D'Arcey, Darcey, Dosey and Dossie and shows no Robert of the name; the D'Arcys it does show (Francis, Nicholas, Thomas, Arthur) were not traced. **What it can mean, none of it shown:** that the ensign had left the regiment, moved, died or drawn no half pay before 1767. An officer dead before the reduction would not be on the roll, so it does not test the family's account of a father killed in the war.",
+      "ctl": "named",
+      "nobody": true,
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "archive-org"
+      ]
+    },
+    {
+      "src": "J. W. Clay, The Extinct and Dormant Peerages of the Northern Counties of England (1913), pages 45–49 — Darcy",
+      "url": "https://archive.org/details/extinctdormantpe0000clay/page/48/mode/1up",
+      "what": "The Darcy descent from Hornby Castle that the family tree climbs: whether a printed pedigree has the 3rd Earl's son Thomas (Francis), and the dates at the top of the chain",
+      "when": "29 Nov 2026",
+      "outcome": "yield",
+      "got": "**The 3rd Earl of Holderness is given three children, George Schomberg, Robert (the 4th Earl) and Caroline, and no Thomas or Francis** (page 48, read on the page image). He married on 26 May 1715 and was born in London on 24 November 1681. The family tree gives Thomas (Francis) D'Arcy a birth «between 24 November 1681 and 21 July 1710» at St James's Palace: the first of those dates is the 3rd Earl's own birthday, and Clay has the son George Schomberg born at St James's in 1716. **At the top of the chain** (page 45) Thomas Darcy of Hornby Castle died in November 1605; Clay prints no birth year for him, and his son Conyers was baptised at York on 27 August 1570, so the tree's birth of 5 July 1565 for Thomas cannot be right. **Not claimed:** that no child outside marriage existed; a pedigree of 1913 lists what its compiler found. It is a secondary work.",
+      "for": [
+        [
+          "/people/thomas-francis-d-arcy/",
+          "Thomas (Francis) D'Arcy"
+        ],
+        [
+          "/people/robert-darcy/",
+          "Robert Darcy"
+        ],
+        [
+          "/people/thomas-darcy/",
+          "Thomas Darcy"
+        ]
+      ],
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "archive-org"
+      ]
+    },
+    {
+      "src": "The National Archives Discovery catalogue — PROB 11/1042/171 and related entries",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+      "what": "The will of Robert, 4th Earl of Holderness, and what followed from it",
+      "when": "29 Nov 2026",
+      "outcome": "yield",
+      "got": "**A correction: the will is catalogued.** «Will of The Right Honorable Robert Earl of Holderness», **PROB 11/1042/171**, 20 May 1778, offered as a digital download. This log recorded on 9 September that no such will could be found. The catalogue also describes: a copy of the will with notes, dated 14 February 1778, at Sheffield City Archives (**YWD 1783/11**); a private Act of 1782 vesting part of his Yorkshire estates in trustees **to raise £5,000 charged on them by his will** (a parliamentary record, YHL/PO/PB/1/1782/22G3n97, 22 George III c. 15); and Chancery suits of 1782–83, C 12/1068/30 (Holdernesse v Byron), C 12/1071/32 (Countess of Holdernesse v Marquis of Carmarthen) and C 12/1370/26 (Osborne v Countess of Holdernesse). **None of these has been read.** The descriptions do not say who the £5,000 was for, and nothing here shows that any of them names Robert D'Arcy.",
+      "for": [
+        [
+          "/people/robert-4th-earl-of-holderness-darcy/",
+          "Robert, 4th Earl of Holderness Darcy"
+        ]
+      ],
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives Discovery catalogue — War Office commission and succession books, 1754–1770",
+      "url": "https://discovery.nationalarchives.gov.uk/",
+      "what": "Which volumes would hold the appointment of the Ensign Robert D'Arcy of 22 April 1762, and whether the catalogue names a D'Arcy in the officers' certificate or Ordnance series",
+      "when": "29 Nov 2026",
+      "outcome": "yield",
+      "got": "**The volumes are identified, none read:** commission books **WO 25/29** (1762), WO 25/28 (1761–62) and WO 25/30 (1762–67); succession book **WO 25/209** (1754–64); and WO 25/112 with its index WO 25/113 (arranged by regiment, 1760–70). A succession or commission entry may say in whose place an officer was appointed. **Nil in the descriptions** for D'Arcy, Darcy, D'Arcey and Darcey, 1740–1830, in WO 42, WO 54, WO 24, WO 1, WO 34 and PMG 4; **the control:** the same query returns eleven pieces in WO 25. Dosey and Dossie return nothing in any of these, WO 25 included. A nil about catalogue wording: those series are not described name by name.",
+      "nobody": true,
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "tna"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** 94 do. **8 do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and that pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». All thirty-nine it had marked unstated were then read one by one, and thirty-one of them turned out to state a control in words.",
