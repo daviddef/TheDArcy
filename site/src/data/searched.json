@@ -4870,6 +4870,36 @@
         "darcy",
         "archive-org"
       ]
+    },
+    {
+      "src": "Internet Archive — The Admission Registers of St. Paul's School, from 1748 to 1876 (R. B. Gardiner, 1884), p. 138: full text searched, the page image read",
+      "url": "https://archive.org/details/admissionregist00stpa",
+      "what": "Whether a Constantine D'Arcy is among the school's admissions, and what the entry says of his parents",
+      "when": "29 Nov 2026",
+      "outcome": "yield",
+      "got": "**26 January 1768: «Constant Dosey, aged 8, son of Margaret D., widow, of Devereaux Court.»** The editor's footnote reads: «His real name was Constantine D'Arcy; he is also found as Dossie.» The age puts the birth about 1759–60, which agrees with the year the family tree gives its Constantine. **Not claimed:** that this boy is the tree's Constantine, the 1775 surveyor or the artillery officer; that Robert D'Arcy is his brother (the entry does not name him, and the volume's text shows no Robert under D'Arcy, Darcy, D'Arcey, Darcey, Dosey or Dossie); or what the editor's footnote rests on.",
+      "nobody": true,
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "archive-org"
+      ]
+    },
+    {
+      "src": "The National Archives Discovery catalogue, the Internet Archive full text, a web search and the family tree's notes — a letter of Robert D'Arcy that names a brother",
+      "url": "https://discovery.nationalarchives.gov.uk/",
+      "what": "A letter of Major-General Robert D'Arcy that mentions a brother",
+      "when": "29 Nov 2026",
+      "outcome": "null",
+      "got": "**No such letter found.** Discovery, 1765–1830: all the results for D'Arcy and D'Arcey and the first 500 of 909 for Darcy; the letters from Robert D'Arcy that were seen described concern works and plans, and none is described as naming a brother. Internet Archive full text and a web search found no such letter in print (the family's 1866 statement in Notes and Queries that he had a brother Constantine is already on this log). The family tree's notes quote other family writing, not a letter from him. **The control:** the same catalogue search returns WO 46/10 and WO 55/2281 for Constantine D'Arcy, and a letter from R D'Arcy of 22 July 1805 noted at MFQ 1/1315/7-8. **Not covered:** letters in private hands; the text of Berta Ruck's Ancestral Voices (1972), which is lending-restricted; manuscripts these catalogues do not describe. A nil about these searches, not about the letter.",
+      "ctl": "named",
+      "nobody": true,
+      "logOnly": true,
+      "tags": [
+        "darcy",
+        "tna",
+        "archive-org"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** 94 do. **8 do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and that pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». All thirty-nine it had marked unstated were then read one by one, and thirty-one of them turned out to state a control in words.",
