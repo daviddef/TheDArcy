@@ -1,12 +1,12 @@
 {
- "individuals": 794,
- "kept": 749,
+ "individuals": 795,
+ "kept": 750,
  "living": 31,
  "living_policy": "omit",
  "undated_dropped": 6,
  "birth_year_estimated": 153,
  "death_year_estimated": 274,
- "placed_from_relative": 269,
+ "placed_from_relative": 270,
  "dropped_unplaced": 14,
  "unresolved_places": {
   "Ireland": 8,
@@ -84,9 +84,9 @@
   "living-style (no death recorded, born 1900 or later)": 34,
   "dead, unplaced": 34,
   "dead, unplaced (a declared copy)": 8,
-  "living (named on their bare page)": 42,
+  "living (named on their bare page)": 41,
   "record only (a /who/ page, not in the tree)": 209,
-  "total": 327
+  "total": 326
  },
  "declared_copies_folded_into_primary": 8,
  "export": {
@@ -94,5 +94,5 @@
   "corrected_places": 2,
   "withdrawn_places": 2
  },
- "not_living_exported": 802
+ "not_living_exported": 803
 }

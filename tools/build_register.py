@@ -781,6 +781,11 @@ rec("Jane D'Arcy", "burial · died 10 JANUARY 1875 · ST ANDREW'S OLD CHURCH, HO
     "record · Sussex Burials, TNA RG 37/65/2 p.47", "https://www.findmypast.co.uk/")
 rec("Catherine D'Arcy", "burial · died 23 JANUARY 1876 · ST ANDREW'S OLD CHURCH, HOVE, Sussex · the exact date the Horsham paper printed a fortnight later",
     "record · Sussex Burials, TNA RG 37/65/2 p.47", "https://www.findmypast.co.uk/")
+# --- A death notice, 29 November 2026 -----------------------------------------
+# The date only. The notice names living relatives; none of that is copied.
+rec("Jeffrey Murdoch", "death notice · died 29 August 2026",
+    "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
+    "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/")
 # --- People this archive has documented and never given a record line -------
 # 9 October 2026. Asked whether the research reaches the PEOPLE and not just
 # the pages, and three did not: each is written up on a page, graded, and

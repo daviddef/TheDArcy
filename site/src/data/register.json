@@ -1,10 +1,10 @@
 {
-"entries": 1294,
-"distinct": 924,
-"records": 492,
-"tree": 802,
+"entries": 1296,
+"distinct": 925,
+"records": 493,
+"tree": 803,
 "grafted": 98,
-"linked": 1257,
+"linked": 1259,
 "surnames": 366,
 "groups": [
 {
@@ -4002,6 +4002,194 @@
 ]
 },
 {
+"surname": "MURDOCH",
+"n": 26,
+"rows": [
+{
+"name": "Barbara Murdoch, née Atwell",
+"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
+"source": "record · Queensland death index 1989/58109",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Catherine Jane Murdoch, née Matson",
+"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
+"source": "record · Queensland death index 1914/B/19789",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Jeffrey Murdoch",
+"says": "death notice · died 29 August 2026",
+"source": "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
+"link": "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/",
+"kind": "record"
+},
+{
+"name": "William James Frazer Murdoch",
+"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
+"source": "record · Queensland death index 1946/B/6628",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Murdoch",
+"says": "died 22/04/1918 · parents: Marion Fleming Watt · Francis Murdoch",
+"source": "record · Queensland death index 1918/C/2318",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Allan George Murdoch",
+"says": "1896–1907 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/allan-george-murdoch",
+"kind": "tree"
+},
+{
+"name": "Annie Kathleen Murdoch",
+"says": "1898–1964 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/annie-kathleen-murdoch",
+"kind": "tree"
+},
+{
+"name": "Audrey \"Dell\" Murdoch",
+"says": "1929–2022 · Toowoomba Q'ld  Australia",
+"source": "family tree · direct line",
+"link": "/people/audrey-dell-murdoch",
+"kind": "tree"
+},
+{
+"name": "Claud Murdoch",
+"says": "1799–1872 · Farmer · Ayr, Scotland",
+"source": "family tree · direct line",
+"link": "/people/claud-murdoch",
+"kind": "tree"
+},
+{
+"name": "Francis Claudius \"Frank\" Murdoch",
+"says": "1892–1958 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/francis-claudius-frank-murdoch",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "1824–1909 · Labourer · of St Quivox, Ayr, Sctl",
+"source": "family tree · direct line",
+"link": "/people/francis-murdoch-1824",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "b. 1863 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/francis-murdoch-1863",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/francis-murdoch",
+"kind": "tree"
+},
+{
+"name": "George Murdoch",
+"says": "b. 1868 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/george-murdoch",
+"kind": "tree"
+},
+{
+"name": "James \"Fraser\" Murdoch",
+"says": "1923–2003",
+"source": "family tree",
+"link": "/people/james-fraser-murdoch",
+"kind": "tree"
+},
+{
+"name": "James Murdoch",
+"says": "b. 1861 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/james-murdoch",
+"kind": "tree"
+},
+{
+"name": "Janet Murdoch",
+"says": "b. 1867 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/janet-murdoch",
+"kind": "tree"
+},
+{
+"name": "Jeanie Murdoch",
+"says": "b. 1870 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/jeanie-murdoch",
+"kind": "tree"
+},
+{
+"name": "Jeffrey Murdoch",
+"says": "1955–2026",
+"source": "family tree",
+"link": "/people/jeffrey-murdoch",
+"kind": "tree"
+},
+{
+"name": "Keith William Murdoch",
+"says": "1925–1996 · Toowoomba",
+"source": "family tree",
+"link": "/people/keith-william-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marian Jean Murdoch",
+"says": "toowoomba, qld, australia",
+"source": "family tree",
+"link": "/people/marian-jean-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion \"Jean\" Murdoch",
+"says": "1927–2010 · Toowoomba Q'ld  Australia",
+"source": "family tree",
+"link": "/people/marion-jean-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion Fleming Murdoch",
+"says": "b. 1859 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/marion-fleming-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion Janet Murdoch",
+"says": "1893–1972 · Toowoomba, Queensland, Australia",
+"source": "family tree",
+"link": "/people/marion-janet-murdoch",
+"kind": "tree"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "1894–1946 · Gympie, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/william-james-fraser-bill-murdoch",
+"kind": "tree"
+},
+{
+"name": "William Murdoch",
+"says": "1856–1918 · Engineer · St Quivox, Ayrshire, Scotland, United Kingdom",
+"source": "family tree · direct line",
+"link": "/people/william-murdoch",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "SAINGER",
 "n": 25,
 "rows": [
@@ -4547,180 +4735,6 @@
 "link": "/people/ursula-darcy-1619",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "MURDOCH",
-"n": 24,
-"rows": [
-{
-"name": "Barbara Murdoch, née Atwell",
-"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
-"source": "record · Queensland death index 1989/58109",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Catherine Jane Murdoch, née Matson",
-"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
-"source": "record · Queensland death index 1914/B/19789",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "William James Frazer Murdoch",
-"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
-"source": "record · Queensland death index 1946/B/6628",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "William Murdoch",
-"says": "died 22/04/1918 · parents: Marion Fleming Watt · Francis Murdoch",
-"source": "record · Queensland death index 1918/C/2318",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Allan George Murdoch",
-"says": "1896–1907 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/allan-george-murdoch",
-"kind": "tree"
-},
-{
-"name": "Annie Kathleen Murdoch",
-"says": "1898–1964 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/annie-kathleen-murdoch",
-"kind": "tree"
-},
-{
-"name": "Audrey \"Dell\" Murdoch",
-"says": "1929–2022 · Toowoomba Q'ld  Australia",
-"source": "family tree · direct line",
-"link": "/people/audrey-dell-murdoch",
-"kind": "tree"
-},
-{
-"name": "Claud Murdoch",
-"says": "1799–1872 · Farmer · Ayr, Scotland",
-"source": "family tree · direct line",
-"link": "/people/claud-murdoch",
-"kind": "tree"
-},
-{
-"name": "Francis Claudius \"Frank\" Murdoch",
-"says": "1892–1958 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/francis-claudius-frank-murdoch",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "1824–1909 · Labourer · of St Quivox, Ayr, Sctl",
-"source": "family tree · direct line",
-"link": "/people/francis-murdoch-1824",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "b. 1863 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/francis-murdoch-1863",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/francis-murdoch",
-"kind": "tree"
-},
-{
-"name": "George Murdoch",
-"says": "b. 1868 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/george-murdoch",
-"kind": "tree"
-},
-{
-"name": "James \"Fraser\" Murdoch",
-"says": "1923–2003",
-"source": "family tree",
-"link": "/people/james-fraser-murdoch",
-"kind": "tree"
-},
-{
-"name": "James Murdoch",
-"says": "b. 1861 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/james-murdoch",
-"kind": "tree"
-},
-{
-"name": "Janet Murdoch",
-"says": "b. 1867 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/janet-murdoch",
-"kind": "tree"
-},
-{
-"name": "Jeanie Murdoch",
-"says": "b. 1870 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/jeanie-murdoch",
-"kind": "tree"
-},
-{
-"name": "Keith William Murdoch",
-"says": "1925–1996 · Toowoomba",
-"source": "family tree",
-"link": "/people/keith-william-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marian Jean Murdoch",
-"says": "toowoomba, qld, australia",
-"source": "family tree",
-"link": "/people/marian-jean-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion \"Jean\" Murdoch",
-"says": "1927–2010 · Toowoomba Q'ld  Australia",
-"source": "family tree",
-"link": "/people/marion-jean-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion Fleming Murdoch",
-"says": "b. 1859 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/marion-fleming-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion Janet Murdoch",
-"says": "1893–1972 · Toowoomba, Queensland, Australia",
-"source": "family tree",
-"link": "/people/marion-janet-murdoch",
-"kind": "tree"
-},
-{
-"name": "William James Fraser \"Bill\" Murdoch",
-"says": "1894–1946 · Gympie, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/william-james-fraser-bill-murdoch",
-"kind": "tree"
-},
-{
-"name": "William Murdoch",
-"says": "1856–1918 · Engineer · St Quivox, Ayrshire, Scotland, United Kingdom",
-"source": "family tree · direct line",
-"link": "/people/william-murdoch",
-"kind": "tree"
 }
 ]
 },

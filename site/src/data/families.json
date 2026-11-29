@@ -14151,7 +14151,7 @@
   "blurb": "Audrey Dell Murdoch's people, out of Ayrshire",
   "total": 30,
   "published": 30,
-  "living": 10,
+  "living": 9,
   "members": [
    {
     "id": "@I505077@",
@@ -15394,21 +15394,20 @@
    },
    {
     "id": "@I503681@",
-    "mh": "",
+    "mh": "MH:I503681",
     "name": "Jeffrey Murdoch",
     "surname": "Murdoch",
     "sex": "M",
     "ahn": null,
     "gen": null,
-    "born": "",
+    "born": "1955",
     "bornPlace": "",
-    "died": "",
+    "died": "29 AUG 2026",
     "diedPlace": "",
     "cause": "",
     "burial": "",
     "occupation": "",
-    "life": "",
-    "place": "",
+    "life": "1955–2026",
     "spouses": [
      {
       "name": "Robyn Searle",
@@ -15450,7 +15449,7 @@
     ],
     "sources": [],
     "notes": [],
-    "living": true
+    "living": false
    },
    {
     "id": "@I503682@",

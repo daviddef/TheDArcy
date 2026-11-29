@@ -188,6 +188,11 @@ def _is_record(ev):
     return bool(v) and v.lower() not in ("y", "yes", "true", "deceased", "dead", "died")
 
 
+# DEATHS READ SINCE THE TREE WAS EXPORTED, stated here a second time and on purpose (RECORDED_DEATHS in tools/gedcom.py).
+# If this list and the generator's differ, the classify check fails the build.
+DEATHS = {"@I503681@"}
+
+
 def own_tree(path=None):
     """{people: {id: facts}, fams: {id: {...}}} straight from the GEDCOM's tags."""
     import gedcom as G
@@ -210,7 +215,7 @@ def own_tree(path=None):
                 "by": by,
                 # A death RECORD is a date, a place, a cause, a note, or wording beyond a bare yes; "DEAT Y"
                 # alone is a FLAG (the tree's belief). Written here a second time, apart from tools/gedcom.py.
-                "dead": any(_is_record(k) for k in r.kids if k.tag in ("DEAT", "BURI")),
+                "dead": r.xref in DEATHS or any(_is_record(k) for k in r.kids if k.tag in ("DEAT", "BURI")),
                 "flag": (not any(_is_record(k) for k in r.kids if k.tag in ("DEAT", "BURI")))
                         and any(k.tag in ("DEAT", "BURI") for k in r.kids),
                 "cites": [_cite(srcs.get(s.value.strip()), s.val("PAGE")) if s.value.strip().startswith("@")

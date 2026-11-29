@@ -35,6 +35,12 @@ EVENTS = {
 }
 
 
+# DEATHS READ SINCE THE TREE WAS EXPORTED, BY ID: a record the archive holds and the snapshot does not. The date is added to the
+# person as a death event; the record itself is a rec() line in tools/build_register.py. A newer export that records the death
+# makes an entry redundant (it is then ignored). tools/check_living.py states the same ids independently.
+RECORDED_DEATHS = {"@I503681@": "29 AUG 2026"}
+
+
 class Node:
     """One GEDCOM record, kept as a tree of tags so nothing is silently dropped."""
     __slots__ = ("tag", "xref", "value", "kids")
@@ -272,6 +278,12 @@ def load(path=GED):
                         people[c]["parents"].append(p)
     for p in people.values():
         p.setdefault("parents", [])
+
+    for pid, date in RECORDED_DEATHS.items():
+        p = people.get(pid)
+        if p and death_kind(p) != "record":
+            p["events"].append({"kind": "death", "tag": "DEAT", "date": date, "place": "", "detail": "",
+                                "cause": "", "note": "", "agency": "", "type": ""})
 
     return people, families
 
