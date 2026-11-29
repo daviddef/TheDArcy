@@ -1,5 +1,8 @@
 # Request — the will of Robert Darcy, 4th Earl of Holderness (d. 1778)
 
+**ANSWERED 30 November 2026.** Downloaded and read. It names no Robert but the testator and no natural
+child; see the research log and /hornby. What follows is the request as it was written.
+
 **What it is:** a Prerogative Court of Canterbury will, TNA series **PROB 11**. Searchable by name in
 **Discovery** (`discovery.nationalarchives.gov.uk`) and **downloadable immediately as a PDF** for a
 few pounds. No letter, no waiting.

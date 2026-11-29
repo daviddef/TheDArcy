@@ -791,6 +791,81 @@
 "slug": "sarah-atwell-nee-wright",
 "n": 1
 },
+"barbara-murdoch-nee-atwell": {
+"name": "Barbara Murdoch, née Atwell",
+"surname": "MURDOCH",
+"rows": [
+{
+"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
+"source": "record · Queensland death index 1989/58109",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "barbara-murdoch-nee-atwell",
+"n": 1
+},
+"catherine-jane-murdoch-nee-matson": {
+"name": "Catherine Jane Murdoch, née Matson",
+"surname": "MURDOCH",
+"rows": [
+{
+"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
+"source": "record · Queensland death index 1914/B/19789",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "catherine-jane-murdoch-nee-matson",
+"n": 1
+},
+"william-james-frazer-murdoch": {
+"name": "William James Frazer Murdoch",
+"surname": "MURDOCH",
+"rows": [
+{
+"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
+"source": "record · Queensland death index 1946/B/6628",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "william-james-frazer-murdoch",
+"n": 1
+},
+"ida-kathleen-darcy-nee-atkinson": {
+"name": "Ida Kathleen Darcy, née Atkinson",
+"surname": "DARCY",
+"rows": [
+{
+"says": "died 13/01/1937 · parents: Jane Creech · Paul Atkinson",
+"source": "record · Queensland death index 1937/B/34178",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "ida-kathleen-darcy-nee-atkinson",
+"n": 1
+},
+"robert-4th-earl-of-holderness-darcy": {
+"name": "Robert, 4th Earl of Holderness Darcy",
+"surname": "DARCY",
+"rows": [
+{
+"says": "will signed 14 February 1778, proved 20 May 1778 · names no child but Amelia · his estates to her and her descendants, and in the last resort to his sister",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "robert-4th-earl-of-holderness-darcy",
+"n": 1
+},
 "agnies-sainger": {
 "name": "Agnies Sainger",
 "surname": "SAINGER",
@@ -1119,66 +1194,6 @@
 "inTree": false,
 "treeLink": "",
 "slug": "jane-atkinson-nee-creech",
-"n": 1
-},
-"ida-kathleen-darcy-nee-atkinson": {
-"name": "Ida Kathleen Darcy, née Atkinson",
-"surname": "DARCY",
-"rows": [
-{
-"says": "died 13/01/1937 · parents: Jane Creech · Paul Atkinson",
-"source": "record · Queensland death index 1937/B/34178",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "ida-kathleen-darcy-nee-atkinson",
-"n": 1
-},
-"barbara-murdoch-nee-atwell": {
-"name": "Barbara Murdoch, née Atwell",
-"surname": "MURDOCH",
-"rows": [
-{
-"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
-"source": "record · Queensland death index 1989/58109",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "barbara-murdoch-nee-atwell",
-"n": 1
-},
-"catherine-jane-murdoch-nee-matson": {
-"name": "Catherine Jane Murdoch, née Matson",
-"surname": "MURDOCH",
-"rows": [
-{
-"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
-"source": "record · Queensland death index 1914/B/19789",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "catherine-jane-murdoch-nee-matson",
-"n": 1
-},
-"william-james-frazer-murdoch": {
-"name": "William James Frazer Murdoch",
-"surname": "MURDOCH",
-"rows": [
-{
-"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
-"source": "record · Queensland death index 1946/B/6628",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "william-james-frazer-murdoch",
 "n": 1
 },
 "john-maddock-jones": {
@@ -1762,6 +1777,36 @@
 "inTree": false,
 "treeLink": "",
 "slug": "clark",
+"n": 1
+},
+"lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers": {
+"name": "Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers",
+"surname": "DARCY, 12TH BARONESS DARCY DE KNAYTH AND 9TH BARONESS CONYERS",
+"rows": [
+{
+"says": "“my dear Daughter Amelia Marchioness of Carmarthen” in her father's will of 14 February 1778 · £1,000, and the estates for her life",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers",
+"n": 1
+},
+"mary-doublet": {
+"name": "Mary Doublet",
+"surname": "DOUBLET",
+"rows": [
+{
+"says": "“my dear Wife the Countess” in the 4th Earl's will of 14 February 1778, and “Maria” Countess Dowager of Holderness proving it on 20 May 1778 (her maiden name is not given) · £2,500 a year for life",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "mary-doublet",
 "n": 1
 },
 "martha-golding": {
@@ -3506,9 +3551,9 @@
 }
 },
 "counts": {
-"named": 271,
-"withTreePage": 57,
-"ownPage": 215,
-"mentions": 492
+"named": 278,
+"withTreePage": 61,
+"ownPage": 218,
+"mentions": 502
 }
 }

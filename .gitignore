@@ -15,6 +15,8 @@ site/src/data/correction-places.json
 site/src/data/correction-place-flags.json
 sources/*.ged
 sources/inquests/*.pdf
+# Wills downloaded from the National Archives: link-only, never committed (the repository is public).
+sources/wills/
 
 # The family eulogy: off the site and out of the repository for now (27 November 2026). The file stays on this machine.
 sources/biographies/kenneth-lindsay-darcy-eulogy-2010.md
