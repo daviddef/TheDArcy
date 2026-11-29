@@ -102,6 +102,19 @@ import d from "../data/constantine.json";
       <br /><br /><span set:html={mdp(d.second.army.care)} />
       {" "}<span class="chip dis">{d.second.army.careChip}</span>
       {" "}<a href={u("/searched/")}>The searches →</a></Note>
+    <h3 style="margin-top:2rem">{d.second.school.head}</h3>
+    <Note style="border-left-width:3px;margin-top:.9rem">
+      <strong style="font-size:1.1em">«{d.second.school.quote}»</strong>
+      <span class="chip doc">{d.second.school.chip}</span>
+    </Note>
+    <p class="small" style="margin-top:.8rem;color:var(--ink-3)">{d.second.school.src}
+      {" "}<a href={d.second.school.url}>The page ↗</a></p>
+    <p style="margin-top:.9rem">{d.second.school.note}</p>
+    <p style="margin-top:.9rem"><span set:html={mdp(d.second.school.why)} /></p>
+    <Note style="border-left-width:3px;border-left-color:var(--bad);margin-top:1.2rem">
+      <span set:html={mdp(d.second.school.care)} />
+      {" "}<span class="chip dis">{d.second.school.careChip}</span>
+    </Note>
     <Note style="margin-top:1.2rem"><strong>{d.second.nextHead}.</strong> {d.second.next}
       {" "}<a href={u("/errands/")}>On the queue →</a></Note>
 

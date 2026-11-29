@@ -4879,7 +4879,12 @@
       "outcome": "yield",
       "got": "**26 January 1768: «Constant Dosey, aged 8, son of Margaret D., widow, of Devereaux Court.»** The editor's footnote reads: «His real name was Constantine D'Arcy; he is also found as Dossie.» The age puts the birth about 1759–60, which agrees with the year the family tree gives its Constantine. **Not claimed:** that this boy is the tree's Constantine, the 1775 surveyor or the artillery officer; that Robert D'Arcy is his brother (the entry does not name him, and the volume's text shows no Robert under D'Arcy, Darcy, D'Arcey, Darcey, Dosey or Dossie); or what the editor's footnote rests on.",
       "nobody": true,
-      "logOnly": true,
+      "ev": [
+        [
+          "/constantine/",
+          "Constantine D'Arcy"
+        ]
+      ],
       "tags": [
         "darcy",
         "archive-org"
