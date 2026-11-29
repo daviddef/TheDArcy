@@ -1,127 +1,158 @@
 ---
 import Base from "../layouts/Base.astro";
-import Blk from "../components/Blk.astro";
 import Note from "../components/Note.astro";
-import Scroll from "../components/Scroll.astro";
+import Rec from "../components/Rec.astro";
+import TaleHero from "@daviddef/archive-kit/components/TaleHero.astro";
+import TaleSection from "@daviddef/archive-kit/components/TaleSection.astro";
+import LifeStrip from "@daviddef/archive-kit/components/LifeStrip.astro";
+import RelativeChips from "@daviddef/archive-kit/components/RelativeChips.astro";
+import ProofCard from "@daviddef/archive-kit/components/ProofCard.astro";
+import Certainty from "@daviddef/archive-kit/components/Certainty.astro";
+import Fold from "@daviddef/archive-kit/components/Fold.astro";
+import DatedNotes from "@daviddef/archive-kit/components/DatedNotes.astro";
 import { u } from "../lib/url.js";
-import { mdp } from "../lib/md.js";
+import { md, mdp } from "../lib/md.js";
 import d from "../data/constantine.json";
+
+const s = d.story;
+const people = s.people.map((p) => ({ name: p.name, role: p.role.replace(/[«»]/g, (c) => (c === "«" ? "“" : "”")), href: u(p.path) }));
+
+/* d.second.next is one text with its later updates written into it. Shown as the note and then each update under its
+   own date, every word kept. */
+const [settle, ...rest] = d.second.next.split(/\s*UPDATE, (\d{1,2}) NOVEMBER 2026(?: \(([^)]*)\))?: /);
+const updates = [];
+for (let i = 0; i < rest.length; i += 3) {
+  const [day, tag, text] = rest.slice(i, i + 3);
+  const lead = !tag ? "" : tag.startsWith("the ") ? `**${tag[0].toUpperCase()}${tag.slice(1)}.** ` : `*${tag[0].toUpperCase()}${tag.slice(1)}.* `;
+  updates.push({ when: `${day} Nov 2026`, text: lead + text });
+}
 ---
 <Base
   title="Constantine D'Arcy"
-  eyebrow={`Barbados 1786 — Chatham 1805 · found ${d.found}`}
+  ownHeader
   dek="A name in a burial register with nothing attached to it. He turns out to be Robert D'Arcy's son, christened in Barbados, commissioned into his father's corps at eighteen, and dead at nineteen.">
+<div class="tale">
+  <TaleHero title="Constantine D'Arcy" stops={s.route}>{s.line}</TaleHero>
 
-  <section class="blk"><p class="lede">{d.lede}</p></section>
+  <TaleSection>
+    <LifeStrip {...s.life} />
+  </TaleSection>
 
-  <section class="blk">
-    <Note style="border-left-width:3px;margin-bottom:0">
-      <strong>{d.already.head}.</strong> {d.already.body}
-      {" "}<span class="chip lore">{d.already.chip}</span>
-      {" "}<a href={u("/what-we-got-wrong/")}>The errors →</a>
-    </Note>
-  </section>
+  <TaleSection title="His people">
+    <RelativeChips people={people} />
+  </TaleSection>
 
-  <Blk label="The christening" title={d.baptism.head}>
-    <Note style="border-left-width:3px">
-      <strong style="font-size:1.1em">{d.baptism.line}</strong>
-      <span class="chip doc">documented</span>
-      <div class="small" style="margin-top:.6rem">{d.baptism.sister}</div>
-      <div class="small" style="margin-top:.6rem;color:var(--ink-3)">{d.baptism.source}</div>
-    </Note>
-    <p style="margin-top:1.2rem">{d.baptism.why}</p>
-  </Blk>
-
-  <Blk label="Two commissions" title="Into his father's corps">
-    <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:1.2rem">
-      {d.career.map((c) => (
-        <div style="border-left:2px solid var(--accent);padding:2px 0 2px 16px">
-          <div><span class="mono small" style="color:var(--ink-3)">{c.when}</span>
-            <strong style="margin-left:.6rem">{c.what}</strong></div>
-          <p class="small" style="margin-top:.35rem;color:var(--ink-2)">{c.unit} · {c.src}
-            <span style="color:var(--ink-3)"> · London Gazette {c.gaz}</span></p>
-          <p class="small" style="margin-top:.35rem">{c.note}</p>
-        </div>
-      ))}
+  <TaleSection title="The proof">
+    <div class="tale-cards">
+      <ProofCard label="The christening" quote={d.baptism.line}>
+        <Fragment slot="source">{d.baptism.source}</Fragment>
+      </ProofCard>
+      <ProofCard label="Two commissions">
+        <p>{s.proof.commissions}</p>
+        <Fragment slot="source">London Gazette <Rec id="gazette-15707-p690">{d.career[0].gaz}</Rec> and <Rec id="gazette-15789-p351">{d.career[1].gaz}</Rec></Fragment>
+      </ProofCard>
+      <ProofCard label="The notice that settles it" quote={d.death.text}>
+        <Fragment slot="source">{d.death.paper.split(" — ")[0]}. <a href={d.death.scan}>The burial register scan, Medway CityArk ↗</a></Fragment>
+      </ProofCard>
     </div>
+  </TaleSection>
 
-    <div class="lab" style="margin-top:1.6rem">{d.column.paper}</div>
-    <Note style="margin-top:.6rem">
-      <strong>{d.column.text}</strong>
-      <div class="small" style="margin-top:.6rem">{d.column.note}</div>
-    </Note>
-  </Blk>
+  <TaleSection title="How sure are we?">
+    <Certainty {...s.sure} />
+  </TaleSection>
 
-  <Blk label="The notice that settles it" title="“The son of Col. D'Arcy”">
-    <div class="lab">{d.death.paper}</div>
-    <Note style="border-left-width:3px;margin-top:.6rem">
-      <strong style="font-size:1.15em">{d.death.text}</strong>
-      <span class="chip doc">documented</span>
-    </Note>
-    <p class="small" style="margin-top:1.1rem">{d.death.burial}
-      {" "}<a href={d.death.scan}>The register scan, Medway CityArk ↗</a></p>
+  <TaleSection title="The detail">
+    <div class="tale-folds">
+      <Fold title="How the pieces came together" id="pieces">
+        <p>{d.lede}</p>
+        <p class="tale-small">Found {d.found}.</p>
+        <Note flush>
+          <strong>{d.already.head}.</strong> <span set:html={md(d.already.body)} />
+          {" "}<span class="chip lore">{d.already.chip}</span>
+          {" "}<a href={u("/what-we-got-wrong/")}>The errors →</a>
+        </Note>
+      </Fold>
 
-    <ol class="dek" style="margin-top:1.4rem">
-      {d.twoThings.map(([h, b]) => (<li style="margin-bottom:.7rem"><strong>{h}</strong> {b}</li>))}
-    </ol>
-  </Blk>
+      <Fold title="The christening, and why Barbados fits" id="christening">
+        <p><strong>{d.baptism.head}.</strong> {d.baptism.line} <span class="chip doc">documented</span></p>
+        <p>{d.baptism.sister}</p>
+        <p class="tale-small">{d.baptism.source}</p>
+        <p>{d.baptism.why}</p>
+      </Fold>
 
-  <Blk label="Nineteen" title="The whole of it">
-    <p class="lede">{d.arithmetic}</p>
-    <Note style="margin-top:1.3rem">
-      <strong>And a sister.</strong> {d.sisterNote}
-      {" "}<a href={u("/robert-family/")}>The household →</a>
-    </Note>
-  </Blk>
+      <Fold title="Into his father's corps: the two commissions" id="commissions">
+        {d.career.map((c) => (
+          <Note flush>
+            <p><span class="tale-small">{c.when}</span> <strong>{c.what}</strong></p>
+            <p>{c.unit} · {c.src} · London Gazette {c.gaz}</p>
+            <p>{c.note}</p>
+          </Note>
+        ))}
+        <p class="tale-label">{d.column.paper}</p>
+        <Note flush><strong>{d.column.text}</strong></Note>
+        <p>{d.column.note}</p>
+      </Fold>
 
-  <Blk label="Reading it honestly" title="What this is and is not" last>
-    <Scroll>
-      <table>
-        <tbody>
-          {d.care.map(([h, b]) => (
-            <tr><td style="white-space:nowrap"><strong>{h}</strong></td><td class="small">{b}</td></tr>
-          ))}
-        </tbody>
-      </table>
-    </Scroll>
-    <h3 style="margin-top:2rem">{d.second.head}</h3>
-    <p class="small" style="margin-top:.4rem;color:var(--ink-3)">{d.second.ref}</p>
-    <Note style="border-left-width:3px;margin-top:.9rem">
-      <strong style="font-size:1.1em">{d.second.quote}</strong>
-      <span class="chip doc">{d.second.chip}</span>
-    </Note>
-    <p class="small" style="margin-top:.8rem;color:var(--ink-3)">{d.second.src}</p>
-    <Note style="margin-top:1.2rem"><strong>It is not the boy on this page.</strong> <span set:html={mdp(d.second.notHim)} /></Note>
-    <Note style="margin-top:1.2rem"><strong>{d.second.whyHead}.</strong> <span set:html={mdp(d.second.why)} /></Note>
-    <Note style="border-left-width:3px;border-left-color:var(--bad);margin-top:1.2rem">
-      <strong>{d.second.careHead}.</strong> <span set:html={mdp(d.second.care)} />
-      {" "}<span class="chip dis">{d.second.careChip}</span>
-    </Note>
-    <Note style="margin-top:1.2rem"><strong>{d.second.army.head}.</strong> <span set:html={mdp(d.second.army.body)} />
-      {" "}<span class="chip lore">{d.second.army.chip}</span>
-      <br /><br /><span set:html={mdp(d.second.army.care)} />
-      {" "}<span class="chip dis">{d.second.army.careChip}</span>
-      {" "}<a href={u("/searched/")}>The searches →</a></Note>
-    <h3 style="margin-top:2rem">{d.second.school.head}</h3>
-    <Note style="border-left-width:3px;margin-top:.9rem">
-      <strong style="font-size:1.1em">«{d.second.school.quote}»</strong>
-      <span class="chip doc">{d.second.school.chip}</span>
-    </Note>
-    <p class="small" style="margin-top:.8rem;color:var(--ink-3)">{d.second.school.src}
-      {" "}<a href={d.second.school.url}>The page ↗</a></p>
-    <p style="margin-top:.9rem">{d.second.school.note}</p>
-    <p style="margin-top:.9rem"><span set:html={mdp(d.second.school.why)} /></p>
-    <Note style="border-left-width:3px;border-left-color:var(--bad);margin-top:1.2rem">
-      <span set:html={mdp(d.second.school.care)} />
-      {" "}<span class="chip dis">{d.second.school.careChip}</span>
-    </Note>
-    <Note style="margin-top:1.2rem"><strong>{d.second.nextHead}.</strong> <span set:html={mdp(d.second.next)} />
-      {" "}<a href={u("/errands/")}>On the queue →</a></Note>
+      <Fold title="«The son of Col. D'Arcy»: the notice and the burial" id="notice">
+        <p class="tale-label">{d.death.paper}</p>
+        <Note flush><strong>{d.death.text}</strong> <span class="chip doc">documented</span></Note>
+        <p>{d.death.burial} <a href={d.death.scan}>The register scan, Medway CityArk ↗</a></p>
+        <ol>
+          {d.twoThings.map(([h, b]) => (<li><strong>{h}</strong> {b}</li>))}
+        </ol>
+      </Fold>
 
-    <p class="small" style="margin-top:1.4rem">
-      <a href={u("/robert-family/")}>Robert and Jean's family →</a> ·
-      <a href={u("/chatham/")}>The Chatham register →</a> ·
-      <a href={u("/the-corps/")}>Robert's career →</a> ·
-      <a href={u("/margaret-jones/")}>His sister at Havre →</a></p>
-  </Blk>
+      <Fold title="Nineteen, and a sister" id="nineteen">
+        <p>{d.arithmetic}</p>
+        <Note flush><strong>And a sister.</strong> <span set:html={md(d.sisterNote)} /></Note>
+        <p set:html={md(s.sisterSince)} />
+      </Fold>
+
+      <Fold title="What this is and is not" id="care">
+        <dl class="tale-log">
+          {d.care.map(([h, b]) => (<><dt>{h}</dt><dd>{b}</dd></>))}
+        </dl>
+      </Fold>
+
+      <Fold title="An earlier Constantine, in the Board of Ordnance" id="earlier">
+        <p><strong>{d.second.head}.</strong></p>
+        <p class="tale-small">{d.second.ref}</p>
+        <Note flush><strong>{d.second.quote}</strong> <span class="chip doc">{d.second.chip}</span></Note>
+        <p class="tale-small">{d.second.src}</p>
+        <p><strong>It is not the boy on this page.</strong> <span set:html={mdp(d.second.notHim)} /></p>
+        <p><strong>{d.second.whyHead}.</strong> <span set:html={mdp(d.second.why)} /></p>
+        <Note flush>
+          <strong>{d.second.careHead}.</strong> <span set:html={mdp(d.second.care)} />
+          {" "}<span class="chip dis">{d.second.careChip}</span>
+        </Note>
+      </Fold>
+
+      <Fold title={d.second.school.head} id="school">
+        <Note flush><strong>«{d.second.school.quote}»</strong> <span class="chip doc">{d.second.school.chip}</span></Note>
+        <p class="tale-small">{d.second.school.src} <a href={d.second.school.url}>The page ↗</a></p>
+        <p>{d.second.school.note}</p>
+        <p set:html={mdp(d.second.school.why)} />
+        <Note flush><span set:html={mdp(d.second.school.care)} /> <span class="chip dis">{d.second.school.careChip}</span></Note>
+      </Fold>
+
+      <Fold title="The 95th Regiment, looked up twice" id="army">
+        <p><strong>{d.second.army.head}.</strong> <span set:html={mdp(d.second.army.body)} /> <span class="chip lore">{d.second.army.chip}</span></p>
+        <Note flush><span set:html={mdp(d.second.army.care)} /> <span class="chip dis">{d.second.army.careChip}</span></Note>
+        <p><a href={u("/searched/")}>The searches →</a></p>
+      </Fold>
+
+      <Fold title="What would settle it, and the searches since" id="settle">
+        <p><strong>{d.second.nextHead}.</strong> <span set:html={mdp(settle)} /></p>
+        <DatedNotes notes={updates} u={u} />
+        <p><a href={u("/errands/")}>On the queue →</a></p>
+      </Fold>
+    </div>
+  </TaleSection>
+
+  <p class="tale-small">
+    <a href={u("/robert-family/")}>Robert and Jean's family →</a> ·
+    <a href={u("/chatham/")}>The Chatham register →</a> ·
+    <a href={u("/the-corps/")}>Robert's career →</a> ·
+    <a href={u("/margaret-jones/")}>His sister at Havre →</a></p>
+</div>
 </Base>

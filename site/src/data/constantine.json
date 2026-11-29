@@ -1,9 +1,38 @@
 {
+ "story": {
+  "line": "An engineer like his father, promoted beside him, and dead at nineteen.",
+  "route": [
+   {"place": "Barbados 1786", "note": "Britain then, Barbados today", "flags": [
+     {"id": "uk-flags--era-1707", "title": "Great Britain, 1786"},
+     {"id": "barbados-flags--era-1966", "title": "Barbados today"}]},
+   {"place": "Chatham 1805", "flags": [{"id": "uk-flags--era-1801", "title": "United Kingdom, 1805"}]}
+  ],
+  "life": {"from": 1786, "to": 1805, "marked": [1786, 1804], "end": 1805, "beats": [
+    {"when": "18 Feb 1786", "text": "Christened at St Michael, Barbados"},
+    {"when": "1 Feb 1804", "text": "Gentleman Cadet to Second Lieutenant, Royal Engineers"},
+    {"when": "1 Mar 1805", "text": "First Lieutenant, announced beside his father's promotion"},
+    {"when": "May 1805", "text": "Dies at Chatham. Buried 9 May; a newspaper reports military honours", "end": true}
+  ]},
+  "people": [
+   {"name": "Robert D'Arcy", "role": "Father · Royal Engineers", "path": "/people/robert-d-arcy/"},
+   {"name": "Jean Ward", "role": "Mother · «Jane» in the register", "path": "/people/jean-ward/"},
+   {"name": "Jane D'Arcy", "role": "Sister · christened 1788", "path": "/people/jane-d-arcy/"}
+  ],
+  "proof": {
+   "commissions": "Second Lieutenant on 1 February 1804, First Lieutenant on 1 March 1805. The second was announced with his father's promotion to Lieutenant-Colonel."
+  },
+  "sure": {
+   "documented": ["The christening of Constantine, son of Robert and Jane", "Both commissions", "A burial at Chatham on 9 May 1805", "A newspaper calling the man who died there Col. D'Arcy's son"],
+   "inferred": ["The Barbados child and the Chatham officer are one man. No single record carries both the christening and the commission."],
+   "unknown": ["When Robert went to Barbados and when he came home", "Who Robert's own parents were"]
+  },
+  "sisterSince": "**Added 30 November 2026.** The family tree now carries [Jane D'Arcy, 1787–1875](/people/jane-d-arcy/), with the Barbados christening of 17 March 1788 on her page. The note above, and «whether Jane of 1788 lived» under *What this is and is not*, were written before."
+ },
  "found": "14 September 2026",
  "lede": "Robert D'Arcy's son Constantine has been half known to this archive for months, and the two halves were never set beside each other. One page held a Barbados christening naming his parents. Two others said his relationship to Robert had never been established. This page puts them together and adds the record that settles it: a Canterbury newspaper that calls him, in May 1805, the son of Col. D'Arcy, chief engineer of Chatham lines.",
  "already": {
   "head": "What this archive already had, and was not reading",
-  "body": "The christening below is not new. It has been on the Hornby page and in the register since the Royal Engineers work of this summer, complete with the parents' names and the film reference. In the same weeks, /robert-family listed “Who Constantine was” among its open questions, /chatham said “what he was to Robert has never been established”, and /the-corps showed a twenty-four-year blank in Robert's career without noticing that the blank had two christenings sitting in it. A fact held in one room of a house and not read in another is not knowledge. It is filing.",
+  "body": "The christening below is not new. It has been on the Hornby page and in the register since the Royal Engineers work of this summer, complete with the parents' names and the film reference. In the same weeks, [Robert and Jean's family page](/robert-family/) listed “Who Constantine was” among its open questions, [the Chatham page](/chatham/) said “what he was to Robert has never been established”, and [the Corps page](/the-corps/) showed a twenty-four-year blank in Robert's career without noticing that the blank had two christenings sitting in it. A fact held in one room of a house and not read in another is not knowledge. It is filing.",
   "chip": "own error, filed"
  },
  "baptism": {
@@ -57,7 +86,7 @@
   ]
  ],
  "arithmetic": "Christened February 1786, a gentleman cadet by February 1804, first lieutenant on 1 March 1805, dead by the beginning of May. He was NINETEEN. A boy born in Barbados while his father served there, sent home to the Royal Military Academy, commissioned into his father's corps at eighteen, promoted at nineteen in the same announcement that promoted his father, and buried at Chatham eight weeks later after what the paper calls a few weeks illness.",
- "sisterNote": "And there is a second child in that Barbados register, which this archive has also been carrying without counting. JANE D'ARCY, christened at St Michael on 17 March 1788 to the same parents. She is not on the family tree and nothing further has been found of her. Robert and Jean had at least six children, and /robert-family listed five until today.",
+ "sisterNote": "And there is a second child in that Barbados register, which this archive has also been carrying without counting. JANE D'ARCY, christened at St Michael on 17 March 1788 to the same parents. She is not on the family tree and nothing further has been found of her. Robert and Jean had at least six children, and [the family page](/robert-family/) listed five until today.",
  "care": [
   [
    "What is newly documented.",
