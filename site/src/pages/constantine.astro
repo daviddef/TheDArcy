@@ -24,7 +24,7 @@ const updates = [];
 for (let i = 0; i < rest.length; i += 3) {
   const [day, tag, text] = rest.slice(i, i + 3);
   const lead = !tag ? "" : tag.startsWith("the ") ? `**${tag[0].toUpperCase()}${tag.slice(1)}.** ` : `*${tag[0].toUpperCase()}${tag.slice(1)}.* `;
-  updates.push({ when: `${day} Nov 2026`, text: lead + text });
+  updates.push({ when: `${day} Nov 2026`, text: lead + text.charAt(0).toUpperCase() + text.slice(1) });
 }
 ---
 <Base
