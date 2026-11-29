@@ -1,0 +1,14 @@
+---
+/* The record pages behind the readings, drawn by the kit (which marks its own section data-no-autolink). Rows are added by hand
+   in sources/snapshots.psv; this archive has none yet. */
+import Base from "../layouts/Base.astro";
+import Snapshots from "@daviddef/archive-kit/components/Snapshots.astro";
+import { u } from "../lib/url.js";
+import S from "../data/snapshots.json";
+---
+<Base title="The Pages Themselves"
+  dek="Where a reading in this archive will have its record page beside it, once there is a picture of one that the archive may publish.">
+  <Snapshots rows={S.rows} u={u}
+    note="The newspaper photograph on the Gallery is a portrait, not a record page, so it is not counted here."
+    links={[["/sources/", "Sources"], ["/searched/", "What has been read"], ["/documents/", "Documents"], ["/gallery/", "Gallery"]]} />
+</Base>

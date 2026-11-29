@@ -642,6 +642,12 @@
      "group": "The record"
     },
     {
+     "path": "/snapshots/",
+     "title": "The Pages Themselves",
+     "blurb": "Where the record page behind a reading will be shown, once the archive keeps one it may publish.",
+     "group": "The record"
+    },
+    {
      "path": "/open-questions/",
      "title": "Open Questions",
      "blurb": "What the archive does not know, ranked by how much finding out would change.",

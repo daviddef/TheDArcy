@@ -25,6 +25,7 @@ export const RESEARCH = [
     items: [
       { href: "/sources/", label: "Sources", asks: "What does this stand on, and where do I check?" },
       { href: "/method/", label: "Method", asks: "What would make you believe or not believe this?" },
+      { href: "/snapshots/", label: "Snapshots", asks: "What does the page behind a reading look like?" },
       { href: "/gallery/", label: "Gallery", asks: "What has been photographed?" },
       { href: "/documents/", label: "Documents", asks: "What does the family hold?" },
       { href: "/coverage/", label: "What the Indexes Hold", atlas: true },
