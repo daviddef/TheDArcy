@@ -1,0 +1,7 @@
+# Snapshots: the record pages behind the readings, shown on /snapshots/ (see the kit's docs/snapshots.md). One row per find.
+# id|entry|page|title|film|where|view|says|slugs|captured|note
+# To add a find: put the crop in site/public/snaps/ (or give a path under site/public/ holding a "/"), add one row below with those
+# 11 fields (nothing that names a living person), then run, from the repository root:
+#   python3 site/node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .
+# and commit site/src/data/snapshots.json. Leave `slugs` blank: this archive keeps no data file that lists each person page with its
+# address, so sources/snapshots.config.json names none and the builder refuses any slug.
