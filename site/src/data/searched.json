@@ -5092,6 +5092,43 @@
         "darcy",
         "tna"
       ]
+    },
+    {
+      "src": "The National Archives, PROB 11/2071/55 — the will of Joseph D'Arcy of Priestlands, read on the page image",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
+      "what": "What the will of Joseph D'Arcy, son of Major-General Robert D'Arcy, gives, and to whom",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**Read in full.** «Joseph D'Arcy of Priestlands near Lymington in the County of Southampton Esquire», signed **9 February 1844** and proved at London on **20 March 1848**. After debts, funeral and testamentary expenses he leaves **all his real and personal estate to «my wife Catherine Lucy Eliza D'Arcy»**, her heirs and assigns, and makes her **sole executrix**, revoking earlier wills. The probate note calls her «Katherine (in the Will written Catherine) Lucy Eliza D'Arcy widow». Witnesses: **Joseph Hyde**, and a William whose surname is not certainly read. No codicil is copied beside it. The will is short and stands whole on the second image of the download; the first image carries other people's wills.",
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ],
+        [
+          "/people/catherine-lucy-eliza-hyde/",
+          "Catherine Lucy Eliza Hyde"
+        ]
+      ],
+      "ev": [["/joseph-darcy/", "Joseph D'Arcy"], ["/hornby/", "The Hornby claim"]],
+      "tags": [
+        "darcy",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, PROB 11/2071/55 — the will of Joseph D'Arcy of Priestlands, read on the page image",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
+      "what": "Whether Joseph D'Arcy's will names any child, brother, sister or parent, George Pitt D'Arcy, Richard D'Arcy or the General's settlement",
+      "when": "30 Nov 2026",
+      "outcome": "null",
+      "got": "**None of these.** The whole will was read. It names **no child** of either marriage, no brother, sister or parent, not George Pitt D'Arcy, not the Richard D'Arcy who was in the house in 1841, and says nothing of the settlement his father's will mentions. **The control:** the same reading finds the testator's address, his wife by name, the date, the executrix and both witness signatures as copied. **A correction follows:** this archive has said that the will left his property to his wife and five children. It leaves everything to his wife; the five children are known from the Milford baptisms and the 1841 census.",
+      "ctl": "named",
+      "ev": [["/joseph-darcy/", "Joseph D'Arcy"], ["/hornby/", "The Hornby claim"]],
+      "tags": [
+        "darcy",
+        "tna"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** 94 do. **8 do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and that pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». All thirty-nine it had marked unstated were then read one by one, and thirty-one of them turned out to state a control in words.",

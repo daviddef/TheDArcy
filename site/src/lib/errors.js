@@ -3,6 +3,30 @@
 export const OWN = [
   {
     when: "30 November 2026",
+    cause: "premise",
+    what: "Published that Joseph D'Arcy's will of 1844 left his property to his wife and five children.",
+    truth:
+      "It leaves everything to his wife, Catherine Lucy Eliza D'Arcy, and names no child. Read on 30 November 2026, TNA PROB 11/2071/55. The five children are real: they are in the Milford baptisms and the 1841 census.",
+    why: "The newspaper summaries this archive had read break off, one of them just after naming the wife. The five children came from other records and were written into the sentence about the will.",
+    lesson:
+      "A SUMMARY THAT BREAKS OFF SAYS NOTHING ABOUT THE REST.",
+    href: "/joseph-darcy",
+    for: [["/people/joseph-d-arcy/", "Joseph D'Arcy"]],
+  },
+  {
+    when: "30 November 2026",
+    cause: "memory",
+    what: "Said on the Hornby page that Joseph D'Arcy died at Priestlands.",
+    truth:
+      "The notices of 1848 put his death at Home Mead (one prints «Homestead»), Lymington, and call Priestlands the house he formerly had.",
+    why: "The 1841 census puts him at Priestlands. The notices of his death, which this archive had already read, were not compared with the sentence.",
+    lesson:
+      "AN ADDRESS BELONGS TO ITS YEAR.",
+    href: "/hornby",
+    for: [["/people/joseph-d-arcy/", "Joseph D'Arcy"]],
+  },
+  {
+    when: "30 November 2026",
     cause: "identity",
     what: "Showed Charlotte D'Arcy, born 1794, daughter of Major-General Robert D'Arcy, as a child of George Pitt D'Arcy, and set the 1826 Chatham baptism among her records.",
     truth:

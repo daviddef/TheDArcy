@@ -534,6 +534,12 @@ rec("Joseph D'Arcy", "obituary · \u201che commenced his military career at THE 
 rec("Katherine D'Arcy", "wife of Lieutenant-Colonel Joseph D'Arcy · he left his \u201cproperty to his wife, Kathe[rine] D'Arcy\u201d by a will executed February 1844 \u2014 Lady's Newspaper, 8 April 1848", "record · Lady's Newspaper and Pictorial Times, 8 April 1848, p.11", BNA4)
 
 
+PJD = "record · TNA PROB 11/2071/55 (will, read 30 November 2026)"
+PJDL = "https://discovery.nationalarchives.gov.uk/details/r/D138095"
+rec("Joseph D'Arcy", "will, signed 9 FEBRUARY 1844, «of Priestlands near Lymington», proved 20 March 1848 · all his real and personal estate to «my wife Catherine Lucy Eliza D'Arcy», sole executrix · no child, brother, sister or parent named", PJD, PJDL)
+rec("Catherine Lucy Eliza Hyde", "«my wife Catherine Lucy Eliza D'Arcy» in Joseph D'Arcy's will of 9 February 1844: everything left to her, and she the sole executrix · the probate note of 20 March 1848 calls her «Katherine (in the Will written Catherine) Lucy Eliza D'Arcy widow»", PJD, PJDL)
+
+
 MH43 = "record · Morning Herald (London), 13 February 1843, p.8 (British Newspaper Archive)"
 BNA5 = "https://www.findmypast.com.au/search-newspapers"
 rec("Margarett Maria Isabella D'Arcy", "\u201cAt Havre, MARGARET, wife of MAJOR JONES, DENBIGH MILITIA, and DAUGHTER OF THE LATE MAJOR-GENERAL D'ARCY, R.E.\u201d \u00b7 the first record to give Robert D'Arcy a corps as well as a rank, and to call anyone his child", MH43, BNA5)

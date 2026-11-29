@@ -23,11 +23,19 @@ import d from "../data/joseph-darcy.json";
   </section>
 
   <section class="blk">
+    <div class="lab">{d.will.ref}</div>
+    <h2 style="margin-top:.4rem">{d.will.head}</h2>
+    <p class="lede"><span set:html={mdp(d.will.quote)} /> <span class="chip doc">documented</span></p>
+    <p style="margin-top:1rem" set:html={mdp(d.will.body)} />
+    <div class="note" style="margin-top:1.2rem"><span set:html={mdp(d.will.not)} />
+      {" "}<a href={u("/errands")}>What is still on the queue →</a></div>
+  </section>
+
+  <section class="blk">
     <div class="lab">{d.will.notice}</div>
-    <h2 style="margin-top:.4rem">And a will</h2>
+    <h2 style="margin-top:.4rem">What a newspaper printed of it</h2>
     <p class="lede">{d.will.text}</p>
-    <div class="note" style="margin-top:1.2rem">{d.will.cut}
-      {" "}<a href={u("/errands")}>On the queue →</a></div>
+    <div class="note" style="margin-top:1.2rem">{d.will.cut}</div>
   </section>
 
   <section class="blk">

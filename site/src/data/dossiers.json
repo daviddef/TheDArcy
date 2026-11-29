@@ -1860,6 +1860,21 @@
 "slug": "george-holloway",
 "n": 1
 },
+"catherine-lucy-eliza-hyde": {
+"name": "Catherine Lucy Eliza Hyde",
+"surname": "HYDE",
+"rows": [
+{
+"says": "«my wife Catherine Lucy Eliza D'Arcy» in Joseph D'Arcy's will of 9 February 1844: everything left to her, and she the sole executrix · the probate note of 20 March 1848 calls her «Katherine (in the Will written Catherine) Lucy Eliza D'Arcy widow»",
+"source": "record · TNA PROB 11/2071/55 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D138095"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "catherine-lucy-eliza-hyde",
+"n": 1
+},
 "william-kerr": {
 "name": "William Kerr",
 "surname": "KERR",
@@ -3551,9 +3566,9 @@
 }
 },
 "counts": {
-"named": 278,
+"named": 279,
 "withTreePage": 61,
-"ownPage": 218,
-"mentions": 502
+"ownPage": 219,
+"mentions": 504
 }
 }

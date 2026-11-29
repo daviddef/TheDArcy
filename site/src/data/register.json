@@ -1,15 +1,15 @@
 {
-"entries": 1305,
-"distinct": 926,
-"records": 502,
+"entries": 1307,
+"distinct": 927,
+"records": 504,
 "tree": 803,
 "grafted": 98,
-"linked": 1268,
+"linked": 1270,
 "surnames": 366,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 205,
+"n": 206,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -520,6 +520,13 @@
 "says": "obituary · “he commenced his military career at THE TAKING OF ST DOMINGO IN 1793; he served also IN SICILY and at THE TAKING OF WALCHEREN; he was FIVE YEARS IN PERSIA IN THE SERVICE OF PRINCE ABBAS MIRZA, son [of the] King of Persia”",
 "source": "record · Morning Herald 29 Feb 1848, Saunders's News-Letter 2 Mar 1848, Lincolnshire Chronicle 3 Mar 1848",
 "link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "Joseph D'Arcy",
+"says": "will, signed 9 FEBRUARY 1844, «of Priestlands near Lymington», proved 20 March 1848 · all his real and personal estate to «my wife Catherine Lucy Eliza D'Arcy», sole executrix · no child, brother, sister or parent named",
+"source": "record · TNA PROB 11/2071/55 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
 "kind": "record"
 },
 {
@@ -7634,6 +7641,27 @@
 ]
 },
 {
+"surname": "HYDE",
+"n": 2,
+"rows": [
+{
+"name": "Catherine Lucy Eliza Hyde",
+"says": "«my wife Catherine Lucy Eliza D'Arcy» in Joseph D'Arcy's will of 9 February 1844: everything left to her, and she the sole executrix · the probate note of 20 March 1848 calls her «Katherine (in the Will written Catherine) Lucy Eliza D'Arcy widow»",
+"source": "record · TNA PROB 11/2071/55 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
+"kind": "record"
+},
+{
+"name": "Catherine LUCY Eliza Hyde",
+"says": "1799–1863 · Clifton, Somerset, England",
+"source": "family tree",
+"link": "/people/catherine-lucy-eliza-hyde",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "KERR",
 "n": 2,
 "rows": [
@@ -9640,20 +9668,6 @@
 "source": "record · QSA coronial file ITM2736504 (DR103140), read in full",
 "link": "https://www.archivessearch.qld.gov.au/items/ITM2736504",
 "kind": "record"
-}
-]
-},
-{
-"surname": "HYDE",
-"n": 1,
-"rows": [
-{
-"name": "Catherine LUCY Eliza Hyde",
-"says": "1799–1863 · Clifton, Somerset, England",
-"source": "family tree",
-"link": "/people/catherine-lucy-eliza-hyde",
-"kind": "tree",
-"relative": true
 }
 ]
 },
