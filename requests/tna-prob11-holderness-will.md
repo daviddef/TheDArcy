@@ -11,7 +11,14 @@ wills — an annuity, a legacy, a trust. If the 4th Earl's will names a Robert, 
 **If it names no natural children at all, that is nearly as useful**, and the archive will say so.
 
 ## *** DAVID MUST RUN THIS ONE ***
-It is a card payment on the TNA website. Two minutes, a few pounds.
+**It is catalogued: PROB 11/1042/171**, "Will of The Right Honorable Robert Earl of Holderness",
+20 May 1778: <https://discovery.nationalarchives.gov.uk/details/r/D559305>. The page shows
+"£3.50 - sign in to get this free" (29 November 2026). Sign in, download the PDF, save it into
+`sources/wills/`. A note here of 9 September said it could not be found; that was wrong.
+
+Also catalogued, unread: Sheffield City Archives YWD 1783/11 (copy of the will with notes, dated
+14 February 1778); the private Act of 1782 to raise £5,000 charged by the will
+(YHL/PO/PB/1/1782/22G3n97); C 12/1068/30, C 12/1071/32 and C 12/1370/26.
 
 ## The search
 In Discovery, search **PROB 11** for **Darcy** *or* **D'Arcy**, died **1778**.

@@ -51,16 +51,10 @@ with no relations beyond his own children would argue against any grand connecti
 3. Save the PDF into `sources/wills/` and tell me — I will transcribe it in full, the way the 1902
    inquest was transcribed
 
-## And a null result, recorded so nobody repeats it
+## Correction, 29 November 2026: the 4th Earl's will is catalogued
 
-**The 4th Earl of Holderness's will was searched for on 9 September 2026 and does not appear to
-exist in the Prerogative Court records.** Queried under *Darcy*, *D'Arcy*, *Holderness* and
-*Holdernesse*, and across every PROB record dated 1778–1780. Nothing.
-
-That is not proof he left no will — peers' estates commonly passed by marriage settlement rather than
-testament, and his heir was his daughter Amelia, Baroness Conyers, so there may have been little to
-devise. But the hoped-for acknowledgement of a natural son is not in the obvious place, and
-`/hornby` now says so.
+This file said that the will was searched for on 9 September 2026 and did not appear to exist in the
+Prerogative Court records. **That was wrong.** See `requests/tna-prob11-holderness-will.md`.
 
 ## Other wills worth a look while you are there
 

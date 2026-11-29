@@ -2,6 +2,41 @@
    The point of the page is the pattern, not the confession. */
 export const OWN = [
   {
+    when: "29 November 2026",
+    cause: "instrument",
+    what: "Published that the 4th Earl of Holderness's will had been searched for in the Prerogative Court and was not there, and told the next person they need not look again.",
+    truth:
+      "It is there: PROB 11/1042/171, «Will of The Right Honorable Robert Earl of Holderness», 20 May 1778, in the National Archives' own catalogue. Found on 29 November on a second look. It has not been read, so nothing yet follows from it about Robert D'Arcy.",
+    why: "The search of 9 September was logged with no control: nothing showed that the query could return a peer's will at all. Why it came back empty is not known. The nil was then written up as a reason not to look.",
+    lesson:
+      "A NIL WITH NO CONTROL IS NOT A FINDING, AND IT MUST NEVER CLOSE A DOOR. Run the same query for something known to be there, and say what was typed, not that the thing does not exist.",
+    href: "/hornby",
+    for: [["/people/robert-4th-earl-of-holderness-darcy/", "Robert, 4th Earl of Holderness Darcy"]],
+  },
+  {
+    when: "29 November 2026",
+    cause: "typed",
+    what: "Printed, in six places, that the family tree gives Thomas (Francis) D'Arcy two birth years sixty-nine years apart.",
+    truth:
+      "The tree as exported on 9 September 2026 gives him one birth entry, a range: «between 24 November 1681 and 21 July 1710», under twenty-nine years from end to end. It holds no second birth year sixty-nine years from either.",
+    why: "The figure was written into a sentence and then carried from page to page. Nothing compared it with the tree.",
+    lesson:
+      "A NUMBER IN A SENTENCE IS A CLAIM, AND COPYING IT IS NOT CHECKING IT.",
+    href: "/hornby",
+    for: [["/people/thomas-francis-d-arcy/", "Thomas (Francis) D'Arcy"]],
+  },
+  {
+    when: "29 November 2026",
+    cause: "edition",
+    what: "Said that Ford's table of 1894 prints no commission date for the Ensign Robert D'Arcy of the 95th Regiment.",
+    truth:
+      "Page 32 prints 22 April 1762 on that line.",
+    why: "The book was read as machine text, which had split the date column from the names, and what was missing from the text was reported as missing from the book.",
+    lesson:
+      "A GAP IN THE MACHINE TEXT IS NOT A GAP ON THE PAGE. Before saying a book does not print something, look at the page image.",
+    href: "/constantine",
+  },
+  {
     when: "16 October 2026",
     cause: "instrument",
     what: "Reported the trees as up to date on 13 October, after looking at them, while /tree drew William Hartley Sneyd as 1838\u20131902 and his own page said 1837\u20131902. The same chart drew James Wakefield as born 1799 with a wall reading \u00abNo parents are recorded in this archive\u00bb, when five records put his birth in 1806 and one of them \u2014 a baptism at Stroud \u2014 names both parents.",

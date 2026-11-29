@@ -20,7 +20,7 @@ Parramatta, Chatham, Portsmouth, Limerick, Monaghan, Ayrshire, Somerset and Bris
   (1751–1827), Commander of the Royal Engineers at Chatham, the tree climbs to the **Earls of
   Holderness** and to **Hornby Castle** in the North Riding. Its own note says Robert was
   "*thought to be the illegitim[ate]*" son of the **4th** Earl — and then the structure descends him
-  from the **3rd**, through a man given two birth years sixty-nine years apart. At most one of these
+  from the **3rd**, through a man whose birth it places only between 1681 and 1710. At most one of these
   can be right; neither carries a document.
 - **A surveyor who helped map Melbourne.** **Frederick Robert D'Arcy** (1811–1875), half-brother of
   the direct ancestor, was withdrawn from Sandhurst, sailed on the *Albion* in 1828, and in 1836 was

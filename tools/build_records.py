@@ -45,7 +45,8 @@ NARRATIVE = {
 TNA_RE = re.compile(r"\b(?:WO|IR|PROB|HO|ADM|RG|CP|E)\s?\d{1,3}\b(?:/[\w.-]+)*")
 TROVE_RE = re.compile(r"nla\.news-(?:article|page)\d+")
 # identifiers a page prints itself: id -> (what it is, the page that prints it)
-STATED = {"berkeleymanuscri03smyt": ("John Smyth, The Berkeley Manuscripts, vol. 3 (1885), full text", "saniger-place")}
+STATED = {"berkeleymanuscri03smyt": ("John Smyth, The Berkeley Manuscripts, vol. 3 (1885), full text", "saniger-place"),
+          "extinctdormantpe0000clay": ("J. W. Clay, The Extinct and Dormant Peerages of the Northern Counties of England (1913)", "hornby")}
 LEFT_OUT_HOSTS = ("www.findagrave.com",)
 LEFT_OUT_PATHS = ("/tree/person/", "/api/download_file/")
 
