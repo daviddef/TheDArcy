@@ -86,6 +86,7 @@ HAND_EDITED = {
     "saniger-place.json",
     "sanigers.json",
     "searched.json",  # the searches run, appended by hand
+    "snapshots.json",  # /snapshots/: made by the kit's snapshots.py from rows a person writes in sources/snapshots.psv, so the prose is read
     "sneyds.json",
     "sources.json",  # the source register, edited by hand
     "spellings.json",
