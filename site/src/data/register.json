@@ -1,21 +1,35 @@
 {
-"entries": 1296,
-"distinct": 925,
-"records": 493,
+"entries": 1305,
+"distinct": 926,
+"records": 502,
 "tree": 803,
 "grafted": 98,
-"linked": 1259,
+"linked": 1268,
 "surnames": 366,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 200,
+"n": 205,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
 "says": "burial · 1 Nov 1929 – 1 Aug 2022, aged 92 · Centenary Memorial Gardens, Brisbane · plot GARDEN OF REFLECTION, Section E, Site 20 · the Audrey “Dell” Murdoch who married Kenneth Lindsay D'Arcy at Toowoomba in 1952",
 "source": "record · Find a Grave memorial 242573098 · Centenary Memorial Gardens, Brisbane",
 "link": "https://www.findagrave.com/memorial/242573098",
+"kind": "record"
+},
+{
+"name": "Caroline Louisa D'Arcy",
+"says": "“my Sister the Marchioness of Lothian” in the 4th Earl's will of 14 February 1778, not named by forename · £5,000, charged on the North Riding estate",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+"kind": "record"
+},
+{
+"name": "Catherine D'Arcy",
+"says": "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters",
+"source": "record · TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027",
 "kind": "record"
 },
 {
@@ -76,9 +90,9 @@
 },
 {
 "name": "Charlotte D'Arcy",
-"says": "born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
-"source": "record · FreeREG, Chatham St Mary the Virgin",
-"link": "https://www.freereg.org.uk/",
+"says": "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters",
+"source": "record · TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027",
 "kind": "record"
 },
 {
@@ -107,6 +121,13 @@
 "says": "burial · died 28 MAY 1869 · ST ANDREW'S OLD CHURCH, HOVE, Sussex · Anglican",
 "source": "record · Sussex Burials, TNA RG 37/65/2 p.47",
 "link": "https://www.findmypast.co.uk/",
+"kind": "record"
+},
+{
+"name": "Charlotte Maria D'Arcy",
+"says": "christened “Charlotte” · born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
+"source": "record · FreeREG, Chatham St Mary the Virgin",
+"link": "https://www.freereg.org.uk/",
 "kind": "record"
 },
 {
@@ -398,6 +419,13 @@
 },
 {
 "name": "Jane D'Arcy",
+"says": "one of “my unmarried Daughters” in her father's will of 2 May 1823 · to share the personal estate equally with two sisters · named executrix",
+"source": "record · TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027",
+"kind": "record"
+},
+{
+"name": "Jane D'Arcy",
 "says": "christening · 17 March 1788, St Michael, Barbados · father Robt. D'Arcy, mother Jane — a sixth child of Robert and Jean",
 "source": "record · Caribbean Birth & Baptism Index 1590-1928, film 1157925, batch C51395-3",
 "link": "https://www.findmypast.com.au/",
@@ -492,6 +520,13 @@
 "says": "obituary · “he commenced his military career at THE TAKING OF ST DOMINGO IN 1793; he served also IN SICILY and at THE TAKING OF WALCHEREN; he was FIVE YEARS IN PERSIA IN THE SERVICE OF PRINCE ABBAS MIRZA, son [of the] King of Persia”",
 "source": "record · Morning Herald 29 Feb 1848, Saunders's News-Letter 2 Mar 1848, Lincolnshire Chronicle 3 Mar 1848",
 "link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "Joseph D'Arcy",
+"says": "“my Son Joseph D'Arcy” in his father's will of 2 May 1823 · executor, and proved it on 4 July 1827",
+"source": "record · TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027",
 "kind": "record"
 },
 {
@@ -762,8 +797,8 @@
 },
 {
 "name": "Robert D'Arcy",
-"says": "will proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers of Chatham, Kent”",
-"source": "record · TNA PROB 11/1728/64 (digitised, unread)",
+"says": "will signed 2 May 1823, proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers” of Chatham · names his son Joseph and unmarried daughters Jane, Catherine and Charlotte · £7,500 already in trust for “different branches of my family” · names no parent, brother or birthplace",
+"source": "record · TNA PROB 11/1728/64 (will, read 30 November 2026)",
 "link": "https://discovery.nationalarchives.gov.uk/details/r/D192027",
 "kind": "record"
 },
@@ -4190,6 +4225,207 @@
 ]
 },
 {
+"surname": "DARCY",
+"n": 25,
+"rows": [
+{
+"name": "Ida Kathleen Darcy, née Atkinson",
+"says": "died 13/01/1937 · parents: Jane Creech · Paul Atkinson",
+"source": "record · Queensland death index 1937/B/34178",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Robert, 4th Earl of Holderness Darcy",
+"says": "will signed 14 February 1778, proved 20 May 1778 · names no child but Amelia · his estates to her and her descendants, and in the last resort to his sister",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+"kind": "record"
+},
+{
+"name": "Anne Darcy",
+"says": "b. 1598 · Hornsby Castle, England",
+"source": "family tree",
+"link": "/people/anne-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Conyers Darcy",
+"says": "1684–1758 · Sir · Hull, East Riding of Yorkshire, England, United Kingdom",
+"source": "family tree",
+"link": "/people/conyers-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Conyers, 2nd Earl of Holderness Darcy",
+"says": "1621–1692 · Westminster, Middlesex",
+"source": "family tree · above the Hornby graft",
+"link": "/people/conyers-2nd-earl-of-holderness-darcy",
+"kind": "tree"
+},
+{
+"name": "Dorothy Darcy",
+"says": "1631–1631 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/dorothy-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Edward Darcy",
+"says": "1621–1621 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/edward-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Elizabeth Darcy",
+"says": "1624–1729 · Hornby Castle, nr Bedale, Yorkshire, England",
+"source": "family tree",
+"link": "/people/elizabeth-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "George Darcy",
+"says": "1745–1747 · Baron Darcy",
+"source": "family tree",
+"link": "/people/george-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Hon. Margaret Darcy",
+"says": "1628–1660 · Little Busby, Stokesley, Yorkshire",
+"source": "family tree",
+"link": "/people/hon-margaret-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "JOHN DARCY",
+"says": "1842–1911 · Doonogan, Mullagh, County Clare, Ireland",
+"source": "family tree",
+"link": "/people/john-darcy-1842",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "James Darcy",
+"says": "1617–1674 · Hornby, North Riding, Yorkshire",
+"source": "family tree",
+"link": "/people/james-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Jane Darcy",
+"says": "b. 1350",
+"source": "family tree",
+"link": "/people/jane-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "John Darcy",
+"says": "1619–1621 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/john-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "John Darcy",
+"says": "1630–1630 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/john-darcy-1630",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "John Darcy",
+"says": "1630–1630 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/john-darcy-1630-2",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "June Darcy",
+"says": "1924–2012",
+"source": "family tree",
+"link": "/people/june-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Philip Darcy",
+"says": "1626–1626 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/philip-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Philip Darcy",
+"says": "1626–1626 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/philip-darcy-1626",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Robert Darcy",
+"says": "1681–1721 · Earl of Holdernesse ( 3rd · St. James Palace, London, Middlesex, England, Kingdom of England",
+"source": "family tree · above the Hornby graft",
+"link": "/people/robert-darcy",
+"kind": "tree"
+},
+{
+"name": "Robert, 4th Earl of Holderness Darcy",
+"says": "1718–1778 · Moulsham Hall, Essex, England",
+"source": "family tree",
+"link": "/people/robert-4th-earl-of-holderness-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Rokeby Darcy",
+"says": "b. 1623 · Hornby, Yorkshire",
+"source": "family tree",
+"link": "/people/rokeby-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Thomas Darcy",
+"says": "1565–1605 · Of, Hornby Castle, Yorkshire, England",
+"source": "family tree · above the Hornby graft",
+"link": "/people/thomas-darcy",
+"kind": "tree"
+},
+{
+"name": "Ursula Darcy",
+"says": "1608–1680 · Hornby, Yorkshire, England",
+"source": "family tree",
+"link": "/people/ursula-darcy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Ursula Darcy",
+"says": "1619–1680 · Hornby, Yorkshire, England",
+"source": "family tree",
+"link": "/people/ursula-darcy-1619",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "SAINGER",
 "n": 25,
 "rows": [
@@ -4541,200 +4777,6 @@
 "source": "family tree",
 "link": "/people/william-robert-atkinson",
 "kind": "tree"
-}
-]
-},
-{
-"surname": "DARCY",
-"n": 24,
-"rows": [
-{
-"name": "Ida Kathleen Darcy, née Atkinson",
-"says": "died 13/01/1937 · parents: Jane Creech · Paul Atkinson",
-"source": "record · Queensland death index 1937/B/34178",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Anne Darcy",
-"says": "b. 1598 · Hornsby Castle, England",
-"source": "family tree",
-"link": "/people/anne-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Conyers Darcy",
-"says": "1684–1758 · Sir · Hull, East Riding of Yorkshire, England, United Kingdom",
-"source": "family tree",
-"link": "/people/conyers-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Conyers, 2nd Earl of Holderness Darcy",
-"says": "1621–1692 · Westminster, Middlesex",
-"source": "family tree · above the Hornby graft",
-"link": "/people/conyers-2nd-earl-of-holderness-darcy",
-"kind": "tree"
-},
-{
-"name": "Dorothy Darcy",
-"says": "1631–1631 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/dorothy-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Edward Darcy",
-"says": "1621–1621 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/edward-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Elizabeth Darcy",
-"says": "1624–1729 · Hornby Castle, nr Bedale, Yorkshire, England",
-"source": "family tree",
-"link": "/people/elizabeth-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "George Darcy",
-"says": "1745–1747 · Baron Darcy",
-"source": "family tree",
-"link": "/people/george-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Hon. Margaret Darcy",
-"says": "1628–1660 · Little Busby, Stokesley, Yorkshire",
-"source": "family tree",
-"link": "/people/hon-margaret-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "JOHN DARCY",
-"says": "1842–1911 · Doonogan, Mullagh, County Clare, Ireland",
-"source": "family tree",
-"link": "/people/john-darcy-1842",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "James Darcy",
-"says": "1617–1674 · Hornby, North Riding, Yorkshire",
-"source": "family tree",
-"link": "/people/james-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Jane Darcy",
-"says": "b. 1350",
-"source": "family tree",
-"link": "/people/jane-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "John Darcy",
-"says": "1619–1621 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/john-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "John Darcy",
-"says": "1630–1630 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/john-darcy-1630",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "John Darcy",
-"says": "1630–1630 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/john-darcy-1630-2",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "June Darcy",
-"says": "1924–2012",
-"source": "family tree",
-"link": "/people/june-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Philip Darcy",
-"says": "1626–1626 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/philip-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Philip Darcy",
-"says": "1626–1626 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/philip-darcy-1626",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Robert Darcy",
-"says": "1681–1721 · Earl of Holdernesse ( 3rd · St. James Palace, London, Middlesex, England, Kingdom of England",
-"source": "family tree · above the Hornby graft",
-"link": "/people/robert-darcy",
-"kind": "tree"
-},
-{
-"name": "Robert, 4th Earl of Holderness Darcy",
-"says": "1718–1778 · Moulsham Hall, Essex, England",
-"source": "family tree",
-"link": "/people/robert-4th-earl-of-holderness-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Rokeby Darcy",
-"says": "b. 1623 · Hornby, Yorkshire",
-"source": "family tree",
-"link": "/people/rokeby-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Thomas Darcy",
-"says": "1565–1605 · Of, Hornby Castle, Yorkshire, England",
-"source": "family tree · above the Hornby graft",
-"link": "/people/thomas-darcy",
-"kind": "tree"
-},
-{
-"name": "Ursula Darcy",
-"says": "1608–1680 · Hornby, Yorkshire, England",
-"source": "family tree",
-"link": "/people/ursula-darcy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Ursula Darcy",
-"says": "1619–1680 · Hornby, Yorkshire, England",
-"source": "family tree",
-"link": "/people/ursula-darcy-1619",
-"kind": "tree",
-"relative": true
 }
 ]
 },
@@ -7137,6 +7179,33 @@
 ]
 },
 {
+"surname": "VON SCHÖNBURG",
+"n": 3,
+"rows": [
+{
+"name": "Friederike Susanna Frederica von Schönburg",
+"says": "“my late Mother Frederica Countess Fitzwalter” in the will of the 4th Earl, 14 February 1778, which says he held an annuity under her will",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+"kind": "record"
+},
+{
+"name": "Friederike Susanna Frederica von Schönburg",
+"says": "1687–1751 · Comtess de Mertola · Berlin, Brandenburg, Prussia, Germany",
+"source": "family tree · above the Hornby graft",
+"link": "/people/friederike-susanna-frederica-von-schonburg",
+"kind": "tree"
+},
+{
+"name": "Meinhard von Schönburg",
+"says": "1641–1719 · militair in portugal samen met zijn vader · Köln",
+"source": "family tree · above the Hornby graft",
+"link": "/people/meinhard-von-schonburg",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "WATT",
 "n": 3,
 "rows": [
@@ -7381,6 +7450,27 @@
 ]
 },
 {
+"surname": "DARCY, 12TH BARONESS DARCY DE KNAYTH AND 9TH BARONESS CONYERS",
+"n": 2,
+"rows": [
+{
+"name": "Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers",
+"says": "“my dear Daughter Amelia Marchioness of Carmarthen” in her father's will of 14 February 1778 · £1,000, and the estates for her life",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+"kind": "record"
+},
+{
+"name": "Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers",
+"says": "1754–1784 · Baroness Conyers · Hornby, Yorkshire, England",
+"source": "family tree",
+"link": "/people/lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "DE BEAUMONT",
 "n": 2,
 "rows": [
@@ -7397,6 +7487,27 @@
 "source": "family tree · above the Keele graft",
 "link": "/people/thomas-de-beaumont",
 "kind": "tree"
+}
+]
+},
+{
+"surname": "DOUBLET",
+"n": 2,
+"rows": [
+{
+"name": "Mary Doublet",
+"says": "“my dear Wife the Countess” in the 4th Earl's will of 14 February 1778, and “Maria” Countess Dowager of Holderness proving it on 20 May 1778 (her maiden name is not given) · £2,500 a year for life",
+"source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305",
+"kind": "record"
+},
+{
+"name": "Mary Doublet",
+"says": "1721–1801 · The Hague, South Holland, The Netherlands",
+"source": "family tree",
+"link": "/people/mary-doublet",
+"kind": "tree",
+"relative": true
 }
 ]
 },
@@ -7958,26 +8069,6 @@
 "link": "/people/von-schomberg",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "VON SCHÖNBURG",
-"n": 2,
-"rows": [
-{
-"name": "Friederike Susanna Frederica von Schönburg",
-"says": "1687–1751 · Comtess de Mertola · Berlin, Brandenburg, Prussia, Germany",
-"source": "family tree · above the Hornby graft",
-"link": "/people/friederike-susanna-frederica-von-schonburg",
-"kind": "tree"
-},
-{
-"name": "Meinhard von Schönburg",
-"says": "1641–1719 · militair in portugal samen met zijn vader · Köln",
-"source": "family tree · above the Hornby graft",
-"link": "/people/meinhard-von-schonburg",
-"kind": "tree"
 }
 ]
 },
@@ -8711,20 +8802,6 @@
 ]
 },
 {
-"surname": "DARCY, 12TH BARONESS DARCY DE KNAYTH AND 9TH BARONESS CONYERS",
-"n": 1,
-"rows": [
-{
-"name": "Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers",
-"says": "1754–1784 · Baroness Conyers · Hornby, Yorkshire, England",
-"source": "family tree",
-"link": "/people/lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
 "surname": "DAUBENEY",
 "n": 1,
 "rows": [
@@ -8844,20 +8921,6 @@
 "source": "record · QSA coronial file ITM2736504 (DR103140), read in full",
 "link": "https://www.archivessearch.qld.gov.au/items/ITM2736504",
 "kind": "record"
-}
-]
-},
-{
-"surname": "DOUBLET",
-"n": 1,
-"rows": [
-{
-"name": "Mary Doublet",
-"says": "1721–1801 · The Hague, South Holland, The Netherlands",
-"source": "family tree",
-"link": "/people/mary-doublet",
-"kind": "tree",
-"relative": true
 }
 ]
 },

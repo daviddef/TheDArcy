@@ -29,12 +29,14 @@ OUT = os.path.join(ROOT, "site", "src", "data", "register.json")
 # name, what the source says, source label, link (or "" when there is none)
 R = []
 
-def rec(name, says, source, link="", page=None):
+def rec(name, says, source, link="", page=None, sur=None):
     """`page` (optional) is the narrative page on which this archive reads the name in running prose; the person's /who/ page
     links back to it. Rows made before 18 October 2026 have none."""
     row = {"name": name, "says": says, "source": source, "link": link, "kind": "record"}
     if page:
         row["page"] = page
+    if sur:
+        row["sur"] = sur          # only where the last word of the name is not the surname («Robert, 4th Earl of ... Darcy»)
     R.append(row)
 
 QBDM = "Queensland death index"
@@ -234,7 +236,7 @@ for n, says in [
     ("John Maddock Jones", "bachelor, Esq., of Penybryn in the parish of Ruabon, Denbighshire · married Margarett Maria Isabella D'Arcy at Chatham, 23 October 1806"),
     ("Richd Lovett", "second witness to the D'Arcy-Jones marriage, Chatham, 23 October 1806"),
     ("Frederick Robert D'Arcy", "baptised Chatham, 2 July 1811 · father George · mother MARY — the first wife"),
-    ("Charlotte D'Arcy", "born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed"),
+    ("Charlotte Maria D'Arcy", "christened “Charlotte” · born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed"),
     ("George Pitt D'Arcy", "named in the Chatham register 31 March 1826 as Bt: Major 39th Foot, of Chatham"),
 ]:
     rec(n, says, CH, FR)
@@ -648,8 +650,26 @@ for n, says, item in [
     rec(n, says, f"record · QSA {item}", QSA + "items/" + item)
 
 # --- The National Archives (UK) --------------------------------------------
-rec("Robert D'Arcy", "will proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers of Chatham, Kent”",
-    "record · TNA PROB 11/1728/64 (digitised, unread)", "https://discovery.nationalarchives.gov.uk/details/r/D192027")
+# The two wills, read on the page images, 30 November 2026. What each says of each person, and nothing it does not say.
+DW, DW_L = "record · TNA PROB 11/1728/64 (will, read 30 November 2026)", "https://discovery.nationalarchives.gov.uk/details/r/D192027"
+for n, says in [
+    ("Robert D'Arcy", "will signed 2 May 1823, proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers” of Chatham · names his son Joseph and unmarried daughters Jane, Catherine and Charlotte · £7,500 already in trust for “different branches of my family” · names no parent, brother or birthplace"),
+    ("Joseph D'Arcy", "“my Son Joseph D'Arcy” in his father's will of 2 May 1823 · executor, and proved it on 4 July 1827"),
+    ("Jane D'Arcy", "one of “my unmarried Daughters” in her father's will of 2 May 1823 · to share the personal estate equally with two sisters · named executrix"),
+    ("Catherine D'Arcy", "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters"),
+    ("Charlotte D'Arcy", "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters"),
+]:
+    rec(n, says, DW, DW_L)
+
+EW, EW_L = "record · TNA PROB 11/1042/171 (will, read 30 November 2026)", "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+for n, says, sur in [
+    ("Robert, 4th Earl of Holderness Darcy", "will signed 14 February 1778, proved 20 May 1778 · names no child but Amelia · his estates to her and her descendants, and in the last resort to his sister", "DARCY"),
+    ("Mary Doublet", "“my dear Wife the Countess” in the 4th Earl's will of 14 February 1778, and “Maria” Countess Dowager of Holderness proving it on 20 May 1778 (her maiden name is not given) · £2,500 a year for life", None),
+    ("Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers", "“my dear Daughter Amelia Marchioness of Carmarthen” in her father's will of 14 February 1778 · £1,000, and the estates for her life", "DARCY, 12TH BARONESS DARCY DE KNAYTH AND 9TH BARONESS CONYERS"),
+    ("Caroline Louisa D'Arcy", "“my Sister the Marchioness of Lothian” in the 4th Earl's will of 14 February 1778, not named by forename · £5,000, charged on the North Riding estate", None),
+    ("Friederike Susanna Frederica von Schönburg", "“my late Mother Frederica Countess Fitzwalter” in the will of the 4th Earl, 14 February 1778, which says he held an annuity under her will", "VON SCHÖNBURG"),
+]:
+    rec(n, says, EW, EW_L, sur=sur)
 rec("Robert D'Arcy", "entry 203 · 2nd Lt 17 Jan 1776 → Major-General 12 Aug 1819, C.B. · “Died at Chatham, 13 5 1827”",
     "record · Connolly, Roll of Officers of the Corps of Royal Engineers", "https://archive.org/")
 rec("Constantine D'Arcy", "entry 335 · “Died at Chatham, 6 5 1805” · christened St Michael, Barbados, 18 Feb 1786",
@@ -1474,10 +1494,10 @@ REL = [
     ("Josephine D'Arcy", "Joseph D'Arcy|1780", "baptism, Milford, 1836"),
     ("Frank Hyde D'Arcy", "Joseph D'Arcy|1780", "baptism, Milford, 22 Jun 1839"),
     ("Joseph William D'Arcy", "Joseph D'Arcy|1780", "baptism, Milford, 6 Jul 1841"),
-    # The tree calls her Charlotte D'Arcy; an earlier REL entry said «Charlotte
-    # Maria D'Arcy» and was refused as absent for a year without anybody
-    # reading the refusal.
-    ("Charlotte D'Arcy", "George Pitt D'Arcy|1783", "baptism, Chatham, 31 Mar 1826"),
+    # CORRECTED 30 November 2026. This edge was drawn from «Charlotte D'Arcy», a name only the General's daughter
+    # (born 1794) bears exactly, so the 1826 baptism made her a child of a man born about 1780. The register's girl
+    # was born 29 April 1825: she is the tree's Charlotte Maria, and the year settles which Charlotte Maria.
+    ("Charlotte Maria D'Arcy|1825", "George Pitt D'Arcy|1783", "baptism, Chatham, 31 Mar 1826"),
     ("Jane D'Arcy", "Robert D'Arcy|1751", "christening, St Michael, Barbados, 17 Mar 1788"),
     ("George Pitt D'Arcy|1864", "Eliza Keeling", "Qld death reg. 1931, parents named"),
     ("George Pitt D'Arcy|1864", "George Lindsay D'Arcy", "Qld death reg. 1931, parents named"),
@@ -1514,6 +1534,11 @@ REL = [
     ("Hannah SANIGER", "John Saniger", "Qld death reg. 1873/C/603 — entered “John Jenniger”"),
     ("Hannah SANIGER", "James Wakefield", "named together on five children's death registrations"),
     ("Joseph D'Arcy", "Robert D'Arcy", "baptism, Portsea St Mary, 19 Mar 1780"),
+    # The General's will names these four as his son and daughters. George Pitt is not named in it: no edge.
+    ("Joseph D'Arcy|1780", "Robert D'Arcy|1751", "his father's will, 2 May 1823, TNA PROB 11/1728/64"),
+    ("Jane D'Arcy", "Robert D'Arcy|1751", "her father's will, 2 May 1823, TNA PROB 11/1728/64"),
+    ("Catherine D'Arcy|1789", "Robert D'Arcy|1751", "her father's will, 2 May 1823, TNA PROB 11/1728/64"),
+    ("Charlotte D'Arcy", "Robert D'Arcy|1751", "her father's will, 2 May 1823, TNA PROB 11/1728/64"),
     ("Joseph D'Arcy", "Jean Ward", "baptism, Portsea St Mary, 19 Mar 1780"),
     ("Robert D'Arcy", "Jean Ward", "named together as parents, Portsea, 19 Mar 1780"),
     # Deliberately NOT here: George Pitt D'Arcy to Robert D'Arcy. Connolly's
@@ -1596,6 +1621,8 @@ def main():
         entries.append(row)
 
     for e in R:
+        if e.get("sur"):
+            continue
         n = re.sub(r"\([^)]*\)", " ", e["name"])
         n = re.sub(r",.*$", "", n)
         parts = [x for x in n.split() if x and not ROMAN.match(x)]

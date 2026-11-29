@@ -18,8 +18,8 @@
     {
       "n": 2,
       "what": "The will AND the death duty register of Lieutenant-Colonel Joseph D'Arcy, proved 1848",
-      "where": "The National Archives, Kew — Prerogative Court of Canterbury (PROB 11), and Death Duty Register IR 26, indexed at IR 27/284",
-      "cost": "about £3.50 as a PDF",
+      "where": "The National Archives, Kew — the will is PROB 11/2071/55 (Discovery D138095, «Will of Joseph D'Arcy of Priestlands near Lymington», 20 March 1848); the Death Duty Register is IR 26, indexed at IR 27/284",
+      "cost": "offered as a download with a free TNA sign-in, as the two wills read on 30 November 2026 were",
       "settles": "Joseph D'Arcy was baptised at Portsea in March 1780, son of Robert and Jean, and died at Homestead, Lymington on 7 February 1848. A newspaper of 3 April 1848 reports that he made his will in February 1844 and begins to summarise it, and the digitised text breaks off. The will names his legatees — which means his children, and possibly his brothers and sisters. It is the closest thing to a family document this line has. AND THERE IS NOW A SECOND DOCUMENT. The Index to Death Duty Registers 1796-1903 has him: JOSEPH D'ARCY of Lymington, Hampshire, grant year 1848, court “PCC and Country Courts”, archive reference IR 27/284. The register behind that index states what the estate was worth and names the legatees and executors — frequently in more detail than the will itself.",
       "why": "THE NEAREST THING TO A FAMILY DOCUMENT IN THE ENGLISH LINE",
       "href": "/joseph-darcy",
@@ -233,14 +233,14 @@
     },
     {
       "n": 20,
-      "what": "PROB 11/1728/64 — the will of Major-General Robert D'Arcy",
+      "what": "PROB 11/1728/64 — the will of Major-General Robert D'Arcy — ANSWERED, it names no parent",
       "where": "The National Archives, Kew — The image is DIGITISED and the record page reads “£3.50 - sign in to get this free”. It is not a paywall but a free registration: a TNA account costs nothing and the PDF then downloads at no charge. Checked 14 September 2026. The on-page preview is watermarked, with “to download this record without a watermark, please add it to your basket”, so the sign-in is the route.",
       "cost": "free, with a free TNA account",
-      "settles": "His parentage is the largest open question on this site and no record of his life names a father. A will names family. Found 9 September 2026 and still unordered. CHECKED ON FINDMYPAST WHILE THE TRIAL WAS OPEN AND IT IS NOT THERE. FindMyPast's only Prerogative Court of Canterbury collections are a wills index for 1750-1800 and an administrations index for 1660-1700. Nothing in its catalogue carries PCC wills proved after 1800, so this will, Joseph's of 1848 and John Maddock Jones's of 1844 are all beyond it. £3.50 at Kew is the price and there is no free substitute.",
-      "why": "THE PRIORITY",
+      "settles": "ANSWERED. Downloaded from the National Archives and read on 30 November 2026. Signed 2 May 1823, proved 4 July 1827. Personal estate to the unmarried daughters Jane, Catherine and Charlotte; the son Joseph to divide it if they cannot agree. £7,500 already with trustees for «different branches of my family», none named. No parent, brother or birthplace, and George Pitt D'Arcy is not named.",
+      "why": "THE PRIORITY, NOW READ",
       "href": "/hornby",
-      "file": "FindMyPast coverage checked and excluded, 14 September 2026",
-      "state": "open",
+      "file": "read on the page images, 30 November 2026; the PDF is kept privately and not published",
+      "state": "answered",
       "key": "err/prob-11-1728-64-the-will-of--24fcf7"
     },
     {
@@ -809,13 +809,13 @@
     },
     {
      "n": 68,
-     "state": "open",
+     "state": "answered",
      "key": "err/tna-prob-11-1042-171-holderness-will",
-     "what": "PROB 11/1042/171 — the will of Robert, 4th Earl of Holderness (1778)",
+     "what": "PROB 11/1042/171 — the will of Robert, 4th Earl of Holderness (1778) — ANSWERED, it names no Robert but himself",
      "where": "The National Archives, Kew. The catalogue entry (D559305) offers a digital download, shown on 29 November 2026 as «£3.50 - sign in to get this free».",
      "cost": "free, with a free TNA account",
-     "settles": "Whether the Earl names a Robert D'Arcy or provides for a child outside his marriage, and perhaps who the £5,000 his will charged on his Yorkshire estates was for (the charge is described in the catalogue entry for a private Act of 1782). A will that names no such person is also an answer. **Not claimed:** that it names anyone of this family.",
-     "why": "This archive said from 9 September that no such will could be found. It is catalogued and unread.",
+     "settles": "ANSWERED. Downloaded from the National Archives and read on 30 November 2026. It provides for his wife, his daughter Amelia and her family, his sister the Marchioness of Lothian (the £5,000), a trustee and his servants. No Robert but the testator, no natural child and nobody else called D'Arcy.",
+     "why": "This archive said from 9 September that no such will could be found. It was catalogued, and has now been read.",
      "href": "/hornby",
      "file": "requests/tna-prob11-holderness-will.md"
     }

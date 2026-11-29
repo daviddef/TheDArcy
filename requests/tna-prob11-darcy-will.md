@@ -1,5 +1,8 @@
 # Request — TNA PROB 11/1728/64: the will of Major-General Robert D'Arcy
 
+**ANSWERED 30 November 2026.** Downloaded and read. It names no parent; see the research log and /hornby.
+What follows is the request as it was written.
+
 ## *** THIS IS THE MOST VALUABLE UNREAD DOCUMENT IN THE ARCHIVE ***
 ## It is digitised, it costs about £3.50, and it takes two minutes.
 

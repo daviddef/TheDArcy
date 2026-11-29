@@ -93,6 +93,19 @@
     }
    ]
   },
+  "lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers": {
+   "who": "lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers",
+   "name": "Lady Amelia Darcy, 12th Baroness Darcy de Knayth and 9th Baroness Conyers",
+   "kind": "agrees",
+   "total": 1,
+   "rows": [
+    {
+     "says": "“my dear Daughter Amelia Marchioness of Carmarthen” in her father's will of 14 February 1778 · £1,000, and the estates for her life",
+     "source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+     "link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+    }
+   ]
+  },
   "margaret-birch": {
    "who": "margaret-birch",
    "name": "Margaret Birch",
@@ -103,6 +116,32 @@
      "says": "married Hiram Wakefield 29 March 1861 · her own death registration 1898/B/30356 names her parents as JOHN BIRCH and ANNIE REEVES",
      "source": "record · Queensland death index 1898/B/30356",
      "link": "https://www.familyhistory.bdm.qld.gov.au/"
+    }
+   ]
+  },
+  "mary-doublet": {
+   "who": "mary-doublet",
+   "name": "Mary Doublet",
+   "kind": "agrees",
+   "total": 1,
+   "rows": [
+    {
+     "says": "“my dear Wife the Countess” in the 4th Earl's will of 14 February 1778, and “Maria” Countess Dowager of Holderness proving it on 20 May 1778 (her maiden name is not given) · £2,500 a year for life",
+     "source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+     "link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+    }
+   ]
+  },
+  "robert-4th-earl-of-holderness-darcy": {
+   "who": "robert-4th-earl-of-holderness-darcy",
+   "name": "Robert, 4th Earl of Holderness Darcy",
+   "kind": "agrees",
+   "total": 1,
+   "rows": [
+    {
+     "says": "will signed 14 February 1778, proved 20 May 1778 · names no child but Amelia · his estates to her and her descendants, and in the last resort to his sister",
+     "source": "record · TNA PROB 11/1042/171 (will, read 30 November 2026)",
+     "link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
     }
    ]
   },
@@ -188,6 +227,9 @@
   "catherine-georgiana-west": "catherine-georgiana-west",
   "elizabeth-ann-birch": "elizabeth-ann-birch",
   "ephraim-wakefield": "ephraim-wakefield",
-  "margaret-birch": "margaret-birch"
+  "lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers": "lady-amelia-darcy-12th-baroness-darcy-de-knayth-and-9th-baroness-conyers",
+  "margaret-birch": "margaret-birch",
+  "mary-doublet": "mary-doublet",
+  "robert-4th-earl-of-holderness-darcy": "robert-4th-earl-of-holderness-darcy"
  }
 }

@@ -2,11 +2,35 @@
    The point of the page is the pattern, not the confession. */
 export const OWN = [
   {
+    when: "30 November 2026",
+    cause: "identity",
+    what: "Showed Charlotte D'Arcy, born 1794, daughter of Major-General Robert D'Arcy, as a child of George Pitt D'Arcy, and set the 1826 Chatham baptism among her records.",
+    truth:
+      "That baptism, 31 March 1826, is of a girl born 29 April 1825 to George Pitt D'Arcy and Maria: the family tree's Charlotte Maria D'Arcy. The General's will of 1823, two years before that birth, names Charlotte among the General's own daughters.",
+    why: "The relationship was drawn from the register's forename and surname alone, which only the older woman's tree entry matched exactly. The birth year in the same record was not used.",
+    lesson:
+      "A NAME IS NOT A PERSON. Where a record gives a birth date, the join must use it.",
+    href: "/chatham",
+    for: [["/people/charlotte-d-arcy/", "Charlotte D'Arcy"], ["/people/charlotte-maria-d-arcy-1825/", "Charlotte Maria D'Arcy"]],
+  },
+  {
+    when: "30 November 2026",
+    cause: "typed",
+    what: "Called the 1805 marriage notice of George Pitt D'Arcy the only contemporary statement of Robert D'Arcy's paternity of anyone.",
+    truth:
+      "It was not: the Portsea baptism of 19 March 1780 names Robert as Joseph D'Arcy's father, and the Barbados christening of 1788 names him as Jane D'Arcy's. The notice does not name Robert at all.",
+    why: "The sentence was written before those entries were read, and was not revisited when they were.",
+    lesson:
+      "«THE ONLY» IS A CLAIM ABOUT EVERY OTHER RECORD, AND IT AGES EACH TIME ONE IS READ.",
+    href: "/hornby",
+    for: [["/people/robert-d-arcy/", "Robert D'Arcy"]],
+  },
+  {
     when: "29 November 2026",
     cause: "instrument",
     what: "Published that the 4th Earl of Holderness's will had been searched for in the Prerogative Court and was not there, and told the next person they need not look again.",
     truth:
-      "It is there: PROB 11/1042/171, «Will of The Right Honorable Robert Earl of Holderness», 20 May 1778, in the National Archives' own catalogue. Found on 29 November on a second look. It has not been read, so nothing yet follows from it about Robert D'Arcy.",
+      "It is there: PROB 11/1042/171, «Will of The Right Honorable Robert Earl of Holderness», 20 May 1778, in the National Archives' own catalogue. Found on 29 November on a second look. Read on 30 November: it names no Robert but the testator.",
     why: "The search of 9 September was logged with no control: nothing showed that the query could return a peer's will at all. Why it came back empty is not known. The nil was then written up as a reason not to look.",
     lesson:
       "A NIL WITH NO CONTROL IS NOT A FINDING, AND IT MUST NEVER CLOSE A DOOR. Run the same query for something known to be there, and say what was typed, not that the thing does not exist.",

@@ -1,4 +1,16 @@
 {
+"caroline-louisa-d-arcy": {
+"name": "Caroline Louisa D'Arcy",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "“my Sister the Marchioness of Lothian” in the 4th Earl's will of 14 February 1778, not named by forename · £5,000, charged on the North Riding estate",
+"source": "TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
+}
+]
+},
 "catherine-d-arcy-1789": {
 "name": "Catherine D'Arcy",
 "shared": false,
@@ -6,6 +18,11 @@
 "catherine-d-arcy-1867"
 ],
 "rows": [
+{
+"says": "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters",
+"source": "TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027"
+},
 {
 "says": "death · aged 86 · Brighton district, Sussex, Q1 1876 · vol 2B p.164 — matching a birth of 10 Dec 1789",
 "source": "England & Wales Deaths 1837-2007 (GRO index)",
@@ -57,9 +74,9 @@
 "alsoNamed": [],
 "rows": [
 {
-"says": "born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
-"source": "FreeREG, Chatham St Mary the Virgin",
-"link": "https://www.freereg.org.uk/"
+"says": "one of “my unmarried Daughters” in the will of Major-General Robert D'Arcy, 2 May 1823 · to share the personal estate equally with two sisters",
+"source": "TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027"
 },
 {
 "says": "death · aged 73 · Brighton district, Sussex, Q2 1869 · vol 2B p.152",
@@ -82,6 +99,21 @@
 "link": "https://www.findmypast.co.uk/"
 }
 ]
+},
+"charlotte-maria-d-arcy-1825": {
+"name": "Charlotte Maria D'Arcy",
+"shared": false,
+"alsoNamed": [
+"charlotte-maria-d-arcy-1869"
+],
+"rows": [
+{
+"says": "christened “Charlotte” · born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
+"source": "FreeREG, Chatham St Mary the Virgin",
+"link": "https://www.freereg.org.uk/"
+}
+],
+"settled": true
 },
 "constantine-d-arcy-1786": {
 "name": "Constantine D'Arcy",
@@ -317,6 +349,11 @@
 "alsoNamed": [],
 "rows": [
 {
+"says": "one of “my unmarried Daughters” in her father's will of 2 May 1823 · to share the personal estate equally with two sisters · named executrix",
+"source": "TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027"
+},
+{
 "says": "christening · 17 March 1788, St Michael, Barbados · father Robt. D'Arcy, mother Jane — a sixth child of Robert and Jean",
 "source": "Caribbean Birth & Baptism Index 1590-1928, film 1157925, batch C51395-3",
 "link": "https://www.findmypast.com.au/"
@@ -399,6 +436,11 @@
 "says": "obituary · “he commenced his military career at THE TAKING OF ST DOMINGO IN 1793; he served also IN SICILY and at THE TAKING OF WALCHEREN; he was FIVE YEARS IN PERSIA IN THE SERVICE OF PRINCE ABBAS MIRZA, son [of the] King of Persia”",
 "source": "Morning Herald 29 Feb 1848, Saunders's News-Letter 2 Mar 1848, Lincolnshire Chronicle 3 Mar 1848",
 "link": "https://www.findmypast.com.au/search-newspapers"
+},
+{
+"says": "“my Son Joseph D'Arcy” in his father's will of 2 May 1823 · executor, and proved it on 4 July 1827",
+"source": "TNA PROB 11/1728/64 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D192027"
 },
 {
 "says": "death duty · grant year 1848 · court “PCC and Country Courts” · of Lymington, Hampshire",
@@ -598,8 +640,8 @@
 "link": "https://www.findmypast.com.au/search-newspapers"
 },
 {
-"says": "will proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers of Chatham, Kent”",
-"source": "TNA PROB 11/1728/64 (digitised, unread)",
+"says": "will signed 2 May 1823, proved 4 July 1827 · “Major General in the Army and Colonel of the Royal Engineers” of Chatham · names his son Joseph and unmarried daughters Jane, Catherine and Charlotte · £7,500 already in trust for “different branches of my family” · names no parent, brother or birthplace",
+"source": "TNA PROB 11/1728/64 (will, read 30 November 2026)",
 "link": "https://discovery.nationalarchives.gov.uk/details/r/D192027"
 },
 {
@@ -1741,6 +1783,18 @@
 "says": "married Joseph Ward at South Leith, 27 October 1747 · entered as MARTH GAIRDEN, daughter of WILLIAM GAIRDEN",
 "source": "Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
 "link": "https://www.findmypast.com.au/"
+}
+]
+},
+"friederike-susanna-frederica-von-schonburg": {
+"name": "Friederike Susanna Frederica von Schönburg",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "“my late Mother Frederica Countess Fitzwalter” in the will of the 4th Earl, 14 February 1778, which says he held an annuity under her will",
+"source": "TNA PROB 11/1042/171 (will, read 30 November 2026)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/D559305"
 }
 ]
 }

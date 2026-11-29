@@ -339,7 +339,7 @@
 "frederick-robert-d-arcy": [
 "baptism, Chatham, 2 Jul 1811"
 ],
-"charlotte-d-arcy": [
+"charlotte-maria-d-arcy-1825": [
 "baptism, Chatham, 31 Mar 1826"
 ]
 },
@@ -381,7 +381,8 @@
 "baptism, Westminster, 16 Oct 1820"
 ],
 "robert-d-arcy": [
-"baptism, Portsea St Mary, 19 Mar 1780"
+"baptism, Portsea St Mary, 19 Mar 1780",
+"his father's will, 2 May 1823, TNA PROB 11/1728/64"
 ],
 "jean-ward": [
 "baptism, Portsea St Mary, 19 Mar 1780"
@@ -431,7 +432,7 @@
 "line": false,
 "spine": false
 },
-"charlotte-d-arcy": {
+"charlotte-maria-d-arcy-1825": {
 "rel": {
 "george-pitt-d-arcy-1783": [
 "baptism, Chatham, 31 Mar 1826"
@@ -444,7 +445,8 @@
 "jane-d-arcy": {
 "rel": {
 "robert-d-arcy": [
-"christening, St Michael, Barbados, 17 Mar 1788"
+"christening, St Michael, Barbados, 17 Mar 1788",
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
 ]
 },
 "graft": null,
@@ -454,10 +456,18 @@
 "robert-d-arcy": {
 "rel": {
 "jane-d-arcy": [
-"christening, St Michael, Barbados, 17 Mar 1788"
+"christening, St Michael, Barbados, 17 Mar 1788",
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
 ],
 "joseph-d-arcy": [
-"baptism, Portsea St Mary, 19 Mar 1780"
+"baptism, Portsea St Mary, 19 Mar 1780",
+"his father's will, 2 May 1823, TNA PROB 11/1728/64"
+],
+"catherine-d-arcy-1789": [
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
+],
+"charlotte-d-arcy": [
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
 ],
 "jean-ward": [
 "named together as parents, Portsea, 19 Mar 1780"
@@ -699,6 +709,26 @@
 },
 "graft": null,
 "line": true,
+"spine": false
+},
+"catherine-d-arcy-1789": {
+"rel": {
+"robert-d-arcy": [
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
+]
+},
+"graft": null,
+"line": false,
+"spine": false
+},
+"charlotte-d-arcy": {
+"rel": {
+"robert-d-arcy": [
+"her father's will, 2 May 1823, TNA PROB 11/1728/64"
+]
+},
+"graft": null,
+"line": false,
 "spine": false
 },
 "jean-ward": {
@@ -2376,12 +2406,6 @@
 "line": false,
 "spine": false
 },
-"catherine-d-arcy-1789": {
-"rel": {},
-"graft": null,
-"line": false,
-"spine": false
-},
 "vincenza-pesce": {
 "rel": {},
 "graft": null,
@@ -2659,12 +2683,6 @@
 "spine": false
 },
 "carolina-rossiter": {
-"rel": {},
-"graft": null,
-"line": false,
-"spine": false
-},
-"charlotte-maria-d-arcy-1825": {
 "rel": {},
 "graft": null,
 "line": false,
