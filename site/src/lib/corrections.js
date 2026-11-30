@@ -107,3 +107,14 @@ export function lifeOf(o) {
   if (!b && !d) return o.life || "";
   return `${b || "?"}\u2013${d || ""}`.replace(/\u2013$/, "");
 }
+
+/* Where two things the tree says about one person cannot both be true, and no record
+   settles which is wrong, nothing above is changed: the person page prints the tree's
+   facts as they stand and says so beneath them. */
+export const CAUTIONS = {
+  "anna-maria-d-arcy-1792": {
+    head: "The death and the marriage above cannot both be right.",
+    text: "The family tree gives this Anna Maria a death in 1800 and a marriage to Maj. John Maddock Jones on 23 October 1806. The record this archive holds for that day names another bride: FreeREG\u2019s transcription of the Chatham St Mary entry has Jones marrying Margaret Maria Isabella D'Arcy, with Joseph D'Arcy as a witness, and a newspaper notice of November 1806 calls the bride Colonel D'Arcy's eldest daughter. Nothing read puts an Anna Maria in that marriage. The death in 1800 rests on the tree alone.",
+    links: [["/margaret-jones", "The 1806 marriage, set out in full"]],
+  },
+};

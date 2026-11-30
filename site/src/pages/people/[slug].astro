@@ -17,7 +17,7 @@ import "@daviddef/archive-kit/styles/persontree.css";
 import "@daviddef/archive-kit/styles/personpage.css";
 import PS from "@daviddef/archive-kit/data/public-sources.json";
 import { isLiving as isLivingKit } from "@daviddef/archive-kit/lib/person.js";
-import { CORRECTIONS, yearOf as correctedYear } from "../../lib/corrections.js";
+import { CORRECTIONS, CAUTIONS, yearOf as correctedYear } from "../../lib/corrections.js";
 import personRecords from "../../data/person-records.json";
 /* /who/ dossier lines also set out here (23 November 2026; tools/who-fold-rulings.json, made by tools/build_who_fold.py): verbatim, and only where the line is demonstrably about this person */
 import whoFold from "../../data/who-fold.json";
@@ -230,6 +230,7 @@ const facts = [
   ["Trade", val("occupation", p.occupation), ""],
 ].filter(([, a, b]) => a || b);
 const corrections = Object.entries(corr);
+const caution = alive ? null : CAUTIONS[p.slug] || null;
 
 /* The eyebrow shows a lifespan; if a date has been corrected the eyebrow has to
    move with it, or the top of the page contradicts the table below it. */
@@ -500,6 +501,12 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
                 <a href={u(href)}>Set out in full →</a></li>
             ))}
           </ul>
+        </Note>
+      )}
+      {caution && (
+        <Note tight>
+          <strong>{caution.head}</strong>{" "}{caution.text}
+          {caution.links.map(([href, words]) => <>{" "}<a href={u(href)}>{words} &rarr;</a></>)}
         </Note>
       )}
       {p.ancestor && (
