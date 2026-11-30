@@ -542,7 +542,7 @@ rec("Catherine Lucy Eliza Hyde", "«my wife Catherine Lucy Eliza D'Arcy» in Jos
 
 MH43 = "record · Morning Herald (London), 13 February 1843, p.8 (British Newspaper Archive)"
 BNA5 = "https://www.findmypast.com.au/search-newspapers"
-rec("Margarett Maria Isabella D'Arcy", "\u201cAt Havre, MARGARET, wife of MAJOR JONES, DENBIGH MILITIA, and DAUGHTER OF THE LATE MAJOR-GENERAL D'ARCY, R.E.\u201d \u00b7 the first record to give Robert D'Arcy a corps as well as a rank, and to call anyone his child", MH43, BNA5)
+rec("Margarett Maria Isabella D'Arcy", "\u201cAt Havre, MARGARET, wife of MAJOR JONES, DENBIGH MILITIA, and DAUGHTER OF THE LATE MAJOR-GENERAL D'ARCY, R.E.\u201d", MH43, BNA5)
 rec("John Maddock Jones", "\u201c21st, at Ingonville, near Havre, MAJOR MADDOCK JONES, late of the ROYAL DENBIGH MILITIA, and PEN-Y-BRYN, RUABON\u201d \u00b7 Argus, 1 April 1843 \u2014 he died within weeks of his wife, both in Normandy", "record \u00b7 Argus, or Broad-sheet of the Empire, 1 April 1843, p.15", BNA5)
 rec("Robert D'Arcy", "named in 1843 as \u201cthe late MAJOR-GENERAL D'ARCY, R.E.\u201d, father of Margaret Jones \u00b7 rank, corps and the fact of his death, in one line of a London paper", MH43, BNA5)
 
