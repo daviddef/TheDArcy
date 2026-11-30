@@ -22,7 +22,8 @@ THREE THINGS IT DOES NOT DO, SAID PLAINLY. It cannot see /bloodline, which embed
 data as JSON for the browser and prints no person links to compare; that page was fixed
 and checked by hand, and a regression there would pass this gate. It compares only a lifespan with
 both ends, each a year, a «c.» year or a full date («1837–11 Sep 1902»), and it compares the two
-YEARS: a wrong day or month, a «b. 1814» or a lone death year is not checked. And it compares what is
+YEARS: a wrong day or month is not checked, nor a «b. 1814» or a lone death year beside a link (the fourth
+clause reads those from the person's own page). And it compares what is
 printed beside a LINK, so a lifespan in running prose that happens to name
 somebody is not seen — which is also why /changes and /corrections can quote the
 tree's old year, on purpose, without tripping it.
@@ -55,10 +56,12 @@ which prints no years. The picture is now drawn in the browser from the tree dat
 /roots/view.html, so there is no person link beside a lifespan to read. This clause reads that data
 and compares each person's birth and death years in it, drawn or listed as unplaced, with the years their page prints. The data is
 a committed file (data/tree-page/roots.html, made by tools/build-tree-page.py) that no site build
-regenerates, so it goes stale when a correction is made and the builder is not run again. What it
-cannot see: a drawn person whose page does not print both a birth and a death year, a year the data leaves
-empty, and what the viewer's script does with the numbers. It runs last, so a stale picture does
-not stop the other clauses from reporting.
+regenerates, so it goes stale when a correction is made and the builder is not run again. Each side
+the page prints is held on its own, so a page that prints one end only («b. 1928», «d. 1937») is read
+too, and where a page prints a year the data may not leave it empty or mark the death as not recorded
+(the viewer draws «?»). What it cannot see: a side the page's heading leaves out (it drops dates such as
+«BEF 1621», which the data draws at their first year), and what the viewer's script does with the numbers.
+It runs last, so a stale picture does not stop the other clauses from reporting.
 
 A check that examined nothing must not pass. It prints how many links and drawn people it compared,
 refuses at zero links, and separately refuses if the picture is missing, cannot be read, or yields
@@ -86,6 +89,7 @@ H1 = re.compile(r"<h1[^>]*>")
 # 170 characters was never examined, which in a list or a table is the next person.
 LINK = re.compile(r'<a [^>]*href="/people/([a-z0-9-]+)/?"[^>]*>(.*?)</a>(?=(.{0,170}))', re.S)
 TREE_DATA = re.compile(r"\bconst TREE\s*=\s*")
+ONE_END = re.compile(r"([bd])\.\s*(%s)" % DATE)
 
 
 def text(markup):
@@ -121,6 +125,19 @@ def truth():
         ys = re.findall(Y, text(s[max(0, m.start() - 400):m.start()]))
         if ys:
             t[slug] = years(ys[-1])
+    return t
+
+
+def one_ended():
+    """slug -> «1928–» or «–1937», for a person page that prints one end only. The fourth clause alone reads
+    these: the others compare whole lifespans."""
+    t = {}
+    for f in glob.glob(os.path.join(DIST, "people", "*", "index.html")):
+        pl = re.search(r'<p class="plife">(.*?)</p>', read(f), re.S)
+        m = pl and ONE_END.fullmatch(text(pl.group(1)).strip())
+        if m:
+            y = years(m.group(2))
+            t[f.split(os.sep)[-2]] = y + "\u2013" if m.group(1) == "b" else "\u2013" + y
     return t
 
 
@@ -306,17 +323,19 @@ def picture(tr):
         return "the tree data in /roots/view.html is not an object with a list of people"
     born = died = seen = 0
     bad = []
+    printed = dict(one_ended(), **tr)
     for p in people:
-        page_says = tr.get(p.get("slug"))
+        page_says = printed.get(p.get("slug"))
         if not page_says:
             continue
-        page_years = page_says.split("\u2013")
-        drawn = (p.get("by"), p.get("dy"))
-        born += drawn[0] is not None
-        died += drawn[1] is not None
-        seen += any(y is not None for y in drawn)
-        if any(y is not None and str(y) != py for y, py in zip(drawn, page_years)):
-            shown = "\u2013".join("?" if y is None else str(y) for y in drawn)
+        # only a side the page prints is judged; an unplaced card has the key only where a year is recorded
+        sides = {k: py for k, py in zip(("by", "dy"), page_says.split("\u2013")) if py and k in p}
+        born += "by" in sides
+        died += "dy" in sides
+        seen += bool(sides)
+        unrecorded = {"dy"} if p.get("dye") else set()          # drawn as «?», whatever number it carries
+        if any(k in unrecorded or str(p[k]) != py for k, py in sides.items()):
+            shown = "\u2013".join("?" if k in unrecorded or p.get(k) is None else str(p[k]) for k in ("by", "dy"))
             bad.append((p["slug"], shown, page_says))
     return born, died, seen, bad
 
