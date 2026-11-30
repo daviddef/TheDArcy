@@ -5,6 +5,7 @@ import Note from "../components/Note.astro";
 import Scroll from "../components/Scroll.astro";
 import { u } from "../lib/url.js";
 import d from "../data/crossread.json";
+import { md } from "../lib/md.js";
 ---
 <Base
   title="Reading the archive against itself"
@@ -157,7 +158,7 @@ import d from "../data/crossread.json";
     <p>{d.agree.noise}</p>
 
     <h3 style="margin-top:1.7rem">{d.agree.hardHead}</h3>
-    <p>{d.agree.hard} <span class="chip lore">{d.agree.chipHard}</span></p>
+    <p><span set:html={md(d.agree.hard)} /> <span class="chip lore">{d.agree.chipHard}</span></p>
 
     <div class="note" style="margin-top:1.3rem">{d.agree.means}</div>
   </section>
