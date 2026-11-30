@@ -123,6 +123,7 @@
   "samePerson": {
    "value": [
     "@I500009@->@I390@",
+    "@I500988@->@I1889@",
     "@I502642@->@I669@",
     "@I502818@->@I1926@",
     "@I664@->@I502652@",
@@ -131,7 +132,7 @@
     "@I670@->@I502649@",
     "@I671@->@I502644@"
    ],
-   "why": "Tree people declared to be ONE person entered twice, by tree id as copy->primary, ruled 16 October 2026 on David's word as relayed by the landing-site session after an audit of this archive's pages. Eight pairs: the two copies of Joseph Samuel Sneyd, his six children who exist twice (one under each copy of him), and Ralph Sneyd born 1863. A copy KEEPS ITS ADDRESS and says it is the same person, carries a canonical link to the primary, and is left out of the sitemap and the search index; the primary is untouched. NOT declared on purpose: the two Ralph Sneyds of 1793 have different parents and are a Keele conflation, not a duplicate (work list 151), and no pair the audit rated low, because a shared parent and nothing else is how a family reuses a name. The primary is the copy that draws more of the family, then the one that cites more, and that rule is written in same-person.json beside each choice so it can be audited."
+   "why": "Tree people declared to be ONE person entered twice, by tree id as copy->primary, ruled 16 October 2026 on David's word as relayed by the landing-site session after an audit of this archive's pages. Eight pairs: the two copies of Joseph Samuel Sneyd, his six children who exist twice (one under each copy of him), and Ralph Sneyd born 1863. A copy KEEPS ITS ADDRESS and says it is the same person, carries a canonical link to the primary, and is left out of the sitemap and the search index; the primary is untouched. NOT declared on purpose: the two Ralph Sneyds of 1793 have different parents and are a Keele conflation, not a duplicate (work list 151), and no pair the audit rated low, because a shared parent and nothing else is how a family reuses a name. The primary is the copy that draws more of the family, then the one that cites more, and that rule is written in same-person.json beside each choice so it can be audited. MOVED 30 NOVEMBER 2026 on David's word: a ninth pair, the two copies of Major John Maddock Jones (@I500988@ -> @I1889@), whom the tree enters twice, with a different wife each. The copy keeps its address and says it is the same person; the declaration settles nothing about either marriage."
   }
  }
 }

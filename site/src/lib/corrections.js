@@ -4,6 +4,22 @@
    exists to show, and leaving the tree's value alone would make a person page
    contradict the narrative page about the same person. */
 export const CORRECTIONS = {
+  "margaret-maria-isabella-d-arcy": {
+    died: ["1 February 1843", "the tree says only 1843. The death register of Ingouville, act 43, records her death that day at her own house in the rue de l'Hôpital, as the wife of John Maddack Jones", "/margaret-jones"],
+    diedPlace: ["Ingouville, above Le Havre, France", "the tree says England. The same death act places it at her home at Ingouville", "/margaret-jones"],
+  },
+  "maj-john-maddock-jones": {
+    born: ["about 1774 or 1779 \u2014 unresolved", "the tree says 28 July 1779. His French death act gives his age as 68 on 21 March 1843, which puts his birth about 1774, on the word of two declarants who were not relatives. Nothing read settles it", "/margaret-jones"],
+    bornPlace: ["not known", "the tree says Washington, Maryland. His death act enters his birthplace as unknown, and nothing read shows that the Maryland birth, any more than the Indiana death, belongs to this man", "/margaret-jones"],
+    died: ["21 March 1843", "the tree says 1828. He signed his will on 21 November 1829 (PROB 11/1991/312), and the death register of Ingouville, act 113, records his death on 21 March 1843 as the widower of Margaret D'Arcy", "/margaret-jones"],
+    diedPlace: ["Ingouville, above Le Havre, France", "the tree says Rush, Indiana, United States", "/margaret-jones"],
+  },
+  "maj-john-maddock-jones-1779": {
+    born: ["about 1774 or 1779 \u2014 unresolved", "the tree says 28 July 1779. His French death act gives his age as 68 on 21 March 1843, which puts his birth about 1774, on the word of two declarants who were not relatives. Nothing read settles it", "/margaret-jones"],
+    bornPlace: ["not known", "the tree says Washington, Maryland. His death act enters his birthplace as unknown, and nothing read shows that the Maryland birth, any more than the Indiana death, belongs to this man", "/margaret-jones"],
+    died: ["21 March 1843", "the tree says 1828. He signed his will on 21 November 1829 (PROB 11/1991/312), and the death register of Ingouville, act 113, records his death on 21 March 1843 as the widower of Margaret D'Arcy. The wife this entry gives him, Anna Maria D'Arcy, is dead in 1800 in the same tree, six years before the marriage", "/margaret-jones"],
+    diedPlace: ["Ingouville, above Le Havre, France", "the tree says Rush, Indiana, United States", "/margaret-jones"],
+  },
   "william-hartley-sneyd": {
     born: ["30 September 1837", "the tree says 1838. His Queensland death registration 1902/B/2776 records the date of birth outright, and this archive briefly published 1838 against it and was wrong", "/inquest-1902"],
     occupation: ["Fount-room Overseer, Queensland Government Printing Office — a contractor later", "the tree records no trade at all. The Blue Books have him in the Government Printing Office on £225, in the public service from 1 February 1862 and last listed in 1890", "/sergeant-sneyd"],
