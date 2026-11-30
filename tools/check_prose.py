@@ -88,6 +88,7 @@ HAND_EDITED = {
     "searched.json",  # the searches run, appended by hand
     "snapshots.json",  # /snapshots/: made by the kit's snapshots.py from rows a person writes in sources/snapshots.psv, so the prose is read
     "sneyds.json",
+    "source-links.json",  # where a title the pages name can be followed; typed by hand, read by tools/sourcelink_pass.py
     "sources.json",  # the source register, edited by hand
     "spellings.json",
     "sussex-sisters.json",
