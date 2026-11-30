@@ -3,6 +3,18 @@
 export const OWN = [
   {
     when: "30 November 2026",
+    cause: "memory",
+    what: "Called George Pitt D'Arcy's two marriage dates resolved, put the second in County Wicklow about 1819, and on two pages said that date was the family tree's.",
+    truth:
+      "Only the first is dated by something read, the newspaper notice of September 1805. «About 1819, County Wicklow» is a WikiTree profile's statement, taken at second hand on 9 September 2026; the family tree says Chatham, 1810. No register, licence or notice of the second marriage has been read.",
+    why: "The research note of the day said both dates were known only at second hand and still to be found. The pages written from it dropped the caution for the second.",
+    lesson:
+      "A CAUTION IN THE NOTE HAS TO REACH THE PAGE.",
+    href: "/australia",
+    for: [["/people/george-pitt-d-arcy-1783/", "George Pitt D'Arcy"], ["/people/maria-catherine-whiite/", "Maria (Catherine) Whiite"]],
+  },
+  {
+    when: "30 November 2026",
     cause: "premise",
     what: "Published that Joseph D'Arcy's will of 1844 left his property to his wife and five children.",
     truth:
@@ -743,7 +755,10 @@ export const INHERITED = [
   ["Samuel Sneyd died on 20 September 1856 at No 3, Well St, Hanley", "He was buried on 23 September 1855, aged 77, of 91 Well St — and the only Samuel Sneyd death registered in England and Wales between 1854 and 1858 is the September quarter of 1855 at Stoke. The year is wrong and so is the house number.", "/sneyds"],
   ["The Sneyds descend from Ralph Sneyd of Keele Hall", "Disproved from the Madeley register: the 1742 baptism names the father as William, and Ralph was eighteen.", "/how-far-back"],
   ["Robert D'Arcy was born in 1751 in North Yorkshire", "The 1751 is arithmetic from an age on a burial register, and nothing places him in Yorkshire.", "/hornby"],
-  ["Major George Pitt D'Arcy married twice at Chatham in 1810", "He married Miss Ludlam in 1805 and Maria White in County Wicklow about 1819.", "/australia"],
+  ["Major George Pitt D'Arcy married twice at Chatham in 1810", "A newspaper of 23 September 1805 reports his marriage to Miss Ludlam. His marriage to Maria White is dated by no record read; a WikiTree profile says County Wicklow, about 1819.", "/australia"],
+  ["Francis Murdoch married Marion Watt at Strathaven in 1853", "6 May 1854 at Avondale, the parish of Strathaven, in the FamilySearch index of Scottish marriages. The register has not been seen.", "/murdoch"],
+  ["Josephine D'Arcy married Lt Col Thomas Anderson on 18 November 1958", "1858: the English civil marriage index has them on one entry page in the December quarter of 1858, Marylebone 1a 699.", "/people/josephine-d-arcy"],
+  ["G Norman D'Arcy died at Brisbane in 1870, the year before his marriage", "George Norman Joseph D'Arcy's death is registered in Queensland on 15 January 1876 (1876/B/10332), and a daughter's birth in December 1872.", "/people/g-norman-d-arcy"],
   ["Arthur Hartley Sneyd was a clerk, buried in France", "A typist, with no known grave.", "/finding-arthur"],
   ["Vivian Ernest William Sneyd died between 1919 and 1921", "16 February 1920, registration 1920/B/31382.", "/great-war"],
   ["Vivian Claude Sneyd was born at Rockhampton", "Windsor, Brisbane, on his own attestation paper.", "/great-war"],

@@ -5487,6 +5487,142 @@
         "darcy",
         "london"
       ]
+    },
+    {
+      "src": "Queensland historical records index — deaths and births (free search)",
+      "url": "https://www.familyhistory.bdm.qld.gov.au/",
+      "what": "G Norman D'Arcy, whom the family tree has dying in 1870 and marrying in 1871",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**He died in 1876.** George Norman Joseph D'Arcy, son of Robert West D'Arcy and Annie Hewish Adams, death registered 15 January 1876 (1876/B/10332). A daughter, Geraldine, born 29 December 1872 (1873/B/15240), is entered to George Norman Joseph D'Arcy and Deborah Fitzgerald. Index entries only; no certificate was bought.",
+      "tags": [
+        "darcy",
+        "queensland"
+      ],
+      "ev": [
+        [
+          "/people/g-norman-d-arcy/",
+          "G Norman D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/g-norman-d-arcy/",
+          "G Norman D'Arcy"
+        ],
+        [
+          "/people/deborah-fitzgerald/",
+          "Deborah Fitzgerald"
+        ],
+        [
+          "/people/geraldine-d-arcy/",
+          "Geraldine D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Queensland historical records index — marriages (free search)",
+      "url": "https://www.familyhistory.bdm.qld.gov.au/",
+      "what": "The marriage of George Norman Joseph D'Arcy and Deborah Fitzgerald",
+      "when": "30 Nov 2026",
+      "outcome": "null",
+      "got": "No marriage is returned for D'Arcy, D'Arcey or Dosey with Fitzgerald as the other party (D'Arcey and Dosey returned none of the name). **Control:** the same search with Atkinson as the other party returns the 1888 marriage of George Pitt D'Arcy and Ida Kathleen Atkinson (1888/B/12701). So no marriage of theirs is in the Queensland index; New South Wales and elsewhere were not searched.",
+      "tags": [
+        "darcy",
+        "queensland"
+      ],
+      "ctl": "named"
+    },
+    {
+      "src": "FreeBMD — marriages, 1855–1861",
+      "url": "https://www.freebmd.org.uk/",
+      "what": "The marriage of Josephine D'Arcy and Lt Col Thomas Anderson, which the family tree dates 18 November 1958",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**December quarter 1858, Marylebone, volume 1a page 699.** The search for D'Arcy with Anderson returns one entry, Josephine D'Arcy, and that page also carries Thomas Anderson (with two other names). The index gives the quarter, not the day; the certificate was not ordered.",
+      "tags": [
+        "darcy",
+        "england"
+      ],
+      "ev": [
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/lt-col-thomas-anderson/",
+          "Lt Col Thomas Anderson"
+        ],
+        [
+          "/marriages/",
+          "Marriages",
+          "18 NOV 1858"
+        ]
+      ],
+      "for": [
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/lt-col-thomas-anderson/",
+          "Lt Col Thomas Anderson"
+        ]
+      ]
+    },
+    {
+      "src": "Internet Archive full text — North China Daily News, 18 November 1938",
+      "url": "https://archive.org/details/unl_ncdn_1938111801",
+      "what": "A printed notice of the Anderson marriage",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "A lead, from the machine-read text only (the page image was not opened): a funeral notice and short account of a «D'Arcy Anderson» of Shanghai, called youngest son of Lt Col Thomas Anderson, late 78th Highlanders, and Josephine, born D'Arcy, in his 69th year. The tree gives the couple no children. No notice of the 1858 marriage was found in the first results of three searches.",
+      "tags": [
+        "darcy",
+        "china"
+      ],
+      "logOnly": true,
+      "for": [
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/lt-col-thomas-anderson/",
+          "Lt Col Thomas Anderson"
+        ]
+      ]
+    },
+    {
+      "src": "WikiTree — profile D'Arcy-109",
+      "url": "https://www.wikitree.com/",
+      "what": "What the profile cites for the County Wicklow marriage of about 1819",
+      "when": "30 Nov 2026",
+      "outcome": "blocked",
+      "got": "**Not read.** The page answered 403 with a notice that the site is blocking automated visitors, and nothing further was tried on it. The archive's account of what the profile says rests on its research note of 9 September 2026.",
+      "tags": [
+        "darcy",
+        "ireland"
+      ]
+    },
+    {
+      "src": "Smyth, A Description of the Hundred of Berkeley (The Berkeley Manuscripts vol. 3, 1885) — the pages its indexes give for Swanhunger and Saniger",
+      "url": "https://archive.org/details/berkeleymanuscri03smyt",
+      "what": "Pages 7, 71, 130, 208–213, 220–232, 253, 280, 286–289, 303, 315, 351, 363–366, 370–375 and 379–383, gone through again to close a request that said most were unread",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "Most of what they hold the archive already printed from the reading of 14 and 15 September. Two lines it did not: page 380, a deed of 7 April 1362 granting John Neel the lands a William de Swonhunger had once held for life; page 366, among the 1639 freeholders of the old lands in Stone, John Swonhunger alias Saniger in right of Elizabeth his wife, daughter and heire, her father not named. Read in the machine text; pages 366 and 380 on the page images. No one new can be given a page: Elizabeth has no surname.",
+      "ev": [
+        [
+          "/saniger-place/",
+          "The hamlet of Saniger"
+        ]
+      ],
+      "nobody": true,
+      "tags": [
+        "saniger",
+        "gloucestershire"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

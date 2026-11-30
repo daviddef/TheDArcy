@@ -22,8 +22,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      # `npm ci` alone: a build installs exactly what package-lock.json pins, or it fails. It had a fallback to `npm install`,
+      # which would quietly have resolved something else whenever the lock file and package.json disagreed.
       - name: Install
-        run: npm ci || npm install
+        run: npm ci
         working-directory: site
       # THE LINKING STANDARD (18 October 2026). `npm run build` ends with `npm run check:standard` (tools/standard_pass.py): the
       # twelve narrative pages are held to five rules and the number of violations of each may only go down

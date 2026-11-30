@@ -18,6 +18,7 @@ import "@daviddef/archive-kit/styles/personpage.css";
 import PS from "@daviddef/archive-kit/data/public-sources.json";
 import { isLiving as isLivingKit } from "@daviddef/archive-kit/lib/person.js";
 import { CORRECTIONS, CAUTIONS, isAfter, yearOf as correctedYear } from "../../lib/corrections.js";
+import marriageFindings from "../../data/marriage-findings.json";
 import personRecords from "../../data/person-records.json";
 /* /who/ dossier lines also set out here (23 November 2026; tools/who-fold-rulings.json, made by tools/build_who_fold.py): verbatim, and only where the line is demonstrably about this person */
 import whoFold from "../../data/who-fold.json";
@@ -230,6 +231,12 @@ const facts = [
   ["Trade", val("occupation", p.occupation), ""],
 ].filter(([, a, b]) => a || b);
 const corrections = Object.entries(corr);
+/* A marriage the tree dates impossibly (data/marriage-findings.json): the data already carries the archive's date and place
+   (tools/build_site_data.py), so this page prints what the tree said and why it is not what is printed. */
+const marriageFound = alive ? [] : wed.filter((o) => !isLiving(o)).flatMap((o) => {
+  const r = marriageFindings.rows.find((x) => (x.a === p.id && x.b === o.id) || (x.b === p.id && x.a === o.id));
+  return r ? [{ ...r, spouse: o.name }] : [];
+});
 const caution = alive ? null : CAUTIONS[p.slug] || null;
 
 /* The eyebrow shows a lifespan; if a date has been corrected the eyebrow has to
@@ -490,7 +497,7 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
           register — registration <span class="mono">{verified[1]}</span>, {verified[2]}.
           <a href={u("/sources/")}> Sources →</a></p>
       )}
-      {corrections.length > 0 && (
+      {(corrections.length > 0 || marriageFound.length > 0) && (
         <Note tight>
           <strong>Corrected against the family tree.</strong> The rows above carry this archive's
           finding. What the exported tree says is printed here, because hiding it would conceal the
@@ -499,6 +506,10 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
             {corrections.map(([k, [now, why, href]]) => (
               <li style="margin-top:.35rem"><strong>{k}</strong>: {now} — {why}.{" "}
                 <a href={u(href)}>Set out in full →</a></li>
+            ))}
+            {marriageFound.map((r) => (
+              <li style="margin-top:.35rem"><strong>married {r.spouse}</strong>: {[saidDate(r.married), r.place].filter(Boolean).join(", ")}; the tree says {[saidDate(r.treeMarried), r.treePlace].filter(Boolean).join(", ")} — {r.why}.{" "}
+                <a href={u(r.link)}>{r.link === "/searched" ? "The search log →" : "Set out in full →"}</a></li>
             ))}
           </ul>
         </Note>

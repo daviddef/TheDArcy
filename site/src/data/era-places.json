@@ -151,6 +151,11 @@
    "lon": -0.8598,
    "region": "england"
   },
+  "Avondale, Lanarkshire, Scotland": {
+   "lat": 55.68,
+   "lon": -4.07,
+   "region": "scotland"
+  },
   "Ayr, Ayr, Scotland": {
    "lat": 55.46,
    "lon": -4.63,
@@ -513,6 +518,11 @@
   "County Cork, Ireland": {
    "lat": 51.9,
    "lon": -8.47,
+   "region": "ireland"
+  },
+  "County Wicklow, Ireland": {
+   "lat": 52.98,
+   "lon": -6.04,
    "region": "ireland"
   },
   "Coxwold, Yorkshire": {
@@ -1767,11 +1777,6 @@
    "region": "ireland"
   },
   "Strassburg, Kärnten, Austria.": null,
-  "Strathaven": {
-   "lat": 55.68,
-   "lon": -4.07,
-   "region": "scotland"
-  },
   "Stratton, Cornwall, England": {
    "lat": 50.83,
    "lon": -4.52,

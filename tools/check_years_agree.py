@@ -20,8 +20,9 @@ question. It asks only whether the archive agrees with itself.
 
 THREE THINGS IT DOES NOT DO, SAID PLAINLY. It cannot see /bloodline, which embeds its
 data as JSON for the browser and prints no person links to compare; that page was fixed
-and checked by hand, and a regression there would pass this gate. It compares only a full «YYYY–YYYY»;
-a «b. 1814» or a lone death year is not checked. And it compares what is
+and checked by hand, and a regression there would pass this gate. It compares only a lifespan with
+both ends, each a year, a «c.» year or a full date («1837–11 Sep 1902»), and it compares the two
+YEARS: a wrong day or month, a «b. 1814» or a lone death year is not checked. And it compares what is
 printed beside a LINK, so a lifespan in running prose that happens to name
 somebody is not seen — which is also why /changes and /corrections can quote the
 tree's old year, on purpose, without tripping it.
@@ -33,7 +34,8 @@ was made. So for each person in lib/corrections.js whose birth or death year the
 overturned, the TREE's lifespan (and the tree's full dates) must not appear in the text of any
 page within 160 characters of that person's name, unless the words around it quote it as the
 tree's claim. The pages whose job is narrating errors (/changes, /corrections, /worklist,
-/searched) are exempt, because they quote the old value on purpose and say why. What this cannot
+/searched, and /whats-new, which is built from those logs) are exempt, because they quote the old
+value on purpose and say why. What this cannot
 see: a stale year written WITHOUT the person's name beside it, or in a different form than the
 tree's own lifespan string; and it does not read data files, only built pages.
 
@@ -46,12 +48,24 @@ who IS in the map. It covers only that phrasing ("the tree says / puts / gives /
 discrepancy recorded in other words escapes it, and a person genuinely left uncorrected on purpose
 belongs in UNRESOLVED below with the reason.
 
-A check that examined nothing must not pass. It prints how many links it
-compared, refuses at zero, and separately refuses if it compared no chart box,
-because the chart was the first place this was found and a markup change there
-must not silently drop it out of the count.
+FOURTH CLAUSE: THE PICTURE. The first place this was found was the chart on /tree, and until
+30 November 2026 this file refused if no link it compared sat on a chart box. That chart left the
+site on 25 November: /tree sends the reader to the Tree Canvas and keeps only its list of walls,
+which prints no years. The picture is now drawn in the browser from the tree data embedded in
+/roots/view.html, so there is no person link beside a lifespan to read. This clause reads that data
+and compares each person's birth and death years in it, drawn or listed as unplaced, with the years their page prints. The data is
+a committed file (data/tree-page/roots.html, made by tools/build-tree-page.py) that no site build
+regenerates, so it goes stale when a correction is made and the builder is not run again. What it
+cannot see: a drawn person whose page does not print both a birth and a death year, a year the data leaves
+empty, and what the viewer's script does with the numbers. It runs last, so a stale picture does
+not stop the other clauses from reporting.
+
+A check that examined nothing must not pass. It prints how many links and drawn people it compared,
+refuses at zero links, and separately refuses if the picture is missing, cannot be read, or yields
+no birth year or no death year to compare, because a change of file or field names there must not
+silently drop the first place this was found out of the count.
 """
-import os, re, sys, glob, html, collections
+import os, re, sys, glob, html, json, collections
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -62,14 +76,25 @@ except ImportError:
     _o = os.environ.get("ARCHIVE_OUT")
     DIST = os.path.join(os.path.dirname(HERE), "site", _o) if _o else os.path.join(os.path.dirname(HERE), "site", "dist")
 
-Y = r"(\d{4}\s*[–-]\s*\d{4})"
+# ONE LIFESPAN, HOWEVER ITS ENDS ARE WRITTEN. Until 30 November 2026 this read only a bare «YYYY–YYYY», so a
+# page printing a full date at either end was not read at all: 327 of the 461 person pages that print both
+# ends, and among them the man this was written for. Either end may be a year, «c. 1665», or «11 Sep 1902»; years() keeps the two years.
+DATE = r"(?:c\.\s*)?(?:\d{1,2}\s+[A-Z][a-z]{2,8}\s+)?\d{4}"
+Y = r"(%s\s*[–-]\s*%s)" % (DATE, DATE)
 H1 = re.compile(r"<h1[^>]*>")
-LINK = re.compile(r'<a [^>]*href="/people/([a-z0-9-]+)/?"[^>]*>(.*?)</a>(.{0,170})', re.S)
-CHART_BOX = re.compile(r'<span class="ac-d">')
+# THE TEXT AFTER THE LINK IS LOOKED AT, NOT CONSUMED. When it was consumed, any link starting inside those
+# 170 characters was never examined, which in a list or a table is the next person.
+LINK = re.compile(r'<a [^>]*href="/people/([a-z0-9-]+)/?"[^>]*>(.*?)</a>(?=(.{0,170}))', re.S)
+TREE_DATA = re.compile(r"\bconst TREE\s*=\s*")
 
 
-def norm(x):
-    return re.sub(r"\s", "", html.unescape(x)).replace("-", "–")
+def text(markup):
+    return html.unescape(re.sub(r"<[^>]+>", " ", markup))
+
+
+def years(span):
+    """«c. 1628 – 7 May 1660» -> «1628–1660»."""
+    return "\u2013".join(re.findall(r"\d{4}", span))
 
 
 def read(f):
@@ -89,18 +114,19 @@ def truth():
         # the older page printed it in an eyebrow above the h1. Read the first, fall back to the second.
         pl = re.search(r'<p class="plife">(.*?)</p>', s, re.S)
         if pl:
-            ys = re.findall(Y, re.sub(r"<[^>]+>", " ", pl.group(1)))
+            ys = re.findall(Y, text(pl.group(1)))
             if ys:
-                t[slug] = norm(ys[-1])
+                t[slug] = years(ys[-1])
             continue
-        head = re.sub(r"<[^>]+>", " ", s[max(0, m.start() - 400):m.start()])
-        ys = re.findall(Y, head)
+        ys = re.findall(Y, text(s[max(0, m.start() - 400):m.start()]))
         if ys:
-            t[slug] = norm(ys[-1])
+            t[slug] = years(ys[-1])
     return t
 
 
-NARRATING = {"changes", "corrections", "worklist", "searched"}
+# /whats-new is the kit's digest of the search log, the corrections and the worklist, and holds nothing else.
+# Its rows are dated records of what was searched for, the tree's own date included, and are never edited.
+NARRATING = {"changes", "corrections", "worklist", "searched", "whats-new"}
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
 
@@ -263,6 +289,38 @@ def pending_corrections():
     return pending, total, disagree
 
 
+def picture(tr):
+    """The years the drawn tree carries, against the years each person's page prints.
+    Returns (born_compared, died_compared, people_compared, bad), or a string saying why it could not read."""
+    f = os.path.join(DIST, "roots", "view.html")
+    if not os.path.isfile(f):
+        return "/roots/view.html was not built"
+    s = read(f)
+    m = TREE_DATA.search(s)
+    if not m:
+        return "/roots/view.html holds no «const TREE =» data"
+    try:
+        tree = json.JSONDecoder().raw_decode(s, m.end())[0]
+        people = tree["people"] + tree.get("undrawn", [])      # the unplaced cards carry years too
+    except (ValueError, KeyError, TypeError):
+        return "the tree data in /roots/view.html is not an object with a list of people"
+    born = died = seen = 0
+    bad = []
+    for p in people:
+        page_says = tr.get(p.get("slug"))
+        if not page_says:
+            continue
+        page_years = page_says.split("\u2013")
+        drawn = (p.get("by"), p.get("dy"))
+        born += drawn[0] is not None
+        died += drawn[1] is not None
+        seen += any(y is not None for y in drawn)
+        if any(y is not None and str(y) != py for y, py in zip(drawn, page_years)):
+            shown = "\u2013".join("?" if y is None else str(y) for y in drawn)
+            bad.append((p["slug"], shown, page_says))
+    return born, died, seen, bad
+
+
 def main():
     pages = glob.glob(os.path.join(DIST, "**", "index.html"), recursive=True)
     if not pages:
@@ -273,37 +331,31 @@ def main():
         print("  FAIL  years      no person page prints a lifespan in the eyebrow — the markup this "
               "reads has changed, so nothing can be compared")
         return 1
-    compared = chart = 0
+    compared = 0
     bad = collections.defaultdict(set)
     for f in pages:
         page = os.path.relpath(f, DIST).replace(os.sep, "/").replace("/index.html", "") or "/"
         s = read(f)
         # the correction box prints the tree's year on purpose, beside the finding
         s = re.sub(r"Corrected against the family tree.*?Set out in full", "", s, flags=re.S)
-        on_chart = bool(CHART_BOX.search(s))
         for m in LINK.finditer(s):
             slug = m.group(1)
             if slug not in tr:
                 continue
-            inner = re.sub(r"<[^>]+>", " ", m.group(2))
-            after = re.sub(r"<[^>]+>", " ", m.group(3))
+            inner = text(m.group(2))
+            after = text(m.group(3))
             mm = re.search(Y, inner) or re.match(r"\s*[·|(\[]?\s*" + Y, after)
             if not mm:
                 continue
             compared += 1
-            if on_chart:
-                chart += 1
-            if norm(mm.group(1)) != tr[slug]:
+            shown = years(mm.group(1))
+            if shown != tr[slug]:
                 grp = page if not page.startswith("people/") else "people/*"
-                bad[(grp, slug, norm(mm.group(1)), tr[slug])].add(page)
+                bad[(grp, slug, shown, tr[slug])].add(page)
     if compared == 0:
         print("  FAIL  years      no person link followed by a lifespan could be compared — the "
               "markup has changed, or nothing was built, and that is this gate failing and not the "
               "archive passing")
-        return 1
-    if chart == 0:
-        print("  FAIL  years      links were compared but none on a chart — the chart's markup "
-              "(ac-d) has changed, so the first place this fault was found is no longer being read")
         return 1
     if bad:
         print(f"  FAIL  years      {len(bad)} place(s) print a lifespan that the linked person's own page contradicts")
@@ -334,8 +386,25 @@ def main():
             print(f"          {name}: the record says the tree's {yr} is wrong, and the person pages still print it")
         print("          Add them to the map, or to UNRESOLVED in this file with the reason.")
         return 1
-    print(f"  ok    years      {compared} person link(s) with a lifespan, {chart} of them on a chart, all "
-          f"carry the years the linked page carries; in prose, {n_people} corrected people ({n_needles} tree "
+    pic = picture(tr)
+    if isinstance(pic, str):
+        print(f"  FAIL  years      {pic}, so the drawn tree, the first place this fault was found, "
+              "is not being read")
+        return 1
+    n_born, n_died, n_drawn, pic_bad = pic
+    if n_born == 0 or n_died == 0:
+        print(f"  FAIL  years      the drawn tree in /roots/view.html yielded {n_born} birth year(s) and {n_died} "
+              "death year(s) to compare \u2014 its field names or slugs have changed, so the picture clause "
+              "examined nothing")
+        return 1
+    if pic_bad:
+        print(f"  FAIL  years      {len(pic_bad)} person(s) are drawn on the tree with years their own page contradicts")
+        for slug, shown, page_says in sorted(pic_bad)[:8]:
+            print(f"          /roots/view.html: {slug} \u2014 draws {shown!r}, the page says {page_says!r}")
+        print("          Rebuild the committed tree data: python3 tools/build-tree-page.py --accept-unique")
+        return 1
+    print(f"  ok    years      {compared} person link(s) with a lifespan and {n_drawn} person(s) on the drawn tree, "
+          f"all carry the years the person's page carries; in prose, {n_people} corrected people ({n_needles} tree "
           f"value(s)) are printed nowhere as fact; and of {n_lines} record lines that state the tree's year, "
           f"{n_dis} disagree and every one is in the map")
     return 0

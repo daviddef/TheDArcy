@@ -356,8 +356,13 @@
    "chip": "documented"
   },
   "two": {
-   "head": "Two more men of the name, with dates",
+   "head": "Others of the name, with dates",
    "rows": [
+    [
+     "William de Swonhunger",
+     "7 April 1362",
+     "Smyth prints a deed by which John Sergeant of Stone grants John Neel of Swonhunger the lands in Hame that William de Swonhunger had once held of him for life (“quondam … ad terminum vite sue”), for a penny a year. So by that day a William’s life holding there had ended. It is dated the Thursday after St Ambrose, 36 Edward III (page 380)."
+    ],
     [
      "Robert Saniger",
      "1541–2",
@@ -367,13 +372,18 @@
      "John Saniger of Saniger",
      "early 17th century",
      "Named as one of three trustees — with Mathewe Smyth of Wanswell and Robert Atkins of Newport — in the sale of “almoft all the faid ffarmes and lands”, granting them on to particular lessees “according to the truft repofed in them”."
+    ],
+    [
+     "John Swonhunger als Saniger",
+     "1639",
+     "In the list of freeholders then holding the old lands in Stone, Smyth enters him “in right of Elizabeth his wife, daughter and heire” and prints no name for her father (page 366, read on the page image). He is probably the John who held the house at Saniger; the list does not say so."
     ]
    ],
    "chip": "documented"
   },
   "careful": "And it still does not reach Hannah. Nothing here connects the Swonhungers of the hamlet to the weavers and labourers of Cam and Dursley, or to the woman baptised at Berkeley in 1804. The gap is unbridged, and this does not bridge it — it only makes clear what the name was attached to before it was a surname in a register.",
   "chipCareful": "context, not descent",
-  "where": "Read 14 September 2026 in the full text of the 1885 edition on the Internet Archive ([berkeleymanuscri03smyt](rec:ia-berkeleymanuscri03smyt)), which is out of copyright and downloads freely. Smyth's index carries about twenty-five further page references under “Swanhunger” that have not yet been read."
+  "where": "Read 14 September 2026 in the full text of the 1885 edition on the Internet Archive ([berkeleymanuscri03smyt](rec:ia-berkeleymanuscri03smyt)), which is out of copyright and downloads freely. The pages his indexes give under Swanhunger and Saniger were gone through again on 30 November 2026, in the machine-read text, with pages 366 and 380 checked on the page images."
  },
  "catalogue": {
   "head": "Seventy-one records, and the ones nobody here had seen",

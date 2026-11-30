@@ -1,12 +1,12 @@
 {
- "individuals": 795,
- "kept": 750,
+ "individuals": 794,
+ "kept": 749,
  "living": 31,
  "living_policy": "omit",
  "undated_dropped": 6,
  "birth_year_estimated": 153,
  "death_year_estimated": 274,
- "placed_from_relative": 270,
+ "placed_from_relative": 269,
  "dropped_unplaced": 14,
  "unresolved_places": {
   "Ireland": 8,
@@ -20,8 +20,7 @@
   "Schloss Friedrichsburg, Mannheim, Pfalz, Deutschland(HRR)": 2,
   "(unmarried vp)": 2,
   "Barbados, Caribbean": 2,
-  "Washington, Maryland, United States": 2,
-  "Rush, Indiana, United States": 2,
+  "Ingouville, above Le Havre, France": 2,
   "Barbados": 2,
   "Bega, Bega Valley Shire Council, New South Wales, Australia": 2,
   "Bega, New South Wales, Australia": 2,
@@ -48,7 +47,8 @@
   "Geisenheim, Germany": 1,
   "Köln": 1,
   "Baden-Württemberg, Deutschland": 1,
-  "Negroponte, Greece": 1
+  "Negroponte, Greece": 1,
+  "Friedrichsburg, Mannheim, Baden": 1
  },
  "focus": "I20",
  "conflicts": [
@@ -83,16 +83,16 @@
  "undrawn": {
   "living-style (no death recorded, born 1900 or later)": 34,
   "dead, unplaced": 34,
-  "dead, unplaced (a declared copy)": 8,
+  "dead, unplaced (a declared copy)": 9,
   "living (named on their bare page)": 41,
-  "record only (a /who/ page, not in the tree)": 209,
-  "total": 326
+  "record only (a /who/ page, not in the tree)": 212,
+  "total": 330
  },
- "declared_copies_folded_into_primary": 8,
+ "declared_copies_folded_into_primary": 9,
  "export": {
-  "corrected_years": 11,
-  "corrected_places": 2,
-  "withdrawn_places": 2
+  "corrected_years": 18,
+  "corrected_places": 5,
+  "withdrawn_places": 4
  },
  "not_living_exported": 803
 }

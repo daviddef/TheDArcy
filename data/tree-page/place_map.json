@@ -4766,5 +4766,33 @@
   "atlas_id": null,
   "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
   "suggest": []
+ },
+ "Avondale, Lanarkshire, Scotland": {
+  "name": "Strathaven",
+  "lat": 55.68,
+  "lon": -4.07,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point; country by the Atlas's geo.country_of"
+ },
+ "County Wicklow, Ireland": {
+  "name": "Wicklow",
+  "lat": 52.98,
+  "lon": -6.04,
+  "country": "Ireland",
+  "iso": "IE",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point; country by the Atlas's geo.country_of"
+ },
+ "Ingouville, above Le Havre, France": {
+  "name": null,
+  "lat": null,
+  "lon": null,
+  "country": null,
+  "iso": null,
+  "atlas_id": null,
+  "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
+  "suggest": []
  }
 }

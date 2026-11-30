@@ -2312,6 +2312,26 @@
 ]
 },
 {
+"a": "George Pitt D'Arcy",
+"aSlug": "george-pitt-d-arcy-1783",
+"b": "Maria or Mary Le Meassier",
+"bSlug": "maria-or-mary-le-meassier",
+"married": "BEF 23 SEP 1805",
+"place": "",
+"sort": [
+1805,
+9,
+23
+],
+"kids": [
+{
+"name": "Frederick Robert D'Arcy",
+"slug": "frederick-robert-d-arcy",
+"life": "1811–1875"
+}
+]
+},
+{
 "a": "Margaret Maria Isabella D'Arcy",
 "aSlug": "margaret-maria-isabella-d-arcy",
 "b": "Maj. John Maddock Jones",
@@ -2376,56 +2396,6 @@
 "name": "James Sneyd",
 "slug": "james-sneyd-1818",
 "life": "b. 1818"
-}
-]
-},
-{
-"a": "George Pitt D'Arcy",
-"aSlug": "george-pitt-d-arcy-1783",
-"b": "Maria (Catherine) Whiite",
-"bSlug": "maria-catherine-whiite",
-"married": "1810",
-"place": "Chatham, Kent, England",
-"sort": [
-1810,
-99,
-99
-],
-"kids": [
-{
-"name": "Charlotte Maria D'Arcy",
-"slug": "charlotte-maria-d-arcy-1825",
-"life": "1825–1854"
-},
-{
-"name": "Catherine Maria D'Arcy",
-"slug": "catherine-maria-d-arcy",
-"life": "1827–1900"
-},
-{
-"name": "George Lindsay D'Arcy",
-"slug": "george-lindsay-d-arcy",
-"life": "1829–1901"
-}
-]
-},
-{
-"a": "George Pitt D'Arcy",
-"aSlug": "george-pitt-d-arcy-1783",
-"b": "Maria or Mary Le Meassier",
-"bSlug": "maria-or-mary-le-meassier",
-"married": "1810",
-"place": "Chatham, Kent, England",
-"sort": [
-1810,
-99,
-99
-],
-"kids": [
-{
-"name": "Frederick Robert D'Arcy",
-"slug": "frederick-robert-d-arcy",
-"life": "1811–1875"
 }
 ]
 },
@@ -2576,6 +2546,36 @@
 "name": "Carmine Antonio Falco",
 "slug": "carmine-antonio-falco",
 "life": "b. 1850"
+}
+]
+},
+{
+"a": "George Pitt D'Arcy",
+"aSlug": "george-pitt-d-arcy-1783",
+"b": "Maria (Catherine) Whiite",
+"bSlug": "maria-catherine-whiite",
+"married": "ABT 1819",
+"place": "County Wicklow, Ireland",
+"sort": [
+1819,
+99,
+99
+],
+"kids": [
+{
+"name": "Charlotte Maria D'Arcy",
+"slug": "charlotte-maria-d-arcy-1825",
+"life": "1825–1854"
+},
+{
+"name": "Catherine Maria D'Arcy",
+"slug": "catherine-maria-d-arcy",
+"life": "1827–1900"
+},
+{
+"name": "George Lindsay D'Arcy",
+"slug": "george-lindsay-d-arcy",
+"life": "1829–1901"
 }
 ]
 },
@@ -3092,12 +3092,12 @@
 "aSlug": "francis-murdoch-1824",
 "b": "Marion Watt",
 "bSlug": "marion-watt",
-"married": "1853",
-"place": "Strathaven",
+"married": "6 MAY 1854",
+"place": "Avondale, Lanarkshire, Scotland",
 "sort": [
-1853,
-99,
-99
+1854,
+5,
+6
 ],
 "kids": [
 {
@@ -3195,6 +3195,20 @@
 "life": "1867–1939"
 }
 ]
+},
+{
+"a": "Josephine D'Arcy",
+"aSlug": "josephine-d-arcy",
+"b": "Lt Col Thomas Anderson",
+"bSlug": "lt-col-thomas-anderson",
+"married": "18 NOV 1858",
+"place": "London",
+"sort": [
+1858,
+11,
+18
+],
+"kids": []
 },
 {
 "a": "Catherine Sophia Ann D'ARCY",
@@ -5254,20 +5268,6 @@
 "life": ""
 }
 ]
-},
-{
-"a": "Josephine D'Arcy",
-"aSlug": "josephine-d-arcy",
-"b": "Lt Col Thomas Anderson",
-"bSlug": "lt-col-thomas-anderson",
-"married": "18 NOV 1958",
-"place": "London",
-"sort": [
-1958,
-11,
-18
-],
-"kids": []
 },
 {
 "a": "Carmine Annecchino",

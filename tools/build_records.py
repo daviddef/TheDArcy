@@ -11,7 +11,8 @@ both reading THIS table. The words the author wrote become the link; nothing is 
 WHERE A ROW COMES FROM. Never from a guess: an address is in the register already, or follows by a rule from a locator the pages print.
 
   1. register.json, record rows with a DEEP address (about 45 distinct): an archive.org book or volume, a Trove article, a TNA
-     Discovery entry, a Queensland State Archives item, a Gazette page, an archive-department ark. Not the front doors of a paid
+     Discovery entry, a Queensland State Archives item, a Gazette page, an archive-department ark (and, for a National Records of
+     Scotland reference, the catalogue search that returned it, labelled a search). Not the front doors of a paid
      index (FindMyPast, FreeREG, the Queensland BDM index...), which the register holds for 300 rows and which are not records.
      Left out on purpose: Find a Grave (a memorial of someone buried within living memory), a FamilySearch tree person (other
      people's tree, not a record), a downloadable scan (QSA image DR38490), and any row whose line says it is NOT published on this
@@ -118,6 +119,10 @@ def rows():
             elif host == "www.thegazette.co.uk" and "/page/" in u:
                 m = re.search(r"/issue/(\d+)/page/(\d+)", u)
                 row = {"id": "gazette-%s-p%s" % m.groups(), "url": u, "label": "The London Gazette, issue %s, page %s" % m.groups(), "kind": "gazette"}
+            elif host == "catalogue.nrscotland.gov.uk" and re.search(r"\bGD\d+/\d+", r["source"]):
+                ref = re.search(r"\bGD\d+/\d+", r["source"]).group(0)
+                row = {"id": "nrs-" + slug(ref), "url": u, "kind": "catalogue-search", "key": [ref],
+                       "label": "National Records of Scotland catalogue: the search that returns %s (not the record's own page)" % ref}
             else:
                 continue                                                # an ark or a county site: not cited by the narratives
             byurl[u] = row

@@ -68,6 +68,9 @@ export const CORRECTIONS = {
   "constantine-d-arcy-1759": {
     died: ["after 1778", "the tree gives 1778 as the year of death. T.A., a correspondent, wrote on 30 November 2026 that they think the year comes from their own tree, which has «After 1778» because they had no date of death. It is a limit and not a date. The Chatham death and burial places beside it are the tree’s, and nothing read supports them", "/hornby"],
   },
+  "g-norman-d-arcy": {
+    died: ["15 January 1876", "the tree says 1870, the year before the marriage it records for him and two years before a daughter\u2019s birth. The Queensland index registers the death of George Norman Joseph D'Arcy, son of Robert West D'Arcy and Annie Hewish Adams, on that day (1876/B/10332). The index was read, not the certificate", "/searched"],
+  },
   "robert-d-arcy": {
     born: ["by 1758, and probably earlier", "the tree says 1751 in North Yorkshire. The 1751 is arithmetic from an age on a burial register, not a birth record, and nothing places him in Yorkshire", "/hornby"],
   },
@@ -117,6 +120,11 @@ export function lifeOf(o) {
    settles which is wrong, nothing above is changed: the person page prints the tree's
    facts as they stand and says so beneath them. */
 export const CAUTIONS = {
+  "marion-watt": {
+    head: "The birth year and the marriage sit badly together.",
+    text: "A birth in 1840 would make her thirteen or fourteen at the marriage of 6 May 1854. The year of birth is the family tree\u2019s alone, no baptism or census entry for her has been read, and it is the figure to doubt first. It is printed as the tree has it.",
+    links: [["/murdoch", "The Murdochs"]],
+  },
   "anna-maria-d-arcy-1792": {
     head: "The death and the marriage above cannot both be right.",
     text: "The family tree gives this Anna Maria a death in 1800 and a marriage to Maj. John Maddock Jones on 23 October 1806. The record this archive holds for that day names another bride: FreeREG\u2019s transcription of the Chatham St Mary entry has Jones marrying Margaret Maria Isabella D'Arcy, with Joseph D'Arcy as a witness, and a newspaper notice of November 1806 calls the bride Colonel D'Arcy's eldest daughter. Nothing read puts an Anna Maria in that marriage. The death in 1800 rests on the tree alone.",

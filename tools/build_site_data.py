@@ -345,6 +345,28 @@ def kept_child(c, people):
     return c in people and not held(c) and (PAGES is None or c in PAGES)
 
 
+# MARRIAGES THE TREE DATES IMPOSSIBLY (site/src/data/marriage-findings.json, hand-made, each row with its reason). The data carries the
+# archive's date and place; the file keeps the tree's, the person pages print both, and a tree that no longer says what the row records stops
+# the build, so that a corrected export is looked at again rather than silently overridden. A living couple has no date to override.
+FINDINGS_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site", "src", "data", "marriage-findings.json")
+FINDINGS = {frozenset((r["a"], r["b"])): r for r in json.load(open(FINDINGS_PATH, encoding="utf-8"))["rows"]}
+FINDINGS_USED = set()
+
+
+def apply_finding(pid, other, m):
+    """The marriage event with the archive's date and place, where a finding names this couple."""
+    key = frozenset((pid, other))
+    r = FINDINGS.get(key)
+    if not r:
+        return m
+    said = (m.get("date", ""), m.get("place", ""))
+    if said != (r["treeMarried"], r["treePlace"]):
+        raise SystemExit(f"marriage-findings.json: the tree now gives {said} for {r['a']} and {r['b']}, not what the row records; "
+                         "look at the marriage again and edit or remove the row")
+    FINDINGS_USED.add(key)
+    return dict(m, date=r["married"], place=r["place"])
+
+
 def spouses(people, families, pid):
     out = []
     me_alive = alive(pid, people)
@@ -370,6 +392,8 @@ def spouses(people, families, pid):
         hidden = me_alive or other_alive
         m = {} if hidden else next((e for e in f["events"] if e["kind"] == "marriage"), {})
         d = {} if hidden else next((e for e in f["events"] if e["kind"] == "divorce"), {})
+        if not hidden:
+            m = apply_finding(pid, other, m)
         rec = {
             "name": display(people[other]) if spouse_named else "",
             "id": other if spouse_named else "",
@@ -647,6 +671,11 @@ def main():
 
     allrecs = anc + [m for f in fam_out for m in f["members"]] + [dict(r, _rel=True) for r in rel_out]
     write_counts(people, allrecs, len(HELD))
+
+    unused = [r for k, r in FINDINGS.items() if k not in FINDINGS_USED]
+    if unused:
+        raise SystemExit("marriage-findings.json: no marriage the archive prints matches " +
+                         ", ".join(f"{r['a']}+{r['b']}" for r in unused))
 
     living = sum(1 for r in anc if r["living"])
     print(f"ancestors.json  {len(anc)} ({living} living: name, relationships, town and country)")

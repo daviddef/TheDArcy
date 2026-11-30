@@ -1108,6 +1108,29 @@ rec("George Abbas Kooli D'Arcy",
     "record \u00b7 The Military Magazine, Vol. 1, No. II, December 1846",
     "https://archive.org/details/g5546_201912")
 
+# --- Colonel Veitch and the Hyde Park pedigree, read 30 November 2026 -------
+# The 1881 family memorandum names a lawsuit with "Colonel Veitch, the Father of
+# the Rev Douglas". The Veitches are in two printed books, read on the page
+# images; no lawsuit has been found, and nothing here claims kinship.
+SNL = "https://archive.org/details/b31353460"
+SN = "record \u00b7 W. Innes Addison, The Snell Exhibitions (1901), p.103 \u2014 read on the page image, Internet Archive b31353460"
+rec("Henry Veitch", "of Eliock, Dumfriesshire \u00b7 Lieutenant-Colonel in the 98th Regiment of Foot and a Commissioner of Customs for Scotland \u00b7 father of William Douglas Veitch", SN, SNL, "hornby")
+rec("Zepherina Loughnan", "married Henry Veitch of Eliock, 28 June 1796 \u00b7 mother of William Douglas Veitch", SN, SNL, "hornby")
+rec("William Douglas Veitch", "of Eliock \u00b7 born at Edinburgh 5 August 1801, second son of Lieutenant-Colonel Henry Veitch \u00b7 he took orders", SN, SNL, "hornby")
+WLL = "https://archive.org/details/folkloreandgene00wilsgoog"
+WL = "record \u00b7 William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208\u2013210 \u2014 read on the page images, Internet Archive folkloreandgene00wilsgoog"
+rec("Henry Veitch", "of Eliock \u00b7 Lieutenant-Colonel of the 98th Foot in 1796 \u00b7 died 1 May 1838", WL, WLL, "hornby")
+rec("Douglas D'Arcy Wilberforce Veitch", "son of the Reverend William Douglas Veitch \u00b7 died unmarried at Eliock in 1883 \u00b7 the book gives no reason for the name D'Arcy", WL, WLL, "hornby")
+rec("Robert D'Arcy", "NOT IN THE HYDE PARK PEDIGREE \u00b7 neither a Robert nor a Constantine is among the eighteenth-century sons and grandsons printed for the D'Arcys of Hyde Park, Westmeath \u00b7 a printed pedigree can leave a son out",
+    "record \u00b7 Burke's Landed Gentry of Ireland (1912), p.164 \u2014 read on the page image, Internet Archive genealogicalhera00burkuoft",
+    "https://archive.org/details/genealogicalhera00burkuoft")
+rec("Robert D'Arcy", "NOR ON THE PLATE \u00b7 plate XLIII of the heraldic pedigrees gives the Hyde Park line without a Robert or a Constantine",
+    "record \u00b7 Burke's Heraldic Illustrations, plate XLIII \u2014 read on the page image, Internet Archive heraldicillustra01burk",
+    "https://archive.org/details/heraldicillustra01burk")
+rec("Robert D'Arcy", "Captain of the Royal Engineers at Mahon, 27\u201329 November 1799: letters to Major-General Sir James St Clair Erskine on the works in Minorca (GD164/1349) \u00b7 the catalogue's description only; the letters have not been seen",
+    "record \u00b7 National Records of Scotland catalogue, GD164/1349 \u2014 found by a search of the catalogue",
+    "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/overview.aspx?st=1&tc=y&tl=n&tn=n&tp=n&k=D%27Arcy&ko=a&r=&ro=s&df=1760&dt=1850&di=n", "hornby")
+
 # --- Berta Ruck's Ancestral Voices, and the Ruck marriage, 11 October 2026 --
 # The GEDCOM notes quote "by Berta Ruck" and nobody had ever asked who she
 # was. She was a descendant: a D'Arcy daughter married her father in 1877,

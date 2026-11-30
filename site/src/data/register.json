@@ -1,15 +1,15 @@
 {
-"entries": 1308,
-"distinct": 927,
-"records": 505,
+"entries": 1316,
+"distinct": 931,
+"records": 513,
 "tree": 803,
 "grafted": 98,
-"linked": 1271,
-"surnames": 366,
+"linked": 1279,
+"surnames": 367,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 207,
+"n": 210,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -934,6 +934,28 @@
 "source": "record · T. W. J. Connolly, The History of the Corps of Royal Sappers and Miners, vol. I (1855), p.113 — read in the open scans, Internet Archive historycorpsroy00conngoog",
 "link": "https://archive.org/details/historycorpsroy00conngoog",
 "kind": "record"
+},
+{
+"name": "Robert D'Arcy",
+"says": "NOT IN THE HYDE PARK PEDIGREE · neither a Robert nor a Constantine is among the eighteenth-century sons and grandsons printed for the D'Arcys of Hyde Park, Westmeath · a printed pedigree can leave a son out",
+"source": "record · Burke's Landed Gentry of Ireland (1912), p.164 — read on the page image, Internet Archive genealogicalhera00burkuoft",
+"link": "https://archive.org/details/genealogicalhera00burkuoft",
+"kind": "record"
+},
+{
+"name": "Robert D'Arcy",
+"says": "NOR ON THE PLATE · plate XLIII of the heraldic pedigrees gives the Hyde Park line without a Robert or a Constantine",
+"source": "record · Burke's Heraldic Illustrations, plate XLIII — read on the page image, Internet Archive heraldicillustra01burk",
+"link": "https://archive.org/details/heraldicillustra01burk",
+"kind": "record"
+},
+{
+"name": "Robert D'Arcy",
+"says": "Captain of the Royal Engineers at Mahon, 27–29 November 1799: letters to Major-General Sir James St Clair Erskine on the works in Minorca (GD164/1349) · the catalogue's description only; the letters have not been seen",
+"source": "record · National Records of Scotland catalogue, GD164/1349 — found by a search of the catalogue",
+"link": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/overview.aspx?st=1&tc=y&tl=n&tn=n&tp=n&k=D%27Arcy&ko=a&r=&ro=s&df=1760&dt=1850&di=n",
+"kind": "record",
+"page": "hornby"
 },
 {
 "name": "Robert D'Arcy",
@@ -6419,6 +6441,51 @@
 ]
 },
 {
+"surname": "VEITCH",
+"n": 5,
+"rows": [
+{
+"name": "Douglas D'Arcy Wilberforce Veitch",
+"says": "son of the Reverend William Douglas Veitch · died unmarried at Eliock in 1883 · the book gives no reason for the name D'Arcy",
+"source": "record · William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208–210 — read on the page images, Internet Archive folkloreandgene00wilsgoog",
+"link": "https://archive.org/details/folkloreandgene00wilsgoog",
+"kind": "record",
+"page": "hornby"
+},
+{
+"name": "Henry Veitch",
+"says": "of Eliock, Dumfriesshire · Lieutenant-Colonel in the 98th Regiment of Foot and a Commissioner of Customs for Scotland · father of William Douglas Veitch",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"kind": "record",
+"page": "hornby"
+},
+{
+"name": "Henry Veitch",
+"says": "of Eliock · Lieutenant-Colonel of the 98th Foot in 1796 · died 1 May 1838",
+"source": "record · William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208–210 — read on the page images, Internet Archive folkloreandgene00wilsgoog",
+"link": "https://archive.org/details/folkloreandgene00wilsgoog",
+"kind": "record",
+"page": "hornby"
+},
+{
+"name": "William Douglas Veitch",
+"says": "of Eliock · born at Edinburgh 5 August 1801, second son of Lieutenant-Colonel Henry Veitch · he took orders",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"kind": "record",
+"page": "hornby"
+},
+{
+"name": "Jean Veitch",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/jean-veitch",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "VON DER PFALZ",
 "n": 5,
 "rows": [
@@ -9966,6 +10033,20 @@
 ]
 },
 {
+"surname": "LOUGHNAN",
+"n": 1,
+"rows": [
+{
+"name": "Zepherina Loughnan",
+"says": "married Henry Veitch of Eliock, 28 June 1796 · mother of William Douglas Veitch",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"kind": "record",
+"page": "hornby"
+}
+]
+},
+{
 "surname": "LOUISA",
 "n": 1,
 "rows": [
@@ -11275,19 +11356,6 @@
 "link": "/people/aelar-unknown-georgian-lady",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "VEITCH",
-"n": 1,
-"rows": [
-{
-"name": "Jean Veitch",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/jean-veitch",
-"kind": "tree"
 }
 ]
 },

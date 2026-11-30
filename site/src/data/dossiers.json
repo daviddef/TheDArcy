@@ -1566,6 +1566,60 @@
 "slug": "thomas-sinegar",
 "n": 2
 },
+"douglas-d-arcy-wilberforce-veitch": {
+"name": "Douglas D'Arcy Wilberforce Veitch",
+"surname": "VEITCH",
+"rows": [
+{
+"says": "son of the Reverend William Douglas Veitch · died unmarried at Eliock in 1883 · the book gives no reason for the name D'Arcy",
+"source": "record · William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208–210 — read on the page images, Internet Archive folkloreandgene00wilsgoog",
+"link": "https://archive.org/details/folkloreandgene00wilsgoog",
+"page": "hornby"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "douglas-d-arcy-wilberforce-veitch",
+"n": 1
+},
+"henry-veitch": {
+"name": "Henry Veitch",
+"surname": "VEITCH",
+"rows": [
+{
+"says": "of Eliock, Dumfriesshire · Lieutenant-Colonel in the 98th Regiment of Foot and a Commissioner of Customs for Scotland · father of William Douglas Veitch",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"page": "hornby"
+},
+{
+"says": "of Eliock · Lieutenant-Colonel of the 98th Foot in 1796 · died 1 May 1838",
+"source": "record · William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208–210 — read on the page images, Internet Archive folkloreandgene00wilsgoog",
+"link": "https://archive.org/details/folkloreandgene00wilsgoog",
+"page": "hornby"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "henry-veitch",
+"n": 2
+},
+"william-douglas-veitch": {
+"name": "William Douglas Veitch",
+"surname": "VEITCH",
+"rows": [
+{
+"says": "of Eliock · born at Edinburgh 5 August 1801, second son of Lieutenant-Colonel Henry Veitch · he took orders",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"page": "hornby"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "william-douglas-veitch",
+"n": 1
+},
 "alice-de-swonhongre": {
 "name": "Alice de Swonhongre",
 "surname": "SWONHONGRE",
@@ -2751,6 +2805,22 @@
 "slug": "james-lees",
 "n": 1
 },
+"zepherina-loughnan": {
+"name": "Zepherina Loughnan",
+"surname": "LOUGHNAN",
+"rows": [
+{
+"says": "married Henry Veitch of Eliock, 28 June 1796 · mother of William Douglas Veitch",
+"source": "record · W. Innes Addison, The Snell Exhibitions (1901), p.103 — read on the page image, Internet Archive b31353460",
+"link": "https://archive.org/details/b31353460",
+"page": "hornby"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "zepherina-loughnan",
+"n": 1
+},
 "richd-lovett": {
 "name": "Richd Lovett",
 "surname": "LOVETT",
@@ -3566,9 +3636,9 @@
 }
 },
 "counts": {
-"named": 279,
+"named": 283,
 "withTreePage": 61,
-"ownPage": 219,
-"mentions": 505
+"ownPage": 223,
+"mentions": 513
 }
 }

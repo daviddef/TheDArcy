@@ -1,0 +1,45 @@
+{
+ "_about": "Marriages the family tree dates in a way that cannot be right. tools/build_site_data.py puts «married» and «place» in the data in place of the tree's, and stops if the tree no longer says what «treeMarried» and «treePlace» record, so a changed tree is looked at again. The two pages of the couple print the tree's version and the reason (people/[slug].astro). Nothing about a living person belongs here.",
+ "rows": [
+  {
+   "a": "@I647@",
+   "b": "@I1057@",
+   "treeMarried": "1810",
+   "treePlace": "Chatham, Kent, England",
+   "married": "BEF 23 SEP 1805",
+   "place": "",
+   "why": "the Salisbury and Winchester Journal of 23 September 1805 reports the marriage of Captain George d'Arcy, son of Lieutenant-Colonel d'Arcy, to Miss Ludlam of Guernsey. The notice gives no forename for either father or bride and no place that survives on the scan, so joining it to this couple is a very strong identification and not a proof. Le Mesurier is said, on a WikiTree profile this archive has not tested, to be the bride's mother's maiden name",
+   "link": "/george-pitt"
+  },
+  {
+   "a": "@I647@",
+   "b": "@I648@",
+   "treeMarried": "1810",
+   "treePlace": "Chatham, Kent, England",
+   "married": "ABT 1819",
+   "place": "County Wicklow, Ireland",
+   "why": "1810 cannot stand: the tree's own birth year for the bride, 1800, makes her about ten, and a son by the other wife was baptised at Chatham in July 1811. «About 1819, County Wicklow» is what a WikiTree profile says, read at second hand on 9 September 2026. No register, licence or notice of this marriage has been read",
+   "link": "/george-pitt"
+  },
+  {
+   "a": "@I504142@",
+   "b": "@I504143@",
+   "treeMarried": "1853",
+   "treePlace": "Strathaven",
+   "married": "6 MAY 1854",
+   "place": "Avondale, Lanarkshire, Scotland",
+   "why": "the FamilySearch index of Scottish marriages gives 6 May 1854 at Avondale, the parish in which Strathaven stands. The register itself has not been seen",
+   "link": "/murdoch"
+  },
+  {
+   "a": "@I1886@",
+   "b": "@I3476@",
+   "treeMarried": "18 NOV 1958",
+   "treePlace": "London",
+   "married": "18 NOV 1858",
+   "place": "London",
+   "why": "1958 is more than fifty years after both of them died. The English civil marriage index has Josephine D'Arcy and Thomas Anderson on one entry page in the December quarter of 1858, Marylebone, volume 1a page 699 (FreeBMD, read on 30 November 2026). The index gives the quarter; the day is the tree's",
+   "link": "/searched"
+  }
+ ]
+}

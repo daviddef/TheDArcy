@@ -556,6 +556,21 @@
 "divorced": ""
 },
 {
+"date": "BEF 23 SEP 1805",
+"sort": [
+1805,
+9,
+23
+],
+"place": "",
+"a": "George Pitt D'Arcy",
+"aSlug": "george-pitt-d-arcy-1783",
+"b": "Maria or Mary Le Meassier",
+"bSlug": "maria-or-mary-le-meassier",
+"kids": 1,
+"divorced": ""
+},
+{
 "date": "23 OCT 1806",
 "sort": [
 1806,
@@ -601,36 +616,6 @@
 "divorced": ""
 },
 {
-"date": "1810",
-"sort": [
-1810,
-99,
-99
-],
-"place": "Chatham, Kent, England",
-"a": "George Pitt D'Arcy",
-"aSlug": "george-pitt-d-arcy-1783",
-"b": "Maria (Catherine) Whiite",
-"bSlug": "maria-catherine-whiite",
-"kids": 3,
-"divorced": ""
-},
-{
-"date": "1810",
-"sort": [
-1810,
-99,
-99
-],
-"place": "Chatham, Kent, England",
-"a": "George Pitt D'Arcy",
-"aSlug": "george-pitt-d-arcy-1783",
-"b": "Maria or Mary Le Meassier",
-"bSlug": "maria-or-mary-le-meassier",
-"kids": 1,
-"divorced": ""
-},
-{
 "date": "18 MAY 1817",
 "sort": [
 1817,
@@ -657,6 +642,21 @@
 "aSlug": "joseph-d-arcy",
 "b": "Catherine Georgiana West",
 "bSlug": "catherine-georgiana-west",
+"kids": 3,
+"divorced": ""
+},
+{
+"date": "ABT 1819",
+"sort": [
+1819,
+99,
+99
+],
+"place": "County Wicklow, Ireland",
+"a": "George Pitt D'Arcy",
+"aSlug": "george-pitt-d-arcy-1783",
+"b": "Maria (Catherine) Whiite",
+"bSlug": "maria-catherine-whiite",
 "kids": 3,
 "divorced": ""
 },
@@ -826,13 +826,13 @@
 "divorced": ""
 },
 {
-"date": "1853",
+"date": "6 MAY 1854",
 "sort": [
-1853,
-99,
-99
+1854,
+5,
+6
 ],
-"place": "Strathaven",
+"place": "Avondale, Lanarkshire, Scotland",
 "a": "Francis Murdoch",
 "aSlug": "francis-murdoch-1824",
 "b": "Marion Watt",
@@ -868,6 +868,21 @@
 "b": "Henrietta Elizabeth Judge",
 "bSlug": "henrietta-elizabeth-judge",
 "kids": 6,
+"divorced": ""
+},
+{
+"date": "18 NOV 1858",
+"sort": [
+1858,
+11,
+18
+],
+"place": "London",
+"a": "Josephine D'Arcy",
+"aSlug": "josephine-d-arcy",
+"b": "Lt Col Thomas Anderson",
+"bSlug": "lt-col-thomas-anderson",
+"kids": 0,
 "divorced": ""
 },
 {
@@ -2008,21 +2023,6 @@
 "b": "Francesca Zampiello",
 "bSlug": "francesca-zampiello",
 "kids": 3,
-"divorced": ""
-},
-{
-"date": "18 NOV 1958",
-"sort": [
-1958,
-11,
-18
-],
-"place": "London",
-"a": "Josephine D'Arcy",
-"aSlug": "josephine-d-arcy",
-"b": "Lt Col Thomas Anderson",
-"bSlug": "lt-col-thomas-anderson",
-"kids": 0,
 "divorced": ""
 }
 ],

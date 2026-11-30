@@ -69,6 +69,7 @@ HAND_EDITED = {
     "joseph-darcy.json",
     "living-rule.json",  # the living-rule page
     "margaret-jones.json",
+    "marriage-findings.json",  # marriages the tree dates impossibly: what the archive prints instead, and why, written by hand
     "namefold-deny.json",  # refused name folds
     "names-aliases.json",  # the spellings the data states for a page's person (tools/build_names_index.py reads it)
     "new-generations.json",
