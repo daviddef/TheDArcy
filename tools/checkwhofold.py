@@ -219,7 +219,7 @@ def check(pages, rulings, dossiers):
         es = folded_who.get(who, [])
         if w is None or len(es) != 1:
             findings.append("ruling: redirect %s needs a dossier and exactly one fold" % who)
-        elif sorted(set(es[0]["rows"])) != list(range(len(w["rows"]))) or es[0].get("kind") != "agrees" or es[0]["to"] != who:
+        elif sorted(set(es[0]["rows"])) != list(range(len(w["rows"]))) or es[0].get("kind") != "agrees" or (es[0]["to"] != who and es[0].get("spelt") != w.get("name")):
             findings.append("ruling: redirect %s is not folded in full onto /people/%s/ as 'agrees'" % (who, who))
         if any(who in e["to"] and e["who"] == who for e in rulings.get("pointer", [])):
             findings.append("ruling: redirect %s still has a pointer" % who)
@@ -310,6 +310,10 @@ def selftest(pages, rulings, dossiers):
     planted("a redirected name's section linking to its /who/ address",
             lambda v: v.__setitem__(b, v[b].replace(sec_b, sec_b.replace('<div style="border-left', '<a href="/who/%s/">x</a><div style="border-left' % slug_b, 1), 1)), "dossier")
     planted("a redirect for a dossier not folded in full", lambda v: None, "ruling", rul=dict(rulings, redirect=sorted(reds | {"edward-saniger"})))
+    spelt = [e for e in rulings["fold"] if e.get("spelt") and e["who"] in reds]
+    if spelt:
+        r_unmarked = dict(rulings, fold=[{k: v for k, v in e.items() if k != "spelt"} for e in rulings["fold"]])
+        planted("a redirect to another spelling that nobody ruled", lambda v: None, "ruling", rul=r_unmarked)
     planted("a redirect for a fold that only fits", lambda v: None, "ruling", rul=dict(rulings, redirect=sorted(reds | {"christian-saniger"})))
     r_drop = dict(rulings, fold=[e for e in rulings["fold"] if "/people/%s/" % e["to"] != a])
     planted("a dossier name a person page carries, left unruled", lambda v: None, "unfiled", rul=r_drop)

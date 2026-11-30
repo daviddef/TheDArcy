@@ -2,6 +2,15 @@
  "_note": "Spellings of a name that the archive's OWN DATA states for a person who has a page. Written 18 October 2026 for the linking standard (L2). tools/build_names_index.py adds each as a row of the names index only if the form is in the record lines of the page named in stated_by (person-records.json or dossiers.json, by key), no built page bears the form, and the page is built and indexable; an entry that fails any test stops the build. A spelling merely close to a name is NOT an alias: namefold.json folds surnames for the search and merges nobody. The other spelling variants the 12 narrative pages use are left out on purpose, and listed in the editorial table, because nothing in the data says whose they are.",
  "aliases": [
   {
+   "form": "Margarett Maria Isabella D'Arcy",
+   "url": "/people/margaret-maria-isabella-d-arcy/",
+   "stated_by": {
+    "file": "dossiers",
+    "key": "margarett-maria-isabella-d-arcy"
+   },
+   "reason": "the spelling of her Chatham marriage entry of 23 October 1806 (FreeREG); the /who/ page under that spelling is folded into her page"
+  },
+  {
    "form": "Hannah Sanigor",
    "url": "/people/hannah-saniger/",
    "stated_by": {

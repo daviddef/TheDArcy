@@ -108,6 +108,15 @@ def load_redirects(path=None):
         return None
 
 
+def load_targets(path=None):
+    """{who slug: person slug} from the folds: a redirect to another spelling lands on a differently spelt person page."""
+    try:
+        with open(path or os.path.join(HERE, "who-fold-rulings.json"), encoding="utf-8") as f:
+            return {e["who"]: e["to"] for e in json.load(f).get("fold", []) if e.get("spelt")}
+    except Exception:
+        return {}
+
+
 def check(pages, known, redirects=None):
     """(findings, counts, setof) over an in-memory build: route -> html."""
     if redirects is None:
@@ -162,9 +171,10 @@ def check(pages, known, redirects=None):
         r = "/who/%s/" % slug
         if r not in stubs:
             findings.append("redirect: %s is in the ruling as a redirect and is not one" % r)
+    targets = load_targets()
     for r, raw in sorted(stubs.items()):
         slug = r[len("/who/"):-1]
-        to = "/people/%s/" % slug
+        to = "/people/%s/" % targets.get(slug, slug)
         if slug not in redirects:
             findings.append("redirect: %s is a redirect and the ruling does not list it" % r)
         elif to not in persons:

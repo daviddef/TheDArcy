@@ -541,7 +541,7 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
             {rec
               ? <> But <strong>{rec.rows.length} record{rec.rows.length === 1 ? "" : "s"}</strong>{" "}
                 naming {p.name}{" "}{rec.rows.length === 1 ? "has" : "have"} been read, and{" "}
-                {rec.rows.length === 1 ? "it is" : "they are"} set out below.</>
+                {rec.rows.length === 1 ? "it is" : "they are"} set out below.{fold && fold.spelt && <>{" "}{`Also read: ${lines(foldN)} filed under the spelling ${fold.name}, set out further down.`}</>}</>
               : fold
               ? <> But {lines(foldN)} filed under the name {p.name} {foldN === 1 ? "has" : "have"} been read, and {foldN === 1 ? "it is" : "they are"} set out below.</>
               : <> Nothing else has been found for them either way.</>}
@@ -667,12 +667,14 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
       <PersonSection kind="more" title={`Records filed under the name ${fold.name}`}>
         <p class="small">{foldOnly
           ? <>The register lines filed under the name {fold.name} ({lines(foldN)}{fold.total > foldN ? ` of the ${fold.total} there` : ""}, word for word).{" "}
-              Until 23 November 2026 they were on a page of their own, /who/{fold.who}/, which now comes here.{" "}</>
+              Until {fold.since || "23 November 2026"} they were on a page of their own, /who/{fold.who}/, which now comes here.{" "}</>
           : <>From <a href={u(`/who/${fold.who}/`)}>the page on the name {fold.name}</a>{" "}
               ({lines(foldN)}{fold.total > foldN ? ` of the ${fold.total} there` : ""}, word for word).{" "}</>}
           {fold.kind === "ruled"
             ? <>{fold.name} is carried by several people in this tree. These lines are the ones this archive's rule for shared names gives to this one, on the dates and parents they themselves
               give; <a href={u("/name/")}>why the others are kept apart →</a></>
+            : fold.spelt
+            ? <>A register line is filed under the name on the document, and {fold.name} is a record’s spelling of {p.name}; what these lines say agrees with the life drawn above.</>
             : <>A register line is filed under the name on the document, and {fold.name} is carried by one person in this tree; {fold.kind === "agrees"
               ? "what these lines say agrees with the life drawn above."
               : "nothing in these lines agrees or conflicts with the life drawn above."}</>}

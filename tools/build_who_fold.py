@@ -22,7 +22,9 @@ astro.config.mjs turns each into a redirect, who/[slug].astro stops drawing it, 
 
 It refuses: a dossier that is not in dossiers.json, a line number out of range, a line given to two pages, a page named twice, a
 person slug that is no built person page, a redirect that is not folded in full onto a page of 'agrees' kind or that a pointer or a second bearer touches (read from the site's own address rule, tools/slugrule.py), a living person's page, a name
-that is not the dossier's name once accents and case are folded, and an entry of a kind or reason it does not know.
+that is not the dossier's name once accents and case are folded (unless the fold carries "spelt", a hand ruling that the dossier's name is
+another spelling of the person's: that fold must be 'agrees', no person page may bear the spelling, and it may redirect to the differently
+spelt person page), and an entry of a kind or reason it does not know.
 """
 import argparse
 import json
@@ -90,7 +92,14 @@ def build():
         p = person(to, ctx)
         if p is None:
             continue
-        if fold(p["name"]) != fold(w["name"]):
+        spelt = e.get("spelt")
+        if spelt is not None:
+            # another spelling of the person's name, ruled by hand: the ruling states the dossier's name, no person page bears it, and every line must agree
+            if spelt != w["name"] or e.get("kind") != "agrees":
+                errs.append("%s: 'spelt' must be the dossier's own name %r, on a fold of kind 'agrees'" % (ctx, w["name"]))
+            if any(fold(r["name"]) == fold(w["name"]) for r in ppl.values()):
+                errs.append("%s: a person page bears the name %r itself, so it is not another spelling of this one" % (ctx, w["name"]))
+        elif fold(p["name"]) != fold(w["name"]):
             errs.append("%s: the page's name %r is not the dossier's name %r" % (ctx, p["name"], w["name"]))
         if to in pages or to in pointers:
             errs.append("%s: %s is named twice" % (ctx, to))
@@ -107,6 +116,9 @@ def build():
         if not rows:
             errs.append("%s: no line chosen" % ctx)
         pages[to] = {"who": who, "name": w["name"], "kind": e["kind"], "total": len(w["rows"]), "rows": rows}
+        for k in ("spelt", "since"):
+            if e.get(k):
+                pages[to][k] = e[k]
 
     for e in rules["pointer"]:
         who = e["who"]
@@ -154,10 +166,11 @@ def build():
             errs.append("%s: its fold is %r; only a fold whose every line agrees with the page may redirect" % (ctx, v["kind"]))
         if any(q["who"] == who for q in pointers.values()):
             errs.append("%s: a page points to it as a dossier it still needs" % ctx)
-        bearers = [s2 for s2, r in ppl.items() if not r.get("living") and fold(r["name"]) == fold(w["name"])]
+        held = ppl[to]["name"] if v.get("spelt") and to in ppl else w["name"]
+        bearers = [s2 for s2, r in ppl.items() if not r.get("living") and fold(r["name"]) == fold(held)]
         if bearers != [to]:
             errs.append("%s: %d person page(s) bear the name (%s); a shared name needs its first-bearer rule and is not redirected here" % (ctx, len(bearers), ", ".join(bearers)))
-        if who != to:
+        if who != to and not v.get("spelt"):
             errs.append("%s: the person page slug is %s; the redirect keeps to /who/<slug>/ -> /people/<same slug>/" % (ctx, to))
         if who in redirects:
             errs.append("%s: named twice" % ctx)

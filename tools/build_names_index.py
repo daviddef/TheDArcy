@@ -140,6 +140,20 @@ def _stated_text(stated_by):
     return _sfold(" | ".join(r.get("says", "") + " " + r.get("source", "") for r in e.get("rows", [])))
 
 
+def _redirected_spelling(stated_by, form, slug):
+    """True when the form is the name of a /who/ dossier that is a redirect to this person page under another spelling
+    (who-fold.json, made from the hand ruling): the dossier's own name is then the data's statement of the spelling."""
+    key = (stated_by or {}).get("key")
+    if (stated_by or {}).get("file") != "dossiers":
+        return False
+    try:
+        wf = json.load(open(os.path.join(SITE, "src", "data", "who-fold.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    e = wf.get("pages", {}).get(slug) or {}
+    return wf.get("redirects", {}).get(key) == slug and e.get("who") == key and _sfold(e.get("spelt") or "") == _sfold(form)
+
+
 def verified_aliases(pages, groups, path=ALIASES):
     """([(form, url)], held): the aliases of names-aliases.json that pass every test; `held` counts the rest (never named).
 
@@ -156,9 +170,10 @@ def verified_aliases(pages, groups, path=ALIASES):
         parts = url.strip("/").split("/") if isinstance(url, str) else []
         page = pages.get((parts[0], parts[1])) if len(parts) == 2 else None
         text = _stated_text(why)
+        spelling = page is not None and _redirected_spelling(why, form, parts[1])
+        stated = spelling or (text is not None and (" " + _sfold(form) + " ") in (" " + text + " ") and (why or {}).get("key") == parts[1])
         good = bool(key and len(form.split()) >= 2 and page is not None and not page["noindex"] and not page["dup"]
-                    and text is not None and (" " + _sfold(form) + " ") in (" " + text + " ")
-                    and key not in groups and key not in seen and (why or {}).get("key") == parts[1])
+                    and stated and key not in groups and key not in seen)
         if good:
             seen.add(key)
             ok.append((form, url))
