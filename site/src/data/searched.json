@@ -5129,6 +5129,153 @@
         "darcy",
         "tna"
       ]
+    },
+    {
+      "src": "The National Archives, Discovery — catalogue search limited to records available for download",
+      "url": "https://discovery.nationalarchives.gov.uk/results/r?_q=D%27Arcy&_col=200&_hb=tna",
+      "what": "Which records for the family's surnames and married-in names can be downloaded",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**Twenty-four records chosen and downloaded, all free; none read yet.** Among them the wills of the 3rd Earl of Holderness (PROB 11/591/366, 1723), Margaret D'Arcy widow of Spitalfields (PROB 11/1262/59, 1795), Sir Conyers D'Arcy of Aske (PROB 11/842/269, 1758) and both countesses, the Royal Engineers officers' service returns WO 25/3913, three wills of married-in families and seven Saniger-spelling documents. **A shared surname is not a relationship**, and no new person or link is claimed from a catalogue line.",
+      "logOnly": true,
+      "nobody": true,
+      "tags": [
+        "darcy",
+        "saniger",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, Discovery — download-only search for named ancestors and for D'Arcy outside the wills",
+      "url": "https://discovery.nationalarchives.gov.uk/results/r?_q=D%27Arcy&_col=200&_hb=tna&_d=CO",
+      "what": "Downloadable records for George Abbas Kooli D'Arcy, Claud and Francis Murdoch, Rosanna Atkinson and James Wakefield, and D'Arcy in the Colonial Office, Home Office and board of trade series",
+      "when": "30 Nov 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**Nothing for these.** No result for «George Abbas Kooli», «D'Arcy Gambia», «D'Arcy Falkland», «Claud Murdoch», «Francis Murdoch Ayr», «Rosanna Atkinson», «Atkinson Limerick», «James Wakefield Stroud», or for «D'Arcy» in CO (1750–1890), BT (1750–1890) or IR (1750–1890). «D'Arcy» in HO (1750–1890) gave two naturalisation entries for other names. «D'Arcey», «Dosey» and «Dossie» were also typed across all series (1500–1900) and gave no record matched to a person here. **The control:** the same filtered search returns Joseph D'Arcy's will for «D'Arcy Lymington». This covers only what the catalogue offers for download, not what Kew holds.",
+      "tags": [
+        "darcy",
+        "murdoch",
+        "atkinson",
+        "wakefield",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, PROB 11 — five wills of the Holderness family, 1717–1801",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D549984",
+      "what": "Whether the 3rd Earl (PROB 11/591/366), his mother (11/758/339), his widow (11/789/493), his brother Sir Conyers (11/842/269) or the 4th Earl's widow (11/1365/170) names a son or grandson Thomas or Francis, or anyone joined to Robert D'Arcy",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**None names a Thomas or Francis as a child or grandchild, and none names a natural child.** The 3rd Earl, signing on 12 July 1717, writes that he has «only one Son and one Daughter» by his wife: George Schonburg, Lord Darcy, and Lady Leonora Louise. His mother Bridget (signed 1730, codicils to 1735, proved December 1747) names her son the late Earl, her grandson the 4th Earl and her son Sir Conyers. Frederica (signed 1735) names two children of that marriage, the 4th Earl and Lady Ancram. The Countess of 1801 left «all Lord Holdernesse's papers» to the later Duke of Leeds and forbade copies; the British Library catalogues Holdernesse papers as Egerton MSS 3401–3497, not yet opened. **None of this disproves a child born outside marriage, which a will need not name.**",
+      "logOnly": true,
+      "for": [
+        [
+          "/people/robert-darcy/",
+          "Robert Darcy"
+        ],
+        [
+          "/people/bridget-sutton/",
+          "Bridget Sutton"
+        ],
+        [
+          "/people/friederike-susanna-frederica-von-schonburg/",
+          "Friederike Susanna Frederica von Schönburg"
+        ],
+        [
+          "/people/conyers-darcy/",
+          "Conyers Darcy"
+        ],
+        [
+          "/people/mary-doublet/",
+          "Mary Doublet"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "holderness",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, PROB 11 — eight other D'Arcy and Darcy wills, 1734–1842",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D320009",
+      "what": "PROB 11/667/347, 994/225, 1262/59, 1485/253, 1544/305, 1622/379, 1629/226 and 1968/3: any link to Robert D'Arcy, his children, Constantine or the widow Margaret of Devereux Court",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**No link is stated in any of them.** Margaret D'Arcy, widow, of Browns Lane, Spitalfields (PROB 11/1262/59, dated January 1794, proved June 1795), had a pension from the Pay Office, asked to be buried at St Benet Fink and named a friend, Rachel Kettle (surname as read); no husband or child is named. That she is the «Margaret D., widow» of the 1768 St Paul's entry is **a lead only**: pension lists naming the husband and the 1795 burial could test it. Margaret's was read page by page for this entry; the other seven rest on a single reading each.",
+      "logOnly": true,
+      "nobody": true,
+      "tags": [
+        "darcy",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, PROB 11 — wills of Jones, Cotton and Ward",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D79707",
+      "what": "PROB 11/1991/312 (John Maddock Jones, 1844), 11/1056/294 (Benjamin Cotton, 1779) and 11/1538/114 (John Ward, Portsea, 1812)",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**John Maddock Jones of Penybryn, Ruabon, signed his will on 21 November 1829**, leaving everything to his wife Margaretta Maria Isabella; it was proved in January 1844. The tree's death for him in 1828 cannot stand beside that signature; the French death act this archive already holds records his death at Ingouville on 21 March 1843. Its birth in Maryland and death in Indiana are not shown to be this man's. **Benjamin Cotton, cordwainer of Berkeley** (signed 26 March 1779), names nephews and nieces including children of Edward Cotton; Catherine Cotton is not among those the reader found, and the tree has her dead in 1778. The Portsea bricklayer John Ward names a wife and a young nephew; **a surname and a parish are not a link** to Jean Ward.",
+      "logOnly": true,
+      "for": [
+        [
+          "/people/maj-john-maddock-jones/",
+          "Maj. John Maddock Jones"
+        ],
+        [
+          "/people/benjamin-cotton/",
+          "Benjamin Cotton"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "jones",
+        "cotton",
+        "ward",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives — seven Saniger-spelling wills and abstracts, 1794–1857",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D7245019",
+      "what": "PROB 11/1510/286, 11/1691/216, 11/1808/232, 11/1825/326, 11/2245/64, ADM 48/84/222 and IR 26/352/152",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**Edward Sanniger, mariner of Chepstow, left everything to his wife Mary, and what remained at her death equally to his brothers Thomas and William** (estate duty abstract, IR 26/352/152, 28 November 1806, checked on the page). This is the first record read here that names his relatives. The other six were read by a second reader: Samuel Sanigear of Chipping Sodbury appears as an uncle in an 1824 will; Elizabeth Saniger of Thornbury names a son, daughters and a granddaughter; a seaman Thomas Sanniger left all to a Portsea navy agent. **None is joined to a person in this tree**, and none of those newly named has a page here.",
+      "logOnly": true,
+      "nobody": true,
+      "tags": [
+        "saniger",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, WO 25/3913 — Royal Engineers officers' statements of service, volume I (926 images)",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/C4400776",
+      "what": "A D'Arcy as officer, wife, next of kin or child: the index, and each officer's name, marriage, children and next-of-kin boxes. Campaign and service columns were not read",
+      "when": "30 Nov 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**No D'Arcy as officer, wife or next of kin.** The D page of the index lists none, and General Robert D'Arcy (died 1827) has no return in this volume, which holds officers still on record in later decades. Forms looked for: «D'Arcy», «Darcy», «D'Arcey», «Dosey», «Dossie». One child's middle name does carry it: «Charles Robt D'Arcy», in the return of William Collier Menzies, married at Dunsandle, Galway, in 1847 (image 253); no link is shown. One right-hand page, for an officer at folio 415, is missing from the images, and one child's middle name on image 907 is not legible enough to rule out. **The control:** the same reading picked out that name on image 253, and the surnames Ward, Matson and White elsewhere in the volume.",
+      "tags": [
+        "darcy",
+        "royal-engineers",
+        "tna"
+      ]
+    },
+    {
+      "src": "The National Archives, Discovery — married-in surnames",
+      "url": "https://discovery.nationalarchives.gov.uk/",
+      "what": "Downloadable wills and service records for the remaining married-in surnames of the tree",
+      "when": "30 Nov 2026",
+      "outcome": "blocked",
+      "got": "**Not done.** The site answered the first automated search with a bot check (HTTP 202), and searching by script stopped there. One search was then made by hand, «Atwell Teddington» in PROB, 1640–1858, which returned nothing. **The other surnames are unsearched**, so nothing is claimed about them.",
+      "tags": [
+        "darcy",
+        "tna"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** 94 do. **8 do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and that pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». All thirty-nine it had marked unstated were then read one by one, and thirty-one of them turned out to state a control in words.",
