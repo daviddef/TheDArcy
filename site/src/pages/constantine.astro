@@ -135,6 +135,17 @@ for (let i = 0; i < rest.length; i += 3) {
         <Note flush><span set:html={mdp(d.second.school.care)} /> <span class="chip dis">{d.second.school.careChip}</span></Note>
       </Fold>
 
+      <Fold title="The year 1778, and «Considine»" id="after-1778">
+        <p>The family tree gives the General's brother a death in 1778. T.A., a correspondent, wrote on
+        30 November 2026 that they think the year comes from their own tree, which has «After 1778» because
+        they had no date of death. It is a limit and not a date, so it does not conflict with the Royal
+        Artillery list's death at Grenada on 18 March 1794. Nothing read shows that the officer at Grenada
+        is the brother.</p>
+        <p>A family memorandum signed by George D'Arcy on 1 February 1881 names the brother
+        «Considine». <span class="chip lore">family account</span>
+        {" "}<a href={u("/hornby/")}>The memorandum, on The Hornby Claim →</a></p>
+      </Fold>
+
       <Fold title="The 95th Regiment, looked up twice" id="army">
         <p><strong>{d.second.army.head}.</strong> <span set:html={mdp(d.second.army.body)} /> <span class="chip lore">{d.second.army.chip}</span></p>
         <Note flush><span set:html={mdp(d.second.army.care)} /> <span class="chip dis">{d.second.army.careChip}</span></Note>

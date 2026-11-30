@@ -20,6 +20,7 @@ const firstYear = (v) => { const m = /\b(1[0-9]\d\d|20\d\d|[5-9]\d\d)\b/.exec(St
 const estimated = (v) => /^\s*(ABT|EST|CAL|BEF|AFT|BET)\b/i.test(String(v ?? "")) || /\bor\b/i.test(String(v ?? ""));
 const said = (slug, field, raw) => {
   const c = CORRECTIONS[slug] && CORRECTIONS[slug][field];
+  if (c && /^after\b/i.test(c[0])) return { y: null, est: false };
   if (c) return { y: firstYear(c[0]), est: /^(about|by|probably)\b/i.test(c[0]) || /\bor\b|unresolved/i.test(c[0]) };
   return { y: firstYear(raw), est: estimated(raw) };
 };

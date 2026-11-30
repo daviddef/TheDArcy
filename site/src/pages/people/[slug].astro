@@ -17,7 +17,7 @@ import "@daviddef/archive-kit/styles/persontree.css";
 import "@daviddef/archive-kit/styles/personpage.css";
 import PS from "@daviddef/archive-kit/data/public-sources.json";
 import { isLiving as isLivingKit } from "@daviddef/archive-kit/lib/person.js";
-import { CORRECTIONS, CAUTIONS, yearOf as correctedYear } from "../../lib/corrections.js";
+import { CORRECTIONS, CAUTIONS, isAfter, yearOf as correctedYear } from "../../lib/corrections.js";
 import personRecords from "../../data/person-records.json";
 /* /who/ dossier lines also set out here (23 November 2026; tools/who-fold-rulings.json, made by tools/build_who_fold.py): verbatim, and only where the line is demonstrably about this person */
 import whoFold from "../../data/who-fold.json";
@@ -235,7 +235,7 @@ const caution = alive ? null : CAUTIONS[p.slug] || null;
 /* The eyebrow shows a lifespan; if a date has been corrected the eyebrow has to
    move with it, or the top of the page contradicts the table below it. */
 const yr = (v) => (String(v || "").match(/\d{4}/) || [""])[0];
-const bY = yr(val("born", p.born)), dY = yr(val("died", p.died));
+const bY = yr(val("born", p.born)), dY = (corr.died && isAfter(corr.died[0]) ? "aft. " : "") + yr(val("died", p.died));
 const life = alive ? "living" : (bY || dY) ? `${bY || "?"}–${dY || ""}`.replace(/–$/, "") : (p.life || "dates unknown");
 
 /* Notes come out of MyHeritage as broken HTML. Not merely tagged — *truncated*:

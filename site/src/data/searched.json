@@ -5276,6 +5276,57 @@
         "darcy",
         "tna"
       ]
+    },
+    {
+      "src": "Internet Archive — Notes and Queries, 3rd Series, Vol. X (1866), page 431, the page image",
+      "url": "https://archive.org/details/notesqueries310unse/page/431/mode/1up",
+      "what": "The page number, signature and exact wording of the 1866 question about Robert D'Arcy's grandfather, to set a typed family copy against it",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**It is printed on page 431, not 432** as this archive had written, and is signed «Caçadore». The printed words are «Colonel d'Arcy, a branch of the Holderness family from Yorkshire»: **no forename**. A typed copy sent by T.A., a correspondent, has «Francis» added by hand.",
+      "tags": [
+        "darcy",
+        "notes-and-queries",
+        "archive-org"
+      ],
+      "ev": [
+        [
+          "/hornby/",
+          "The Hornby Claim"
+        ]
+      ],
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Internet Archive — T. W. J. Connolly, The History of the Corps of Royal Sappers and Miners, vol. I (1855), text",
+      "url": "https://archive.org/details/historycorpsroy00conngoog",
+      "what": "A family copy's quotation about a Captain D'Arcy at Citadella, Minorca, in November 1798",
+      "when": "30 Nov 2026",
+      "outcome": "yield",
+      "got": "**The quotation is in the book**, at page 113: a battery for a few field-pieces was constructed in the night by the artificers under Captain D'Arcy, R.E., and the place surrendered on 15 November. The passage gives no forename; the same book lists Captain Robert D'Arcy at Minorca. Read in the scan's text, not the page image.",
+      "tags": [
+        "darcy",
+        "minorca",
+        "royal-engineers",
+        "archive-org"
+      ],
+      "ev": [
+        [
+          "/hornby/",
+          "The Hornby Claim"
+        ]
+      ],
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** 94 do. **8 do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and that pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». All thirty-nine it had marked unstated were then read one by one, and thirty-one of them turned out to state a control in words.",

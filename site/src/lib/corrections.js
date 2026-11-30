@@ -65,6 +65,9 @@ export const CORRECTIONS = {
   "walter-sneyd-1809": {
     parents: ["a son of Walter Sneyd of Keele Hall — not of Samuel Sneyd and Elizabeth Oliver (an inference from the same printed page)", "the tree gives him Samuel Sneyd and Elizabeth Margaret Oliver, who married on 22 October 1809, the year he was born. The 1908 Wolstanton history says that Ralph Sneyd of Keele Hall, a son of Walter Sneyd of Keele Hall, was succeeded in 1870 by his brother the Rev. Walter Sneyd, and the tree’s own sources call this man the Rev. Walter Sneyd. A brother has the same father. The tree also holds a Walter Sneyd of Keele Hall with the same birth date and death year, on Walter Sneyd of Keele Hall", "/how-far-back"],
   },
+  "constantine-d-arcy-1759": {
+    died: ["after 1778", "the tree gives 1778 as the year of death. T.A., a correspondent, wrote on 30 November 2026 that they think the year comes from their own tree, which has «After 1778» because they had no date of death. It is a limit and not a date. The Chatham death and burial places beside it are the tree’s, and nothing read supports them", "/hornby"],
+  },
   "robert-d-arcy": {
     born: ["by 1758, and probably earlier", "the tree says 1751 in North Yorkshire. The 1751 is arithmetic from an age on a burial register, not a birth record, and nothing places him in Yorkshire", "/hornby"],
   },
@@ -74,6 +77,7 @@ export const CORRECTIONS = {
    are drawn. A pedigree card that still prints the tree's year, two clicks from
    the page that overturned it, is the archive contradicting itself. */
 const yr = (v) => (String(v || "").match(/\d{4}/) || [""])[0];
+export const isAfter = (v) => /^after\b/i.test(String(v || ""));
 
 /* The chart must read THIS map and not the tree's raw year. On 16 October 2026
    /tree drew William Hartley Sneyd as 1838\u20131902 while his own page said
@@ -83,6 +87,7 @@ const yr = (v) => (String(v || "").match(/\d{4}/) || [""])[0];
    overturned it. ahnen() takes a reader per field, so the chart passes these. */
 export const yearOf = (slug, field, fallback) => {
   const c = CORRECTIONS[slug] && CORRECTIONS[slug][field];
+  if (c && isAfter(c[0])) return "";   // «after 1778» is a limit, not the year it happened: a chart draws no year
   return (c && yr(c[0])) || yr(fallback);
 };
 
@@ -103,7 +108,7 @@ export function lifeOf(o) {
   if (!c) return o.life || "";
   const [lb, ld] = String(o.life || "").split("\u2013");
   const b = yr(c.born ? c.born[0] : o.born) || yr(lb);
-  const d = yr(c.died ? c.died[0] : o.died) || yr(ld);
+  const d = c.died && isAfter(c.died[0]) ? "aft. " + yr(c.died[0]) : yr(c.died ? c.died[0] : o.died) || yr(ld);
   if (!b && !d) return o.life || "";
   return `${b || "?"}\u2013${d || ""}`.replace(/\u2013$/, "");
 }
