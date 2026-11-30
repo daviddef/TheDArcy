@@ -14,6 +14,10 @@ import cov from "../data/coverage.json";
 const by = (o) => d.rows.filter((r) => r.outcome === o);
 const yields = by("yield"), nulls = by("null"), blocked = by("blocked"), empty = by("empty");
 const CHIP = { yield: ["doc", "found something"], null: ["lore", "found nothing"], blocked: ["sup", "could not be reached"], empty: ["inf", "does not cover it"] };
+/* The two counts in `ctlNote` are counted from the rows, over the same rows tools/check_controls.py holds to the rule (null and
+   empty). They were typed once and went stale. The history paragraph's figures are fixed facts about one day and stay typed. */
+const ctlCount = (c) => [...nulls, ...empty].filter((r) => r.ctl === c).length;
+const ctlNote = d.ctlNote.replace("{named}", ctlCount("named")).replace("{unstated}", ctlCount("unstated"));
 ---
 <Base
   title="What Has Been Read"
@@ -35,7 +39,7 @@ const CHIP = { yield: ["doc", "found something"], null: ["lore", "found nothing"
     <p class="lede" set:html={mdp(d.note)}></p>
     <Note style="border-left-width:3px">
       <strong>And every null carries the control that could have disproved it — or admits it has none.</strong>
-      <span set:html={d.ctlNote.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      <span set:html={ctlNote.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
         .replace(/\[([^\]]+)\]\((\/[^)]*)\)/g, (_, t, h) => `<a href="${u(h)}">${t}</a>`)} />
     </Note>
     <Note>
