@@ -7,7 +7,7 @@ import Note from "../components/Note.astro";
 import AtlasNote from "../components/AtlasNote.astro";
 import Scroll from "../components/Scroll.astro";
 import { u } from "../lib/url.js";
-import { md, mdp, plain } from "../lib/md.js";
+import { md, mdp, logText } from "../lib/md.js";
 import d from "../data/searched.json";
 import cov from "../data/coverage.json";
 
@@ -66,7 +66,7 @@ const CHIP = { yield: ["doc", "found something"], null: ["lore", "found nothing"
     that could have disproved it</strong>, so where a control was run the row says so.</p>
     <Searched fold={fold.fold} u={u} nil={["null", "empty"]} unit="sources"
       rows={d.rows.map((r) => ({
-        when: r.when, src: plain(r.src), what: plain(r.what), got: plain(r.got),
+        when: r.when, src: logText(r.src), what: logText(r.what), got: logText(r.got),
         outcome: CHIP[r.outcome] ? CHIP[r.outcome][1] : r.outcome,
         href: r.href,
         extra: r.ctl ? d.ctlLabels[r.ctl] : "",

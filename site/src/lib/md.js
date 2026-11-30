@@ -51,3 +51,23 @@ export const mdp = (x) => linkify(kitMdp(x));
    another site printed its brackets in a meta line. */
 export const plain = (x) =>
   kitPlain(String(x ?? "").replace(/\[([^\]\n]{1,120})\]\((?:#|https?:\/\/|rec:)[^)\s]{0,200}\)/g, "$1"));
+
+/* A search-log field as plain text (/searched/). The kit's plain() pairs ANY
+   two runs of asterisks, so a wildcard in a query (`S*N*G*R`, D*ARCY, SAN*)
+   took one side of a ** pair with it: the wildcard vanished and the other **
+   was printed. The asterisks that are part of a query are held out while the
+   markers are stripped: every one inside a code span, and, outside one, those
+   in a word of capitals (so write a lower-case wildcard in backticks, and do
+   not end an italic run on a word of capitals). The rows themselves are never
+   edited: editing one changes its Atlas key. */
+const HELD = "\u0001";
+const hold = (s) => s.replaceAll("*", HELD);
+const WILDCARD = /(?<![\p{L}\p{N}*])\p{Lu}+(?:\*(?!\*)\p{Lu}*)+/gu;
+
+export const logText = (x) =>
+  plain(
+    String(x ?? "")
+      .split(/(`[^`\n]+`)/)
+      .map((seg, i) => (i % 2 ? hold(seg) : seg.replace(WILDCARD, hold)))
+      .join(""),
+  ).replaceAll(HELD, "*");
