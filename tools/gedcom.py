@@ -122,6 +122,12 @@ def _events(node):
 # that one named person is said to have said. Each is (a pattern over the tree's note, what is printed instead, why).
 # THE PATTERNS ARE WRITTEN SO THAT THIS FILE DOES NOT REPEAT WHAT IT WITHHOLDS: no year, school or remark is spelt here.
 NOTE_WITHHOLDS = (
+    # AN EMAIL ADDRESS pasted into a note is somebody's contact detail, not family history, and this repository is public
+    # (the owner, 30 November 2026).
+    (r"E-\s*mail address(?=(?:\s|&nbsp;|<[^>]*>)*(?:mailto:)?[A-Za-z0-9._%+-]+@)", "",
+     "the label left over an email address"),
+    (r"(?:mailto:)?[A-Za-z0-9._%+-]+@{1,2}[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", "",
+     "an email address"),
     # THE EULOGY IS OFF THE SITE FOR NOW (the owner, 27 November 2026): the note that holds it is dropped whole. To put it back,
     # delete this one entry; the narrower ones below then apply to it again.
     (r"(?s)\A.*Dad(?:&rsquo;|’|')s Eulogy.*\Z", "",
@@ -143,6 +149,12 @@ NOTE_WITHHOLDS = (
     (r"<p>\w+ D(?:'|’|&#39;|&rsquo;)Arcy mentioned [^<]*</p>", "",
      "hearsay about a person, attributed to a living one"),
 )
+
+
+def source_title(title):
+    """A source title as this archive prints it. A title that is somebody's name followed by «DNA» is the name of an outside
+    online tree: it reads as that person's DNA result, so the name is not printed (the owner, 30 November 2026)."""
+    return re.sub(r"^[^\u2014]*?\bDNA\b(?=\s*(?:\u2014|$))", "Outside online family tree", title)
 
 
 def _withhold(text):
@@ -235,7 +247,7 @@ def load(path=GED):
                     if s.val("PAGE"):
                         t = (t + " — " + s.val("PAGE")).strip(" —")
                     if t:
-                        srcs.append(t)
+                        srcs.append(source_title(t))
                 elif v:
                     srcs.append(v)
 
