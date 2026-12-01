@@ -148,6 +148,14 @@ NOTE_WITHHOLDS = (
      "Royal Artillery officer who went to Persia in 1811 with the ambassador Sir Gore Ouseley, served with the Persian army, "
      "and came to London in 1815 with five Persian students in his charge.]",
      "the body of the same article"),
+    # A SECOND ARTICLE, about another man, pasted into George Abbas D'Arcy's tree note (the owner, 2 December 2026): the opening and the
+    # footnote marks show it is a Wikipedia article on a soldier he led. It becomes our own short sentence and the article's address.
+    (r"(?s)<p><p>Samuel Hodge VC \(1840.*?\[4\]</p></p>",
+     "<p><p>[Several paragraphs about the soldier Samuel Hodge, apparently copied from a Wikipedia article, were pasted into this "
+     "tree note. They are not reprinted here. Read the article at https://en.wikipedia.org/wiki/Samuel_Hodge . In brief, in "
+     "this archive's words: the Colonial Office List says that Private Samuel Hodge followed Colonel D'Arcy through the "
+     "stockade at Tubabecolong in 1866 and received the Victoria Cross.]</p></p>",
+     "the body of a copied article about another man"),
     # THE EULOGY IS OFF THE SITE FOR NOW (the owner, 27 November 2026): the note that holds it is dropped whole. To put it back,
     # delete this one entry; the narrower ones below then apply to it again.
     (r"(?s)\A.*Dad(?:&rsquo;|’|')s Eulogy.*\Z", "",
