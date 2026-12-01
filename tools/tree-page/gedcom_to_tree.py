@@ -256,7 +256,7 @@ def main():
         given = '' if p['liv'] else p['given']
         by = p['by'] if not p['liv'] else (p['by'] // 10 * 10 if a.living == 'redact' else p['by'])
         people.append({'id': i, 'sex': p['sex'], 'given': given, 'sur': p['sur'], 'line': min(li, a.lines - 1), 'by': by,
-            'bp': p['bp'], 'dy': None if p['liv'] else p['dy'], 'dp': None if p['liv'] else p['dp'], 'my': p['my'],
+            'bp': p['bp'], 'dy': None if p['liv'] else p['dy'], 'dp': None if p['liv'] else p['dp'], 'my': p['my'], 'mye': p['mye'],
             'occ': None if p['liv'] else p['occ'], 'father': p['father'], 'mother': p['mother'], 'spouse': p['spouse'], 'kids': p['kids'],
             'srcs': [] if p['liv'] else p['srcs'], 'bye': p['id'] in est, 'dye': ('d' + p['id']) in est, 'slug': slugs.get(i) or slugs.get(slugify(p['given'] + ' ' + p['sur'])) or (None if p['liv'] else slugify(p['given'] + ' ' + p['sur']))})
     # the page pads the line list to the number of colours it has

@@ -60,7 +60,10 @@ python3 tools/build-tree-page.py --check           # exit 1 if the page is older
 
 Needs the Record Atlas checkout (`RECORD_ATLAS`, default `~/Projects/Family Projects/Record Atlas`), read only, and node (the people are read through
 `site/src/lib/people.js`, so a slug, a name and a year are the ones the person pages print). The skill's scripts are vendored in `tools/tree-page/` (the
-family-tree-page skill, template 1.7.0), so CI and other sessions do not depend on `~/.claude`. CI does not rebuild this page: it serves the committed output.
+family-tree-page skill), so CI and other sessions do not depend on `~/.claude`. CI does not rebuild this page: it serves the committed output.
+The copy is **not** the whole of the skill's: it carries the skill's 1.7.2 move-year fix (30 November 2026: an estimated move year is written as `mye` and worded as an estimate) but
+not its 19 November Orphans-tab changes. Do not copy those over without adapting them: its «Not drawn yet» panel treats a card as living only when it has no given name, and
+this archive's name-only cards have one, and its rows no longer link to a person's own page.
 
 ## What is and is not on the page
 
@@ -78,9 +81,20 @@ family-tree-page skill, template 1.7.0), so CI and other sessions do not depend 
   `place-additions.json`, each at the Atlas's own marker for the region, which is not a town (said in `place_map.json`).
 - **A person with no place of their own is drawn at a relative's birth place, and the card says so** (an asterisk, "place taken from a relative, not recorded").
   This archive's own findings are not applied to that fallback: George Pitt D'Arcy's birth place is "unknown" on his page, and he is drawn at his father's tree place.
+  Movements draws no family arc to or from a borrowed birthplace, and "Where they lived" says how many people it shows at one.
+- **No place of death is borrowed** (30 November 2026). The converter puts a death it cannot place at the birth place; `mark_death_places()` takes that back out:
+  `dp` is empty and `dpu` is true, for a death place that is not recorded, was withdrawn by a correction, or is a string the place map does not place. In the last case
+  `dpt` holds the words and the person panel prints them ("This place is not on the map"), and the person is shown at the birth place for the birth only, not for life.
 - **Unknown sex stays unknown.** A person the tree records no sex for is drawn as `u` (Kinship says parent, child, spouse, sibling, uncle or aunt); the sex is never inferred from a name.
-- **Estimated years are flagged**: "c. 1809" is a birth estimated from a parent, child or spouse; "1809–?" is a death not recorded. A tree date written
-  "BEF", "ABT" or "BET" is drawn at its first year, as the converter reads it.
+- **Estimated and approximate years are flagged**: "c. 1809" is a birth estimated from a parent, child or spouse, or a year the person page calls approximate (a tree date
+  written "ABT", "EST", "CAL", "BEF", "AFT", "BET", "FROM" or "TO", drawn at its first year; a correction that opens "about", "by" or "probably", or says
+  "unresolved"). A death year of that kind is `dya` and also reads "c."; "1809–?" is a death not recorded (`dye`).
+- **A death known only as "after" a year is never drawn as that year** (1 December 2026): a correction that opens "after" (or a tree date written `AFT`) sets `dyaf` and
+  `dye`; the page reads "aft. 1778" ("after 1778" in the person panel), the line ends at the last year the person is known to have lived, "Where to look" gives no year of death,
+  and Painted Lines says no "dies" caption and draws no dated point at the death place. The Atlas Tree Canvas does not read `dyaf`; from `dye` it shows the year as an estimate.
+- **The viewer changes for these rules are in the vendored templates** (`tree-views.template.html`, `painted-lines.ext.html`). The family-tree-page skill took up the
+  no-borrowed-death-place and approximate-year rules in its 1.7.4 (its changelog), but not the «after» rule above: copying the skill's templates over would lose that,
+  and a skill roll-out needs the converter, templates, extension and gate refreshed together.
 - **Two lives that cannot be one** (died before born, or over 110 years) are not drawn and are listed in `tree.report.json` under `conflicts`.
 - **The page opens on Kenneth Lindsay D'Arcy** (`FOCUS_SLUG` in the builder), not on the best-connected person, who is a man of the Hornby descent this archive does not accept.
 - **A person's page embeds "Where they lived"** (kit `PersonRootsViews`, in the `where` slot) for every person the viewer draws, listed in
