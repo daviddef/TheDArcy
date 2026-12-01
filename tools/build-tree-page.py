@@ -21,8 +21,8 @@ spellings are one name is the Record Atlas catalogue's to say (surname-variants 
 PLACES are resolved through data/tree-page/place_map.json, never guessed. data/era-ground.tsv decided, for every place string AS PRINTED on a page, the town it
 belongs to (and refused a string that is several places or a country only); data/era-towns.tsv gives that town's point; the country is the Atlas's own
 `geo.country_of` on the point. A string the era table leaves without a town is resolved only if the Record Atlas names it uniquely in the country the string
-names (--accept-unique), or by hand in place-additions.json with a reason. Anything else is listed in tree.report.json (unresolved_places), and the person is
-drawn at a relative's birth place (and the page says so) or, with no relative placed, not drawn.
+names (--accept-unique), or by hand in place-additions.json with a reason. Anything else is listed in tree.report.json (unresolved_places). For a BIRTH, the person
+is drawn at a relative's birth place (and the page says so) or, with no relative placed, not drawn. For a DEATH, no place is drawn at all (`dpu`).
 """
 import argparse, collections, hashlib, io, json, os, subprocess, sys, unicodedata, re
 
@@ -241,8 +241,10 @@ def build(a):
     t["lines"] = [{"sur": f["surname"], "host": HOST} for f in top] + [{"sur": "Other", "host": HOST}]
     t["meta"].update({"rowLabel": "Family line", "lineLabel": "Family line"})
     mark_relative_places(t, people)
+    mark_death_places(t, people)
     drop_conflicts(t, tree)
     drop_possibly_living(t, tree)
+    mark_approximate_years(t, people)     # after the two drops, which read the converter's own flags
     t["undrawn"], und = undrawn_cards(rows, exp.get("living") or [], t, key_i, fam_of, prim)
     rep_path = os.path.splitext(tree)[0] + ".report.json"; rep = jl(rep_path)
     rep["undrawn"] = und
@@ -272,7 +274,6 @@ def undrawn_cards(rows, living, t, key_i, fam_of, prim):
     drawn = {p["id"] for p in t["people"]}
     byrow = {r["id"]: r for r in rows}
     yr = lambda v: (lambda m: int(m.group(0)) if m else None)(re.search(r"\d{4}", str(v or "")))
-    circa = lambda v: bool(re.search(r"\b(ABT|EST|CAL|BET|BEF|AFT|FROM|TO)\b|\bc\.?\s*\d|\d\s*c\b|about", str(v or ""), re.I))
     def est_birth(r):
         b = yr(r["born"])
         if b: return b
@@ -370,6 +371,40 @@ def mark_relative_places(t, people):
     for p in t["people"]:
         if own.get(p["id"]) != p["bp"]: p["bpe"] = True; n += 1
     print("relative's place: %d people are drawn at a relative's birth place and marked so on the page" % n)
+
+def mark_death_places(t, people):
+    """The converter gives a person whose own death place it cannot place (none recorded, withdrawn by a correction, or a string the place map does not place) their
+    BIRTH place as the place of death. A drawn death place is a statement of fact, so none is drawn: `dp` is emptied and `dpu` says so, and where the person's own
+    record does name a place, `dpt` carries those words for the panel to print. `dpu` is needed as well as the empty `dp`: the viewer reads an empty one as the birth place."""
+    pm = jl(os.path.join(OUT, "place_map.json"))
+    own = {p["id"].strip("@"): p["diedPlace"].strip() for p in people}
+    n = said = 0
+    for p in t["people"]:
+        raw = own.get(p["id"]) or ""
+        if raw and p["dp"] and (pm.get(raw) or {}).get("name") == p["dp"]: continue
+        p["dp"] = None; p["dpu"] = True; p["my"] = None; p["mye"] = False; n += 1
+        if raw and not (pm.get(raw) or {}).get("name"): p["dpt"] = raw; said += 1
+    print("death place: %d people are drawn with none (%d of them have one their record names that is not on the map, printed as words)" % (n, said))
+
+def circa(v):
+    """Is this date, as stored, anything but an exact year: qualified, ranged or «about»."""
+    return bool(re.search(r"\b(ABT|EST|CAL|BET|BEF|AFT|FROM|TO)\b|\bc\.?\s*\d|\d\s*c\b|about", str(v or ""), re.I))
+
+def mark_approximate_years(t, people):
+    """The converter reads «ABT 1774» as 1774 and flags only the years it estimated itself. A year the person page calls approximate is flagged here: `bye` for a birth
+    (the viewer's «c.»), `dya` for a death (`dye` means something else: no death year recorded).
+    A death recorded only as AFTER a year is not an approximate year: `dyaf` («aft. 1778»), and `dye` too, because no year of death is recorded. `dy` is then the
+    last year the person is known to have lived, and a reader of `dy` that knows `dye` alone (the Atlas Tree Canvas) still marks it as not exact."""
+    src = {p["id"].strip("@"): p for p in people}
+    nb = nd = na = 0
+    for p in t["people"]:
+        r = src.get(p["id"], {})
+        if circa(r.get("born")) and not p["bye"]: p["bye"] = True; nb += 1
+        died = r.get("died")
+        if p["dy"] is None: continue
+        if re.match(r"\s*AFT\b", str(died or ""), re.I): p["dyaf"] = p["dye"] = True; na += 1
+        elif circa(died) and not p["dye"]: p["dya"] = True; nd += 1
+    print("approximate years: %d births and %d deaths marked as the pages print them; %d deaths known only as after a year" % (nb, nd, na))
 
 def drop_people(t, tree, bad, key, why):
     """Take `bad` (a set of ids) off the page: they are not drawn, they are counted (and, for a conflict, named) in tree.report.json under `key`, and every relation to them is
