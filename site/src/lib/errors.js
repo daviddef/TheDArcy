@@ -2,6 +2,18 @@
    The point of the page is the pattern, not the confession. */
 export const OWN = [
   {
+    when: "1 December 2026",
+    cause: "instrument",
+    what: "Wrote in the search log that the family tree gives Josephine D'Arcy and Thomas Anderson no children.",
+    truth:
+      "The tree gives them five: Lucy Hyde, Graham D'Arcy, Charles Laselles, Georgina Henriette and Arthur William Lefevre D'Arcy Anderson. None has a page here. The youngest's death notice and an obituary, in the North China Daily News of 18 November 1938, were read on the page images on 1 December 2026: both call him the youngest son of Lieutenant-Colonel Thomas Anderson and Josephine, born D'Arcy.",
+    why: "The site's data lists a child against a marriage only where that child has a page. The list was empty, and it was read as the tree's. The tree file was not opened.",
+    lesson:
+      "AN EMPTY LIST ON THE SITE IS NOT AN EMPTY LIST IN THE SOURCE.",
+    href: "/people/josephine-d-arcy",
+    for: [["/people/josephine-d-arcy/", "Josephine D'Arcy"], ["/people/lt-col-thomas-anderson/", "Lt Col Thomas Anderson"]],
+  },
+  {
     when: "30 November 2026",
     cause: "memory",
     what: "Called George Pitt D'Arcy's two marriage dates resolved, put the second in County Wicklow about 1819, and on two pages said that date was the family tree's.",

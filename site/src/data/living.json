@@ -1,5 +1,5 @@
 {
- "note": "The declaration behind tools/check_living.py. It deliberately contains NO list of living people: this tree holds hundreds of them, and a machine-readable directory of living relatives committed to a public repository would be exactly the disclosure the rule exists to prevent. The names are read at check time from the gitignored GEDCOM. What is written down here is the part that needs human judgement and version control: the standard, the six people named on purpose in prose, and why.",
+ "note": "The declaration behind tools/check_living.py. It deliberately contains NO list of living people: this tree holds hundreds of them, and a machine-readable directory of living relatives committed to a public repository would be exactly the disclosure the rule exists to prevent. The names are read at check time from the gitignored GEDCOM. What is written down here is the part that needs human judgement and version control: the standard, the five people named on purpose in prose, and why.",
  "rule": "A LIVING PERSON (80 OR YOUNGER, WITH NO DEATH RECORDED) IS NAMED WITH THEIR RELATIONSHIPS AND THEIR TOWN AND COUNTRY, AND NOTHING MORE. A name, a relationship, a town and a country. No date, no record, no source, no note, no occupation, no photograph and no structured data. Their page is noindex, which takes it out of the sitemap and the search index. David ruled this on 16 October 2026, and the same day replaced the rule for who counts as living with the estate's one definition (version 2).\n\nWHO IS LIVING is decided by the shared kit (kit/tools/living_rule.py and kit/data/public-sources.json), not in this repository: born 80 years ago or less by year (this year minus the birth year) with no death or burial recorded. A recorded death or burial, dated or not, means dead. A citation from a public record source (FamilySearch, a MyHeritage record collection, Findmypast and the others on the kit's list) means not living, and what that source says may be shown; a private family-tree entry does not count. A person with no birth year cannot be shown to be 80 or younger, so is not living, with one exception ruled on 16 October 2026 after an audit of this archive's own pages: an undated person with no recorded death and no public source whose youngest known child was born 60 years ago or less is living. That is an adult parent, so they have the page a living person has (a name, relatives, a town and a country, with no dates) and are not held out. The earlier rule here, an upper bound on every birth year inferred through the family graph with a hundred-year horizon, is gone.\n\ntools/build_site_data.py applies it once, at the boundary between the research data and the site: a living person is BUILT from their name, their relationships and the town and country of their birthplace (living_json), and never from the rest of their record, so a field added to the dead cannot reach them.\n\nEVERY PERSON THE ARCHIVE NAMES HAS A PAGE. The numbered ancestors and the thirteen families have pages, and so do the parents, brothers and sisters and spouses they are shown with (site/src/data/relatives.json). The tree's other people are never published.\n\nTWO KINDS OF PERSON ARE HELD OUT, not published at all (David, 16 October 2026): the person promised privacy, by id, and every undated person with a living parent who might be a child, by rule (not recorded dead, no public source, no birth year, a living parent, and no child born in the last 60 years). A child with a KNOWN birth year is not held out: every child follows the standard. See heldOutIds and heldOutRules in decisions.json.\n\nSIX LIVING PEOPLE ARE ALSO NAMED ON PURPOSE IN PROSE, as sources and as provenance — see `named` below, each with the owner's recorded confirmation. That decision is unchanged and is not what lets anybody else be named: every living person is named, with a page of their own.",
  "namesakes": [
   {
@@ -20,20 +20,14 @@
  ],
  "named": [
   {
-   "phrase": "Gayle D'Arcy",
-   "why": "Credited as the author of the first part of Ken D'Arcy's eulogy, which this archive calls its single richest source. She is quoted by name on /murdoch and /brisbane and credited on /sources.",
-   "living": true,
-   "confirmed": "14 September 2026"
-  },
-  {
    "phrase": "Ian D'Arcy",
-   "why": "Credited as an author of Ken D'Arcy's eulogy on /sources and /documents, and named as the subject of a Pimlico State High School photograph used to corroborate the Townsville years.",
+   "why": "An author of Ken D'Arcy's eulogy, named on /documents, and named as the subject of a Pimlico State High School photograph used to corroborate the Townsville years.",
    "living": true,
    "confirmed": "14 September 2026"
   },
   {
    "phrase": "Graham D'Arcy",
-   "why": "Credited as an author of Ken D'Arcy's eulogy on /sources, and named as a son on /people/kenneth-lindsay-d-arcy.",
+   "why": "An author of Ken D'Arcy's eulogy, and named as a son on /people/kenneth-lindsay-d-arcy.",
    "living": true,
    "confirmed": "14 September 2026"
   },
@@ -56,7 +50,7 @@
    "confirmed": "15 September 2026"
   }
  ],
- "namedNote": "These six are living people whom this archive names on purpose in prose, as sources and as provenance (the authors of a eulogy; the marriage that explains why the archive exists; the living generation the direct line runs down to). CONFIRMED BY THE ARCHIVE'S OWNER ON 14 SEPTEMBER 2026, and the sixth on 15 September 2026, when the guard was built and put the question directly: keep them named, it is deliberate. That is recorded here so the decision is not quietly reversed by somebody later reading the rule and not the reason. Since 16 October 2026 they are also treated like every other living person where they have a page here (a name, a relationship, a town and a country); nothing about the prose treatment has changed. Each entry is still one line.",
+ "namedNote": "These five are living people whom this archive names on purpose in prose, as sources and as provenance (the authors of a eulogy; the marriage that explains why the archive exists; the living generation the direct line runs down to). CONFIRMED BY THE ARCHIVE'S OWNER ON 14 SEPTEMBER 2026, and the last of them on 15 September 2026, when the guard was built and put the question directly: keep them named, it is deliberate. That is recorded here so the decision is not quietly reversed by somebody later reading the rule and not the reason. Since 16 October 2026 they are also treated like every other living person where they have a page here (a name, a relationship, a town and a country); nothing about the prose treatment has changed. A sixth entry was withdrawn on 1 December 2026: that person is now called Kenneth's daughter. Each entry is still one line.",
  "allow": [],
  "allowFiles": [],
  "released": [],

@@ -5623,6 +5623,70 @@
         "saniger",
         "gloucestershire"
       ]
+    },
+    {
+      "src": "Internet Archive — North China Daily News, 18 November 1938, page images",
+      "url": "https://archive.org/details/unl_ncdn_1938111801",
+      "what": "The Anderson death notice and obituary read on the page, and how many children the family tree gives the couple",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**A death notice and an obituary, both read on the page images.** Arthur William Lefevre D'Arcy Anderson is called the youngest son of Lt Col Thomas Anderson, late 78th Highlanders, and Josephine, born D'Arcy. The obituary calls him an old Shanghai resident who died «yesterday afternoon» «at the age of 69» (the notice says «in his 69th year»). It says he was born at Whitmuir Hall, Selkirk, in 1869, went to school at the United Services College, Westward Ho, and Merchant Taylors', and went to Australia in 1885. **This corrects the row of 30 November,** which says the tree gives the couple no children. The tree gives five, and this son is the youngest; the site lists a child against a marriage only where the child has a page. No birth register was searched.",
+      "ev": [
+        [
+          "/corrections/",
+          "Corrections",
+          "AN EMPTY LIST ON THE SITE IS NOT AN EMPTY LIST IN THE SOURCE"
+        ]
+      ],
+      "for": [
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/lt-col-thomas-anderson/",
+          "Lt Col Thomas Anderson"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "anderson",
+        "china",
+        "archive-org"
+      ]
+    },
+    {
+      "src": "Alumni Oxonienses (1715–1886), volume 4, on Wikisource, and Wikipedia: Henry George John Veitch",
+      "url": "https://en.wikisource.org/wiki/Page:Alumni_Oxoniensis_(1715-1886)_volume_4.djvu/264",
+      "what": "Where the Rev. William Douglas Veitch, who fits «the Rev Douglas» of the 1881 family memorandum, was living when D'Arcys were at Milford",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**The Rev. Veitch's family was in Hampshire.** Alumni Oxonienses calls Henry (George John) Veitch, first son of William Douglas Veitch, «of Sopley, Hants», aged 18 when he matriculated on 16 June 1852; Wikipedia gives his birth as 26 September 1833 at Sopley. Sopley is about nine miles from Milford, where the register baptises children of Lieutenant-Colonel Joseph D'Arcy between 1832 and 1841. **Not shown:** that the two households knew each other, why a later Veitch son was named D'Arcy, or anything about a lawsuit. The Wikisource text of the page was read; the printed page was not opened.",
+      "logOnly": true,
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "veitch",
+        "eliock",
+        "hampshire"
+      ]
+    },
+    {
+      "src": "FreeBMD — births, Veitch, 1837–1848",
+      "url": "https://www.freebmd.org.uk/cgi/search.pl",
+      "what": "When and where Douglas D'Arcy Wilberforce Veitch was born",
+      "when": "1 Dec 2026",
+      "outcome": "blocked",
+      "got": "**Not searched.** The form was filled in but would not submit, and the browser reported a script error on the page. Nothing is known either way.",
+      "tags": [
+        "veitch",
+        "england"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
