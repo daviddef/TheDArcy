@@ -40,6 +40,16 @@ EVENTS = {
 # makes an entry redundant (it is then ignored). tools/check_living.py states the same ids independently.
 RECORDED_DEATHS = {"@I503681@": "29 AUG 2026"}
 
+# NAMES A RECORD CORRECTS, BY ID: (the name as the record gives it, its surname, the name the tree gives). The record's name is what the
+# archive prints; the tree's name is kept as `treeName`, which is what the person page's address is still made from (an address that has
+# been published is never moved), and the page says both (site/src/lib/corrections.js). A newer export that no longer gives the tree's
+# name stops the build, so that the person is looked at again.
+RECORDED_NAMES = {
+    # Martha Gairden's mother: the index to Martha's baptism at South Leith, 15 May 1728, and to three more children of William Gairden
+    # there, 1730 to 1732, names her Jean Ferrie (read 1 December 2026; the record lines are in tools/build_register.py).
+    "@I505877@": ("Jean Ferrie", "Ferrie", "Jean Veitch"),
+}
+
 
 class Node:
     """One GEDCOM record, kept as a tree of tags so nothing is silently dropped."""
@@ -290,6 +300,14 @@ def load(path=GED):
                         people[c]["parents"].append(p)
     for p in people.values():
         p.setdefault("parents", [])
+
+    for pid, (name, surname, tree_name) in RECORDED_NAMES.items():
+        p = people.get(pid)
+        if not p:
+            continue
+        if display(p) != tree_name:
+            raise SystemExit(f"RECORDED_NAMES: the tree no longer calls {pid} {tree_name!r}; look at the person again")
+        p.update(name=name, surname=surname, tree_name=tree_name)
 
     for pid, date in RECORDED_DEATHS.items():
         p = people.get(pid)

@@ -38,6 +38,7 @@ import directLine from "../../data/direct-line.json";
 import { oursOf } from "@daviddef/archive-kit/lib/directline.js";
 import { eraFor } from "../../lib/eraYear.js";
 import eraSnapshot from "../../data/era-snapshot.json";
+import taTree from "../../data/ta-tree.json";
 
 export async function getStaticPaths() {
   const { people } = await import("../../lib/people.js");
@@ -55,6 +56,9 @@ const { person: p } = Astro.props;
    for them. The page is noindex, which takes it out of the sitemap and the
    search index; Base omits its structured data too. */
 const alive = isLiving(p);
+// T.A.'s page for this person on Ancestry (data/ta-tree.json). Never for a living person.
+const taId = alive ? "" : taTree.people[p.slug] || "";
+const taHref = taId ? taTree.person.replace("{id}", taId) : "";
 
 /* A DECLARED COPY: the same person entered twice in the family tree (data/same-person.json).
    Never a living person. The page keeps its address and says what it is; its canonical names
@@ -566,6 +570,12 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
       )}
       <p class="small" style="margin-top:.7rem">
         <a href={u(`/register/?q=${encodeURIComponent(p.name)}`)}>Every entry naming {p.name} in the register →</a></p>
+      {taHref && (
+        <p class="small" style="margin-top:.7rem">T.A., a correspondent, keeps a family tree on Ancestry:{" "}
+        <a href={taHref} rel="noopener">their page for {p.name} →</a>. It needs an Ancestry sign-in, and
+        perhaps an invitation from its owner. It is a family tree and not a record; what this page states
+        comes from this archive’s own tree and records, except where it names T.A.</p>
+      )}
       {p.ancestor && (
         <p class="small" style="margin-top:.5rem">
           <a href={u("/direct-line/")}>See this generation on the spine →</a></p>

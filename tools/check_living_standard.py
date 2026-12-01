@@ -180,16 +180,17 @@ def slugs(recs):
     people moved no address already published:
       1. the dead of the direct line and the clusters, among themselves;
       2. the dead who are only relatives: the bare name, then name and year;
-      3. the living, from what is left."""
+      3. the living, from what is left.
+    The address is made from `treeName` where a record has corrected a tree name."""
     base = [r for r in recs if not r.get("_rel")]
     rel = [r for r in recs if r.get("_rel")]
     dead = [r for r in base if not r.get("living")]
     counts = {}
     for r in dead:
-        counts[kebab(r["name"])] = counts.get(kebab(r["name"]), 0) + 1
+        counts[kebab(r.get("treeName") or r["name"])] = counts.get(kebab(r.get("treeName") or r["name"]), 0) + 1
     used, out = set(), {}
     for r in dead:
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(r.get("treeName") or r["name"]) or "unnamed"
         s = b
         if counts[b] > 1:
             y = _yr(r)
@@ -199,7 +200,7 @@ def slugs(recs):
         used.add(s)
         out[r["id"]] = s
     for r in (x for x in rel if not x.get("living")):
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(r.get("treeName") or r["name"]) or "unnamed"
         s = b
         if s in used and _yr(r):
             s = f"{b}-{_yr(r)}"
@@ -208,7 +209,7 @@ def slugs(recs):
         used.add(s)
         out[r["id"]] = s
     for r in (x for x in recs if x.get("living")):
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(r.get("treeName") or r["name"]) or "unnamed"
         s = b
         if s in used:
             s = f"{b}-living"

@@ -24,6 +24,8 @@ WHERE A ROW COMES FROM. Never from a guess: an address is in the register alread
      REFERENCE and is labelled a catalogue search (kind "catalogue-search"): it is not the record's page, it is the catalogue's answer to
      its reference. Where the register holds the entry's own page (PROB 11/1728/64, ADM 101/26/1) that address wins.
   4. A few archive.org identifiers a page prints itself (STATED below), each checked against the page's own text.
+  5. Pictures of papers held in a correspondent's family tree (data/ta-tree.json "pictures"), each at the picture's own address. The tree
+     itself and its person pages are other people's tree and are never rows.
 
 NOT HERE: Gloucestershire Archives, Hertfordshire Archives, the National Library of Wales, the Berkeley Castle Muniments, local
 registers, the Queensland BDM index and NAA items. Their references are printed on the pages and the archive holds no public address
@@ -123,6 +125,10 @@ def rows():
                 ref = re.search(r"\bGD\d+/\d+", r["source"]).group(0)
                 row = {"id": "nrs-" + slug(ref), "url": u, "kind": "catalogue-search", "key": [ref],
                        "label": "National Records of Scotland catalogue: the search that returns %s (not the record's own page)" % ref}
+            elif host == "www.familysearch.org" and pu.path.startswith("/ark:/61903/1:1:"):
+                ident = pu.path.rsplit(":", 1)[1]
+                row = {"id": "fs-" + ident.lower(), "url": u, "kind": "index-entry",
+                       "label": "FamilySearch index entry " + ident + " (the index, not the register page; sign-in needed)"}
             else:
                 continue                                                # an ark or a county site: not cited by the narratives
             byurl[u] = row
@@ -167,6 +173,11 @@ def rows():
         if rid not in ids:
             ids.add(rid)
             add({"id": rid, "url": "https://archive.org/details/" + ident, "label": what, "kind": "book"})
+
+    # 5. pictures in a correspondent's tree, each at its own address (data/ta-tree.json) ------------------------------
+    for ident, pic in json.load(open(os.path.join(DATA, "ta-tree.json"), encoding="utf-8"))["pictures"].items():
+        add({"id": ident, "url": pic["url"], "kind": "tree-picture",
+             "label": "A picture in T.A.'s tree on Ancestry, \u00ab%s\u00bb (sign-in needed)" % pic["title"]})
 
     table.sort(key=lambda r: (r["kind"], r["id"]))
     return table

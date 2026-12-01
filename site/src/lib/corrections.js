@@ -68,6 +68,13 @@ export const CORRECTIONS = {
   "constantine-d-arcy-1759": {
     died: ["after 1778", "the tree gives 1778 as the year of death. T.A., a correspondent, wrote on 30 November 2026 that they think the year comes from their own tree, which has «After 1778» because they had no date of death. It is a limit and not a date. The Chatham death and burial places beside it are the tree’s, and nothing read supports them", "/hornby"],
   },
+  "martha-garden": {
+    born: ["christened 15 May 1728 at South Leith", "the tree says about 1730. The index to the South Leith baptisms has Martha Gairden, daughter of William Gairden, on that day. That it is this Martha rests on the name, the father and the parish", "/jean-ward"],
+    parents: ["William Gairden and Jean Ferrie", "the tree names the mother Jean Veitch. The index to Martha’s baptism names her Jean Ferrie, as do those to three more of William Gairden’s children at South Leith, 1730 to 1732, one of them spelt Ferry", "/jean-ward"],
+  },
+  "jean-veitch": {
+    name: ["Jean Ferrie", "the tree calls her Jean Veitch. The South Leith baptisms of four children of William Gairden, 1728 to 1732, name the mother Jean Ferrie. This page keeps the address it was published at", "/jean-ward"],
+  },
   "g-norman-d-arcy": {
     died: ["15 January 1876", "the tree says 1870, the year before the marriage it records for him and two years before a daughter\u2019s birth. The Queensland index registers the death of George Norman Joseph D'Arcy, son of Robert West D'Arcy and Annie Hewish Adams, on that day (1876/B/10332). The index was read, not the certificate", "/searched"],
   },

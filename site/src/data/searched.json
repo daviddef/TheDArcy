@@ -5687,6 +5687,98 @@
         "veitch",
         "england"
       ]
+    },
+    {
+      "src": "FamilySearch — Scotland, Births and Baptisms 1564–1950 and Marriages 1561–1910 (index, signed in)",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:FQM8-DLQ",
+      "what": "The mother of Martha Garden, who married Joseph Ward at South Leith in 1747; the family tree names her Jean Veitch",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**Her mother is indexed as Jean Ferrie, not Jean Veitch.** Children of William Gairden christened at South Leith: Martha 15 May 1728, Jacobina 12 January 1730, Jean 14 June 1731 (mother «Jean Ferry») and Isabella 28 November 1732, the mother Jean Ferrie in each of the other three. A 1727 South Leith marriage entry has William Gairden and «Jean Ferrie or Walker». Separately, Issobella Ferrie, daughter of David Ferrie and Agnes Veitch, was christened at Edinburgh on 19 July 1692. **Not shown:** that Jean Ferrie was a daughter of that couple. Index entries; no register page was seen. That this Martha is Joseph Ward's wife rests on name, father and parish.",
+      "ev": [
+        [
+          "/jean-ward/#martha-mother",
+          "South Leith"
+        ],
+        [
+          "/people/jean-veitch/",
+          "Jean Ferrie"
+        ]
+      ],
+      "for": [
+        [
+          "/people/martha-garden/",
+          "Martha Garden"
+        ],
+        [
+          "/people/jean-veitch/",
+          "Jean Ferrie"
+        ],
+        [
+          "/people/william-garden/",
+          "William Garden"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "ward",
+        "garden",
+        "ferrie",
+        "scotland",
+        "familysearch"
+      ]
+    },
+    {
+      "src": "FamilySearch — Scotland, Births and Baptisms 1564–1950 (index, signed in): a child Jean Ferrie of a Veitch mother",
+      "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Jean&q.surname=Ferrie&q.motherSurname=Veitch&q.motherSurname.exact=on&q.birthLikePlace=Scotland&q.birthLikeDate.from=1680&q.birthLikeDate.to=1715",
+      "what": "The baptism of Jean Ferrie, whom a sheet in T.A.'s tree makes the child of Agnes Veitch",
+      "when": "1 Dec 2026",
+      "outcome": "null",
+      "got": "Searched for a child **Jean Ferrie**, mother's surname **Veitch** (exact), born in Scotland 1680–1715: no results. **Control:** a search for children of David **Ferrie** and Agnes **Veitch**, Scotland 1688–1715, returns Issobella Ferrie, Edinburgh, 19 July 1692. So the index holds a child of such a couple and none found as Jean. The register pages were not read, and an unindexed or lost entry would not show.",
+      "tags": [
+        "ferrie",
+        "veitch",
+        "garden",
+        "scotland",
+        "familysearch"
+      ],
+      "ctl": "named"
+    },
+    {
+      "src": "Ancestry — T.A.'s family tree: the D'Arcy line and the pictures attached to it, read page by page",
+      "url": "https://www.ancestry.com.au/family-tree/tree/32192457",
+      "what": "What a correspondent's tree holds about the General, his parents and the Wards that this archive does not",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**A picture of a draft letter signed «Robt D'Arcy»**, titled in the tree «Darcy letter re father»: the writer says he and his father are from Ireland, the father a soldier of fortune lost when he was very young, and the family from County Westmeath and the House of Plattin. Hand, date and addressee are not established. The sheet about the Veitches that names Jean Ferrie is in the same tree. The tree is credited to T.A. by initials; nothing was downloaded and no picture is reproduced. Living and undated people were not opened, and not every deceased person was.",
+      "ev": [
+        [
+          "/hornby/#robt-letter",
+          "The draft letter"
+        ],
+        [
+          "/jean-ward/#martha-mother",
+          "The Veitch sheet"
+        ]
+      ],
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ],
+        [
+          "/people/jean-veitch/",
+          "Jean Ferrie"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "ward",
+        "veitch",
+        "ireland",
+        "westmeath",
+        "ancestry"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

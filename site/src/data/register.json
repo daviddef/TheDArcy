@@ -1,11 +1,11 @@
 {
-"entries": 1316,
-"distinct": 931,
-"records": 513,
+"entries": 1326,
+"distinct": 937,
+"records": 523,
 "tree": 803,
 "grafted": 98,
-"linked": 1279,
-"surnames": 367,
+"linked": 1289,
+"surnames": 368,
 "groups": [
 {
 "surname": "D'ARCY",
@@ -6309,6 +6309,138 @@
 ]
 },
 {
+"surname": "FERRIE",
+"n": 5,
+"rows": [
+{
+"name": "David Ferrie",
+"says": "named as father of Issobella, christened at Edinburgh, 19 July 1692",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Issobella Ferrie",
+"says": "christened at Edinburgh, 19 July 1692 · parents DAVID FERRIE and AGNES VEITCH",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Jean Ferrie",
+"says": "mother of MARTHA GAIRDEN, christened at South Leith, 15 May 1728 · the father William Gairden",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQM8-DLQ",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Jean Ferrie",
+"says": "married William Gairden at South Leith, 1727 · entered as «JEAN FERRIE OR WALKER»",
+"source": "record · Scotland, Marriages, 1561-1910 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XYS9-GP8",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Jean Ferrie",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/jean-veitch",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "GAIRDEN",
+"n": 5,
+"rows": [
+{
+"name": "Isabella Gairden",
+"says": "christened at South Leith, 28 November 1732 · parents William Gairden and Jean Ferrie",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQMZ-1FP",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Jacobina Gairden",
+"says": "christened at South Leith, 12 January 1730 · parents William Gairden and Jean Ferrie",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQMZ-168",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Jean Gairden",
+"says": "christened at South Leith, 14 June 1731 · parents William Gairden and «Jean Ferry»",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQM8-8QH",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "William Gairden",
+"says": "of South Leith, Midlothian · named as Martha's father at her marriage in 1747 — the oldest Scot in this archive",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "William Gairden",
+"says": "married «Jean Ferrie or Walker» at South Leith, 1727",
+"source": "record · Scotland, Marriages, 1561-1910 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XYS9-GP8",
+"kind": "record",
+"page": "jean-ward"
+}
+]
+},
+{
+"surname": "GARDEN",
+"n": 5,
+"rows": [
+{
+"name": "Martha Garden",
+"says": "of South Leith, Midlothian · mother of Jean Ward",
+"source": "record · Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "Martha Garden",
+"says": "married Joseph Ward at South Leith, 27 October 1747 · entered as MARTH GAIRDEN, daughter of WILLIAM GAIRDEN",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "Martha Garden",
+"says": "christened at SOUTH LEITH, 15 MAY 1728, as MARTHA GAIRDEN · parents WILLIAM GAIRDEN and JEAN FERRIE",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQM8-DLQ",
+"kind": "record",
+"page": "jean-ward"
+},
+{
+"name": "Martha Garden",
+"says": "b. 1730 · Scotland",
+"source": "family tree · direct line",
+"link": "/people/martha-garden",
+"kind": "tree"
+},
+{
+"name": "William Garden",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/william-garden",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "SINEGAR",
 "n": 5,
 "rows": [
@@ -6445,6 +6577,14 @@
 "n": 5,
 "rows": [
 {
+"name": "Agnes Veitch",
+"says": "named as mother of Issobella Ferrie, christened at Edinburgh, 19 July 1692",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"kind": "record",
+"page": "jean-ward"
+},
+{
 "name": "Douglas D'Arcy Wilberforce Veitch",
 "says": "son of the Reverend William Douglas Veitch · died unmarried at Eliock in 1883 · the book gives no reason for the name D'Arcy",
 "source": "record · William Wilson, Folk Lore and Genealogies of Uppermost Nithsdale (1904), pp.208–210 — read on the page images, Internet Archive folkloreandgene00wilsgoog",
@@ -6475,13 +6615,6 @@
 "link": "https://archive.org/details/b31353460",
 "kind": "record",
 "page": "hornby"
-},
-{
-"name": "Jean Veitch",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/jean-veitch",
-"kind": "tree"
 }
 ]
 },
@@ -6598,40 +6731,6 @@
 "says": "1576–1650 · Knoighted by James I in 1604, sherriff of Leicester · Bosworth Hall, Leicester, Leicestershire, England",
 "source": "family tree · above the Keele graft",
 "link": "/people/wolston-wolstan-dixie",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "GARDEN",
-"n": 4,
-"rows": [
-{
-"name": "Martha Garden",
-"says": "of South Leith, Midlothian · mother of Jean Ward",
-"source": "record · Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/",
-"kind": "record"
-},
-{
-"name": "Martha Garden",
-"says": "married Joseph Ward at South Leith, 27 October 1747 · entered as MARTH GAIRDEN, daughter of WILLIAM GAIRDEN",
-"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/",
-"kind": "record"
-},
-{
-"name": "Martha Garden",
-"says": "b. 1730 · Scotland",
-"source": "family tree · direct line",
-"link": "/people/martha-garden",
-"kind": "tree"
-},
-{
-"name": "William Garden",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/william-garden",
 "kind": "tree"
 }
 ]
@@ -9298,19 +9397,6 @@
 "link": "/people/john-ludwig-frederick",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "GAIRDEN",
-"n": 1,
-"rows": [
-{
-"name": "William Gairden",
-"says": "of South Leith, Midlothian · named as Martha's father at her marriage in 1747 — the oldest Scot in this archive",
-"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/",
-"kind": "record"
 }
 ]
 },

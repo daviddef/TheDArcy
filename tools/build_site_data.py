@@ -437,6 +437,7 @@ def person_json(people, families, pid, ahn=None):
     return {
         "id": pid,
         "mh": p["mh"],
+        **({"treeName": p["tree_name"]} if p.get("tree_name") else {}),
         "name": display(p),
         "surname": p["surname"].replace("*", "").strip(),
         "sex": p["sex"],

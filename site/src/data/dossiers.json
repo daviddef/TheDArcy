@@ -1501,6 +1501,107 @@
 "slug": "margaret-birch",
 "n": 1
 },
+"david-ferrie": {
+"name": "David Ferrie",
+"surname": "FERRIE",
+"rows": [
+{
+"says": "named as father of Issobella, christened at Edinburgh, 19 July 1692",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "david-ferrie",
+"n": 1
+},
+"issobella-ferrie": {
+"name": "Issobella Ferrie",
+"surname": "FERRIE",
+"rows": [
+{
+"says": "christened at Edinburgh, 19 July 1692 · parents DAVID FERRIE and AGNES VEITCH",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "issobella-ferrie",
+"n": 1
+},
+"isabella-gairden": {
+"name": "Isabella Gairden",
+"surname": "GAIRDEN",
+"rows": [
+{
+"says": "christened at South Leith, 28 November 1732 · parents William Gairden and Jean Ferrie",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQMZ-1FP",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "isabella-gairden",
+"n": 1
+},
+"jacobina-gairden": {
+"name": "Jacobina Gairden",
+"surname": "GAIRDEN",
+"rows": [
+{
+"says": "christened at South Leith, 12 January 1730 · parents William Gairden and Jean Ferrie",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQMZ-168",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "jacobina-gairden",
+"n": 1
+},
+"jean-gairden": {
+"name": "Jean Gairden",
+"surname": "GAIRDEN",
+"rows": [
+{
+"says": "christened at South Leith, 14 June 1731 · parents William Gairden and «Jean Ferry»",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:FQM8-8QH",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "jean-gairden",
+"n": 1
+},
+"william-gairden": {
+"name": "William Gairden",
+"surname": "GAIRDEN",
+"rows": [
+{
+"says": "of South Leith, Midlothian · named as Martha's father at her marriage in 1747 — the oldest Scot in this archive",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "married «Jean Ferrie or Walker» at South Leith, 1727",
+"source": "record · Scotland, Marriages, 1561-1910 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XYS9-GP8",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "william-gairden",
+"n": 2
+},
 "lyddya-sinegar": {
 "name": "Lyddya Sinegar",
 "surname": "SINEGAR",
@@ -1565,6 +1666,22 @@
 "treeLink": "",
 "slug": "thomas-sinegar",
 "n": 2
+},
+"agnes-veitch": {
+"name": "Agnes Veitch",
+"surname": "VEITCH",
+"rows": [
+{
+"says": "named as mother of Issobella Ferrie, christened at Edinburgh, 19 July 1692",
+"source": "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)",
+"link": "https://www.familysearch.org/ark:/61903/1:1:XTPK-K6P",
+"page": "jean-ward"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "agnes-veitch",
+"n": 1
 },
 "douglas-d-arcy-wilberforce-veitch": {
 "name": "Douglas D'Arcy Wilberforce Veitch",
@@ -2496,21 +2613,6 @@
 "inTree": false,
 "treeLink": "",
 "slug": "zillah-frederich-nee-wakefield",
-"n": 1
-},
-"william-gairden": {
-"name": "William Gairden",
-"surname": "GAIRDEN",
-"rows": [
-{
-"says": "of South Leith, Midlothian · named as Martha's father at her marriage in 1747 — the oldest Scot in this archive",
-"source": "record · Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "william-gairden",
 "n": 1
 },
 "robert-gamel": {
@@ -3636,9 +3738,9 @@
 }
 },
 "counts": {
-"named": 283,
-"withTreePage": 61,
-"ownPage": 223,
-"mentions": 513
+"named": 290,
+"withTreePage": 62,
+"ownPage": 229,
+"mentions": 523
 }
 }

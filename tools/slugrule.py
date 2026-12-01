@@ -27,6 +27,11 @@ def kebab(s):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+def _name(r):
+    """The name a page's address is made from: the tree's, where a record has since corrected it (gedcom.RECORDED_NAMES)."""
+    return r.get("treeName") or r["name"]
+
+
 def _year(r):
     m = re.search(r"\d{4}", (r.get("born") or r.get("died") or ""))
     return m.group(0) if m else ""
@@ -60,9 +65,9 @@ def assign(base, rel):
     dead = [r for r in base if not r.get("living")]
     counts = {}
     for r in dead:
-        counts[kebab(r["name"])] = counts.get(kebab(r["name"]), 0) + 1
+        counts[kebab(_name(r))] = counts.get(kebab(_name(r)), 0) + 1
     for r in dead:
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(_name(r)) or "unnamed"
         s = b
         if counts[b] > 1:
             y = _year(r)
@@ -72,7 +77,7 @@ def assign(base, rel):
         used.add(s)
         out[r["id"]] = s
     for r in (x for x in rel if not x.get("living")):
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(_name(r)) or "unnamed"
         s = b
         if s in used:
             y = _year(r)
@@ -83,7 +88,7 @@ def assign(base, rel):
         used.add(s)
         out[r["id"]] = s
     for r in (x for x in base + rel if x.get("living")):
-        b = kebab(r["name"]) or "unnamed"
+        b = kebab(_name(r)) or "unnamed"
         s = b
         if s in used:
             s = f"{b}-living"

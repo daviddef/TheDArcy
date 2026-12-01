@@ -3,6 +3,18 @@
 export const OWN = [
   {
     when: "1 December 2026",
+    cause: "edition",
+    what: "Printed Jean Veitch as the mother of Martha Garden, and listed her among the ancestors that survive the removal of the two grafts.",
+    truth:
+      "The index to Martha's baptism at South Leith on 15 May 1728, and to three more children of William Gairden there between 1730 and 1732, names the mother Jean Ferrie, once spelt Ferry. Read on 1 December 2026. Veitch may belong a generation up: a sheet in a correspondent's tree says so, and no record read shows it.",
+    why: "The name came from the family tree, whose source for it is a WikiTree entry. The free index to the baptisms was not searched for her until a correspondent's tree gave a different name.",
+    lesson:
+      "A NAME THAT ONLY A TREE GIVES IS UNCHECKED, HOWEVER LONG IT HAS BEEN ON THE PAGE.",
+    href: "/jean-ward",
+    for: [["/people/martha-garden/", "Martha Garden"], ["/people/jean-veitch/", "Jean Ferrie"]],
+  },
+  {
+    when: "1 December 2026",
     cause: "instrument",
     what: "Wrote in the search log that the family tree gives Josephine D'Arcy and Thomas Anderson no children.",
     truth:

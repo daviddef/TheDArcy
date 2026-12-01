@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Blk from "../components/Blk.astro";
 import Note from "../components/Note.astro";
 import Scroll from "../components/Scroll.astro";
+import Rec from "../components/Rec.astro";
 import { u } from "../lib/url.js";
 import d from "../data/jean-ward.json";
 ---
@@ -59,6 +60,51 @@ import d from "../data/jean-ward.json";
 
     <p class="dek" style="margin-top:1.2rem">{d.cotton}
       <a href={u("/saniger-line/")}>The Sanigers →</a></p>
+  </Blk>
+
+  <Blk id="martha-mother" label="Read on 1 December 2026" title="Her grandmother was Jean Ferrie, not Jean Veitch">
+
+    <p class="lede">The family tree names Martha Gairden’s mother Jean Veitch, and this site printed it. The
+    index to the South Leith baptisms names her <strong>Jean Ferrie</strong>.</p>
+
+    <Scroll>
+      <table>
+        <thead><tr><th>Child of William Gairden</th><th>Christened, South Leith</th><th>Mother as indexed</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Martha</strong></td><td class="m"><Rec id="fs-fqm8-dlq">15 May 1728</Rec></td><td>Jean Ferrie</td></tr>
+          <tr><td>Jacobina</td><td class="m"><Rec id="fs-fqmz-168">12 January 1730</Rec></td><td>Jean Ferrie</td></tr>
+          <tr><td>Jean</td><td class="m"><Rec id="fs-fqm8-8qh">14 June 1731</Rec></td><td>Jean Ferry</td></tr>
+          <tr><td>Isabella</td><td class="m"><Rec id="fs-fqmz-1fp">28 November 1732</Rec></td><td>Jean Ferrie</td></tr>
+        </tbody>
+      </table>
+    </Scroll>
+
+    <p style="margin-top:1rem">An entry in the <Rec id="fs-xys9-gp8">index to the South Leith marriages</Rec>
+    has William Gairden marrying «Jean Ferrie or Walker» in 1727. The entry as indexed does not say why she
+    has two surnames.</p>
+
+    <Note>
+      <strong>What this rests on.</strong> The entries are FamilySearch’s index; the register pages were not
+      seen. <span class="chip doc">documented</span> That the Martha christened in 1728 is the Martha who
+      married Joseph Ward in 1747 rests on her name, her father’s and the parish.
+      <span class="chip inf">an identification</span>
+    </Note>
+
+    <h3 style="margin-top:1.4rem">Where a Veitch may belong</h3>
+    <p style="margin-top:.8rem">A sheet in <a href="https://www.ancestry.com.au/family-tree/tree/32192457" rel="noopener">the family tree T.A. keeps on
+    Ancestry</a>, titled there <Rec id="ancestry-ta-veitch">«Veitch family details showing Ferrie and Garden»</Rec>, makes Jean
+    Ferrie the one child of <strong>Agnes Veitch</strong>. Who wrote it, and when, is not established.
+    The index has a daughter of David
+    Ferrie and Agnes Veitch, but she is not Jean: <Rec id="fs-xtpk-k6p">Issobella Ferrie, christened at
+    Edinburgh on 19 July 1692</Rec>. No baptism of a Jean was found. If the sheet is right, Veitch was the
+    name of Martha’s grandmother and not of her mother; no record read shows it.
+    <span class="chip lore">family lore</span></p>
+
+    <p class="small" style="margin-top:1rem">T.A.’s pages, which need an Ancestry sign-in and perhaps an
+    invitation from the tree’s owner: <a href="https://www.ancestry.com.au/family-tree/person/tree/32192457/person/18387317137/facts" rel="noopener">Martha Gairden</a> ·
+    <a href="https://www.ancestry.com.au/family-tree/person/tree/32192457/person/18387317187/facts" rel="noopener">Joseph Ward</a> ·
+    <a href="https://www.ancestry.com.au/family-tree/person/tree/32192457/person/18200896111/facts" rel="noopener">Jean Ward</a>.
+    <a href={u("/searched/")}>What was searched →</a></p>
   </Blk>
 
   <Blk label="Peninsular War, British Army Officers 1808–1814" title={d.george.head}>

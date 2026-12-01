@@ -94,6 +94,7 @@ HAND_EDITED = {
     "spellings.json",
     "sussex-sisters.json",
     "swonhungre.json",
+    "ta-tree.json",  # the links to T.A.'s tree, matched by hand to people the site shows as dead
     "the-corps.json",
     "thomas-sinegar.json",
     "timeline.json",

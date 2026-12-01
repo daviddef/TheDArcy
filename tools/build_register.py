@@ -485,6 +485,21 @@ rec("Joseph Ward", "married MARTH[A] GAIRDEN at SOUTH LEITH, 27 OCTOBER 1747 · 
 rec("Martha Garden", "married Joseph Ward at South Leith, 27 October 1747 · entered as MARTH GAIRDEN, daughter of WILLIAM GAIRDEN", SCO2, FMP_L9)
 rec("William Gairden", "of South Leith, Midlothian · named as Martha's father at her marriage in 1747 — the oldest Scot in this archive", SCO2, FMP_L9)
 
+# --- Martha Gairden's mother, read in the FamilySearch index on 1 December 2026 -
+SCB = "record · Scotland, Births and Baptisms, 1564-1950 (FamilySearch index)"
+SCM = "record · Scotland, Marriages, 1561-1910 (FamilySearch index)"
+FS = "https://www.familysearch.org/ark:/61903/1:1:"
+rec("Martha Garden", "christened at SOUTH LEITH, 15 MAY 1728, as MARTHA GAIRDEN · parents WILLIAM GAIRDEN and JEAN FERRIE", SCB, FS + "FQM8-DLQ", "jean-ward")
+rec("Jean Ferrie", "mother of MARTHA GAIRDEN, christened at South Leith, 15 May 1728 · the father William Gairden", SCB, FS + "FQM8-DLQ", "jean-ward")
+rec("Jacobina Gairden", "christened at South Leith, 12 January 1730 · parents William Gairden and Jean Ferrie", SCB, FS + "FQMZ-168", "jean-ward")
+rec("Jean Gairden", "christened at South Leith, 14 June 1731 · parents William Gairden and «Jean Ferry»", SCB, FS + "FQM8-8QH", "jean-ward")
+rec("Isabella Gairden", "christened at South Leith, 28 November 1732 · parents William Gairden and Jean Ferrie", SCB, FS + "FQMZ-1FP", "jean-ward")
+rec("Jean Ferrie", "married William Gairden at South Leith, 1727 · entered as «JEAN FERRIE OR WALKER»", SCM, FS + "XYS9-GP8", "jean-ward")
+rec("William Gairden", "married «Jean Ferrie or Walker» at South Leith, 1727", SCM, FS + "XYS9-GP8", "jean-ward")
+rec("Issobella Ferrie", "christened at Edinburgh, 19 July 1692 · parents DAVID FERRIE and AGNES VEITCH", SCB, FS + "XTPK-K6P", "jean-ward")
+rec("David Ferrie", "named as father of Issobella, christened at Edinburgh, 19 July 1692", SCB, FS + "XTPK-K6P", "jean-ward")
+rec("Agnes Veitch", "named as mother of Issobella Ferrie, christened at Edinburgh, 19 July 1692", SCB, FS + "XTPK-K6P", "jean-ward")
+
 
 BRI2 = "record · England Births & Baptisms / Deaths & Burials 1538-1991, Bristol (FindMyPast)"
 FMP_LA = "https://www.findmypast.com.au/"

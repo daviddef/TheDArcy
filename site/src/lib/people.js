@@ -110,6 +110,10 @@ function build() {
   const people = [...byId.values()];
   const nBase = firstRelative;
 
+  // An address is made from the tree's name where a record has since corrected
+  // it (`treeName`, tools/gedcom.py RECORDED_NAMES): a published address never moves.
+  const slugName = (p) => p.treeName || p.name;
+
   // slugs, disambiguated when a name repeats — and names repeat constantly:
   // there are two George Pitt D'Arcys and three Conyers.
   //
@@ -131,9 +135,9 @@ function build() {
   const dead = base0.filter((p) => !p.living);
   const used = new Set();
   const counts = {};
-  for (const p of dead) counts[kebab(p.name)] = (counts[kebab(p.name)] || 0) + 1;
+  for (const p of dead) counts[kebab(slugName(p))] = (counts[kebab(slugName(p))] || 0) + 1;
   for (const p of dead) {
-    const base = kebab(p.name) || "unnamed";
+    const base = kebab(slugName(p)) || "unnamed";
     let slug = base;
     if (counts[base] > 1) {
       const yr = (p.born || p.died || "").match(/\d{4}/);
@@ -144,7 +148,7 @@ function build() {
     p.slug = slug;
   }
   for (const p of rel0.filter((p) => !p.living)) {
-    const base = kebab(p.name) || "unnamed";
+    const base = kebab(slugName(p)) || "unnamed";
     let slug = base;
     if (used.has(slug)) {
       const yr = (p.born || p.died || "").match(/\d{4}/);
@@ -159,7 +163,7 @@ function build() {
      the word "living", then a number. Two living people of one name are not
      merged, for the reason the dead are not. */
   for (const p of people.filter((p) => p.living)) {
-    const base = kebab(p.name) || "unnamed";
+    const base = kebab(slugName(p)) || "unnamed";
     let slug = base;
     if (used.has(slug)) slug = `${base}-living`;
     while (used.has(slug)) slug += "-2";

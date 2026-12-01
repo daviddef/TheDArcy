@@ -5842,7 +5842,7 @@
     "id": "@I505876@"
    },
    {
-    "name": "Jean Veitch",
+    "name": "Jean Ferrie",
     "id": "@I505877@"
    }
   ],
@@ -6893,7 +6893,7 @@
   "life": "",
   "spouses": [
    {
-    "name": "Jean Veitch",
+    "name": "Jean Ferrie",
     "id": "@I505877@",
     "living": false,
     "married": "",
@@ -6913,8 +6913,9 @@
  {
   "id": "@I505877@",
   "mh": "MH:I505877",
-  "name": "Jean Veitch",
-  "surname": "Veitch",
+  "treeName": "Jean Veitch",
+  "name": "Jean Ferrie",
+  "surname": "Ferrie",
   "sex": "F",
   "ahn": 519,
   "gen": 10,
