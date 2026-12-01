@@ -8,13 +8,14 @@ great-grandmother as a SANIGER will not find SINNEGAR, and the archive's own
 /berkeley page lists eleven forms of that one name. So every entry carries an
 alias blob alongside its text, and a search for any form finds all of them.
 
-Writes site/src/data/searchindex.json.
+Writes site/public/searchindex.json.
 """
 import json, os, re, sys, unicodedata, html, collections
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import outdir
 from autolink_strip import plain as _unlinked
+from check_search_text import found_code
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, "site", "src", "data")
@@ -235,17 +236,23 @@ def main():
                        encoding="utf-8", errors="ignore").read()
             if re.search(r'<meta[^>]*name=["\']robots["\'][^>]*noindex', src, re.I):
                 continue                       # a noindex page is not indexed here either
-            m = re.search(r"<h1[^>]*>(.*?)</h1>", src, re.S)
+            text = _unlinked(src)              # no <script>, no <style>, no linker wrappers
+            m = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
             if not m:
                 continue
             title = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
             dek = re.search(r'<meta name="description" content="([^"]*)"', src)
-            body = html.unescape(re.sub(r"<[^>]+>", " ", _unlinked(src)))
+            body = html.unescape(re.sub(r"<[^>]+>", " ", text))
             body = re.sub(r"\s+", " ", body)[:4000]
             add("Page", title, html.unescape(dek.group(1)) if dek else "",
                 "/" + rel + ("/" if rel else ""), body)
 
     rows.sort(key=lambda r: (r["k"], r["t"]))
+    coded = found_code(rows)
+    if coded:                           # refuse before writing: a polluted file gets committed
+        print(f"search index: NOT WRITTEN, {len(coded)} entries carry CSS or script text, e.g. "
+              + ", ".join(f"{r['h']} ({what})" for r, what in coded[:3]))
+        raise SystemExit(1)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, separators=(",", ":"))
     kinds = collections.Counter(r["k"] for r in rows)
