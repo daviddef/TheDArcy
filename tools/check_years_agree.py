@@ -67,6 +67,14 @@ A check that examined nothing must not pass. It prints how many links and drawn 
 refuses at zero links, and separately refuses if the picture is missing, cannot be read, or yields
 no birth year or no death year to compare, because a change of file or field names there must not
 silently drop the first place this was found out of the count.
+
+WHERE IT RUNS. Since 1 December 2026 it is `npm run check:years`, a step of `npm run build` in
+site/package.json after the pages are built and linked, so the deploy workflow runs it on every push to
+main and build.sh runs it on both its passes. Before that only build.sh ran it, and a push could deploy a
+disagreement. It reads the built pages and committed data, never the GEDCOM. THE CONSEQUENCE: the drawn tree is
+committed output that no build regenerates, so a correction that changes the years of somebody on it fails
+the build until `python3 tools/build-tree-page.py --accept-unique` has been run, which needs the Record
+Atlas checkout (data/tree-page/README.md), and what it writes has been committed.
 """
 import os, re, sys, glob, html, json, collections
 

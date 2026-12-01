@@ -212,9 +212,13 @@ python3 tools/check_counter.py
 # the person pages read lib/corrections.js and nothing forced anything else to.
 # It started as one chart drawing a man born 1838 whose own page said 1837, and
 # a look at the rest of the site found the same thing in six more places.
+# NOT CALLED FROM HERE SINCE 1 DECEMBER 2026: it is `npm run check:years`, inside
+# `npm run build` in site/package.json, so both passes above run it and so does
+# the deploy workflow, which runs nothing in this file. If the FIRST pass refuses
+# on a person page's «Everywhere ... appears» excerpt after a change of years,
+# the committed mentions.json may be a pass behind: regenerate it from that build
+# (python3 tools/build_mentions.py), then run this script again.
 # See tools/check_years_agree.py.
-echo "── years"
-python3 tools/check_years_agree.py
 
 # DO THE DECLARED DUPLICATES BEHAVE AS DECLARED, AND ONLY THOSE? A declaration is a claim
 # nothing else verifies, so this reads it against the built site: each copy carries the

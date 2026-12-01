@@ -61,6 +61,9 @@ python3 tools/build-tree-page.py --check           # exit 1 if the page is older
 Needs the Record Atlas checkout (`RECORD_ATLAS`, default `~/Projects/Family Projects/Record Atlas`), read only, and node (the people are read through
 `site/src/lib/people.js`, so a slug, a name and a year are the ones the person pages print). The skill's scripts are vendored in `tools/tree-page/` (the
 family-tree-page skill), so CI and other sessions do not depend on `~/.claude`. CI does not rebuild this page: it serves the committed output.
+CI does hold its years to the person pages: `npm run check:years` (`tools/check_years_agree.py`, part of `npm run build` since 1 December 2026) fails where the
+drawn tree and a person page disagree. So a correction that changes the years of somebody on the tree fails the build, and does not deploy, until the page has been
+rebuilt with the command above and the result committed.
 The copy is **not** the whole of the skill's: it carries the skill's 1.7.2 move-year fix (30 November 2026: an estimated move year is written as `mye` and worded as an estimate) but
 not its 19 November Orphans-tab changes. Do not copy those over without adapting them: its «Not drawn yet» panel treats a card as living only when it has no given name, and
 this archive's name-only cards have one, and its rows no longer link to a person's own page.
