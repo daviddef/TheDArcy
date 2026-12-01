@@ -56,7 +56,7 @@
     "check:era:selftest": "python3 node_modules/@daviddef/archive-kit/kit/tools/era_selftest.py"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#a0c65073fafd5a857b2fedeafb34f6939ab7f53c",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#ed404dff47d36c11826a53589ebebcb87dcec366",
     "astro": "^5.18.2"
   },
   "devDependencies": {
