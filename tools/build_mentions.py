@@ -3,7 +3,9 @@
 
 Two outputs:
   site/src/data/mentions.json   {slug: [{path, title, snippet}, ...]}
-                                consumed at build time by /people/[slug]
+                                consumed at build time by /people/[slug]. A name two
+                                or more pages bear is credited only where the passage
+                                links to one of them (see credit() below)
   site/public/whoindex.json     [[name, slug, count, kind, n], ...]
                                 the SAME resolution the build-time linker uses
                                 (tools/build_names_index.py reads this file's rules
@@ -25,7 +27,7 @@ actually sees. That makes the build two-pass:
 The first pass produces pages to scan; the second bakes the mentions in. Running
 it on a site with no dist/ simply writes empty indexes, which is harmless.
 """
-import json, os, re, html, sys
+import bisect, json, os, re, html, sys
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import outdir
@@ -117,9 +119,9 @@ def built_pages(dist=None):
             raw = open(f, encoding="utf-8", errors="ignore").read()
             name, _ = text_of(f)
             c = CANON.search(raw)
-            dup = bool(c and "/people/" in c.group(1)
-                       and c.group(1).rstrip("/").rsplit("/", 1)[-1] != slug)
-            out[(kind, slug)] = {"name": name, "noindex": bool(NOINDEX.search(raw)), "dup": dup}
+            to = c.group(1).rstrip("/").rsplit("/", 1)[-1] if c and "/people/" in c.group(1) else slug
+            out[(kind, slug)] = {"name": name, "noindex": bool(NOINDEX.search(raw)), "dup": to != slug,
+                                 "copy_of": to if to != slug else None}
     return out
 
 
@@ -156,7 +158,8 @@ def index_rows(groups, pages_for):
 from autolink_strip import plain as _unlinked
 
 
-def text_of(path):
+def _page(path):
+    """(h1 text, the HTML of <main> without scripts, styles and the book's furniture)."""
     raw = open(path, encoding="utf-8", errors="ignore").read()
     raw = _unlinked(raw)
     raw = drop_book_furniture(raw)
@@ -169,8 +172,113 @@ def text_of(path):
     mm = re.search(r"<main[^>]*>(.*?)</main>", raw, re.S)
     if mm:
         body = mm.group(1)
-    body = TAGS.sub(" ", body)
+    return title, TAGS.sub(" ", body)
+
+
+def text_of(path):
+    title, body = _page(path)
     return title, WS.sub(" ", html.unescape(STRIP.sub(" ", body))).strip()
+
+
+# WHOM A SHARED NAME MEANS (30 November 2026). mentions.json had the fault whoindex.json lost on 18 October:
+# `by_name = {name: slug}` gave every mention of a shared name to one arbitrary page, so every "Charlotte Maria
+# D'Arcy" went to the woman of 1869 and the woman of 1825 had none. The namesakes are the ones name_groups()
+# counts (/who/ and living pages included, a declared copy not). A name one page bears is credited to it. A
+# name two or more bear is credited only on the page's own evidence, a link somebody wrote (the build-time
+# linker's links are taken off first, and it never sends a shared name to a person anyway):
+#   1. the name stands inside a link to one of its bearers: that person;
+#   2. otherwise the passage round it (the text between two block tags) links to exactly one of its bearers:
+#      that person;
+#   3. otherwise nobody.
+# A /who/ page or a living person reached that way is credited with nothing: neither has mentions. The date
+# in a slug, record-owners.json (which files register records, not prose) and any "likelier" man are not used.
+PERSON_HREF = re.compile(r"^/(?!/)(?:[^?#]*/)?(people|who)/([^/?#]+)/?(?:[?#].*)?$")
+HREF = re.compile(r"""(?<![\w-])href\s*=\s*(["'])(.*?)\1""", re.S | re.I)
+TAG_NAME = re.compile(r"</?\s*([a-zA-Z][\w:-]*)")
+BLOCKS = frozenset("""address article aside blockquote caption dd details dialog div dl dt fieldset figcaption figure
+    footer form g h1 h2 h3 h4 h5 h6 header hr li main nav ol option p pre section select summary svg table tbody td
+    text tfoot th thead tr ul""".split())
+_OPEN, _CLOSE, _BREAK = "\ue000", "\ue001", "\ue002"
+_MARK = re.compile("([\ue000-\ue002])")
+
+
+def text_and_links(path):
+    """(title, body, links, breaks): text_of()'s title and body, exactly, with each hand-written link to a
+    /people/ or /who/ page as (start, end, (kind, slug)) and the offsets in `body` where a passage ends."""
+    title, body = _page(path)
+    targets, stack = [], []
+
+    def tag(m):
+        t = TAG_NAME.match(m.group(0))
+        name = t.group(1).lower() if t else ""
+        if name == "a":
+            if m.group(0).startswith("</"):
+                return " %s " % _CLOSE if stack and stack.pop() else " "
+            h = HREF.search(m.group(0))
+            p = PERSON_HREF.match(html.unescape(h.group(2))) if h else None
+            stack.append(bool(p))
+            if p:
+                targets.append((p.group(1), p.group(2)))
+                return " %s " % _OPEN
+        return " %s " % _BREAK if name in BLOCKS else " "
+
+    marked = html.unescape(STRIP.sub(tag, _MARK.sub(" ", body)))
+    out, size, space = [], 0, True
+    links, breaks, open_at, nth = [], [], [], 0
+    for piece in _MARK.split(marked):
+        if piece == _OPEN:
+            open_at.append((size, targets[nth]))
+            nth += 1
+        elif piece == _CLOSE:
+            start, to = open_at.pop()
+            links.append((start, size, to))
+        elif piece == _BREAK:
+            breaks.append(size)
+        else:
+            piece = WS.sub(" ", piece)
+            if space:
+                piece = piece.lstrip(" ")
+            if piece:
+                out.append(piece)
+                size += len(piece)
+                space = piece.endswith(" ")
+    links += [(start, size, to) for start, to in open_at]      # a link never closed
+    return title, "".join(out).rstrip(), links, breaks
+
+
+def namesakes(pages):
+    """{folded name: {(kind, slug)}}: who a name could mean. A name only declared copies bear means them."""
+    out = {k: {(m[0], m[1]) for m in ms} for k, ms in name_groups(pages).items()}
+    copies = {}
+    for page, e in pages.items():
+        if e["dup"] and fold(e["name"]) not in out:
+            copies.setdefault(fold(e["name"]), set()).add(page)
+    out.update(copies)
+    return out
+
+
+def credit(bearers, start, end, links, breaks, pages):
+    """The (kind, slug) the name at body[start:end] means, or None where it would be a guess."""
+    if len(bearers) == 1:
+        return next(iter(bearers))
+
+    def meant(found):
+        # a link to a declared copy is a link to the person it copies
+        out = set()
+        for _, _, (kind, slug) in found:
+            e = pages.get((kind, slug))
+            to = (kind, (e and e["copy_of"]) or slug)
+            if to in bearers:
+                out.add(to)
+        return out
+
+    hit = meant([l for l in links if l[0] <= start and end <= l[1]])
+    if not hit:
+        i = bisect.bisect_right(breaks, start)
+        a = breaks[i - 1] if i else 0
+        b = breaks[i] if i < len(breaks) else float("inf")
+        hit = meant([l for l in links if l[0] < b and l[1] > a and l[1] > l[0]])
+    return hit.pop() if len(hit) == 1 else None
 
 
 def main():
@@ -199,13 +307,12 @@ def main():
             r"(?<![A-Za-zÀ-ɏ])(" +
             "|".join(re.escape(n) for _, n in ordered) +
             r")(?![A-Za-zÀ-ɏ])")
-        by_name = {n: s for s, n in people.items()}
     else:
-        pattern, by_name = None, {}
+        pattern = None
 
     mentions = {s: [] for s in people}
 
-    bodies = []                      # (path, title, body) of every prose page
+    bodies = []                      # (path, title, body, links, breaks) of every prose page
     if os.path.isdir(DIST):
         for root, _, files in os.walk(DIST):
             if "index.html" not in files:
@@ -214,16 +321,19 @@ def main():
             path = "/" if rel == "." else "/" + rel
             if any(path == p or path.startswith(p + "/") for p in SKIP_PREFIX):
                 continue
-            title, body = text_of(os.path.join(root, "index.html"))
-            bodies.append((path, title, body))
+            bodies.append((path,) + text_and_links(os.path.join(root, "index.html")))
 
+    pages = built_pages() if os.path.isdir(DIST) else {}
     if pattern:
-        for path, title, body in bodies:
+        whom = namesakes(pages)
+        for path, title, body, links, breaks in bodies:
             seen = set()
             for m in pattern.finditer(body):
-                slug = by_name.get(m.group(1))
-                if not slug or (slug, path) in seen:
+                to = credit(whom.get(fold(m.group(1)), ()), m.start(), m.end(), links, breaks, pages)
+                # only a published /people/ page has mentions: never a /who/ page, never a living person
+                if not to or to[0] != "people" or to[1] not in mentions or (to[1], path) in seen:
                     continue
+                slug = to[1]
                 seen.add((slug, path))
                 a, b = max(0, m.start() - 90), min(len(body), m.end() + 130)
                 snip = ("…" if a else "") + body[a:b].strip() + ("…" if b < len(body) else "")
@@ -236,7 +346,6 @@ def main():
     # Only names that are actually written about anywhere go in the run-time index,
     # so wholink does not turn every name in a list into a link. A name two or more
     # pages bear is written "a" with no slug (see NAMESAKES above).
-    pages = built_pages() if os.path.isdir(DIST) else {}
     groups = name_groups(pages)
     pages_for = {}
     names = sorted({m[2] for ms in groups.values() if any(not x[3] for x in ms) for m in ms},
@@ -244,7 +353,7 @@ def main():
     if names:
         ipat = re.compile(r"(?<![A-Za-zÀ-ɏ])(" + "|".join(re.escape(n) for n in names) +
                           r")(?![A-Za-zÀ-ɏ])", re.I)
-        for path, _, body in bodies:
+        for path, _, body, *_ in bodies:
             for m in ipat.finditer(body):
                 pages_for.setdefault(fold(m.group(1)), set()).add(path)
     idx = index_rows(groups, pages_for)
