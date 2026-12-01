@@ -1,8 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
-import Blk from "../components/Blk.astro";
 import Note from "../components/Note.astro";
 import Scroll from "../components/Scroll.astro";
+import Gallery from "@daviddef/archive-kit/components/Gallery.astro";
 import { u } from "../lib/url.js";
 
 /* Everything this archive has as an image. It is a short page, and the shortness
@@ -33,6 +33,15 @@ const PLATES = [
   },
 ];
 
+/* The kit's plate has a caption and a "from" line and no third slot, so the note about each image is the caption's second
+   paragraph. "from" is only said of the newspaper: the illustration's line says it is not a document, so it joins the caption. */
+const ROWS = PLATES.map((p) => ({
+  ...p,
+  src: u(p.src),
+  what: [p.what, p.kind === "illustration" ? p.src_line : "", p.note].filter(Boolean).join("<br /><br />"),
+  source: p.kind === "illustration" ? "" : p.src_line,
+}));
+
 const WANTED = [
   ["Arthur Hartley Sneyd", "Killed at Pozières at 22. No photograph is known. His attestation paper gives his height, his complexion, his eye colour and his religion — everything except a face.", "/finding-arthur"],
   ["Samuel Charles Sneyd", "Soldier of the 4th, sergeant of the NSW Mounted Police, chief constable at Moreton Bay, Governor of Brisbane Gaol. Four careers, no likeness.", "/sergeant-sneyd"],
@@ -55,19 +64,9 @@ const WANTED = [
     </Note>
   </section>
 
-  {PLATES.map((p) => (
-    <Blk label={`${p.kind} · ${p.when}`} title={p.title}>
-      <figure style={`margin:1.2rem 0 0;max-width:${p.w > 900 ? "100%" : "340px"}`}>
-        <a href={u(p.href)}>
-          <img src={u(p.src)} width={p.w} height={p.h} loading="lazy" decoding="async" alt={p.alt}
-            style="display:block;width:100%;height:auto;border:1px solid var(--rule)" />
-        </a>
-        <figcaption class="cap" style="margin-top:.7rem">{p.what}
-          <br /><span class="dim">{p.src_line}</span></figcaption>
-      </figure>
-      <Note>{p.note}{" "}<a href={u(p.href)}>→</a></Note>
-    </Blk>
-  ))}
+  <section class="blk plates">
+    <Gallery u={u} unit="images" rows={ROWS} />
+  </section>
 
   <section class="blk" style="border-bottom:0">
     <h2>What is missing, and where it might be</h2>
@@ -90,3 +89,10 @@ const WANTED = [
     </Note>
   </section>
 </Base>
+
+<style>
+  /* The painting is a wide panorama: in one of the kit's narrow columns it is a strip. It takes a row to itself. */
+  .plates :global(.gy-p[data-kind="illustration"]) { grid-column: 1 / -1; }
+  /* The kit's script filters by setting `hidden`, and its own display:flex on a plate overrides that attribute. */
+  .plates :global(.gy-p[hidden]) { display: none; }
+</style>
