@@ -3,6 +3,18 @@
 export const OWN = [
   {
     when: "1 December 2026",
+    cause: "premise",
+    what: "Published that the marriage of George Pitt D'Arcy and Maria White could not be found, looked for it in County Wicklow about 1819, and named Wicklow parishes for a paid search.",
+    truth:
+      "The Military Register of 3 December 1820, page 6, prints it: 30 October 1820, at \u00abTurloe, near Castlebar\u00bb, to Maria, eldest daughter of John White of Wakefield cottage, the groom called son of General D'Arcy of Chatham. Read on the page image on 1 December 2026. Neither the family tree's Chatham in 1810 nor a WikiTree profile's Wicklow was right.",
+    why: "The county and the year came from a WikiTree profile. The newspaper search of 13 September was for D'Arcy with Wicklow, 1816 to 1823, and the work that followed was about which Wicklow registers survive.",
+    lesson:
+      "A PLACE NOBODY HAS SOURCED IS A LEAD, NOT THE EDGE OF THE SEARCH.",
+    href: "/george-pitt",
+    for: [["/people/george-pitt-d-arcy-1783/", "George Pitt D'Arcy"], ["/people/maria-catherine-whiite/", "Maria (Catherine) Whiite"]],
+  },
+  {
+    when: "1 December 2026",
     cause: "edition",
     what: "Printed Jean Veitch as the mother of Martha Garden, and listed her among the ancestors that survive the removal of the two grafts.",
     truth:
@@ -770,6 +782,7 @@ export const causeTally = () =>
 /* Errors inherited from the family tree and corrected here. Kept separate,
    because they are somebody else's mistakes and the distinction matters. */
 export const INHERITED = [
+  ["Joseph D'Arcy died on 17 February 1848 at Lymington", "He died on 7 February 1848 at Home Mead, Lymington. The London Evening Standard of 11 February prints \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald agree. A notice of the 11th cannot report a death on the 17th.", "/joseph-darcy"],
   ["John Saniger married Lydia Jones at Berkeley in 1797", "There is one Lydia marrying at Berkeley between 1790 and 1810 and she is LYDIA JONES, 8 January 1798 — whose husband, on the transcript rather than the result row, is JOHN SAWYER. Berkeley has 272 marriages indexed for 1793-1803, and no Saniger marries there in that decade under any of eight spellings. Lydia herself is real: she dies as LYDIA SANIGAR in the Thornbury district in the September quarter of 1851, GRO volume 11 page 329. It is her maiden name and her wedding that were invented, by somebody who matched four fields in a result row and did not open the fifth.", "/hannah-baptism"],
   ["Lydia Jones was born 13 March 1770 at Wotton-under-Edge", "No Lydia Jones is baptised anywhere in Gloucestershire between 1765 and 1775 in England Births & Baptisms 1538-1975, against 939 Jones baptisms in the county in the same eleven years. Her age is the one part that holds: the 1841 census puts her birth about 1771.", "/hannah-baptism"],
   ["Martha Wakefield, 1836–1899, was a daughter of James Wakefield and Hannah Saniger", "She is MARTHA HURFORD, who died at Maryborough on 23 April 1899 — and the Queensland death index gives her parents as JOHN WAKEFIELD and a HUGHES. The index records James and Hannah's other children correctly (Ephraim 1868, Aaron 1896, Zillah 1900, Hiram 1905, Miriam 1909), each naming Hannah under a different spelling of Saniger. There is no Martha among them: another man's daughter was grafted onto this family.", "/crossread"],
@@ -779,7 +792,7 @@ export const INHERITED = [
   ["Samuel Sneyd died on 20 September 1856 at No 3, Well St, Hanley", "He was buried on 23 September 1855, aged 77, of 91 Well St — and the only Samuel Sneyd death registered in England and Wales between 1854 and 1858 is the September quarter of 1855 at Stoke. The year is wrong and so is the house number.", "/sneyds"],
   ["The Sneyds descend from Ralph Sneyd of Keele Hall", "Disproved from the Madeley register: the 1742 baptism names the father as William, and Ralph was eighteen.", "/how-far-back"],
   ["Robert D'Arcy was born in 1751 in North Yorkshire", "The 1751 is arithmetic from an age on a burial register, and nothing places him in Yorkshire.", "/hornby"],
-  ["Major George Pitt D'Arcy married twice at Chatham in 1810", "A newspaper of 23 September 1805 reports his marriage to Miss Ludlam. His marriage to Maria White is dated by no record read; a WikiTree profile says County Wicklow, about 1819.", "/australia"],
+  ["Major George Pitt D'Arcy married twice at Chatham in 1810", "A newspaper of 23 September 1805 reports his marriage to Miss Ludlam. A newspaper of 3 December 1820 reports his marriage to Maria White near Castlebar on 30 October 1820.", "/george-pitt"],
   ["Francis Murdoch married Marion Watt at Strathaven in 1853", "6 May 1854 at Avondale, the parish of Strathaven, in the FamilySearch index of Scottish marriages. The register has not been seen.", "/murdoch"],
   ["Josephine D'Arcy married Lt Col Thomas Anderson on 18 November 1958", "1858: the English civil marriage index has them on one entry page in the December quarter of 1858, Marylebone 1a 699.", "/people/josephine-d-arcy"],
   ["G Norman D'Arcy died at Brisbane in 1870, the year before his marriage", "George Norman Joseph D'Arcy's death is registered in Queensland on 15 January 1876 (1876/B/10332), and a daughter's birth in December 1872.", "/people/g-norman-d-arcy"],

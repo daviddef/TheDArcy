@@ -1,15 +1,15 @@
 {
-"entries": 1326,
+"entries": 1332,
 "distinct": 937,
-"records": 523,
+"records": 529,
 "tree": 803,
 "grafted": 98,
-"linked": 1289,
+"linked": 1295,
 "surnames": 368,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 210,
+"n": 214,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -128,6 +128,13 @@
 "says": "christened “Charlotte” · born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
 "source": "record · FreeREG, Chatham St Mary the Virgin",
 "link": "https://www.freereg.org.uk/",
+"kind": "record"
+},
+{
+"name": "Charlotte Maria D'Arcy",
+"says": "very probably her birth, which is an inference from her birth date of 29 April 1825 · «At Buttevant, the Lady of Major D'Arcy, 39th Foot, of a daughter» (the daughter is not named)",
+"source": "record · Southern Reporter and Cork Commercial Courier, 19 May 1825, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000876%2F18250519&page=3&article=026",
 "kind": "record"
 },
 {
@@ -380,6 +387,27 @@
 "says": "“Lately, Captain GEORGE D'ARCY, [of] the [—] foot, SON [of] LIEUT. COLONEL D'ARCY, [to] MISS LUDLAM, OF GUERNSEY” · the first record to make him anyone's son, and Robert D'Arcy had been gazetted Lieutenant-Colonel six months before",
 "source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
 "link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "married 30 October 1820 · «On the 30th of October last, at Turloe, near Castlebar, by the Rev. John Ashe, Brevet-Major Pitt D'Arcy, of the 59th Regiment, son of General D'Arcy, of Chatham, to Maria, eldest daughter of John White, of Wakefield cottage, Esq., near Castlebar» (the paper prints the 59th; he is elsewhere in the 39th)",
+"source": "record · Military Register, 3 December 1820, page 6 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0002048%2F18201203&page=6&article=010",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "a wife's death · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
+"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "a daughter born · «At Buttevant, the Lady of Major D'Arcy, 39th Foot, of a daughter» (the daughter is not named)",
+"source": "record · Southern Reporter and Cork Commercial Courier, 19 May 1825, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000876%2F18250519&page=3&article=026",
 "kind": "record"
 },
 {
@@ -7878,6 +7906,26 @@
 ]
 },
 {
+"surname": "LUDLAM",
+"n": 2,
+"rows": [
+{
+"name": "Mary Ludlam",
+"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
+"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
+"link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "Mary Ludlam",
+"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
+"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
+"kind": "record"
+}
+]
+},
+{
 "surname": "MARTONE",
 "n": 2,
 "rows": [
@@ -8290,6 +8338,26 @@
 "source": "record · 1841 census, HO107/374, ED 13 p.10, Drivers Fields, St Paul, Bristol",
 "link": "https://www.freecen.org.uk/",
 "kind": "record"
+}
+]
+},
+{
+"surname": "WHIITE",
+"n": 2,
+"rows": [
+{
+"name": "Maria (Catherine) Whiite",
+"says": "married 30 October 1820, as Maria White · «On the 30th of October last, at Turloe, near Castlebar, by the Rev. John Ashe, Brevet-Major Pitt D'Arcy, of the 59th Regiment, son of General D'Arcy, of Chatham, to Maria, eldest daughter of John White, of Wakefield cottage, Esq., near Castlebar» (the paper prints the 59th; he is elsewhere in the 39th)",
+"source": "record · Military Register, 3 December 1820, page 6 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0002048%2F18201203&page=6&article=010",
+"kind": "record"
+},
+{
+"name": "Maria (Catherine) Whiite",
+"says": "1800–1856 · Brisbane, Brisbane, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/maria-catherine-whiite",
+"kind": "tree"
 }
 ]
 },
@@ -10173,19 +10241,6 @@
 ]
 },
 {
-"surname": "LUDLAM",
-"n": 1,
-"rows": [
-{
-"name": "Mary Ludlam",
-"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
-"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
-"link": "https://www.findmypast.com.au/search-newspapers",
-"kind": "record"
-}
-]
-},
-{
 "surname": "LYON",
 "n": 1,
 "rows": [
@@ -11721,19 +11776,6 @@
 "link": "https://archive.org/details/alistofficersar00offigoog",
 "kind": "record",
 "page": "/the-corps/"
-}
-]
-},
-{
-"surname": "WHIITE",
-"n": 1,
-"rows": [
-{
-"name": "Maria (Catherine) Whiite",
-"says": "1800–1856 · Brisbane, Brisbane, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/maria-catherine-whiite",
-"kind": "tree"
 }
 ]
 },

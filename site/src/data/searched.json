@@ -5779,6 +5779,100 @@
         "westmeath",
         "ancestry"
       ]
+    },
+    {
+      "src": "FindMyPast newspapers — Military Register, 3 December 1820, page 6, the page image",
+      "url": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0002048%2F18201203&page=6&article=010",
+      "what": "The second marriage of George Pitt D'Arcy, to Maria White, which earlier searches had not found",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**The marriage, read on the page.** «On the 30th of October last, at Turloe, near Castlebar, by the Rev. John Ashe, Brevet-Major Pitt D'Arcy, of the 59th Regiment, son of General D'Arcy, of Chatham, to Maria, eldest daughter of John White, of Wakefield cottage, Esq., near Castlebar.» So County Mayo and 1820, not Wicklow about 1819, and a printed statement that he is the General's son. The paper prints the 59th; the archive has him in the 39th, so a printer's slip is likely (an inference). A newspaper notice, not the register. One printing found.",
+      "ev": [["/george-pitt/#second-marriage", "The marriage notice"]],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ],
+        [
+          "/people/maria-catherine-whiite/",
+          "Maria (Catherine) Whiite"
+        ],
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "mayo",
+        "ireland",
+        "findmypast"
+      ]
+    },
+    {
+      "src": "FindMyPast newspapers — Hampshire Chronicle, 12 August 1816, page 3, the page image",
+      "url": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
+      "what": "What happened to the first wife of George Pitt D'Arcy",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**A death notice, read on the page.** Under Deaths: «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment.» No forename, age or date of death. That she is the Miss Ludlam married in 1805 is an inference from the later marriage of 1820; the family tree names a first wife differently.",
+      "ev": [["/george-pitt/#two-notices", "The death in France"]],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "france",
+        "findmypast"
+      ]
+    },
+    {
+      "src": "FindMyPast newspapers — Southern Reporter and Cork Commercial Courier, 19 May 1825, page 3, the page image",
+      "url": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000876%2F18250519&page=3&article=026",
+      "what": "Where and when a daughter of George Pitt D'Arcy and Maria was born",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**A birth notice, read on the page.** «At Buttevant, the Lady of Major D'Arcy, 39th Foot, of a daughter.» The daughter is not named. That she is Charlotte, christened at Chatham on 31 March 1826 as the child of the Major and Maria, is an inference from the dates.",
+      "ev": [["/george-pitt/#two-notices", "The birth at Buttevant"]],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ],
+        [
+          "/people/maria-catherine-whiite/",
+          "Maria (Catherine) Whiite"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "cork",
+        "ireland",
+        "findmypast"
+      ]
+    },
+    {
+      "src": "FindMyPast newspapers — search results on the General at Chatham, 1821 and 1827, text only",
+      "url": "https://www.findmypast.com.au/search-newspapers",
+      "what": "The General's last command and the notices of his death",
+      "when": "1 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in the search results' machine text only, no page opened.** June 1821: General D'Arcy is about to retire from the staff and is to be succeeded in command of the Chatham garrison by General Desborough of the Royal Marines (Sun, 14 June; London Courier, 16 June). The London Courier and Saint James's Chronicle of 30 June report Generals Desborough and D'Arcy in the town trying to allay a riot. May and June 1827: notices of the death at Chatham of Major-General D'Arcy, late of the Royal Engineers (Windsor and Eton Express, 19 May; Perthshire Courier, 31 May; Morning Post, 1 June).",
+      "logOnly": true,
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "chatham",
+        "findmypast"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

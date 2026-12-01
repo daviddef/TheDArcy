@@ -23,31 +23,28 @@ import d from "../data/george-pitt.json";
     <p class="small" style="margin-top:.6rem">{d.notice.ocr}</p>
   </Blk>
 
-  <Blk label={`The RCB list, read ${d.wicklow.found}`} title={d.wicklow.head}>
-    <p class="lede" set:html={mdp(d.wicklow.lede)}></p>
-    <p style="margin-top:.6rem"><span class="chip doc">{d.wicklow.chip}</span></p>
-    <Scroll>
-      <table style="margin-top:1.2rem">
-        <thead><tr>{d.wicklow.cols.map((c) => <th>{c}</th>)}</tr></thead>
-        <tbody>{d.wicklow.rows.map(([a, b, c]) => (
-          <tr><td><strong>{a}</strong></td><td class="small">{b}</td><td class="m">{c}</td></tr>))}</tbody>
-      </table>
-    </Scroll>
-    <Note style="border-left-width:3px;margin-top:1.3rem">
-      <strong>{d.wicklow.nextHead}.</strong> <span set:html={mdp(d.wicklow.next)} />
+  <Blk id="second-marriage" label={`Found ${d.found1820.found}`} title={d.found1820.head}>
+    <p class="small" style="margin-top:.6rem" set:html={mdp(d.found1820.paper)} />
+    <Note tight style="border-left-width:3px;">
+      <strong style="font-size:1.1em">«{d.found1820.text}»</strong>
+      <span class="chip doc">{d.found1820.chip}</span>
     </Note>
-    <Note style="margin-top:1.2rem">
-      <strong>{d.wicklow.igHead}.</strong> <span set:html={mdp(d.wicklow.ig)} />
-      {" "}<span class="chip doc">{d.wicklow.chipIg}</span>
-    </Note>
-    <Note style="margin-top:1.2rem">
-      <strong>{d.wicklow.curioHead}.</strong> <span set:html={mdp(d.wicklow.curio)} />
-      {" "}<span class="chip lore">{d.wicklow.chipCurio}</span>
-    </Note>
-    <Note style="margin-top:1.2rem">
-      <strong>{d.wicklow.howHead}.</strong> <span set:html={mdp(d.wicklow.how)} />
-      {" "}<span class="chip inf">{d.wicklow.chipHow}</span>
-    </Note>
+    <ol class="dek" style="margin-top:1.1rem">
+      {d.found1820.says.map(([h, b]) => (<li style="margin-bottom:.7rem"><strong>{h}</strong> {b}</li>))}
+    </ol>
+    <p class="small" style="margin-top:.8rem"><span set:html={mdp(d.found1820.regiment)} />{" "}<span class="chip inf">{d.found1820.regimentChip}</span></p>
+    <Note style="margin-top:1.2rem"><span set:html={mdp(d.found1820.was)} /></Note>
+  </Blk>
+
+  <Blk id="two-notices" label={`Found ${d.found1820.found}`} title={d.around.head}>
+    {d.around.rows.map(([paper, text, means, chip]) => (
+      <div style="margin-top:1.2rem">
+        <p class="small" set:html={mdp(paper)} />
+        <Note tight style="border-left-width:3px;margin-top:.5rem"><strong>«{text}»</strong> <span class="chip doc">documented</span></Note>
+        <p class="small" style="margin-top:.6rem"><span set:html={mdp(means)} />{" "}<span class="chip inf">{chip}</span></p>
+      </div>
+    ))}
+    <p class="small" style="margin-top:1rem;color:var(--ink-3)">{d.around.note}</p>
   </Blk>
 
   <Blk label="Why it matters" title="Three things at once">
@@ -61,7 +58,7 @@ import d from "../data/george-pitt.json";
     </Note>
   </Blk>
 
-  <Blk label="What is on record" title="A life in seven entries">
+  <Blk label="What is on record" title="A life on record">
     <div style="margin-top:1.2rem;display:flex;flex-direction:column;gap:1.2rem">
       {d.life.map(([when, what, src]) => (
         <div style="border-left:2px solid var(--accent);padding:2px 0 2px 16px">
@@ -72,26 +69,6 @@ import d from "../data/george-pitt.json";
       ))}
     </div>
   </Blk>
-
-  <section class="blk">
-    <div class="lab">Searched, and not there</div>
-    <h2 style="margin-top:.4rem">{d.maria.head}</h2>
-    <p class="lede">{d.maria.lede}</p>
-    <ol class="dek" style="margin-top:1.2rem">
-      {d.maria.steps.map(([h, b]) => (<li style="margin-bottom:.7rem"><strong>{h}</strong> {b}</li>))}
-    </ol>
-    <div class="note" style="margin-top:1.3rem">
-      <strong>One candidate, tested and rejected.</strong> {d.maria.excluded}
-    </div>
-    <div class="note" style="margin-top:1.2rem">
-      <strong>{d.maria.verdict}</strong>
-      <span class="chip doc">coverage established</span>
-      <br /><br />
-      {d.maria.next} <a href={u("/errands")}>On the queue →</a>
-      <br /><br />
-      {d.maria.licence}
-    </div>
-  </section>
 
   <section class="blk">
     <div class="lab">The Royal Military Calendar, 1820</div>

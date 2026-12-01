@@ -4,6 +4,9 @@
    exists to show, and leaving the tree's value alone would make a person page
    contradict the narrative page about the same person. */
 export const CORRECTIONS = {
+  "joseph-d-arcy": {
+    died: ["7 February 1848", "the tree says 17 February 1848. The London Evening Standard of 11 February 1848 prints the death as \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald give the 7th as well. A notice of the 11th cannot report a death on the 17th", "/joseph-darcy"],
+  },
   "margaret-maria-isabella-d-arcy": {
     died: ["1 February 1843", "the tree says only 1843. The death register of Ingouville, act 43, records her death that day at her own house in the rue de l'Hôpital, as the wife of John Maddack Jones", "/margaret-jones"],
     diedPlace: ["Ingouville, above Le Havre, France", "the tree says England. The same death act places it at her home at Ingouville", "/margaret-jones"],
@@ -127,6 +130,16 @@ export function lifeOf(o) {
    settles which is wrong, nothing above is changed: the person page prints the tree's
    facts as they stand and says so beneath them. */
 export const CAUTIONS = {
+  "charlotte-maria-d-arcy-1825": {
+    head: "The birthplace may be wrong.",
+    text: "The family tree gives Chatham, where she was christened on 31 March 1826, eleven months after the birth date on that entry, 29 April 1825. The Southern Reporter of 19 May 1825 prints a daughter born at Buttevant to \u00abthe Lady of Major D'Arcy, 39th Foot\u00bb. The notice does not name the child or give the day, so that she is this child is an inference. The birthplace is printed as the tree has it.",
+    links: [["/george-pitt/#two-notices", "The notice"]],
+  },
+  "maria-or-mary-le-meassier": {
+    head: "A notice of 1816 may record her death.",
+    text: "The Hampshire Chronicle of 12 August 1816 prints the death \u00abat Duval, in France\u00bb of \u00abMrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment\u00bb. It gives no forename. This archive takes her to be very probably the Miss Ludlam married in 1805, whom the tree enters under this name; that is an inference.",
+    links: [["/george-pitt/#two-notices", "The notice"]],
+  },
   "marion-watt": {
     head: "The birth year and the marriage sit badly together.",
     text: "A birth in 1840 would make her thirteen or fourteen at the marriage of 6 May 1854. The year of birth is the family tree\u2019s alone, no baptism or census entry for her has been read, and it is the figure to doubt first. It is printed as the tree has it.",

@@ -184,8 +184,8 @@ function chainOf(f) {
 /* ---------------------------------------------------------------- the connections */
 /* What the story says of a link, in its own graded paragraph. The words must be found there or the tool stops. */
 const STORY_SAYS = {
-  "george-pitt-d-arcy-1783|robert-d-arcy|son of": { chapter: "major", quote: "He was almost certainly Robert's son, though no paper names his father." },
-  "george-pitt-d-arcy-1783|jean-ward|son of": { chapter: "engineer", quote: "That George Pitt was one of these sons is the archive's reasoning from a newspaper, set out in the next chapter." },
+  "george-pitt-d-arcy-1783|robert-d-arcy|son of": { chapter: "major", quote: "He was almost certainly Robert's son, though neither paper that speaks of his father gives a forename." },
+  "george-pitt-d-arcy-1783|jean-ward|son of": { chapter: "engineer", quote: "That George Pitt was one of these sons is the archive's reasoning from two newspapers, set out in the next chapter." },
   "george-lindsay-d-arcy|george-pitt-d-arcy-1783|son of": { chapter: "major", quote: "He was christened at St James's, Sydney, on 5 November, «father George Pitt Darcy, mother Maria»." },
   "george-pitt-d-arcy-1864|george-lindsay-d-arcy|son of": { chapter: "railway", quote: "His death registration names his parents, Eliza Keeling and George Lindesay D'Arcy" },
   "george-pitt-d-arcy-1864|eliza-keeling|son of": { chapter: "railway", quote: "His death registration names his parents, Eliza Keeling and George Lindesay D'Arcy" },

@@ -4794,5 +4794,14 @@
   "atlas_id": null,
   "note": "TODO: copy one suggestion (or give coordinates) once you have checked the country; never guessed",
   "suggest": []
+ },
+ "Turlough, near Castlebar, County Mayo, Ireland": {
+  "name": "Turlough Mayo",
+  "lat": 53.89,
+  "lon": -9.22,
+  "country": "Ireland",
+  "iso": "IE",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point; country by the Atlas's geo.country_of"
  }
 }

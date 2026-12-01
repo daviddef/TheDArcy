@@ -138,6 +138,16 @@ NOTE_WITHHOLDS = (
      "the label left over an email address"),
     (r"(?:mailto:)?[A-Za-z0-9._%+-]+@{1,2}[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", "",
      "an email address"),
+    # A PUBLISHED ENCYCLOPAEDIA ARTICLE pasted whole into one tree note is its publisher's, not family history (the owner,
+    # 1 December 2026). Its opening paragraph goes, and the rest becomes our own short summary and the article's address.
+    (r"(?s)(?:<p>)*D[^A-Za-z<]{1,8}ARCY, JOSEPH(?:</p>)*<p>(?:<p>)*\(Pers\..*?</p>(?=.*Kambiz Eslami)", "",
+     "the opening of a copied article"),
+    (r"(?s)(?<=<p>)major \(later lieutenant colonel\) in the British Royal Artillery.*?Last Updated: \w+ \d{1,2}, \d{4}",
+     "[An article about him by Kambiz Eslami, in the Encyclopaedia Iranica (1994), was copied into this tree note. It is not "
+     "reprinted here. Read it at https://www.iranicaonline.org/articles/darcy-joseph/ . In brief, in this archive's words: a "
+     "Royal Artillery officer who went to Persia in 1811 with the ambassador Sir Gore Ouseley, served with the Persian army, "
+     "and came to London in 1815 with five Persian students in his charge.]",
+     "the body of the same article"),
     # THE EULOGY IS OFF THE SITE FOR NOW (the owner, 27 November 2026): the note that holds it is dropped whole. To put it back,
     # delete this one entry; the narrower ones below then apply to it again.
     (r"(?s)\A.*Dad(?:&rsquo;|’|')s Eulogy.*\Z", "",

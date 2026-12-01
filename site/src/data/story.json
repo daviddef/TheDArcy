@@ -463,7 +463,7 @@
     {
      "id": "e-6",
      "grade": "inf",
-     "text": "Of the sons, [Joseph](person:joseph-d-arcy) went into the Royal Artillery and later spent five years in Persia. [George Pitt](person:george-pitt-d-arcy-1783), who carries this line, went into the 39th Foot. [Constantine](person:constantine-d-arcy-1786) followed his father into the engineers. A daughter, Margarett Maria Isabella, married at Chatham in 1806 with Joseph signing as witness, and three more, Jane, Catherine and Charlotte, were keeping house together at Brighton in 1841, and died there. That George Pitt was one of these sons is the archive's reasoning from a newspaper, set out in the next chapter.",
+     "text": "Of the sons, [Joseph](person:joseph-d-arcy) went into the Royal Artillery and later spent five years in Persia. [George Pitt](person:george-pitt-d-arcy-1783), who carries this line, went into the 39th Foot. [Constantine](person:constantine-d-arcy-1786) followed his father into the engineers. A daughter, Margarett Maria Isabella, married at Chatham in 1806 with Joseph signing as witness, and three more, Jane, Catherine and Charlotte, were keeping house together at Brighton in 1841, and died there. That George Pitt was one of these sons is the archive's reasoning from two newspapers, set out in the next chapter.",
      "evidence": [
       {
        "href": "/robert-family/",
@@ -749,7 +749,7 @@
     {
      "id": "m-2",
      "grade": "inf",
-     "text": "He was almost certainly Robert's son, though no paper names his father. In September 1805 a Wiltshire paper announced that «Captain George d'Arcy», son of «Lieut. Colonel D'Arcy», had married «Miss Ludlam, of Guernsey». Robert was by then a lieutenant-colonel of engineers. The notice gives a rank and not a name, and the archive calls it a very strong identification and not a proof.",
+     "text": "He was almost certainly Robert's son, though neither paper that speaks of his father gives a forename. In September 1805 a Wiltshire paper announced that «Captain George d'Arcy», son of «Lieut. Colonel D'Arcy», had married «Miss Ludlam, of Guernsey». Robert was by then a lieutenant-colonel of engineers. A second notice, of December 1820, calls him «son of General D'Arcy, of Chatham», and Robert was a major-general by then. Each gives a rank and not a forename, and the archive calls it a very strong identification and not a proof.",
      "evidence": [
       {
        "href": "/george-pitt/",
@@ -803,7 +803,7 @@
     {
      "id": "m-6",
      "grade": "inf",
-     "text": "There were two wives. Miss Ludlam was, very probably, the mother of [Frederick Robert](person:frederick-robert-d-arcy), christened at Chatham on 2 July 1811 to George and Mary; he grew up to be a surveyor, and helped chart Port Phillip Bay. The second wife was Maria, known from the papers only by her first name: as the mother at Chatham in 1826, and again at Sydney in 1829.",
+     "text": "There were two wives. Miss Ludlam was, very probably, the mother of [Frederick Robert](person:frederick-robert-d-arcy), christened at Chatham on 2 July 1811 to George and Mary; he grew up to be a surveyor, and helped chart Port Phillip Bay. In August 1816 a Hampshire paper printed the death «at Duval, in France», of «Mrs. G. D'Arcy, wife of Major George D'Arcy», very probably her. A Maria is the mother at Chatham in 1826 and again at Sydney in 1829.",
      "evidence": [
       {
        "href": "/chatham/",
@@ -817,15 +817,14 @@
     },
     {
      "id": "m-7",
-     "grade": "lore",
-     "text": "The family's tree calls her [Maria White](person:maria-catherine-whiite) and marries them at Chatham in 1810, which the birth year it gives her rules out. A WikiTree profile says County Wicklow, about 1819. The newspapers put the major in Ireland with the 39th in 1820 and 1822, which is the right country at nearly the right time. The marriage itself has not been found.",
+     "grade": "doc",
+     "text": "The second wife was [Maria White](person:maria-catherine-whiite). On 30 October 1820, at «Turloe, near Castlebar», the Reverend John Ashe married «Brevet-Major Pitt D'Arcy», «son of General D'Arcy, of Chatham», to Maria, eldest daughter of John White of Wakefield cottage. The family's tree had put the wedding at Chatham in 1810, and this archive had looked for it in County Wicklow.",
      "evidence": [
       {
        "href": "/george-pitt/",
-       "why": "Maria White, and why she cannot be found"
+       "why": "The Military Register, 3 December 1820"
       }
-     ],
-     "tbc": "The Wicklow marriage is the tree's; the archive has written to the Representative Church Body Library."
+     ]
     },
     {
      "id": "m-8",
@@ -2492,7 +2491,7 @@
      "href": "/george-pitt/"
     },
     {
-     "text": "**Who Maria was, and where they married.** The Church of Ireland registers of at least twenty-five Wicklow parishes cover 1819; Bray, Wicklow town and Arklow first.",
+     "text": "**Who John White of Castlebar was.** His eldest daughter Maria married the major near Castlebar in October 1820; nothing else about him has been read.",
      "href": "/george-pitt/"
     },
     {

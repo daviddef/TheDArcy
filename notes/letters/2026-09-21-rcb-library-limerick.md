@@ -2,6 +2,10 @@
 **To:** Helen Crawford Walsh, RCB Library · **Re:** St Mary's Cathedral, Limerick — and the Wicklow enquiry of 16 September
 **Drafted:** 21 September 2026 · **NOT SENT** — David to review, amend, decide the money, and send
 
+> **1 December 2026: do not send Part one.** The marriage was found in a newspaper: 30 October 1820, near Castlebar, County Mayo
+> (Military Register, 3 December 1820, page 6). It was not in Wicklow. Part one and any mention of the Wicklow enquiry need to
+> come out before the letter is used for Limerick.
+
 > **Why this letter is shaped the way it is.** Ms Crawford Walsh answered the Wicklow enquiry on
 > 16 September and offered to search the Library's registers on request, with a fee quoted on
 > application. This is the reply to that offer. It does two things in one email: it names the three

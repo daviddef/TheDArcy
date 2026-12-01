@@ -535,6 +535,23 @@ SWJ = "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (Briti
 BNA2 = "https://www.findmypast.com.au/search-newspapers"
 rec("George Pitt D'Arcy", "“Lately, Captain GEORGE D'ARCY, [of] the [—] foot, SON [of] LIEUT. COLONEL D'ARCY, [to] MISS LUDLAM, OF GUERNSEY” · the first record to make him anyone's son, and Robert D'Arcy had been gazetted Lieutenant-Colonel six months before", SWJ, BNA2)
 rec("Mary Ludlam", "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY", SWJ, BNA2)
+
+# --- three notices read on FindMyPast, 1 December 2026 (page images; link only) -------------------------------------
+MR1820 = "record · Military Register, 3 December 1820, page 6 (British Newspaper Archive via FindMyPast, page image)"
+MR1820_L = "https://www.findmypast.com.au/image-viewer?issue=BL%2F0002048%2F18201203&page=6&article=010"
+HC1816 = "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)"
+HC1816_L = "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031"
+SR1825 = "record · Southern Reporter and Cork Commercial Courier, 19 May 1825, page 3 (British Newspaper Archive via FindMyPast, page image)"
+SR1825_L = "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000876%2F18250519&page=3&article=026"
+_wed = "«On the 30th of October last, at Turloe, near Castlebar, by the Rev. John Ashe, Brevet-Major Pitt D'Arcy, of the 59th Regiment, son of General D'Arcy, of Chatham, to Maria, eldest daughter of John White, of Wakefield cottage, Esq., near Castlebar» (the paper prints the 59th; he is elsewhere in the 39th)"
+rec("George Pitt D'Arcy", "married 30 October 1820 · " + _wed, MR1820, MR1820_L)
+rec("Maria (Catherine) Whiite", "married 30 October 1820, as Maria White · " + _wed, MR1820, MR1820_L)
+_duval = "«At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)"
+rec("George Pitt D'Arcy", "a wife's death · " + _duval, HC1816, HC1816_L)
+rec("Mary Ludlam", "very probably her death, which is an inference · " + _duval, HC1816, HC1816_L)
+_butt = "«At Buttevant, the Lady of Major D'Arcy, 39th Foot, of a daughter» (the daughter is not named)"
+rec("George Pitt D'Arcy", "a daughter born · " + _butt, SR1825, SR1825_L)
+rec("Charlotte Maria D'Arcy", "very probably her birth, which is an inference from her birth date of 29 April 1825 · " + _butt, SR1825, SR1825_L)
 rec("George Pitt D'Arcy", "commanding a detachment of the 39th Regiment in Ireland · “under the command of Major D'Arcy”, British Press 6 March 1820 and Weekly Freeman's Journal 2 February 1822", "record · British and Irish newspapers, 1820 and 1822", BNA2)
 
 

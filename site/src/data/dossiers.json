@@ -2093,6 +2093,26 @@
 "slug": "john-de-lorewynge",
 "n": 1
 },
+"mary-ludlam": {
+"name": "Mary Ludlam",
+"surname": "LUDLAM",
+"rows": [
+{
+"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
+"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
+"link": "https://www.findmypast.com.au/search-newspapers"
+},
+{
+"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
+"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "mary-ludlam",
+"n": 2
+},
 "j-a-mcintyre": {
 "name": "J. A. McIntyre",
 "surname": "MCINTYRE",
@@ -2938,21 +2958,6 @@
 "slug": "richd-lovett",
 "n": 1
 },
-"mary-ludlam": {
-"name": "Mary Ludlam",
-"surname": "LUDLAM",
-"rows": [
-{
-"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
-"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
-"link": "https://www.findmypast.com.au/search-newspapers"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "mary-ludlam",
-"n": 1
-},
 "chew-magna": {
 "name": "Chew Magna",
 "surname": "MAGNA",
@@ -3738,9 +3743,9 @@
 }
 },
 "counts": {
-"named": 290,
-"withTreePage": 62,
+"named": 291,
+"withTreePage": 63,
 "ownPage": 229,
-"mentions": 523
+"mentions": 529
 }
 }

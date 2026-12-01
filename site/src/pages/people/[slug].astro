@@ -351,7 +351,10 @@ const STORYMODE = !alive && !dup && hasStory(STORY);
 const rootsId = String(p.id).replace(/@/g, "");
 const inRoots = STORYMODE && (rootsLinks.people || []).includes(rootsId);
 const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const mdPlain = (x) => String(x).split(/\n+/).filter((l) => l.trim()).map((l) => `<p>${esc(l)}</p>`).join("");
+/* the one address a note's text makes a link: the article this archive points to instead of reprinting (tools/gedcom.py NOTE_WITHHOLDS). No other pasted address is linked. */
+const NOTE_LINK = "https://www.iranicaonline.org/articles/darcy-joseph/";
+const NOTE_ANCHOR = '<a href="' + NOTE_LINK + '" rel="noopener">' + NOTE_LINK + "</a>";
+const mdPlain = (x) => String(x).split(/\n+/).filter((l) => l.trim()).map((l) => "<p>" + esc(l).replace(NOTE_LINK, NOTE_ANCHOR) + "</p>").join("");
 /* THE PAGE IS THE KIT'S PersonPage (4 November 2026, people pages v2): the header, the family chart, "What the record says", "Where this comes from",
    "Others of the same name", "Photographs and papers" and "Notes and corrections" are the estate's one set of sections, in the estate's order and with the
    estate's anchors; what this archive adds goes in the slots, or after them as a titled "more" section. The archive decides who is living (people.js,
