@@ -5992,6 +5992,50 @@
         "darcy",
         "web"
       ]
+    },
+    {
+      "src": "Milford History society website — a page on a colonel's life and a page on a family in the village, read in Chrome",
+      "url": "https://www.milfordhistory.org.uk/content/history/families-and-personalities/joseph-darcy",
+      "what": "What the local history society says about Joseph D'Arcy and his second wife's family (lead 22 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**His memorial gives the death as 7 February 1848.** The page transcribes the memorial at All Saints, Milford: «Born March 14th 1780 Died Feb 7th 1848 at Home Mead Lymington». That agrees with the newspaper notices and not with the family tree's 17 February. It also says he lived at Milford House in 1829, at Priestlands, Pennington, from about 1834, and at Home Mead, Lymington, in 1846; that in the 1820s he was aide-de-camp to the Lord Lieutenant of Ireland; and that he married twice, three sons by the first wife and five children by the second. A second page says his wife's father died at Milford House in 1835 and that three of her brothers have a memorial there. Both pages credit the family tree's owner for the photographs and information. The site's text, not the memorial itself, was read; the first fetch had been refused and the pages were opened in Chrome.",
+      "ev": [
+        [
+          "/people/joseph-d-arcy/",
+          "His death date, corrected"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ],
+        [
+          "/people/catherine-lucy-eliza-hyde/",
+          "Catherine Lucy Eliza Hyde"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "hampshire",
+        "web"
+      ]
+    },
+    {
+      "src": "Milford History society website — baptism, marriage, burial, names, archive and research-library searches for the surname",
+      "url": "https://www.milfordhistory.org.uk/names?st=Arcy",
+      "what": "Everything the society's searchable indexes hold on the surname, after the two pages on the colonel were read (2 Dec 2026)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Three things the archive did not hold, one of them a question.** (1) The Names Directory lists the colonel as «Darcy, Coln» in the Milford parish rate, Hampshire Record Office 31M67, for House and Lawn in every entry from November 1831 to June 1835 (36 lines). That dates his time at Milford House and agrees with the baptisms of 1832 and 1833 there, and with the move to Priestlands about 1834. (2) It lists an «Edward D'arcy» as an occupier on the 1841 tithe map for Milford, Efford, Keyhaven and Pennington (Hampshire Record Office 87M98/2; ten plots). **Who he is, and whether he is of this family, is not shown;** this archive's 1841 census row for the colonel's household at Priestlands names a Richard (older than the colonel's children) and no Edward. (3) The archive search returns six catalogue records, not documents: a 1976 survey of the church's memorials, two photographs of «D'Arcy plaques in church» taken in 2004 before alterations, and two privately printed local histories (1997 and 1998) that name D'Arcy. The research library returns seven PDFs, among them a 1923 list of the tombs and memorials inside the church and a 1911 history of the church; they were not read, because the PDF could not be opened as text. **The baptisms index returns the two baptisms already held** (a daughter in January 1832 and a son in May 1833, both at Milford House) and nothing else; it ends in 1837. **Control:** those two known baptisms came back under D'arcy and Arcy. **Not a nil:** marriages and burials were searched under D'Arcy only, both end in 1837, and no result is claimed for them. The page's own death and residence statements are in the previous row; where other family details on the society's pages differ from this archive's tree they are listed as questions in the work list, not changed here.",
+      "logOnly": true,
+      "nobody": true,
+      "tags": [
+        "darcy",
+        "web",
+        "milford"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

@@ -5,7 +5,7 @@
    contradict the narrative page about the same person. */
 export const CORRECTIONS = {
   "joseph-d-arcy": {
-    died: ["7 February 1848", "the tree says 17 February 1848. The London Evening Standard of 11 February 1848 prints the death as \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald give the 7th as well. A notice of the 11th cannot report a death on the 17th", "/joseph-darcy"],
+    died: ["7 February 1848", "the tree says 17 February 1848. The London Evening Standard of 11 February 1848 prints the death as \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald give the 7th as well. A notice of the 11th cannot report a death on the 17th. The Milford History society's page transcribes his memorial at All Saints, Milford, as «Died Feb 7th 1848 at Home Mead Lymington»", "/joseph-darcy"],
   },
   "margaret-maria-isabella-d-arcy": {
     died: ["1 February 1843", "the tree says only 1843. The death register of Ingouville, act 43, records her death that day at her own house in the rue de l'Hôpital, as the wife of John Maddack Jones", "/margaret-jones"],
