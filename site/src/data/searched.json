@@ -6263,6 +6263,49 @@
           "Samuel Charles Sneyd"
         ]
       ]
+    },
+    {
+      "src": "National Records of Scotland catalogue — a Court of Session report of 1783 on the accounts of a Dunfermline merchant's daughter, and the other Veitch processes of 1751 to 1777",
+      "url": "https://catalogue.nrscotland.gov.uk/nrsonlinecatalogue/details.aspx?reference=CS96/3116",
+      "what": "CS96/3116 and the Veitch (Veatch, Vietch) processes around it, searched in the catalogue for 1700 to 1800 (lead 28 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in the catalogue only; no file was opened (CS96/3116 is held on site and needs the Search Room or an order).** CS96/3116, 1767-1783, 104 pages, open: «Janet Veitch, spouse of Alexander Moncrieff of Culfargie / John Black junior, writer, Dunfermline. Report in conjoined processes: 1783». Black was factor loco tutoris for Janet Veitch, daughter of Alexander Veitch, merchant, Dunfermline; the report holds a rental of property in Dunfermline for 1775-8 and accounts from 1767. Its previous numbers are Process CS237/M6/62, ex CS226; the catalogue shows no item at CS237/M6/62 itself. Related catalogue entries: CS271/69660 (1756) «Alexander Veitch (Veatch, Vietch) v William Black (Procurator Fiscal for District of Dunfermline)», on site; CS271/45122 (1771) Janet Veitch (Veatch, Vietch) & others v James Simpson & another; CS234/V/1/4 (1774) Janet Veitch: Petition; CS237/V/1/11 (1777) «Mrs Janet Veatch [Veitch] and curator v Scotland»; CS229/G/3/61 (1760) James Garden v Veitch: Passive titles; CS229/V/1/4 (1751) Janet Veitch or Wilson v Veitch. The catalogue itself spells the name Veitch (Veatch, Vietch): added to the Record Atlas catalogue (local, not published). **Search terms typed (1700-1800, dated records only):** Veitch Dunfermline; Veatch; Vietch; Veatch Dunfermline; Veitch Janet; Veatch Janet; Vietch Janet; Veitch Moncrieff (1 hit, CS96/3116); Veatch Moncrieff (none); Veitch Culfargie (1 hit, the same); Veitch Black Dunfermline. Veatch returns 55 records and Vietch 12; only the first ten of each were read, so other Veitch processes may exist. **Not found:** any file read; whether the Janet of these processes is the heiress of the Veitch sheet (a fit of trade, town and date, not stated); the identity of the Moncrieff husband (several Alexander Moncrieffs of Culfargie appear in the catalogue, among them one called «late of Culfargie, residing at Woodend» in 1779). Letters of 1751 from an Alexander Veatch at Edinburgh to the town clerk of Perth (B59/38/2/243, 260) turned up under Veatch and are not shown to be the same man.",
+      "tags": [
+        "veitch",
+        "dunfermline",
+        "scotland",
+        "nrs",
+        "web"
+      ],
+      "ev": [
+        [
+          "/jean-ward/",
+          "Veitches in Dunfermline, in the Scottish records"
+        ]
+      ],
+      "nobody": true
+    },
+    {
+      "src": "The Commissariot Record of Saint Andrews: register of testaments, 1549 to 1800 — the printed index of testators, on archive.org",
+      "url": "https://archive.org/details/commissariotreco08stan",
+      "what": "The index of testators searched in the machine text for Veitch and Veatch (lead 28 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in archive.org's machine text of the index; the page images were not viewed, so the readings are the OCR's.** Under Veatch: Alexander, merchant in Dunfermline, 5 May 1761; Hugh, of Craigduckie, writer in Dunfermline, 3 Apr. 1769. Under Veitch: William, merchant in Dunfermline, 21 Oct. 1775; John, late tacksman of the salt-works at Dysart, 30 Nov. 1798; David, sometime residenter in St. Andrews, 28 July 1697 and 18 Mar. 1699; Elizabeth, spouse to John Finlay, merchant in Dunfermline, 15 July 1715. The dates are the index's. Terms searched, as a pattern over the whole text: Veitch, Veatch, Vietch, Veitsh, Vetch, Veech, Veith, Veich, Vieth, Viech; the headings Veitch (three places) and Veatch (one) matched and no other form did, which says nothing of a name the OCR garbled further. Only the index was read: no testament was seen (they are at the National Records of Scotland and on ScotlandsPeople, paid). **Not found:** in this index, an entry for a Bailie Alexander Veitch or a John Veitch of Dunfermline under these spellings (the Alexander of 1761 may be the bailie or his son; the index does not say).",
+      "tags": [
+        "veitch",
+        "dunfermline",
+        "scotland",
+        "web"
+      ],
+      "ev": [
+        [
+          "/jean-ward/",
+          "Veitches in Dunfermline, in the Scottish records"
+        ]
+      ],
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
