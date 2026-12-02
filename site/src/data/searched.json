@@ -6211,6 +6211,32 @@
           "Joseph D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "British Library — the catalogue record and the Qatar Digital Library copy of an album of 58 watercolours of Persia by an artillery officer, 1811 to 1814",
+      "url": "https://searcharchives.bl.uk/catalog/032-003268135",
+      "what": "The British Library's album WD3274 catalogued to Joseph D'Arcy: dates, inscriptions, owners (lead 18 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in the library's catalogue record; the digitised copy (qdl.qa) was opened to its record page only, and no drawing was read at the image.** 58 watercolours in a navy leather album (spine «D'ARCY ALBUM», «WD 1348»), numbered 1 to 58, No. 15 missing. The catalogue transcribes titles and inscriptions: No. 37 «April 1811» and No. 39 «May 1811» at Shiraz; No. 47 «1811» near Isfahan; Nos. 18 to 22 at the Prince Royal's camp at Sultan Hissar and Dost 'Ali Begli, August to October 1812; No. 6 «Octr. 1812»; No. 10 at Tabriz, «Figure is myself visiting the first Potatoe plants»; and No. 20, signed «J.D'A.», «in July 1814 I went there to see if a Fortress could be built on it». The cataloguer notes No. 5 may date from his return through Russia in 1815. A later owner, F. G. McCutcheon (once printed F. C.), made two handlists about 1880 and the Tabriz view was printed in The Graphic on 13 November 1880; the library's note says the album was stamped on acquisition to the India Office Library, with no date or seller given. Six plates in Ouseley's Travels, volume 1, are after his drawings. **Errors in the catalogue:** its title gives his years as 1780 to 1846 and the name entry 1780 to 1848 (this archive holds 7 February 1848); it expands «R. A.» on McCutcheon's list as Royal Academy, where Royal Artillery is meant. **Not found:** when and from whom the library acquired it; the related descriptions it names (Add MS 19270, Mss Eur E332) were not opened.",
+      "tags": [
+        "darcy",
+        "persia",
+        "joseph",
+        "web"
+      ],
+      "ev": [
+        [
+          "/gallery/",
+          "Joseph's Persian album at the British Library"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
