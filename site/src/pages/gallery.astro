@@ -42,6 +42,16 @@ const ROWS = PLATES.map((p) => ({
   source: p.kind === "illustration" ? "" : p.src_line,
 }));
 
+/* Images that exist and are NOT held here: each is a museum's, read on its catalogue page on 2 December 2026, and none was downloaded. */
+const ELSEWHERE = [
+  ["Joseph D'Arcy's Persian sketchbook",
+   "The Victoria and Albert Museum holds an album of 36 pencil, ink and watercolour sketches of Persian figures and scenes, dated 1811 to 1813 (SD.298), and two single drawings (SD.297, SD.299). One is inscribed «Sketched on board the Lion at Bushire and dated March 1811»; one is signed «J. D'A.» and dated 3 December 1813; another, of the water-raising at Bushire, is signed «J D'A.» and dated 1811. The backs of some leaves carry sketches, and one carries part of a page of a journal or letter that has not been read. The catalogue gives no earlier owner.",
+   "/joseph-darcy"],
+  ["The painting of Tubabecolong, 1866",
+   "Louis William Desanges' oil of the stockade, with the governor George Abbas Kooli D'Arcy and Private Hodge in it, 132 by 183 cm, was at Penlee House in Penzance and is now at the National Army Museum. It is the painter's scene, not a portrait taken from life, and no record read here says who the figure was drawn from.",
+   "/abbas-kooli"],
+];
+
 const WANTED = [
   ["Arthur Hartley Sneyd", "Killed at Pozières at 22. No photograph is known. His attestation paper gives his height, his complexion, his eye colour and his religion — everything except a face.", "/finding-arthur"],
   ["Samuel Charles Sneyd", "Soldier of the 4th, sergeant of the NSW Mounted Police, chief constable at Moreton Bay, Governor of Brisbane Gaol. Four careers, no likeness.", "/sergeant-sneyd"],
@@ -66,6 +76,21 @@ const WANTED = [
 
   <section class="blk plates">
     <Gallery u={u} unit="images" rows={ROWS} />
+  </section>
+
+  <section class="blk">
+    <h2>What exists, and is held elsewhere</h2>
+    <p class="dek">Two sets of pictures that show this family's hand or its subject, in other people's collections. None is reproduced here.</p>
+    <Scroll>
+      <table>
+        <thead><tr><th>What</th><th>Where, and what the catalogue says</th></tr></thead>
+        <tbody>
+          {ELSEWHERE.map(([what, where, href]) => (
+            <tr><td><strong>{what}</strong></td><td class="small">{where}{" "}<a href={u(href)}>→</a></td></tr>
+          ))}
+        </tbody>
+      </table>
+    </Scroll>
   </section>
 
   <section class="blk" style="border-bottom:0">

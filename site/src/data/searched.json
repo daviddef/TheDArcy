@@ -6172,6 +6172,45 @@
           "George Abbas Kooli D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "National Library of Wales archives catalogue — the Berta Ruck papers, including a draft of her 1972 family history",
+      "url": "https://archives.library.wales/index.php/ancestral-voices",
+      "what": "The draft of Ancestral Voices (NLW MS 23726D) and what it holds beyond the printed book (lead 23 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "blocked",
+      "got": "**Not read.** The library's catalogue and its Welsh-writers page showed a Cloudflare security check (HTTP 403), and a second library address named in a search result would not open. The check was not worked around. Nothing is known about the draft from the catalogue itself. A web-search summary of the record, unseen on a page, says the file is an incomplete manuscript and typescript draft of about 382 folios, dated about 1970, «based on the correspondence of her D'Arcy and De La Warr ancestors and conversations with her sister». The National Archives' index of other archives' holdings lists only «corresp, notebooks and literary papers», c1890 to 1978, at the library, with no item level.",
+      "tags": [
+        "darcy",
+        "wales",
+        "web"
+      ]
+    },
+    {
+      "src": "Victoria and Albert Museum — the catalogue records for an album of Persian sketches, 1811 to 1813, and two single drawings, by an artillery officer",
+      "url": "https://api.vam.ac.uk/v2/objects/search?q=D%27Arcy%20Persia&page_size=40",
+      "what": "What the V&A's records for Joseph D'Arcy's Persian drawings say: dates, inscriptions, signatures, the page on the back of one leaf (lead 17 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in the museum's open catalogue data (39 records: the album SD.298 and its 36 leaves, SD.297, SD.299); no image was opened or downloaded.** The album is 36 drawn sheets in 19 leaves, some on a mount watermarked WHATMAN 1816, so the mounting is later than the drawings. Dated or signed leaves: SD.298:26 «Sketched on board the Lion at Bushire and dated March 1811»; SD.298:6 titled «Persian attendants to the British Embassy in 1811»; SD.298:35 dated 3 December 1813, numbered 6 and signed «J. D'A.»; SD.298:8 signed «J:D'A.» on the back; SD.297, the water-raising at Bushire, signed «J D'A.» and dated 1811. The back of SD.298:20 carries part of a page of a journal or letter, not transcribed in the record. Other backs carry sketches (SD.298:21, 25, 28). SD.298:16 is titled Sir Charles Napier on the back and mount in a hand that is not the artist's. The credit line is a purchase with the National Heritage Memorial Fund, the Art Fund, Shell International and the Friends of the V&A; the record gives no earlier owner. **Not found:** who owned the album before the purchase, and what the journal page says; both need the images or the museum.",
+      "tags": [
+        "darcy",
+        "persia",
+        "joseph",
+        "web"
+      ],
+      "ev": [
+        [
+          "/gallery/",
+          "Joseph's Persian sketchbook, held at the V&A"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
