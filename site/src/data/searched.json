@@ -6036,6 +6036,47 @@
         "web",
         "milford"
       ]
+    },
+    {
+      "src": "Probate Service — England and Wales calendar of wills and administrations, 1858 to 1890, searched by surname, first name and year of death",
+      "url": "https://probatesearch.service.gov.uk/",
+      "what": "The probate calendar for the D'Arcy family's deaths after 1858 (lead 27 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Three entries, read on the calendar's page images.** (1) **1863:** «The Will of Katherine Lucy Eliza D'Arcy late of Home Mead in the Borough of Lymington in the County of Southampton Widow», who died 16 April 1863 at Home Mead; proved at the Principal Registry on 10 June, effects under £5,000, by the oaths of the Reverend William Douglas Veitch of 2 Warrington-terrace, Maida Hill, Clerk, Rector of St Saviour's, «and the» (the entry runs on to the next page, which the service does not show, so the other executors are not read). It agrees with the tree's death date and names a Veitch beside this family for the first time; whether he is the Veitch of the Hornby page is not shown. (2) **1868:** «Frank Hyde D'Arcy formerly of Lymington but late of Bevere Firs in the Parish of Claines in the County of Worcester Esquire», who died **15 June 1868** (the tree has 15 May); proved 24 July, effects under £12,000, by Anna Maria D'Arcy of Bevere Firs, widow, Joseph William D'Arcy of the «Hyde Park» Hotel, Oxford-street, «the Brother», and a Lymington gentleman. The person page now says 15 June. (3) **1876:** «Catherine D'Arcy late of 37 Bedford-square Brighton … Spinster who died 23 January 1876», proved 2 March by «Joseph William D'Arcy of 2 Gunter-grove Brompton … the Nephew the sole Executor», effects under £7,000. **Not found, and not a nil:** a first-name search returned no page for Robert in 1862 to 1871, Richard in 1858 to 1863, George in 1884 to 1890, Joseph in 1868 to 1890, Charlotte in 1869 and 1870 or Jane in 1875, and a search under the married surname returned none for a Catherine in 1877 to 1879. **Control:** the same search returned the 1863, 1868 and 1876 entries above. For 1862 and 1885 the whole page of D'Arcy entries was read and held one other D'Arcy each (a Bath widow, a naval captain at Haslar), so no entry for Robert West or George Abbas stands there. The terms typed were D'Arcy only, and the pages are 600 pixels wide. An entry in the 1876 calendar also names a John Ryves D'Arcy, Vice-Consul at Dunkirk, who died 13 September 1876; nobody of that name is in this archive.",
+      "ev": [
+        [
+          "/sussex-sisters/",
+          "Catherine's will and her nephew the executor"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "His death date, corrected"
+        ]
+      ],
+      "for": [
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ],
+        [
+          "/people/catherine-d-arcy-1789/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ],
+        [
+          "/people/catherine-lucy-eliza-hyde/",
+          "Catherine Lucy Eliza Hyde"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "web",
+        "probate"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

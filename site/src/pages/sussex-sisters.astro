@@ -46,8 +46,8 @@ import d from "../data/sussex-sisters.json";
     <p style="margin-top:1.1rem">{d.notice.means}</p>
   </Blk>
 
-  <Blk label="The National Archives IR 27/396" title={d.probate.head}>
-    <p class="lede">{d.probate.body} <span class="chip inf">{d.probate.chip}</span></p>
+  <Blk label="Probate calendar 1876 · The National Archives IR 27/396" title={d.probate.head}>
+    <p class="lede">{d.probate.body} <span class={"chip " + (d.probate.chipClass || "inf")}>{d.probate.chip}</span></p>
     <p class="small" style="margin-top:1rem"><a href={u("/errands/")}>What it would cost to read →</a></p>
   </Blk>
 

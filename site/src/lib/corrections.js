@@ -7,6 +7,9 @@ export const CORRECTIONS = {
   "joseph-d-arcy": {
     died: ["7 February 1848", "the tree says 17 February 1848. The London Evening Standard of 11 February 1848 prints the death as \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald give the 7th as well. A notice of the 11th cannot report a death on the 17th. The Milford History society's page transcribes his memorial at All Saints, Milford, as «Died Feb 7th 1848 at Home Mead Lymington»", "/joseph-darcy"],
   },
+  "frank-hyde-d-arcy": {
+    died: ["15 June 1868", "the tree says 15 May 1868. The calendar of wills and administrations for 1868 prints the death as \u00abdied 15 June 1868 at Bevere Firs\u00bb in the parish of Claines, Worcestershire, with probate granted on 24 July, and his son\u2019s baptism at Croydon Common on 26 November 1868 is entered as five months after the father died. The reading is from a 600-pixel page image", "/joseph-darcy"],
+  },
   "margaret-maria-isabella-d-arcy": {
     died: ["1 February 1843", "the tree says only 1843. The death register of Ingouville, act 43, records her death that day at her own house in the rue de l'Hôpital, as the wife of John Maddack Jones", "/margaret-jones"],
     diedPlace: ["Ingouville, above Le Havre, France", "the tree says England. The same death act places it at her home at Ingouville", "/margaret-jones"],

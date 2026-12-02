@@ -38,9 +38,10 @@
   "means": "Three things at once. THE DATE: “23rd ult.” in a paper of 8 February is 23 JANUARY 1876, exactly the date this archive's tree gives her and could not previously source. THE TITLE: MISS — she never married, which is what the tree says and no record had confirmed. And THE ADDRESS: Bedford Square, a Regency terrace at the western end of Brighton seafront."
  },
  "probate": {
-  "head": "She left an estate",
-  "body": "CATHERINE D'ARCY of BRIGHTON, Sussex, grant year 1876, COURT OF PROBATE — Index to Death Duty Registers 1796-1903, The National Archives IR 27/396. The register behind that index states what the estate was worth and names the executors and legatees, which for three unmarried sisters is the document most likely to name the rest of the family.",
-  "chip": "indexed, unread"
+  "head": "She left an estate, and a nephew proved her will",
+  "body": "The calendar of wills and administrations for 1876, read on the Probate Service's page image on 2 December 2026, has her: «The Will of Catherine D'Arcy late of 37 Bedford-square Brighton in the County of Sussex Spinster who died 23 January 1876 at 37 Bedford-square was proved at the Principal Registry» on 2 March by «Joseph William D'Arcy of 2 Gunter-grove Brompton in the County of Middlesex Gentleman the Nephew the sole Executor». Effects under £7,000. It gives her date of death, which the newspaper and the burial page already gave, and her address, and it names a nephew, which nothing else here does. A nephew called D'Arcy is a son of one of her brothers; the archive's tree has a Joseph William, born 1840, son of Colonel Joseph D'Arcy, and this is the first record that puts a Joseph William D'Arcy beside her. That he is the same man is an inference. The Death Duty register behind IR 27/396, which would name the legatees, has not been read. The calendar's search by first name returned nothing for Jane in 1875 or for Charlotte in 1869 and 1870, which is not a finding that they left no will.",
+  "chip": "documented",
+  "chipClass": "doc"
  },
  "census": {
   "head": "All three under one roof, 1841",
