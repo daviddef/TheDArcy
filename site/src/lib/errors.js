@@ -7,7 +7,7 @@ export const OWN = [
     what: "Published that the marriage of George Pitt D'Arcy and Maria White could not be found, looked for it in County Wicklow about 1819, and named Wicklow parishes for a paid search.",
     truth:
       "The Military Register of 3 December 1820, page 6, prints it: 30 October 1820, at \u00abTurloe, near Castlebar\u00bb, to Maria, eldest daughter of John White of Wakefield cottage, the groom called son of General D'Arcy of Chatham. Read on the page image on 1 December 2026. Neither the family tree's Chatham in 1810 nor a WikiTree profile's Wicklow was right.",
-    why: "The county and the year came from a WikiTree profile. The newspaper search of 13 September was for D'Arcy with Wicklow, 1816 to 1823, and the work that followed was about which Wicklow registers survive.",
+    why: "The county and the year came from a WikiTree profile; a 2020 biography of him gives the same Wicklow marriage and cites the bride\u2019s death certificate for it. The newspaper search of 13 September was for D'Arcy with Wicklow, 1816 to 1823, and the work that followed was about which Wicklow registers survive.",
     lesson:
       "A PLACE NOBODY HAS SOURCED IS A LEAD, NOT THE EDGE OF THE SEARCH.",
     href: "/george-pitt",

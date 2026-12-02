@@ -137,7 +137,7 @@ export const CAUTIONS = {
   },
   "maria-or-mary-le-meassier": {
     head: "A notice of 1816 may record her death.",
-    text: "The Hampshire Chronicle of 12 August 1816 prints the death \u00abat Duval, in France\u00bb of \u00abMrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment\u00bb. It gives no forename. This archive takes her to be very probably the Miss Ludlam married in 1805, whom the tree enters under this name; that is an inference.",
+    text: "The Hampshire Chronicle of 12 August 1816 prints the death \u00abat Duval, in France\u00bb of \u00abMrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment\u00bb. It gives no forename. This archive takes her to be very probably the Miss Ludlam married in 1805, whom the tree enters under this name; that is an inference. A 2020 biography says the name Le Mesurier came only from her son's death certificate and was her mother's family name; the tree's use of it for her is probably an error. The London Courier of 6 August 1816 prints the notice too.",
     links: [["/george-pitt/#two-notices", "The notice"]],
   },
   "marion-watt": {
