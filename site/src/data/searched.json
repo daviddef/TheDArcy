@@ -6077,6 +6077,34 @@
         "web",
         "probate"
       ]
+    },
+    {
+      "src": "The National Archives catalogue — plans signed by a Royal Engineers officer: Barbados, Bahamas, Minorca, Chatham, Copenhagen and Walcheren, 1785 to 1821",
+      "url": "https://beta.nationalarchives.gov.uk/catalogue/search/?q=%22D%27Arcy%22+Barbados+Royal+Engineers&group=tna",
+      "what": "Plans and letters signed by Robert D'Arcy, Royal Engineers, to date his stations (lead 16 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**Catalogue descriptions read; no plan was opened or downloaded.** Dated by the catalogue: Barbados 1785 (MR 1/592), 1786 (MR 1/944), 22 February 1787 (MR 1/953), 7 July 1789 (WO 78/2716, with the Commanding Royal Engineer, West Indies) and 1 July 1791 (MR 1/468); Nassau, New Providence, about 1790 to 1792 (CO 700/BAHAMAS 8, 9, 11, 12, 13, 16/1-3); Minorca as a Captain on 5 December 1799 and 25 April 1801 (WO 78/399, 78/401) and, in an Admiralty copy of 12 June 1802, «Captain D'Arcy of the Royal Engineers, and his family» sent to Gibraltar (ADM 1/1527/358; no forename); Chatham from May 1804 to 1821 (MFQ 1/1315 and 1/1280, MR 1/553/3); Copenhagen 30 August 1807 (MPH 1/1209/3and4); Zeeland 15 August 1809 (MFQ 1/448/1) and Flushing 16 October 1809 (WO 78/937). It dates his Barbados years from 1785, a little earlier than the children's christenings, and his Bahamas years into 1792, overlapping the last Barbados plan. **Rank labels conflict and are not reconciled:** Major in 1804 and Captain in 1805; Major General on 1 June 1816 and 23 December 1819 but Colonel on 13 July 1818 and in 1819 to 1821; and a Barbados plan of 2 April 1800 signed as a Lieutenant when he was a Captain at Minorca. **Not found:** MPH 1/173, which the research list named, did not come up under the terms typed (D'Arcy with Barbados, Nassau, Bahama, Minorca, Mahon, Flushing, Copenhagen, Zeeland and Chatham); WO 55 letters were not searched, and 1793 to 1797 has no plan. A mention of a «Charles D'Arcy» in WO 55/2281 was not opened.",
+      "tags": [
+        "darcy",
+        "royal-engineers",
+        "barbados",
+        "minorca",
+        "chatham",
+        "web"
+      ],
+      "ev": [
+        [
+          "/robert-family/",
+          "Where his signed plans put him, 1785 to 1821"
+        ]
+      ],
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

@@ -49,6 +49,24 @@ import d from "../data/robert-family.json";
   </section>
 
   <section class="blk">
+    <div class="lab">{d.stations.lab}</div>
+    <h2 style="margin-top:.4rem">{d.stations.head}</h2>
+    <p class="lede" style="margin-top:.9rem">{d.stations.body}</p>
+    <div class="scroll" style="margin-top:1.1rem">
+      <table>
+        <thead><tr><th>When</th><th>Where</th><th>What the catalogue says</th><th>Reference</th></tr></thead>
+        <tbody>
+          {d.stations.rows.map(([when, where, what, ref]) => (
+            <tr><td class="small">{when}</td><td class="small">{where}</td><td class="small">{what}</td><td class="small">{ref}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:1rem">{d.stations.means}</p>
+    <p class="small" style="margin-top:.6rem"><span class="chip doc">{d.stations.chip}</span> · The National Archives, Kew, catalogue descriptions only. <a href={u("/the-corps")}>His career →</a></p>
+  </section>
+
+  <section class="blk">
     <div class="lab">A correction this page exists to carry</div>
     <h2 style="margin-top:.4rem">Only one of them was baptised at Portsea</h2>
     <p class="lede">{d.portsea}</p>
