@@ -6105,6 +6105,47 @@
           "Robert D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Dictionary of Falklands Biography — the entry on a governor of the Falkland Islands (1870 to 1876), and the Wikipedia article on him",
+      "url": "https://www.falklandsbiographies.org/biographies/darcy_george",
+      "what": "The governor's wife and the place of his death (lead 25 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**The biography names a wife, Caroline, and no more.** It calls her an enthusiastic Catholic who clashed with the colonial chaplain, says a memorial signed by 130 people of Stanley praised him and «his wife, Caroline», that Mount Caroline is named for her and that the Colonial Office later gave «his widow a small annuity». It gives no maiden name, marriage date or place. It also gives his death as 22 October 1885 after retiring to Penzance. Wikipedia says he died at Plymouth, Devon, aged 67; the sentence carries no citation for the place. The article the biography cites is by Major Ronnie Spafford, Falkland Islands Journal, 1993 (not read). **The marriage is not found.** The FIBIS marriage search returned a 404 error for the surname D'Arcy, so the India marriages were not searched; the 1881 census could not be searched because FindMyPast was not signed in on this machine.",
+      "tags": [
+        "darcy",
+        "falklands",
+        "web"
+      ],
+      "ev": [
+        [
+          "/abbas-kooli/",
+          "His wife and the place of his death"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-abbas-kooli-d-arcy/",
+          "George Abbas Kooli D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Probate Service — England and Wales calendar of wills and administrations, searched for a governor's death in 1885 to 1890 under three forms of the surname",
+      "url": "https://probatesearch.service.gov.uk/",
+      "what": "A probate entry for George Abbas Kooli D'Arcy, died 22 October 1885",
+      "when": "2 Dec 2026",
+      "outcome": "null",
+      "got": "**No entry found in the calendar's page images.** Searched with the surname Darcy and first name George for 1885 to 1890 (0 pages for 1885 and for 1887 to 1890; for 1886 the service returned no results and the page count did not load), and with D'Arcy and the first name Abbas for 1885 to 1888 (0 pages each year); the earlier search with D'Arcy and George for 1884 to 1890 also returned nothing. **Control:** the service treats Darcy and D'Arcy as different surnames (Darcy with Catherine in 1876 returned nothing, though a D'Arcy entry for that name is known), and Darcy alone in 1876 returned five pages, so the Darcy index does answer. The first-name search finds the page holding an entry where one exists (checked on the 1876 entry). This is a search of the index's name fields only: a will entered under another surname, or no grant at all, would not show. It is not a finding that he left no will.",
+      "ctl": "named",
+      "logOnly": true,
+      "nobody": true,
+      "tags": [
+        "darcy",
+        "web",
+        "probate"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

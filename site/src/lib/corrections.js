@@ -7,6 +7,9 @@ export const CORRECTIONS = {
   "joseph-d-arcy": {
     died: ["7 February 1848", "the tree says 17 February 1848. The London Evening Standard of 11 February 1848 prints the death as \u00abOn the 7th inst.\u00bb, and the Gentleman's Magazine and the Morning Herald give the 7th as well. A notice of the 11th cannot report a death on the 17th. The Milford History society's page transcribes his memorial at All Saints, Milford, as «Died Feb 7th 1848 at Home Mead Lymington»", "/joseph-darcy"],
   },
+  "george-abbas-kooli-d-arcy": {
+    died: ["22 October 1885, in Devon", "the tree says Penzance. The GRO index of deaths, as this archive read it, puts the death in Devon, and Penzance is in Cornwall; the tree's own note, Wikipedia and the Milford history society say he died at Plymouth. The Dictionary of Falklands Biography says he retired to Penzance, which is where the tree's place most likely came from. The district and the street are not read from a record", "/abbas-kooli"],
+  },
   "frank-hyde-d-arcy": {
     died: ["15 June 1868", "the tree says 15 May 1868. The calendar of wills and administrations for 1868 prints the death as \u00abdied 15 June 1868 at Bevere Firs\u00bb in the parish of Claines, Worcestershire, with probate granted on 24 July, and his son\u2019s baptism at Croydon Common on 26 November 1868 is entered as five months after the father died. The reading is from a 600-pixel page image", "/joseph-darcy"],
   },
