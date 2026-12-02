@@ -6146,6 +6146,32 @@
         "web",
         "probate"
       ]
+    },
+    {
+      "src": "Penlee House Gallery & Museum and Art UK — the record of an 1866 oil painting of the stockade at Tubabecolong, by Louis William Desanges",
+      "url": "https://penleehouse.org.uk/object/pezph-1989-206/",
+      "what": "The Desanges painting that shows the governor (lead 24 of the research list): donor, what came with it, where it is now",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**The painting has moved.** Penlee House's record (accession PEZPH 1989.206; canvas, image width 1829 mm) quotes the acquisition register, which calls the governor «a resident of Penzance for many years after his retirement from the army»; it gives no donor and no date of acquisition. Art UK's page for the same accession number puts the painting at the National Army Museum, London, 132 by 183 cm, with the acquisition method «transferred from Penlee House Gallery & Museum». **Not found:** the donor, and anything else that came with it. A search summary of another Art UK address (batch.artuk.org, which this browser could not open) said «gift, 1931»; that was not seen on a page and is not relied on. The National Army Museum's own collection record was not found or searched. The painting was not seen.",
+      "tags": [
+        "darcy",
+        "falklands",
+        "gambia",
+        "web"
+      ],
+      "ev": [
+        [
+          "/abbas-kooli/",
+          "The painting of Tubabecolong"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-abbas-kooli-d-arcy/",
+          "George Abbas Kooli D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
