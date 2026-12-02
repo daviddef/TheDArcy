@@ -6361,6 +6361,27 @@
         "scotland",
         "web"
       ]
+    },
+    {
+      "src": "FamilyTreeDNA — the Dorsey, Darsey, Darcy and D'Arcy surname project: its public Y-DNA results table and its Lineage V report",
+      "url": "https://www.familytreedna.com/groups/dorsey-dna/about/results",
+      "what": "What a male-line D'Arcy Y test could be compared with, and whether anyone from the D'Arcys of Platten has tested (lead 30 of the research list)",
+      "when": "3 Dec 2026",
+      "outcome": "yield",
+      "got": "**Read in the project's public pages (the results summary, the Y-DNA results table, two pages, and the project's own report on Lineage V dated 30 June 2009); no kit was bought and no member's private page was opened.** Lineage V is 14 members, 12 listed as E-M35 and two deeper E branches, so all E1b1b. Two members give Sir William D'Arcy of Platten, County Meath, as their earliest ancestor (one tested to 37 markers, one a backbone test); the report says each is a 14th-generation descendant on a pedigree registered at the Genealogical Office, Dublin (G.O. 168, vol. 14, with Burke's Landed Gentry of Ireland as a second reference), and that at 37 markers the two differ by two or three mutations. A third, from a Dublin D'Arcy line of about 1780, matches one of them at 35 of 37. Nine American Dorsey and Darsey members sit in the same group at 34 of 37; the project says it cannot tell whether they share an Irish or an English D'Arcy ancestor. Lineages I to IV, VI to VIII and X are R-M269 or its branches; lineage XI is I-M253. The narrative says a descendant of the Kiltullagh (Galway) D'Arcys matches nobody in the project. **Not found:** a tester of this family; any Platten match published for a D'Arcy outside this project; the Platten pedigree itself (not seen). Whether this family's male line is Platten needs a living man of that line to test, which is for him to decide.",
+      "tags": [
+        "darcy",
+        "platten",
+        "dna",
+        "web"
+      ],
+      "ev": [
+        [
+          "/dna/",
+          "What a Y test would be set against"
+        ]
+      ],
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
