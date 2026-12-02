@@ -6382,6 +6382,20 @@
         ]
       ],
       "nobody": true
+    },
+    {
+      "src": "The National Archives, PROB 11/1544/305 — a D'Arcy will, Bath, proved 1813, re-read page by page for the 1783 Down deed's terms",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/D320009",
+      "what": "Major Francis D'Arcy of the 48th Foot (Registry of Deeds memorial 242468, deed of 6 February 1783, lands of Coldrena, Barony of Newcastle, Co. Down): is he the Francis D'Arcy, Esquire, of the City of Bath whose will was proved in London on 13 May 1813? Looked for Coldrena, Corbetstown, Dunmoe, the 48th, any rank and Down (lead 13 of the research list)",
+      "when": "3 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**Nothing in the will connects the two.** All six pages were read at 200 dpi, and the signing date, the probate, the margin note and the Irish place names at 400 to 800 dpi. The will (signed on 4 October; the year reads as 1801 but is not settled) calls the testator «of the City of Bath, Esquire», leaves a house in the parish of Walcot to his wife Mary for life and then to his brother Thomas D'Arcy, and names Thomas and two Irishmen executors and trustees: Samuel Copping of County Westmeath and John Judge of King's County (as read), whose late fathers had been his sureties on bonds. His Irish land lies in a parish read as «Stowall», in a county whose name is not settled; the Irish remainder goes to the sons of an Arthur Judge, and a suit depending against him in the Irish Court of Chancery is mentioned. **No Coldrena, no Corbetstown, no Dunmoe, no 48th, no rank, no army, no Down.** Probate: London, 13 May 1813, on the oath of Thomas D'Arcy, power reserved to the other two. A margin note records that on 30 April 1822 administration with the will annexed was granted to Arthur Judge, Esquire, Thomas D'Arcy and the widow Mary having died and Samuel Copping having been cited and not appearing (as read). The memorial, in the Registry of Deeds index's reading (the deed itself was not seen), names Major Francis D'Arcy «of the 48th Regt of Foot» as a party to a deed with a Dublin gentleman, and a Peter D'Arcy of Dublin City, gentleman, as a witness. That the Major and the Bath Esquire are one man is **not shown**: the name is the whole of the fit. **The control:** the same pages gave the other names a will of this kind should carry and that the lead's words would sit beside (Bath, Walcot, Westmeath, King's County, Chancery, Judge, Copping, the witnesses), so the hand is legible where it matters; the one word not settled is the Irish county, zoomed more than once. **Limits:** one copy of the will only; the 48th Foot's army lists and any Bath burial or monument were not looked at.",
+      "tags": [
+        "darcy",
+        "tna",
+        "ireland"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
