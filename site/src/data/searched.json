@@ -6237,6 +6237,32 @@
           "Joseph D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "State Library of Queensland — the catalogue record and image viewer for a photograph of a colonial gaol governor's family home, Newmarket, Brisbane",
+      "url": "https://collections.slq.qld.gov.au/viewer/IE260293",
+      "what": "Likenesses of Samuel Sneyd said to be at the State Library of Queensland (lead 26 of the research list)",
+      "when": "2 Dec 2026",
+      "outcome": "yield",
+      "got": "**One photograph, and it is not a portrait.** The Griffith University Harry Gentle Resource Centre page for Samuel Sneyd cites it. The Library's record is titled «Samuel Sneyd outside the family home Westwood, Newmarket, ca. 1880» (John Oxley Library; subjects gardens, Newmarket, people; digitised 2005, TIFF). Its original-version note says «photographic print : black & white ca. 1887, Negative number: 9467», two years after Samuel's death on 4 July 1885, so the title's date and the print's date do not agree. Looked at in the Library's viewer: a house with a verandah, a garden in front and a few small figures; no one can be picked out as him. Copyright: out of copyright, free to use without permission with the Library's attribution. The image was viewed only, not downloaded or copied. **Not found:** any portrait or likeness of him. A page of art listings the Griffith page cites (artpages.com.au) would not open, and the Library's catalogue was not searched for other items under his name.",
+      "tags": [
+        "sneyd",
+        "queensland",
+        "brisbane",
+        "web"
+      ],
+      "ev": [
+        [
+          "/gallery/",
+          "The State Library photograph of Westwood"
+        ]
+      ],
+      "for": [
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "Samuel Charles Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
