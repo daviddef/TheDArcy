@@ -6410,6 +6410,34 @@
         "tna",
         "pensions"
       ]
+    },
+    {
+      "src": "D'Alton, Illustrations, Historical and Genealogical, of King James's Irish Army List (the Internet Archive's scan): pp. 7, 11 and 528-530 read",
+      "url": "https://archive.org/details/illustrationshi00dalgoog",
+      "what": "The D'Arcy entry of King James's Irish army list of 1689 (printed pp. 528-530) and every other place the book names a D'Arcy: does it give a descent from the D'Arcys of Platten to Corbetstown, or any D'Arcy of the next century? (lead 15 of the research list)",
+      "when": "3 Dec 2026",
+      "outcome": "yield",
+      "logOnly": true,
+      "nobody": true,
+      "got": "**The book names a Thomas D'Arcy of Corbetstown, and says nothing about whose son he was.** On the printed page 530 (read on the page image) D'Alton lists those attainted in 1691 as «Nicholas D'Arcy, described as of Platten (who had been nominated an Alderman in King James's Charter to Drogheda), George D'Arcy his son, and Thomas D'Arcy of Corbetstown and Porterstown, County of Westmeath», and adds that claims were made at Chichester House in 1700 on the confiscations of Nicholas D'Arcy in Westmeath. The same page names, as officers of the army list, Nicholas D'Arcy, a Cornet in Lord Dongan's Dragoons (wounded at Derry), Thomas D'Arcy, a Quarter-Master in Sir Neill O'Neill's, and an unnamed Captain D'Arcy at Killeshandra. Read on the page image too: «George Darcy, Ensign» among the commissions of foot received by Sheridan between February 1685 and June 1687 (p. 11), and «Nicholas D'Arcy of Platten» in the list of the lay signers of the Catholic nobility and gentry's remonstrance of 1661 (the leaf before p. 8). Read in the text of the scan only, not on the page image: the heading «Lieutenant Edmund D'Arcy» (Clanricarde's infantry, p. 528), the statement that Sir John D'Arcy, Justiciary, married a second time, settled in Ireland «and became the founder of the family of Platten, from which the other D'Arcys of this country have branched» (p. 529), the Platten attainder of 1642 and the pension of 1685, and the army-list tables themselves. **Not in the book:** any statement that Thomas of Corbetstown belonged to the Platten family (the 1691 sentence puts the names side by side and no more), any D'Arcy of Corbetstown after 1700, any Robert, Constantine, Margaret or Francis D'Arcy, and any D'Arcy officer of the 1700s. The lead's hope, that the book settles a descent from Platten to Corbetstown after the attainders, is not met. **Terms:** the whole text of the scan (36 mentions of the name, indexed under D'Arcy at pp. 7, 11, 125, 478, 528) was searched for D'Arcy, Darcy, D'Arcey, Darcey, Dosey, Dossie and Dorsey; Dosey and Dossie do not occur (the Dorseys in a letter about beacons are a place, not the name). The rest of the mentions are the fourteenth-century Justiciary named in other families' entries, a subscriber, a claim by a Cicely Darcy, otherwise Evers, on an estate sold in 1703, and an aide-de-camp D'Arcy taken at sea on the way to Scotland in Prince Charles Edward's service; none is tied to the family. **Limits:** the scan's own text is the Google copy's OCR, in which Platten prints as «Flatten»; the readings above marked as read on the page image were checked at the scale of the whole page, not magnified; which edition the scan is was not checked.",
+      "tags": [
+        "darcy",
+        "ireland",
+        "platten"
+      ]
+    },
+    {
+      "src": "The Convert Rolls, 1703-1838: the National Archives of Ireland's genealogy site, the Findmypast and FamilySearch indexes, and the printed calendar on the Internet Archive",
+      "url": "https://archive.org/details/convertrollscale0000unse",
+      "what": "Convert Rolls entries for D'Arcy, 1730-1765, Meath and Westmeath: a Platten-line man who conformed to qualify for a King's commission (lead 15 of the research list)",
+      "when": "3 Dec 2026",
+      "outcome": "blocked",
+      "got": "**No entry was seen; no route to the rolls was open from here.** (1) The National Archives of Ireland's collections page says its genealogy microsites are «offline for an extended period while we rebuild them on a new, secure platform», which is why the site refused earlier. (2) The Findmypast copy («Ireland, Catholic Qualification & Convert Rolls 1701-1845») and (3) FamilySearch's collection 3499248 both sent the search to a sign-in page, in the in-app browser and, for Findmypast, in Chrome as well; no credentials were entered. Findmypast's sign-up page printed «135 results» for the surname Darcy with that dataset named in the address; they were not seen, and whether the dataset filter was applied was not checked, so the figure is not a finding. (4) The calendar printed in 2005 (O'Byrne, with Clare's annotated list of converts to 1778) is on the Internet Archive as a borrowable copy; its search-inside returned «Item not available» (HTTP 403) and no loan was taken. Nothing was worked around. **Only one term was typed anywhere: Darcy**, in the Findmypast and FamilySearch addresses; neither returned records. Nothing is known either way about a D'Arcy conformity. The rolls' originals were lost in 1922; the calendar is what survives.",
+      "tags": [
+        "darcy",
+        "ireland",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
