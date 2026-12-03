@@ -6396,6 +6396,20 @@
         "tna",
         "ireland"
       ]
+    },
+    {
+      "src": "The National Archives, Discovery — War Office officers' widows' pension registers (WO 25/3020-3058, 3122, 3995; WO 24/804-883; WO 42)",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/C4400858",
+      "what": "Margaret D'Arcy, widow (the 1768 St Paul's School entry's «Margaret D., widow, of Devereaux Court»; the Spitalfields will of 1795 names a Pay Office pension): is she in the army officers' widows' pension, bounty or certificate records? (lead 14 of the research list)",
+      "when": "3 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**Not found in the catalogue; the registers themselves were not opened, and cannot be from here.** WO 25/3020-3057 (Payment of Pensions to Widows of Full Pay and Half-Pay Officers, 1735-1778), WO 25/3122 (Index to Pensions, 1756-1809), WO 25/3995 (Register of annual bounty paid to deceased officers' widows, indexed, 1755-1816) and the yearly volumes WO 24/804-883 (Pensions to Widows, 1713-1829) are described only as volumes, with no names, and Discovery marks none of them digitised: they can be read only at Kew. The item-level entries in the same series (the application papers WO 25/3090-3108, WO 25/755-756, 797-811 and others) name no Margaret and no widow of the name. Typed in Discovery against WO 25, WO 24 and WO 42 in turn: Margaret D'Arcy, Margaret Darcy, D'Arcy, Darcy, D'Arcey, Darcey, Dosey, Dossie and Dorsey. The only D'Arcy items are men's service papers of 1792 or later (an Ensign of the 82nd and others), none tied to her; WO 42 has no item named for the family. Across all series, 1750 to 1800, the only entry about a Margaret D'Arcy is her will, PROB 11/1262/59 (two other catalogue entries matched the words, E4/37/1 and DDBC/9/22, estate and charity papers that were not opened and are not claimed). **The control:** the same searches return the other D'Arcy names in WO 25's item-level entries (the Ensign of 1792 and several later officers) and, across all series, her own will, so the catalogue's name search works for the family; it simply does not reach inside the pension volumes. **Not shown:** that she was an officer's widow at all; the Pay Office pension of her will could as well be a Navy, Ordnance or Chelsea pension. **The one digitised piece:** WO 42/74, the alphabetical index to the officers' certificates and papers (1755-1908); it is a download, and was not downloaded. **Limits:** catalogue only; no volume was read.",
+      "tags": [
+        "darcy",
+        "tna",
+        "pensions"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
