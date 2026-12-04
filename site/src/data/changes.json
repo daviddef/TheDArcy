@@ -4,6 +4,36 @@
  "lead": "This page is the archive's working record. Each entry is one research pass: the sources opened, what came out of them, and which pages of this site changed as a result. Where a pass produced an error that was later corrected, it says so and links to the correction rather than quietly editing the history.",
  "days": [
      {
+      "when": "4 December 2026",
+      "title": "Robert D'Arcy's plans at Kew: the Barbados plan of 1790, and the rank labels laid against the Roll",
+      "found": [
+       [
+        "Found",
+        "in the National Archives' catalogue, MPH 1/173, the plan the research list named and the first search missed: a ground plan and upper plan of the works proposed at Saint Ann's, Barbados, dated 29 July 1790 and signed by Lieutenant Colonel Andrew Frazer and Lieutenant Robert D'Arcy (formerly WO 78/1104). The title does not name him; searching the reference found it."
+       ],
+       [
+        "Found",
+        "six more entries for plans signed by a D'Arcy: Mahon harbour and Saint Philip's Castle on the surrender of 5 February 1782 (WO 78/400, signed «R D'Arcy», no rank given); a map of Mahon signed «R D'Arcy, Commanding Royal Engineer» on 18 November 1801 (WO 78/1017/2/7); six plans of Fort Pitt sent by «R D'Arcy, Major RE» for the estimates of 1805 (MPH 1/556); a plan of 9 May 1806 signed as Lieutenant Colonel (MPH 1/768); and seven Chatham plans of November 1813 signed «Col RE» (MPH 1/209). Also listed, and not read: five letters from «Lieut-Colonel R. D'Arcy» to the 2nd Earl of Chatham (PRO 30/8/366, undated in the catalogue)."
+       ],
+       [
+        "Corrected",
+        "the reading of Connolly's Roll on The Hornby Claim and in the confidence notes. The 29 April 1802 in his row (entry 203, page 10, read on the scan of the printed page) stands in the army columns, under Major, and was printed as his lieutenant-colonelcy; the regimental column reads Lieutenant-Colonel 1 March 1805, the Gazette's date. The Royal Military Calendar's 1 March 1803 now stands alone against the Gazette and the Roll."
+       ],
+       [
+        "Checked",
+        "the rank labels on the Kew plans against the Roll. «Major» in 1804 and 1805 is his army rank (he was a Captain in his corps until 1 March 1805); «Colonel» in 1820 and 1821 is his rank in the corps (he was Major General in the army from 12 August 1819). Two labels do not fit and stay open: a plan catalogued as signed «Major General» on 1 June 1816 (it shows «the late fire, March 1820», so 1816 is probably a slip for 1820), and a Barbados plan of 2 April 1800 signed «Lieutenant», when he was a Captain."
+       ],
+       [
+        "Not found",
+        "where he was from 1793 to 1797: no plan, and the Roll lists only «Portugal, 1798; Minorca, 1798» before the Minorca plans of 1799. The 277 catalogue results for «Robert D'Arcy» and the 87 for «D'Arcy Royal Engineers» were not read through."
+       ]
+      ],
+      "did": [
+       "PAGES CHANGED. /robert-family/ (the table of signed plans: seven entries added, the Saint Ann's wording corrected, a paragraph on the rank labels), /hornby/ (the rank table: army and corps ranks separated and the lieutenant-colonelcy corrected to 1 March 1805), /the-corps/ (the note on the two dates says the Roll agrees with the Gazette); the confidence note and the story's list of conflicts say the same.",
+       "NOT DONE. No plan was opened, and the two plans that would settle the open labels (1 June 1816 and 2 April 1800) were not looked at beyond their catalogue entries."
+      ]
+     },
+     {
       "when": "3 December 2026",
       "title": "The Session Papers index: no D'Arcy party, and a 1789 case on a Dunfermline Veitch's estate",
       "found": [

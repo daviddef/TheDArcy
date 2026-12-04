@@ -96,7 +96,7 @@
   "Robert's own parentage — and whether the CONSTANTINE D'ARCY born in 1759 and dead after 1778, whom the tree makes his brother by the same two parents, is a real sibling, this family's own Constantine duplicated and back-dated, or the Constantine D'Arcy appointed a military surveyor in 1775 (a second man of the name, whose parent was a lieutenant in the 95th). None of the three is established.",
   "Whether Richard was his son, which needs a baptism from a parish this archive has not yet identified.",
   "What became of the two ANNA MARIAS beyond the tree's dates — both died as children. Their three surviving sisters are now documented: JANE, CATHERINE and CHARLOTTE lived together in Brighton and died there between 1869 and 1876.",
-  "Where Robert was between 1792 and 1799. The plans date him at Barbados and Nassau until 1792 and at Minorca from 1799 (a Captain D'Arcy is there in 1798); nothing in the catalogue covers 1793 to 1797, which include Charlotte's birth at Lyme Regis. The letters behind the plans (the Board of Ordnance's WO 55 series) would say.",
+  "Where Robert was between 1792 and 1799. The plans date him at Barbados and Nassau until 1792 and at Minorca from 1799 (a Captain D'Arcy is there in 1798); nothing in the catalogue covers 1793 to 1797, which include Charlotte's birth at Lyme Regis, and Connolly's Roll lists «Portugal, 1798; Minorca, 1798» among his war services, which narrows the blank to 1793 to 1797 and nothing more. The letters behind the plans (the Board of Ordnance's WO 55 series) would say.",
   "And who ELIZABETH PITT was — living in Joseph's house in 1841, dying at Lymington in 1851, and sharing a surname that ran through four generations of this family. This is the one question the archive's own material could not help with.",
   "Where Jane, Catherine and Charlotte were in 1851, 1861 and 1871 — they are in the Brighton census in 1841 and in none of the three that follow, under any spelling."
  ],
@@ -122,10 +122,16 @@
   "hidden": "It has been invisible for fifty years because the Internet Archive catalogues it under the subject «Dorsey family», a mangling of D'Arcy. No search for the surname will ever surface it."
  },
  "stations": {
-  "lab": "Read on 2 December 2026, from The National Archives' catalogue",
-  "head": "Where his signed plans put him, 1785 to 1821",
-  "body": "Kew holds plans that Robert D'Arcy drew or signed, and its catalogue says on each what he called himself and sometimes where he was. Only the catalogue entries were read on 2 December 2026; the plans were not seen. In order they give this page the dated stations it lacked: Barbados from 1785, the Bahamas about 1790 to 1792, Minorca from 1799 to 1802, Chatham from 1804, Copenhagen in 1807 and Flushing in 1809.",
+  "lab": "Read on 2 and 4 December 2026, from The National Archives' catalogue",
+  "head": "Where his signed plans put him, 1782 to 1821",
+  "body": "Kew holds plans that Robert D'Arcy drew or signed, and its catalogue says on each what he called himself and sometimes where he was. Only the catalogue entries were read, on 2 and 4 December 2026; the plans were not seen. In order they give this page the dated stations it lacked: Minorca in 1782, Barbados from 1785, the Bahamas about 1790 to 1792, Minorca again from 1799 to 1802, Chatham from 1804, Copenhagen in 1807 and Flushing in 1809.",
   "rows": [
+   [
+    "5 February 1782",
+    "Minorca",
+    "A plan of Mahon harbour, Saint Philip's Castle and its surroundings showing where the Spanish batteries stood when the place surrendered on 5 February 1782, signed «R D'Arcy». The catalogue gives no rank and no first name; it is read as Robert because an Engineers officer of the name was at the siege of 1781-82 and the Roll of the Corps gives him «Minorca, 1781».",
+    "WO 78/400"
+   ],
    [
     "1785",
     "Barbados",
@@ -141,7 +147,7 @@
    [
     "22 February 1787",
     "Barbados",
-    "Two sheets of drawings of proposed fortifications between Maycock's Gully and a second place the catalogue's title cuts off, by Lieutenant Robert D'Arcy.",
+    "Two sheets of drawings of proposed fortifications between Maycock's Gully and the sea, near Saint Ann's Castle (sections and a plan), by Lieutenant Robert D'Arcy.",
     "MR 1/953"
    ],
    [
@@ -149,6 +155,12 @@
     "Barbados",
     "Carlisle Bay: a plan of sundry parcels of land in the parish, signed by Lieutenant Robert D'Arcy and by Lieutenant Colonel Andrew Frazer, Commanding Royal Engineer, West Indies.",
     "WO 78/2716"
+   ],
+   [
+    "29 July 1790",
+    "Barbados",
+    "Ground plan and upper plan of the works proposed at Saint Ann's to make the peninsula between Maycock's Gully, Saint Ann's Castle and Needham's Point a secure place of arms, with the proposed number and placing of guns; two sheets, signed by Lieutenant Colonel Andrew Frazer and by Lieutenant Robert D'Arcy. It did not come up in the search of 2 December, which typed places; searching its reference found it on 4 December.",
+    "MPH 1/173 (formerly WO 78/1104)"
    ],
    [
     "about 1790 to 1792",
@@ -163,10 +175,10 @@
     "MR 1/468"
    ],
    [
-    "5 December 1799 to 25 April 1801",
+    "5 December 1799 to 18 November 1801",
     "Mahon, Minorca",
-    "A plan of Fort George (apparently Saint Philip's Castle) signed by Captain R D'Arcy on 5 December 1799, and a plan of the entrance of the harbour of Mahon signed by Captain R D'Arcy on 25 April 1801, in a copy made on 14 October 1807.",
-    "WO 78/399, WO 78/401"
+    "A plan of Fort George (apparently Saint Philip's Castle) signed by Captain R D'Arcy on 5 December 1799; a plan of the entrance of the harbour of Mahon signed by Captain R D'Arcy on 25 April 1801, in a copy made on 14 October 1807; and a map of the town and harbour of Mahon signed «R D'Arcy, Commanding Royal Engineer» on 18 November 1801.",
+    "WO 78/399, WO 78/401, WO 78/1017/2/7"
    ],
    [
     "12 June 1802",
@@ -177,20 +189,20 @@
    [
     "2 April 1800",
     "Barbados",
-    "A casemate cut into the rock, signed by Lieutenant Robert D'Arcy and by William C Chambers. He is a Captain at Minorca either side of this date, so the catalogue's date or its rank may carry an older signature; not resolved.",
-    "MR 1/1062/2"
+    "A casemate cut into the rock, signed by Lieutenant Robert D'Arcy and by William C Chambers, 2 April 1800; a plan of the day before by F Chamberlaine (MR 1/1062/1) is endorsed, in the catalogue's words, «... From Lt. [Robert] D'Arcy». By Connolly's Roll he had been Captain-Lieutenant since 15 August 1793 and Captain since 3 March 1797, and he signed as Captain at Minorca on 5 December 1799 and 25 April 1801, so a Lieutenant's signature in April 1800 does not fit him: either the date is a slip (the catalogue's other Barbados plans signed as Lieutenant run from 1785 to 1791) or the signer is another officer. Not resolved; the plan was not opened.",
+    "MR 1/1062/1 and 2"
    ],
    [
     "27 May 1804 and 1805",
     "Chatham, Kent",
-    "A letter of 27 May 1804 from Lieutenant Thomas Cunningham is addressed to «Major D'Arcy, Commanding Royal Engineer»; a plan of 1805 is signed by Captain R D'Arcy. The catalogue gives him Major in 1804 and Captain in 1805, while the Ordnance announcement of 1 March 1805 described on Constantine's page makes him a Lieutenant-Colonel; the labels are not reconciled.",
-    "MFQ 1/1315/2, MFQ 1/1315/17"
+    "A letter of 27 May 1804 from Lieutenant Thomas Cunningham is addressed to «Major D'Arcy, Commanding Royal Engineer»; six plans of Fort Pitt sent to go with the Chatham estimates for 1805 are described as transmitted by «R D'Arcy, Major RE»; and a plan of 1805 is signed by Captain R D'Arcy. All three fit: by Connolly's Roll he was Major in the army from 29 April 1802 and stayed a Captain in his own corps until he became Lieutenant Colonel on 1 March 1805 (the Ordnance announcement described on Constantine's page). The catalogue dates the Captain plan only to 1805, so which side of 1 March it falls is not shown.",
+    "MFQ 1/1315/2, MFQ 1/1315/17; MPH 1/556"
    ],
    [
-    "1807 to 1811",
+    "1806 to 1812",
     "Chatham, Upnor and Brompton, Kent",
-    "Signed as Lieutenant Colonel R D'Arcy on 2 March and 23 May 1807, 24 June and 7 October 1808, 4 March 1809, 27 February 1810 and 12 January 1811; in 1807 an experiment on the strength of arches is credited to «Lieutenant Colonel D'Arcy and Captain Fenwick».",
-    "MFQ 1/1315/21-22, /25, /23, /28, /27, /29, /18-20, /31-32"
+    "Signed as Lieutenant Colonel R D'Arcy on 9 May 1806 (a copy of the plan of the new Royal Artillery barracks), 2 March and 23 May 1807, 24 June and 7 October 1808, 4 March 1809, 27 February 1810 and 12 January 1811; in 1807 an experiment on the strength of arches is credited to «Lieutenant Colonel D'Arcy and Captain Fenwick»; four plans of the defences on Saint Margaret's Heights are endorsed «Projected works by Lieutenant Colonel D'Arcy, 1809»; and two plans for the Chatham estimate of 1813 are signed Lieutenant Colonel D'Arcy in October 1812. A sketch filed with them is endorsed «Col D'Arcy», which looks like shorthand: by Connolly's Roll he was a Lieutenant Colonel until 4 June 1813.",
+    "MPH 1/768; MFQ 1/1315/21-22, /25, /23, /28, /27, /29, /18-20, /31-32; MPHH 1/588; MPHH 1/585/4-5 and 7"
    ],
    [
     "30 August 1807",
@@ -205,13 +217,20 @@
     "MFQ 1/448/1, WO 78/937, WO 78/938"
    ],
    [
+    "November 1813",
+    "Chatham, Kent",
+    "Seven plans signed «R d'Arcy, Col RE»: the works at Saint Margaret's, Chatham dockyard and its defences, Saint Mary's Creek and battery, the defensible guardhouse at Delce Lane (two) and the new gunwharf (a plan and a section of its wall). Colonel after 4 June 1813, in the army by brevet and, from 21 July, in his corps.",
+    "MPH 1/209/1, 2, 4, 5, 6, 7, 8"
+   ],
+   [
     "1816 to 1821",
     "Chatham, Kent",
-    "Signed as Major General R D'Arcy on 1 June 1816 and 23 December 1819; as Colonel D'Arcy on 13 July 1818, in January, April and the rest of 1819 and 1820, on 1 February and 13 April 1821, mostly with Board of Ordnance correspondence about the Chatham lines, roads and Ordnance land. The catalogue's rank moves between Major General and Colonel across these years; not resolved.",
-    "MFQ 1/1280/5, /2, /8, /6, /15, /19, /20, /7, /10; MR 1/553/3"
+    "Signed as Colonel R D'Arcy in June 1816, on 13 July 1818 and on 18 January 1819, with a letter of 22 April 1819 from Colonel D'Arcy, mostly with Board of Ordnance correspondence about the Chatham lines, roads and Ordnance land; as Major General on 23 December 1819 (two plans); and as Colonel again on 1 February and 13 April 1821. A plan catalogued as signed by Major General R D'Arcy and «dated 1 June 1816» shows «the late fire, March 1820», so it was drawn after that fire and the year 1816 is probably a slip for 1820 (an inference; the plan was not opened). Colonel in 1820 and 1821 is his rank in the corps: by then he was Major General in the army, and his will of 1827 is described as that of «Major General in the Army and Colonel of the Royal Engineers».",
+    "MFQ 1/1280/16-17, /2, /15, /8, /6, /19, /20, /7, /10, /5; MR 1/553/3; PROB 11/1728/64"
    ]
   ],
-  "means": "This answers the question the open list asked. A plan he signed as a Lieutenant is dated at Barbados in 1785, and Constantine was christened at St Michael there on 18 February 1786, so Robert was on the island by 1785, a little earlier than this page had it. Plans of 1786, 1787, 1789 and 1791 keep him there through the births of Jane in December 1787 and Catherine in December 1789. The Bahamas plans (about 1790, 1791 and 1792) overlap the Barbados plan of 1 July 1791; the catalogue does not say which island he was on when each was drawn. The second Anna Maria was born at Portsmouth in October 1792, so «home by 1792» is true of the family, but his Nassau plans run into 1792 and do not show him home. The next dated place is Minorca: a Captain D'Arcy, Royal Engineers, at Citadella in November 1798 (Connolly's history of the Sappers and Miners, which gives no forename), then Robert's own plans of December 1799 and April 1801, and the 1802 copy of orders that carry Captain D'Arcy of the Royal Engineers and his family to Gibraltar. The years 1793 to 1797, including Charlotte's birth at Lyme Regis in October 1794, are still blank. The catalogue does not say which plans he drew himself and which he only signed.",
-  "chip": "catalogue entries read, plans not seen"
+  "means": "This answers the question the open list asked. A plan he signed as a Lieutenant is dated at Barbados in 1785, and Constantine was christened at St Michael there on 18 February 1786, so Robert was on the island by 1785, a little earlier than this page had it. Plans of 1786, 1787, 1789, 29 July 1790 and 1791 keep him there through the births of Jane in December 1787 and Catherine in December 1789. The Bahamas plans (a general map put at 1790 by the catalogue, and plans of 1791 and 1792) overlap the Barbados plan of 1 July 1791; the catalogue does not say which island he was on when each was drawn. The second Anna Maria was born at Portsmouth in October 1792, so «home by 1792» is true of the family, but his Nassau plans run into 1792 and do not show him home. The next dated place is Minorca: a Captain D'Arcy, Royal Engineers, at Citadella in November 1798 (Connolly's history of the Sappers and Miners, which gives no forename), then Robert's own plans of December 1799 and April 1801, and the 1802 copy of orders that carry Captain D'Arcy of the Royal Engineers and his family to Gibraltar. The years 1793 to 1797, including Charlotte's birth at Lyme Regis in October 1794, are still blank. The catalogue does not say which plans he drew himself and which he only signed.",
+  "chip": "catalogue entries read, plans not seen",
+  "ranks": "The rank labels this page left unreconciled on 2 December come out when they are laid against Connolly's Roll (page 10, entry 203, read on the scan of the printed page on 4 December). In the Roll's regimental columns he is Lieutenant on 1 October 1784, Captain-Lieutenant on 15 August 1793, Captain on 3 March 1797, Lieutenant Colonel on 1 March 1805 and Colonel on 21 July 1813; in its army columns, Major on 29 April 1802, Colonel on 4 June 1813 and Major General on 12 August 1819. (The 1820 Royal Military Calendar prints «Captain» for 15 August 1793; either way he was not a Lieutenant after 1793.) So «Major» in 1804 and 1805 is his army rank while he was still a Captain in the Engineers, and «Colonel» in 1820 and 1821 is his rank in the Engineers while he was a Major General in the army. Two labels still do not fit and stay open: the plan said to be of 1 June 1816, and the Barbados plan said to be of April 1800, signed Lieutenant."
  }
 }

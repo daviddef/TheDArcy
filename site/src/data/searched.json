@@ -6438,6 +6438,42 @@
         "ireland",
         "web"
       ]
+    },
+    {
+      "src": "The National Archives' catalogue: MPH 1/173 and the rank labels on plans signed by a D'Arcy of the Royal Engineers, with Connolly's Roll of Officers, p. 10, on the Internet Archive",
+      "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C4561980/",
+      "what": "MPH 1/173 (named in the research list but not found on 2 December) and the conflicting rank labels on Robert D'Arcy's plans, laid against Connolly's Roll (lead 16, second pass)",
+      "when": "4 Dec 2026",
+      "outcome": "yield",
+      "got": "**Catalogue entries read; no plan was opened.** MPH 1/173, found by searching its reference (the title names no D'Arcy; the description does): ground plan and upper plan of the works proposed at Saint Ann's, Barbados, 29 July 1790, signed by Lieutenant Colonel Andrew Frazer and Lieutenant Robert D'Arcy; former reference WO 78/1104. Also read: MR 1/953's full description (fortifications between Maycock's Gully and the sea, near Saint Ann's Castle; the page's «title cuts off» was the search results' truncation, not the catalogue's); WO 78/400 (Mahon harbour and Saint Philip's Castle on the surrender of 5 February 1782, signed «R D'Arcy», no rank); WO 78/1017/2/7 (Mahon, signed «R D'Arcy, Commanding Royal Engineer», 18 November 1801); MPH 1/556 (Fort Pitt plans for 1805 by «R D'Arcy, Major RE»); MPH 1/768 (9 May 1806, Lt Colonel); MPHH 1/588, 1/585 and MPH 1/209/1-8 (1809, October 1812, November 1813); MFQ 1/1280/16-17 (Colonel, June 1816). **Ranks:** Connolly and Edwards's Roll, entry 203, page 10, read on the scan of the printed page: Lieutenant 1 October 1784, Captain-Lieutenant 15 August 1793, Captain 3 March 1797, Lieutenant Colonel (Engineers) 1 March 1805, Colonel (Engineers) 21 July 1813; army Major 29 April 1802, Colonel 4 June 1813, Major General 12 August 1819. The Royal Military Calendar's 1 March 1803 for the lieutenant-colonelcy stands alone against the Roll and the Gazette. «Major» on the 1804-05 plans is his army rank; «Colonel» on the 1820-21 plans is his corps rank. **Corrected on the site:** /hornby/, the confidence note and the story's list of conflicts had read the Roll's army-Major date (29 April 1802) as the lieutenant-colonelcy. **Still open:** MFQ 1/1280/5, catalogued as signed Major General and dated 1 June 1816, which shows «the late fire, March 1820» (so probably 1820; an inference); MR 1/1062/2, a Barbados plan of 2 April 1800 signed Lieutenant when he was a Captain (a slip of date or another officer). **Searched** with the terms D'Arcy and «Robert D'Arcy» typed in the catalogue's beta search (no variant spelling was typed): the reference MPH 1/173, and D'Arcy with Royal Engineers, Barbados, Nassau, Bahamas, Minorca, Mahon, Gibraltar, Portugal, Lisbon, Copenhagen, Walcheren, Flushing, Zeeland and Chatham (all results read for the narrow searches; the broad ones, 87 and 277 results, not read through). Five letters from «Lieut-Colonel R. D'Arcy» to the 2nd Earl of Chatham are listed in PRO 30/8/366 (undated; not read).",
+      "tags": [
+        "darcy",
+        "royal-engineers",
+        "barbados",
+        "minorca",
+        "chatham",
+        "web"
+      ],
+      "ev": [
+        [
+          "/robert-family/",
+          "Where his signed plans put him, 1782 to 1821"
+        ],
+        [
+          "/hornby/",
+          "The rank table, corrected"
+        ],
+        [
+          "/the-corps/",
+          "The two dates for the lieutenant-colonelcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/robert-d-arcy/",
+          "Robert D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
