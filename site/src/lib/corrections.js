@@ -87,6 +87,9 @@ export const CORRECTIONS = {
   "g-norman-d-arcy": {
     died: ["15 January 1876", "the tree says 1870, the year before the marriage it records for him and two years before a daughter\u2019s birth. The Queensland index registers the death of George Norman Joseph D'Arcy, son of Robert West D'Arcy and Annie Hewish Adams, on that day (1876/B/10332). The index was read, not the certificate", "/searched"],
   },
+  "richard-wellesley-d-arcy": {
+    died: ["13 May 1857, at St Helier, Jersey", "the tree says 1859. The Saint James\u2019s Chronicle of 23 May 1857 prints \u00abMay 13, at St. Helier\u2019s, Jersey, Richard, third son of the late Lieut. Col. D\u2019Arcy, Royal Artillery, and Lady Catherine, sister of the present Earl De La Warr, aged 33\u00bb, which fits the tree\u2019s birth of 23 January 1824. The Milford history society gives 1857 too. This archive held the notice on the Joseph D\u2019Arcy page and left the person page at the tree\u2019s year", "/joseph-darcy"],
+  },
   "robert-d-arcy": {
     born: ["by 1758, and probably earlier", "the tree says 1751 in North Yorkshire. The 1751 is arithmetic from an age on a burial register, not a birth record, and nothing places him in Yorkshire", "/hornby"],
   },
@@ -150,6 +153,21 @@ export const CAUTIONS = {
     head: "The birth year and the marriage sit badly together.",
     text: "A birth in 1840 would make her thirteen or fourteen at the marriage of 6 May 1854. The year of birth is the family tree\u2019s alone, no baptism or census entry for her has been read, and it is the figure to doubt first. It is printed as the tree has it.",
     links: [["/murdoch", "The Murdochs"]],
+  },
+  "john-hyde-d-arcy": {
+    head: "The place of death may be wrong.",
+    text: "The family tree gives Lymington, with the year 1852 and no day. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one John Hyde Darcy (no apostrophe) in the June quarter of 1852, in the Southampton district, volume 2c, page 18, and no age shown; the Milford history society also says Southampton. That the entry is this man is an inference from the two given names, the surname and the year. No certificate has been read. It is printed as the tree has it.",
+    links: [["/joseph-darcy", "The family"]],
+  },
+  "josephine-d-arcy": {
+    head: "The place of death may be wrong.",
+    text: "The family tree gives London, on 5 November 1903. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one Josephine Anderson in the December quarter of 1903 with an age of 70, in the South Stoneham district (volume 2c, page 26), and no other of that name and age. The district takes in Hound, the parish of Netley, where the Milford history society says she died on that day; she married a Lieutenant-Colonel Thomas Anderson in 1858. The tree has her born on 6 July 1834, which makes 69, so the age is a year out. No certificate has been read. It is an inference, and the page prints the tree\u2019s place.",
+    links: [["/joseph-darcy", "The family"]],
+  },
+  "joseph-william-d-arcy": {
+    head: "The place and the year of death may be wrong.",
+    text: "The family tree gives Brentwood, in Middlesex, in 1882; Brentwood is in Essex. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one Joseph William D\u2019Arcy, aged 42, in the December quarter of 1883, in the Brentford district of Middlesex (volume 3a, page 44), and none of that name from 1880 to 1884 under D\u2019Arcy besides it. The tree\u2019s birth, 5 January 1840, would make him 43 that December, so the age is a year out. It may be this man, and \u00abBrentwood\u00bb may be a slip for \u00abBrentford\u00bb; neither is shown. No certificate has been read. The page prints the tree\u2019s year and place.",
+    links: [["/joseph-darcy", "The family"]],
   },
   "anna-maria-d-arcy-1792": {
     head: "The death and the marriage above cannot both be right.",

@@ -4,6 +4,29 @@
  "lead": "This page is the archive's working record. Each entry is one research pass: the sources opened, what came out of them, and which pages of this site changed as a result. Where a pass produced an error that was later corrected, it says so and links to the correction rather than quietly editing the history.",
  "days": [
      {
+      "when": "11 December 2026",
+      "title": "The Milford questions, first answers from the free indexes; and where the 39th Foot was in 1816",
+      "found": [
+       [
+        "Found",
+        "the Saint James's Chronicle notice of 23 May 1857 on Richard Wellesley D'Arcy was already on the Joseph D'Arcy page, but his own page still printed the tree's 1859. He died on 13 May 1857 at St Helier, Jersey, aged 33, and the Milford history society was right."
+       ],
+       [
+        "Found",
+        "in the GRO death index on FreeBMD, three entries that fit the society's account better than the tree's: John Hyde Darcy, June quarter 1852, Southampton (the tree says Lymington); Josephine Anderson, aged 70, December quarter 1903, South Stoneham, the district that takes in Netley (the tree says London); and a Joseph William D'Arcy aged 42, December quarter 1883, Brentford (the tree says Brentwood, 1882). They are index entries, not certificates, and each person page now says so under the tree's own words."
+       ],
+       [
+        "Found",
+        "in the printed history of the 39th Foot, that the regiment was in the Pas-de-Calais from December 1815 to October 1818, and in an April 1816 distribution that its headquarters stood at «Bethincourt» with eighteen detachments, around St Pol. The 1816 death notice «at Duval, in France» falls within that area; Diéval, near Saint-Pol, is a candidate for the place and no more."
+       ]
+      ],
+      "did": [
+       "Added three cautionary notes to person pages and one correction (Richard Wellesley D'Arcy's death year); no date or place in the tree was changed.",
+       "Wrote three rows in the search log, one of them a blocked row: the digitised registers of the Pas-de-Calais are offline.",
+       "Not done: Frank Hyde D'Arcy's birth at Madeira (the society says 1839, the tree 14 December 1838), which no free index here covers; Trove's search stopped answering during the session and the New South Wales years wait on it."
+      ]
+     },
+     {
       "when": "4 December 2026",
       "title": "Robert D'Arcy's plans at Kew: the Barbados plan of 1790, and the rank labels laid against the Roll",
       "found": [
