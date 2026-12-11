@@ -41,7 +41,7 @@ export const CORRECTIONS = {
     bornPlace: ["Windsor, Brisbane", "the tree says Rockhampton. His own Service and Casualty Form gives Windsor, Brisbane", "/great-war"],
   },
   "george-pitt-d-arcy-1783": {
-    born: ["1780 or 1783 — unresolved", "the tree says 18 February 1783. Every one of the six 1849 death notices gives his age as 69, which puts his birth about 1780. The archive has no register for either and publishes the conflict rather than choosing", "/australia"],
+    born: ["1780 or 1783 — unresolved", "the tree says 18 February 1783. The six colonial death notices of 1849 give his age as 69, which puts his birth about 1780; the notices printed in Britain (Spectator, Gentleman's Magazine, Annual Register, Albion) give 66, or «in his 67th year», which is 1783. The archive has no register for either and publishes the conflict rather than choosing", "/australia"],
     bornPlace: ["unknown — Portsmouth or the West Indies", "the tree offers both, joined by \u201cor\u201d, which is the tree admitting it does not know", "/australia"],
     burial: ["Parramatta, New South Wales — the exact ground is not established", "the tree says only \u201cAustralia\u201d", "/australia"],
   },
