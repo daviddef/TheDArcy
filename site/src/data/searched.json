@@ -6556,6 +6556,52 @@
           "Joseph William D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Alumni Oxonienses 1715-1886 (volume 4) on the Internet Archive, and the Cambridge alumni database (Venn): a clergyman of the Veitch family of Eliock",
+      "url": "https://archive.org/details/alumnioxonienses04univuoft",
+      "what": "Is the Reverend of Maida Hill who proved a will of 1863 the Veitch of the Hornby page, born in 1801? (the Maida Hill question, lead 27 follow-up)",
+      "when": "11 Dec 2026",
+      "outcome": "yield",
+      "got": "**Very probably the same man.** Foster's volume 4, read in the Internet Archive's page text, has one entry that fits: «Veitch, William Douglas, 2s. Henry, of Sanquhar, co. Dumfries, arm. Balliol Coll., matric. 23 March, 1820, aged 18; B.A. 1823, M.A. 1826, vicar of St. Saviour's, Paddington, 1862-73, died 4 Sep., 1884.» The age at matriculation fits a birth on 5 August 1801 (the Snell Exhibitions book already read, which calls him second son of Lieutenant-Colonel Henry Veitch of Eliock), and a vicar of Paddington from 1862 is the Reverend of Maida Hill who proved a will in 1863. The same volume has his son: «Veitch, Henry (George John), 1s. William Douglas, of Sopley, Hants, cler. Balliol Coll., matric. 16 June, 1852, aged 18 … of Eliock … vicar of Kilmersdon, Somerset, 1864.» That fits the eldest son, born at Sopley in September 1833, already on the site; whether the father lived at Sopley before Paddington is not stated in either entry. The one other Andrew Veitch in the volume (of Alford, Lincolnshire) is a different man. **Not shown:** why a Veitch was executor for Joseph D'Arcy's widow, or any connection to the D'Arcys beyond the executorship. **Cambridge:** the Venn database (to 1900) has three entries for the surname Veitch, none a William, and none under Veatch or Vietch (typed in turn, with Vetch, which is not this family), so he was not at Cambridge; the control is that the same search returns the three Veitch entries.",
+      "tags": [
+        "veitch",
+        "eliock",
+        "oxford-alumni",
+        "archive-org",
+        "web"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Museums of History NSW — the Colonial Secretary's letters received 1826-1894: the printed name index to the letters, for D'Arcy and Darcy",
+      "url": "https://mhnsw.au/indexes/colonial-secretary/colonial-secretary-letters-received-1826-1896/",
+      "what": "Does the index list letters about a Major D'Arcy of the 39th (Illawarra police magistrate, 1828-29; Cook's River, 1832) or his family? (lead 5 of the research list)",
+      "when": "11 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**No letter indexed under a Major D'Arcy, or under his wife or children.** The index (190,655 entries) was searched by the page's own filter for D'Arcy (11 results, read in full) and Darcy (50 results over five pages, read in full; the filter matches both spellings). For 1826 to 1849 the D'Arcy and Darcy entries are named Margaret (1827, Lady Rowena), George D'Arcy and J Darcy (both 1830, «Agamemnon»), Michael, Burton, Lawrence (Appin, 1845), William, James, Thomas, Mary, John, Catherine and F R, with places such as Wisemans Ferry, Appin, Pockataroo and Hartley; none is described as a Major, a magistrate, Illawarra, Cook's River or the 39th. The 1830 «George D'Arcy» entry, letter 30/6233, was not opened and may be the Major or another man; nothing in its description says. **Terms typed:** D'Arcy and Darcy (the surname catalogue's D'Arcy family; D'Arcey, Dosey and Dossie are not likely in this index and were not typed). **The control:** the same filter returns the 1830 and later D'Arcy entries under both spellings, so it reaches the surname; the nil is about this index, which names the people a letter concerns and not every writer or recipient, and so says nothing about the Major's own letters as a magistrate. **Not searched:** the main-series and land indexes' own pages (the land index's address was a guess and returned no table).",
+      "tags": [
+        "darcy",
+        "nsw",
+        "colonial-secretary",
+        "web"
+      ]
+    },
+    {
+      "src": "Trove (National Library of Australia): newspaper search for a Major D'Arcy of the 39th in New South Wales, 1826-1849",
+      "url": "https://trove.nla.gov.au/search/category/newspapers",
+      "what": "The Sydney, Parramatta and Illawarra newspapers on the Major's police magistracy, estate, family and affairs (lead 5 of the research list)",
+      "when": "11 Dec 2026",
+      "outcome": "blocked",
+      "got": "**One search ran, then the service stopped answering.** The first query of the day (\"Major D'Arcy\" with Illawarra, newspapers) returned 33 results and its first page was read (the Australian of 6 March 1829, the Monitor of 9 and 11 August 1828 and the Sydney Gazette of 3 November 1828 name a Major D'Arcy at Illawarra; Bell's Life of 18 November 1854 a «late Major D'Arcy, 39th Regiment»; the Government Gazette of 15 August 1832 an assignment to a Major D'Arcy at Cook's River). Every later search, including that same query, returned HTTP 500 from Trove's search service in the browser, over several hours, with and without date limits and in the older address form. Nothing was worked around. No article was opened; the articles named above are search snippets only.",
+      "tags": [
+        "darcy",
+        "nsw",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

@@ -5,7 +5,7 @@
  "days": [
      {
       "when": "11 December 2026",
-      "title": "The Milford questions, first answers from the free indexes; and where the 39th Foot was in 1816",
+      "title": "The Milford questions, first answers from the free indexes; the Maida Hill Veitch; where the 39th Foot was in 1816",
       "found": [
        [
         "Found",
@@ -18,12 +18,16 @@
        [
         "Found",
         "in the printed history of the 39th Foot, that the regiment was in the Pas-de-Calais from December 1815 to October 1818, and in an April 1816 distribution that its headquarters stood at «Bethincourt» with eighteen detachments, around St Pol. The 1816 death notice «at Duval, in France» falls within that area; Diéval, near Saint-Pol, is a candidate for the place and no more."
+       ],
+       [
+        "Found",
+        "in Foster's Alumni Oxonienses, volume 4, a William Douglas Veitch, second son of Henry Veitch of Sanquhar, matriculated at Balliol on 23 March 1820 aged 18, vicar of St Saviour's, Paddington, 1862-73, died 4 September 1884: very probably the Reverend of Maida Hill who proved Katherine Lucy Eliza D'Arcy's will in 1863, and the Veitch of the Hornby page. His eldest son, of Sopley, is in the same volume."
        ]
       ],
       "did": [
        "Added three cautionary notes to person pages and one correction (Richard Wellesley D'Arcy's death year); no date or place in the tree was changed.",
-       "Wrote three rows in the search log, one of them a blocked row: the digitised registers of the Pas-de-Calais are offline.",
-       "Not done: Frank Hyde D'Arcy's birth at Madeira (the society says 1839, the tree 14 December 1838), which no free index here covers; Trove's search stopped answering during the session and the New South Wales years wait on it."
+       "Wrote six rows in the search log: three finds, a nil in the Colonial Secretary's letters index (a name index, which says nothing about the Major's own letters), and two blocked rows (the Pas-de-Calais registers are offline; Trove's search service returned HTTP 500 for every query after the first).",
+       "Not done: the New South Wales newspaper sweep (Trove is down); Frank Hyde D'Arcy's birth at Madeira (the society says 1839, the tree 14 December 1838), which no free index here covers."
       ]
      },
      {
