@@ -2550,36 +2550,6 @@
 ]
 },
 {
-"a": "George Pitt D'Arcy",
-"aSlug": "george-pitt-d-arcy-1783",
-"b": "Maria (Catherine) Whiite",
-"bSlug": "maria-catherine-whiite",
-"married": "ABT 1819",
-"place": "County Wicklow, Ireland",
-"sort": [
-1819,
-99,
-99
-],
-"kids": [
-{
-"name": "Charlotte Maria D'Arcy",
-"slug": "charlotte-maria-d-arcy-1825",
-"life": "1825–1854"
-},
-{
-"name": "Catherine Maria D'Arcy",
-"slug": "catherine-maria-d-arcy",
-"life": "1827–1900"
-},
-{
-"name": "George Lindsay D'Arcy",
-"slug": "george-lindsay-d-arcy",
-"life": "1829–1901"
-}
-]
-},
-{
 "a": "Robert West D'Arcy",
 "aSlug": "robert-west-d-arcy",
 "b": "Annie Hewish Adams",
@@ -2606,6 +2576,36 @@
 "name": "Elizabeth Eleanor D'Arcy",
 "slug": "elizabeth-eleanor-d-arcy",
 "life": "1852–1928"
+}
+]
+},
+{
+"a": "George Pitt D'Arcy",
+"aSlug": "george-pitt-d-arcy-1783",
+"b": "Maria (Catherine) Whiite",
+"bSlug": "maria-catherine-whiite",
+"married": "30 OCT 1820",
+"place": "Turlough, near Castlebar, County Mayo, Ireland",
+"sort": [
+1820,
+10,
+30
+],
+"kids": [
+{
+"name": "Charlotte Maria D'Arcy",
+"slug": "charlotte-maria-d-arcy-1825",
+"life": "1825–1854"
+},
+{
+"name": "Catherine Maria D'Arcy",
+"slug": "catherine-maria-d-arcy",
+"life": "1827–1900"
+},
+{
+"name": "George Lindsay D'Arcy",
+"slug": "george-lindsay-d-arcy",
+"life": "1829–1901"
 }
 ]
 },
@@ -5225,7 +5225,7 @@
 {
 "name": "Jeffrey Murdoch",
 "slug": "jeffrey-murdoch",
-"life": ""
+"life": "1955–2026"
 },
 {
 "name": "Jan Murdoch",
@@ -5265,6 +5265,31 @@
 {
 "name": "Angelo Falco",
 "slug": "angelo-falco",
+"life": ""
+}
+]
+},
+{
+"a": "Jeffrey Murdoch",
+"aSlug": "jeffrey-murdoch",
+"b": "Robyn Searle",
+"bSlug": "robyn-searle",
+"married": "",
+"place": "",
+"sort": [
+1955,
+99,
+99
+],
+"kids": [
+{
+"name": "Amy Murdoch",
+"slug": "amy-murdoch",
+"life": ""
+},
+{
+"name": "Sarah Murdoch",
+"slug": "sarah-murdoch",
 "life": ""
 }
 ]
@@ -5960,5 +5985,5 @@
 ]
 }
 ],
-"n": 210
+"n": 211
 }
