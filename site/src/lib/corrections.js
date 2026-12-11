@@ -87,6 +87,9 @@ export const CORRECTIONS = {
   "g-norman-d-arcy": {
     died: ["15 January 1876", "the tree says 1870, the year before the marriage it records for him and two years before a daughter\u2019s birth. The Queensland index registers the death of George Norman Joseph D'Arcy, son of Robert West D'Arcy and Annie Hewish Adams, on that day (1876/B/10332). The index was read, not the certificate", "/searched"],
   },
+  "joseph-william-d-arcy": {
+    born: ["5 January 1841", "the tree says 5 January 1840, the right day and month a year early. The Gentleman's Magazine of February 1841 prints among its births «Jan. 5. At Priestlands, near Lymington, the wife of Lieut.-Col. D\u2019Arcy, K.L.S. a son»; the 1841 census household at Priestlands, taken that June, lists a Joseph aged 0; and the GRO index of deaths has a Joseph William D\u2019Arcy aged 42 in the December quarter of 1883, which a January 1841 birth fits and a January 1840 birth does not. That it is this son rests on the day and month, the house and the name", "/joseph-darcy"],
+  },
   "richard-wellesley-d-arcy": {
     died: ["13 May 1857, at St Helier, Jersey", "the tree says 1859. The Saint James\u2019s Chronicle of 23 May 1857 prints \u00abMay 13, at St. Helier\u2019s, Jersey, Richard, third son of the late Lieut. Col. D\u2019Arcy, Royal Artillery, and Lady Catherine, sister of the present Earl De La Warr, aged 33\u00bb, which fits the tree\u2019s birth of 23 January 1824. The Milford history society gives 1857 too. This archive held the notice on the Joseph D\u2019Arcy page and left the person page at the tree\u2019s year", "/joseph-darcy"],
   },
@@ -166,7 +169,7 @@ export const CAUTIONS = {
   },
   "joseph-william-d-arcy": {
     head: "The place and the year of death may be wrong.",
-    text: "The family tree gives Brentwood, in Middlesex, in 1882; Brentwood is in Essex. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one Joseph William D\u2019Arcy, aged 42, in the December quarter of 1883, in the Brentford district of Middlesex (volume 3a, page 44), and none of that name from 1880 to 1884 under D\u2019Arcy besides it. The tree\u2019s birth, 5 January 1840, would make him 43 that December, so the age is a year out. It may be this man, and \u00abBrentwood\u00bb may be a slip for \u00abBrentford\u00bb; neither is shown. No certificate has been read. The page prints the tree\u2019s year and place.",
+    text: "The family tree gives Brentwood, in Middlesex, in 1882; Brentwood is in Essex. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one Joseph William D\u2019Arcy, aged 42, in the December quarter of 1883, in the Brentford district of Middlesex (volume 3a, page 44), and none of that name from 1880 to 1884 under D\u2019Arcy besides it. The tree\u2019s birth, 5 January 1840, would make him 43 that December; with the birth corrected to 5 January 1841 (a printed birth notice, above) the age fits. It is probably this man, and \u00abBrentwood\u00bb may be a slip for \u00abBrentford\u00bb; neither is shown. No certificate has been read. The page prints the tree\u2019s year and place.",
     links: [["/joseph-darcy", "The family"]],
   },
   "anna-maria-d-arcy-1792": {
