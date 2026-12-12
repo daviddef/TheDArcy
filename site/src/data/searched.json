@@ -6751,6 +6751,62 @@
         "corbetstown",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the New South Wales Government Gazette, the Maitland Mercury, the Sydney Morning Herald and the Sydney Chronicle, October 1847 to July 1849",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Pitt%20D%27Arcy%22",
+      "what": "Trove's search came back after being down (research week): George Pitt D'Arcy's insolvency of 1847, and the notices of his own death and of his brother's, read as plain article text",
+      "when": "12 Dec 2026",
+      "outcome": "yield",
+      "got": "**The debt behind the obituary's hint is on paper, and a Sydney notice calls Joseph his brother.** Trove's search for the exact name returned 78 newspaper articles; I read the text of ten of them, and one more only as Trove's own excerpt (the 1875 notice). (1) **Sequestration on 28 October 1847:** the Government Gazette of 2 November 1847, p. 1211: «In the Insolvent Estate of George Pitt D'Arcy of Marsden-street, Parramatta, gentleman», placed under sequestration by order of the Chief Justice; first meeting 12 November; official assignee John Morris. The Maitland Mercury of 3 November: debts £224 12s 10½d, assets «personal property, £5», deficiency £219 12s 10½d; the Sydney Chronicle of 30 October agrees. The Sydney Morning Herald and the Australian of 13 and 16 November: ten claims proved at the first meeting, he did not attend, adjourned to the 29th. The Sydney Morning Herald of 30 November: at the adjourned meeting he offered £60 a year until his debts were paid, which was refused, and the assignee was told to sell the furniture and wearing apparel in the sheriff's bailiff's inventory. (2) **Brother:** the Sydney Morning Herald of 31 July 1848, Family Notices: «At Home Mead, Lemington, Hants, on the 7th February last, Lieutenant-Colonel D'Arcy, late R. H. Artillery, brother to Major D'Arcy, of Parramatta» (agreeing with the death at Home Mead on 7 February 1848 the Standard printed). (3) **His death:** the Sydney Morning Herald of 24 July 1849 printed «22nd April» for the 22nd of July and corrected it on 26 July; the Maitland Mercury of 28 July and the Colonial Times of 17 August agree on «aged 69». (4) **A son:** the Brisbane Courier of 21 September 1875 calls Frederick Robert D'Arcy, licensed surveyor, «eldest son of the late Major George Pitt D'Arcy». The other 67 results were not opened; the later ones (1875 to 1931) concern his sons and a grandson. Spelling searched: «Pitt D'Arcy» as an exact phrase; the OCR garbles the name (D'Aroy, D'Areyy) in places, so garbled prints would be missed.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "parramatta",
+        "insolvency",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/australia/",
+          "The obituary, and what it does not quite say"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Sydney Morning Herald (5 August 1846, 25 July 1849) and the Maitland Mercury (2 August 1848), found by the phrase «Major D'Arcy» with Parramatta",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta",
+      "what": "A Major D'Arcy at Parramatta, 1828 to 1849 (research week, Trove working again): the marriage of his youngest daughter, and the inquest on his death, as printed",
+      "when": "12 Dec 2026",
+      "outcome": "yield",
+      "got": "**The marriage of 31 July 1846, the inquest of 23 July 1849, and a second printing of the brothers' notice.** Trove returned 152 articles for «Major D'Arcy» with Parramatta; many are about Major D'Arcy Wentworth (died 1861, buried in the Wentworth vault at Parramatta), a different man, as their own excerpts show (not opened). The Sydney Morning Herald of 5 August 1846, Family Notices: «On the 31st ultimo, at St. John's Church, Parramatta, by the Rev. H. H. Bobart ... John F. McDougall, Esq., Texas, Severn River ... to Catherine Maria, youngest daughter of Major D'Arcy, Parramatta, and grand-daughter of the late General D'Arcy, C.B., R.E.», which agrees with Catherine Maria's birth at Parramatta in 1827 and ties the Major to his father in print. The Sydney Morning Herald of 25 July 1849, Parramatta, the inquest held on the 23rd before the coroner, C. B. Lyons, at the Union Inn: Joseph Walford (the Major had lived in his house for months, very feeble from gout), James Butler Kinchela (who shared his room; the Major fell, «told me some tales about the West Indies»), and Dr Stuart, who said he had «known the deceased since 1817»; verdict «retrocedent gout, which had flown to the head and caused apoplexy and death». The Maitland Mercury of 2 August 1848 repeats the Sydney Morning Herald's notice of «Lieutenant Colonel D'Arcy, late R H. Artillery, brother to Major D'Arcy, of Parramatta». The other results were not opened. A date filter on the first attempt returned «No results» and was dropped; that was the filter, not the name.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "parramatta",
+        "inquest",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/australia/",
+          "The obituary, and what it does not quite say"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
