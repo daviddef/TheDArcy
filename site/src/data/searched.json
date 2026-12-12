@@ -6732,6 +6732,25 @@
           "George Pitt D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Registry of Deeds Index Project (irishdeedsindex.net), the volunteer memorial index: seven memorials naming D'Arcy at Lisnabin, Dunmoe, Corbetstown and Coldrena, 1726 to 1795",
+      "url": "https://irishdeedsindex.net/mem.php?memorial=242468",
+      "what": "The Westmeath and Meath D'Arcy memorials of lead 7, read from the index's own pages (research week, free sources only): who is named, in what year, and whether any of them is an officer called Robert",
+      "when": "12 Dec 2026",
+      "outcome": "yield",
+      "logOnly": true,
+      "nobody": true,
+      "got": "**Seven memorial abstracts read; none names a Robert, and none an engineer.** 33579 (15 December 1726): a lease from John of Lisnebin, Westmeath, esquire, with Francis and Thomas of Dublin named, of 483 acres at Dunmoe and neighbours, parish of Dunmore, barony Morgallion, Meath. 36489 (21 December 1727): John and Francis «of Corbetts Towne, Lisnebin» and Thomas, «bro of John», of Church Street, Dublin. 41149 (28 February 1729): Jane, widow of Thomas of Lisnebin, her jointure, and John of Dunmoe; Francis of Dublin. 64383 (30 August 1738): a mortgage settling two daughters' marriages, with John of Lisnebin and Elizabeth, his wife, born Judge. 77274 (19 August 1743): Thomas, late of Lisnabin, deceased, and Jane, his widow. 242468 (6 February 1783, registered 14 August 1784): Francis D'Arcy, Major, «of the 48th Regt of Foot», with Peter D'Arcy of Dublin as a witness, in a Dublin deed over lands at Coldrena, barony of Newcastle, County Down; this is the 1783 date and rank that put the Major of the 48th in the record before his will of 1813 (PROB 11/1544/305). 318467 (15 August 1795): a Westmeath lease in which Francis D'Arcy of Corbetstown, gentleman, is named in an earlier deed and a Land Surveyor is a witness. Whether the Francis of 1795 is the Major of 1783 is not shown. No memorial links any of them to Robert, or to Lyme Regis, Chatham or the Corps of Engineers. These are the index's abstracts, not the memorials themselves, which the index says are not transcribed; the copies are on FamilySearch, behind a sign-in. The index was searched only through the seven pages already listed in the research note, so a Robert D'Arcy in another memorial is not excluded.",
+      "tags": [
+        "darcy",
+        "ireland",
+        "registry-of-deeds",
+        "westmeath",
+        "meath",
+        "corbetstown",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
