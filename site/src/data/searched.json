@@ -6807,6 +6807,34 @@
           "George Pitt D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Sydney Gazette, The Australian, the Sydney Monitor and the New South Wales Government Gazette, April 1828 to October 1832, found by the phrase «Major D'Arcy» with Parramatta, earliest first",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta&sortBy=dateAsc",
+      "what": "A Major D'Arcy in New South Wales before the insolvency of 1847, from his first Sydney years (research week): what office he held and where, as the papers of the time print it",
+      "when": "12 Dec 2026",
+      "outcome": "yield",
+      "got": "**A magistrate in 1828-32 whom the site never mentioned.** Read from the text of twenty articles on the first page of results, earliest first (152 in all): the Sydney Gazette of 4 April 1828 (proposed for the Agricultural Society); 3 November 1828, «the indefatigable Police Magistrate, Major D'Arcy, holds a Court, twice in each month, at Risdon Farm, the estate of Mr Cowell» until the Police Office at Kiama Harbour, Illawarra, is built; the Australian of 13 February 1829 («Major D'Arcy of the veterans»); the Gazette of 3, 5 and 10 September 1829 and the Australian of 21 May 1830 («Major D'Arcy, of Castlereagh-street», tenant at will of a house there); the Gazette of 5 to 12 January 1830 («Major D'Arcy, J.P.»); the Sydney Monitor of 29 May 1830, the Sheriff's list of justices, which prints «George P. D'Arcy, Esq. J.P.» (the only line with his initials); the Australian of 1 June 1832 («appointed Police Magistrate at Wollongong», «it is said»); and two assignment lists of 1832 (to «Major D'Arcy, Cook's River» and «Major D'Arcy, Sydney»). That these are one man, and George Pitt D'Arcy, is an inference from the 1830 initials and the absence of another Major D'Arcy among the justices; they are not proved. Not read: results 21 to 152 (the second page was fetched in a way that Trove answered with error pages, so reading stopped there and was not retried), and results for the Major D'Arcy Wentworth who is also in the results. The 1846 Cook's River sale notice's «Major d'Arcy» is not claimed for him.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "parramatta",
+        "illawarra",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/australia/",
+          "A magistrate, long before the debts"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
