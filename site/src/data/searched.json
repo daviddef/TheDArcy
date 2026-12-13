@@ -6863,6 +6863,52 @@
           "George Pitt D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Museums of History NSW (State Archives indexes): the Court of Claims (Land) index 1833-1922 and the Colonial Secretary's letters relating to land 1826-1856, searched for D'Arcy and Darcy",
+      "url": "https://mhnsw.au/indexes/land/court-of-claims-index/?query=Darcy&page=1&perpage=100",
+      "what": "The land promised to a Major D'Arcy in the county of Argyle (research week): is the 1834 memorial, and a land file of 1827-28, in the State Archives' own indexes?",
+      "when": "13 Dec 2026",
+      "outcome": "yield",
+      "got": "**The 1834 claim is indexed, and so is a land file of 1827 and 1828 in his full name with his title.** In the Court of Claims (Land) index (type Darcy: 10 results; D'Arcy: 5; read in full): claimant James Mitchell, «Colonial Surgeon & Justice of Peace & Esquire», Macquarie Street Sydney; first possessor «DARCY, George Pitt»; case 130; date of memorial 21 March 1834; item [X13], reel 1420. The same index gives Mitchell's cases 131 and 132, dated the same day, with first possessors King (Edward) and Underwood (Joseph); case 130 agrees with the memorial number and the claimant printed in the Government Gazette of 26 March 1834. In the Colonial Secretary's letters relating to land 1826-1856 (the index of requests from individuals for leases and purchases; Darcy: 12 results, George Pitt: 11, read in full): «George Pitt [Major] D'ARCY», start 1827, end 1828, item 2/7838, reel 1117, remark «copies of papers (1828) not on microfilm in COD 546»; also a «George Darcy» of 1840 in the same item, and papers of 1842 filed «under DARCY, John, Collitts' agent», neither shown to be him. James Mitchell's own file (1827 to 1849, item 2/7929, reel 1163) is indexed with papers about another man's land and none about D'Arcy's, which proves nothing about the file. Neither index says how the land passed from D'Arcy to Mitchell, or for what. The papers themselves are on microfilm at the State Archives, not seen. **Terms typed:** D'Arcy, Darcy, and for the land file George Pitt; D'Arcey and Dosey, typed in both indexes, returned nothing.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "wollondilly",
+        "land",
+        "nsw",
+        "state-archives",
+        "web"
+      ],
+      "ev": [
+        [
+          "/australia/",
+          "A promise of 2,560 acres on the Wollondilly, and whose claim it was by 1834"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Museums of History NSW (State Archives indexes): the Land grants and leases registers 1792-1865 and the Old Register of deeds, searched for D'Arcy and Darcy",
+      "url": "https://mhnsw.au/indexes/land/land-grants-and-leases/?query=Darcy&page=1&perpage=500",
+      "what": "Is a grant or a conveyance of land to a George Pitt D'Arcy in these two indexes? (research week; the county of Argyle land promised in 1827)",
+      "when": "13 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**No entry for a George Pitt D'Arcy in either index, and neither index covers the ground.** The Land grants and leases registers index (volumes 7/445 to 7/451) holds all grants to 1819, mainland grants to 1822, and county of Cumberland grants only from 1823 to 1865; the Wollondilly is in the county of Argyle and the promise is of December 1827, so it is outside the index by design. Typed D'Arcy and Darcy: 21 results each, every one for Wentworth (D'Arcy, grants of 1810 to 1821, read in full). The Old Register of deeds index, typed D'Arcy (0) and Darcy (84, read in full): every entry is dated 1802 to 1823 and is for Wentworth or for a Patrick Darcy of the Rocks; none is for a George Pitt, who is not known in the colony before 1827. **The control:** the same filters return the Wentworth grants and the Wentworth and Patrick Darcy deeds, so they reach the surname; the nil says only that these two indexes hold nothing for this man in this ground and period.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "land",
+        "nsw",
+        "state-archives",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
