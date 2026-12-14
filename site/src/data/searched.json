@@ -6996,6 +6996,22 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "Museums of History NSW (State Archives indexes): the Intestate estates index 1821-1913, searched for D'Arcy, Darcy, DArcy, D'Arcey, Darcey and Dosey",
+      "url": "https://mhnsw.au/indexes/intestates/intestate-estates-index/?query=Darcy&page=1&perpage=100",
+      "what": "Is a Major D'Arcy or George Pitt D'Arcy, died 1849, in the State Archives' intestate estates index? (research week; the trustees of «the late Major D'Arcy» sold a farm in 1857)",
+      "when": "14 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**No intestate file for a George Pitt D'Arcy or a Major D'Arcy in the index, which says only that no intestate file is indexed, not that there was a will.** Typed D'Arcy (0 results; this index does not fold the apostrophe), Darcy and DArcy (9 results each, read in full: Jeremiah of Kiandra 1865, Walter of Tenterfield 1888 and 1891, Patrick of Yass 1851 and of Woolloomooloo 1866, Thomas of Allalong Argyle 1831, Ann of Penrith 1844, Frederick James of Deniliquin 1904, Steele James of Coonamble 1896), D'Arcey (0), Darcey (5, a Wagga labourer and an actor of 1912) and Dosey (0). **The control:** the Darcy and DArcy searches return rows, so the filter reaches the surname; the nil says only that none of these is George Pitt or a Major. The ads for the 1857 sale say «trustees to the estate of the late Major D'Arcy», which would fit a will, a trust or an assignee. The probate packet index (1800-1985, microfiche) is not online and was not searched.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "nsw",
+        "state-archives",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
