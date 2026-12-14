@@ -7096,6 +7096,34 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "National Library of Australia digitised e-books (nla.obj-2873593270, nla.obj-3584382512): a 2020 study and its 2025 revision of a Major of the 39th Foot, read in full",
+      "url": "https://nla.gov.au/nla.obj-2873593270/view",
+      "what": "Andy Macqueen, «A Gentle Jester? The gallant Major George Pitt D'Arcy 1783-1849» (2020): what a descendant's study adds and what it cites (research week, free source)",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**A descendant's study gives the Major's whole colonial career, with State Archives references this archive has not seen.** Read in full (text extracted from the viewer, nothing saved). It reports: dismissal as Illawarra magistrate by letter of 27 Nov 1828 and Lieutenant Butler's appointment on 1 Dec (Colonial Secretary letters 28/869, 28/877); the insolvency of 19 July 1831 with the 2,560 acres ordered sold to James Mitchell (cited Sydney Herald 13 June and 25 July 1831, Gazette 9 Aug 1831); a letter of 20 Nov 1831 from «Rose Farm Cottage» on the Cook's River asking for assigned convicts (31/9566); a sale of that farm in 1844 (no citation) and a move to a rented house in Marsden Street, Parramatta; the 1847 insolvency file's detail (17 creditors, £224, rent to the landlord, a piano, the wife's £200 a year); his brother's £200 a year to trustees in Sydney (letter printed in Ruck, Ancestral Voices, 1972); and the inquest's room-mate as the man gaoled for the 1848 abduction. Checked here against Trove: the Sydney Herald of 25 July 1831 does list «Major D'Arcy» among the insolvents of 19 July 1831 (nla.news-article12843327), with no forename, figures or land. The study's 1844 sale does not fit the August 1846 neighbour notice or the 1857 trustees' sale, and its marriage dates differ from the 1820 Military Register notice and the 1846 McDougall notice already on the page; both are set out on /australia/. The study's birth date (18 Feb 1783) is from a descendant's family papers, not a register. Nothing here was taken as fact that the archive has not seen: reported items are graded as reported. Also read: the 1847 text of the clerk's memoir (Settlers and Convicts, Project Gutenberg Australia, 605,000 characters): no D'Arcy, no Illawarra magistrate; the passage the study quotes is from a 1961 edition, not seen. A revised 2025 edition (nla.obj-3584382512, 30 pages) was compared with the 2020 text sentence by sentence: it adds the first wife's baptism at the Town Church, St Peter Port, Guernsey, on 14 April 1785 and the marriage there on 7 Aug 1805 (from that church's marriage records, not seen here), and revises the family tree; the rest is unchanged. Not yet read: the Guernsey register entries; the State Archives letters themselves; the 1831 notices the study cites.",
+      "ev": [
+        [
+          "/australia/",
+          "What a 2020 study of his life adds, and how each part is held"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "nsw",
+        "parramatta",
+        "nla",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
