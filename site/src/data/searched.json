@@ -7012,6 +7012,34 @@
         "state-archives",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Sydney Morning Herald, Maitland Mercury and Colonial Times of July and August 1849, found by «Major D'Arcy» with Parramatta",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta",
+      "what": "The death notice of July 1849 as printed (research week, Trove): which papers ran it, and whether the printings agree",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**The notice read in all four of its other printings, now cited by article, and one of them misprints the month.** Searching «Major D'Arcy» with Parramatta (19 results in the first view), the death notice was read in the Sydney Morning Herald of 24 July 1849 (which prints «Sunday, the 22nd April, 1849»; every other printing says 22nd July, and 22 July 1849 was a Sunday), the Herald of 26 July, the Maitland Mercury of 28 July and the Colonial Times (Hobart) of 17 August. All four give the same text and the age 69, with the 39th, the West Indies, the Mediterranean, the Peninsular War, North America and Orthes. The other results were read and set aside: Major D'Arcy Wentworth's funeral and vault (1861, 1871, 1901, 1903), a recollection of old Parramatta, a 1922 yacht race and a Windsor Gazette column of 1914. The Maitland Mercury of 1848 (the brother's death) and the Spectator of 1846 (the marriage notice naming General D'Arcy) were already on the page.",
+      "ev": [
+        [
+          "/australia/",
+          "The obituary, and what it does not quite say"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "parramatta",
+        "nsw",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
