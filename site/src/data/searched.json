@@ -7040,6 +7040,34 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Queenslander (1931) and The Australian (1846), found by «daughter of Major D'Arcy»",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22daughter%20of%20Major%20D%27Arcy%22",
+      "what": "A descendant's account of the Major (research week, Trove): what the McDougall family of Milton House, Brisbane, said of him in 1931",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**A family tradition printed in 1931 that disagrees with the records on his regiment.** «Daughter of Major D'Arcy» gave 4 results in the first view. The Queenslander of 8 January 1931 (Brisbane's historic homes, Milton House) says the Hon. J. F. McDougall married in 1846 Catherine Maria, «daughter of Major D'Arcy, of the 28th Regiment, who had distinguished himself in the wars», whose decorations included «the star of Gibraltar», kept by her elder daughter, then living in Toowoomba as Mrs Edwin McDougall; it also names the couple's children (Roderick of Sandgate, Louie of Toowoomba, Angus, Stewart, Ronald, Fergus). The Australian of 6 August 1846 prints the marriage notice again (daughter of Major D'Arcy, Parramatta, and grand-daughter of the late General D'Arcy). Graded as family lore: the 28th is not the 39th the archive's records give, the star of Gibraltar is unidentified, and neither names a forename. A search of McDougall with Toowoomba, D'Arcy, Milton House and Gibraltar gave nothing further.",
+      "ev": [
+        [
+          "/australia/",
+          "Two wives, and neither of them married him in 1810"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "mcdougall",
+        "queensland",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
