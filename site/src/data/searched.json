@@ -6909,6 +6909,34 @@
         "state-archives",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Sydney Monitor (1828) and The Australian (1829), found by «Major D'Arcy» with Illawarra",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Illawarra",
+      "what": "Who succeeded the Illawarra magistrate in 1828, and where he was to live (research week, Trove): two letters to the editor naming «Major D'Arcy» as the successor",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**Two anonymous Illawarra letters name «Major D'Arcy» as the magistrate who succeeded Lieutenant Fitzgerald in mid-1828.** Searching «Major D'Arcy» with Illawarra gave 17 results in the first view; the three letters below were not on the page and were read as article text, one at a time. The rest of that view (convict assignment lists and Gazette notices already cited, family notices, Queensland items of 1861 and advertisements) was not opened in this pass. (1) Sydney Monitor, 9 and 11 August 1828 (the same letter printed twice, signed «Maximilian», Illawarra, 2 August): the district has been five weeks without a magistrate, Fitzgerald is recalled, «Major D'Arcy has succeeded», the settlers «have not yet seen him», and the new Justice is said to be going to live at «Riasina», 30 miles from Wollongong, to suit the bailiff of Messrs Berry and Wollstonecraft. (2) The Australian, 6 March 1829 (signed «Mentor»): Fitzgerald was called away through a party who «managed, for a while, to get Mr. Fitzgerald's successor (Major D'Arcy), to reside on their estate at Shoal Haven», and «the inhabitants of Illawarra got the day»; Lieutenant Butler of the 39th had since been stationed there. A first search of «Major D'Arcy» with veterans (20 results) gave only two articles on the subject, the Australian of 13 February 1829 and a 1942 column on Cook's River, both already on the page. Both letters are partisan opinion by writers who give no name, give no forename for the Major, and say where the settlers believed he would live, not where he did; they fit the Sydney Gazette's «Police Magistrate, Major D'Arcy» of 3 November 1828 and carry the same inference to George Pitt D'Arcy as the other lines (no other Major D'Arcy sat as a justice in 1830). Neither says how long he served or why he left.",
+      "ev": [
+        [
+          "/australia/",
+          "A magistrate, long before the debts"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "illawarra",
+        "nsw",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
