@@ -7188,6 +7188,38 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "Internet Archive monthly Army Lists (1826 to 1833) and the Sydney Gazette of March 1828 (Trove): the date a captain of the 39th with a brevet majority left the regiment",
+      "url": "https://archive.org/details/monthly-army-list-1827-aug-f2",
+      "what": "When the Major left the 39th Foot (research week, free sources)",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**He left the 39th on 13 November 1827, on promotion to a majority, to retire and settle.** «G. D'Arcy» is printed among the 39th's captains with the brevet-major mark and a captain's date of 9 July 1803 in the Army Lists of January 1826 and August 1827, and is absent from the list of January 1828. The Sydney Gazette of 21 March 1828 (nla.news-article2190127) reports from the London papers that «Brevet Major D'Arcy, senior Captain in the 39th, is promoted to a Majority, retires on half-pay, and will become a settler», and its army column of 24 March (nla.news-article2190134) prints the captain who took his place «vice D'Arcy, promoted, dated Nov. 13, 1827». That is a month before the date read for the Wollondilly promise. Which half-pay list he went onto is not shown: no George D'Arcy was found in the half-pay lists of 1828 to 1833, but the lists were read as machine text of Google scans, which is poor. The London Gazette was tried and its search returned nothing for the window. Also read: The Australian of 25 November 1829 (nla.news-article36867554) says a captain of the 39th has bought the York-street cottage «formerly sold by Mr. Cobb to Major D'Arcy».",
+      "ev": [
+        [
+          "/australia/",
+          "Thirty-four years in the 39th, and a gold medal that went to the wrong man"
+        ],
+        [
+          "/australia/",
+          "A magistrate, long before the debts"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "39th-foot",
+        "archive-org",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
