@@ -6937,6 +6937,37 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: the Sydney Gazette and the New South Wales Government Gazette, found by «Major D'Arcy» with Police Magistrate and with Wollongong",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Wollongong",
+      "what": "The 1828 appointment notice and any later trace of the Illawarra magistrate (research week, Trove): no appointment notice found; a Castlereagh Street sale notice of 1830 and two later crown-land lease notices read",
+      "when": "14 Dec 2026",
+      "outcome": "yield",
+      "got": "**No notice of the 1828 appointment itself, but three printed lines to add.** «Major D'Arcy» with «Police Magistrate» gave 17 results in the first view and with Wollongong 19; the results that looked relevant by title or date were read as article text, one at a time, and set aside where they were Major D'Arcy Wentworth (the Melbourne Courier of 1845, the Launceston Examiner death notice of 1861, the Maitland Mercury of 1889, the Cumberland Argus of 1905) or a man of 1923 (Southern Star). Added: (1) Sydney Gazette, 5 August 1830: an auction on 20 August of two Castlereagh-street residences let to tenants at will for £130 a year, «now in the occupation of Major D'Arcy, and Captain Nolerow» (fits the May 1830 notice already on the page). (2) Government Gazette, 16 May 1851 and 3 May 1852: crown-land lease notices that bound other blocks on «Major D'Arcy's 2560 acres», read in full (the page had a notice of 9 April 1852 from the excerpt only). Nothing found on when he left the Illawarra bench, on Lieutenant Butler's dates, or on the 1832 Wollongong report beyond the rumour already printed. The other results (advertisements, Legislative Council reports, Queensland items of 1861, a summary of overseas mail) were not opened.",
+      "ev": [
+        [
+          "/australia/",
+          "A magistrate, long before the debts"
+        ],
+        [
+          "/australia/",
+          "A promise of 2,560 acres on the Wollondilly, and whose claim it was by 1834"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "nsw",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
