@@ -7220,6 +7220,53 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: estate and insolvency notices for a Major D'Arcy, 1831 and 1849 to 1858 (research week)",
+      "url": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20insolvent&l-decade=183",
+      "what": "Do the Sydney papers print the 1831 insolvency order (13 June 1831, 9 August 1831 in the 2020 study) or a notice naming the trustees of the late Major D'Arcy (1849 to 1858)?",
+      "when": "15 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**Nothing new.** Typed «Major D'Arcy» insolvent (1830s: 2 results), «George Pitt D'Arcy» (1840s: 5; 1850s filter: 78, every id already cited on the pages), «Major D'Arcy» claims against, and «Major D'Arcy» Parramatta Walford (3). **The control:** the 1830s search re-found the Sydney Herald of 25 July 1831 (nla.news-article12843327), the notice the page already prints, so the index reaches that week; the two notices the 2020 study cites for the ordered sale (13 June and 9 August 1831) are not among the hits. Spellings tried: D'Arcy, Darcy; the Trove search folds the apostrophe. Says nothing about the Sydney papers' unindexed lines or about OCR garbling of the name.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "nsw",
+        "trove",
+        "web"
+      ]
+    },
+    {
+      "src": "The National Archives, Discovery catalogue: keyword search D'Arcy George Pitt, 1790 to 1860 (research week)",
+      "url": "https://discovery.nationalarchives.gov.uk/results/r?_q=D%27Arcy%20George%20Pitt&_sd=1790&_ed=1860",
+      "what": "Does Discovery list a service record, pension, half-pay or Chancery paper for the Major of the 39th under his name?",
+      "when": "15 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**One relevant item, already held:** ADM 101/26/1/1 (the surgeon's journal of the convict ship England, 1826). The other ten results are the Duke of Leeds and Lane Fox Chancery suits (a different D'Arcy), a Wentworth Woodhouse correspondence calendar and a Desborough letter index. **The control:** the search re-found ADM 101/26/1/1, so the name reaches the item descriptions. The nil says only that no catalogue description carries his three names: officers' service returns (WO 25) and half-pay ledgers are catalogued by regiment and year, not by name, so this is not a search of them.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "tna",
+        "web"
+      ]
+    },
+    {
+      "src": "Internet Archive: the monthly Army List of January 1830, OCR text read for a D'Arcy on the half-pay lists (research week)",
+      "url": "https://archive.org/details/monthly-army-list-1830-jan",
+      "what": "Which half-pay list does the Major of the 39th, retired 13 November 1827, appear on in January 1830?",
+      "when": "15 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**Not found in the machine text; the list is not identified.** Patterns D'Arcy, D'Arcey, DArcy and D'Ar, with OCR variants, return Peter D'Arcy (half-pay) and Joseph D'Arcy several times and two garbled lines dated 8 April 1826; no line reads as a major or captain of the 39th on half-pay, and the Unattached pages are too damaged to read. **The control:** the half-pay entry for Peter D'Arcy is re-found, so the half-pay pages are in the text. The nil says only that the OCR did not give the name; a plate-read of the Unattached and 39th half-pay pages is needed. The January 1829 list failed to download (the file returned a web page, not the book).",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "army-list",
+        "internet-archive",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
