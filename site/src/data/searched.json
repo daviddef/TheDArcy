@@ -7267,6 +7267,21 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "Noonans (auction house) lot archive, a group to the 39th's commanding colonel at Orthes, and two printed medal histories (research week)",
+      "url": "https://www.noonans.co.uk/",
+      "what": "Whether a printed or catalogue list says who was given the Army Gold Medal or Cross for Orthes in the 39th Foot",
+      "when": "15 Dec 2026",
+      "outcome": "blocked",
+      "got": "**Not read.** The dealer's lot page for the 39th's lieutenant-colonel returns a 403 and then a Cloudflare security check, so it was not opened and not worked around. Two Internet Archive medal histories (Mayo 1897 and Carter 1861, OCR text) describe the medals and the Duke's collar but print no list of recipients, and Wikipedia's Army Gold Medal page lists only multiple-award holders. A web-search summary of the lot says the colonel's Gold Cross carries Orthes among its battles; that is a search-engine paraphrase of a page not read, so it is not recorded as a finding. Open question: a London Gazette or Horse Guards list of the 1814-15 awards.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "army-list",
+        "internet-archive",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
