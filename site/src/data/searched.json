@@ -7282,6 +7282,22 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "Internet Archive: the Monthly Army Lists of May 1798 and March 1799, OCR text read for a D'Arcy among the 39th's officers (research week)",
+      "url": "https://archive.org/details/armylist1799mar",
+      "what": "Whether the 1794 commission in the 39th can be seen in the Army Lists of 1798 and 1799",
+      "when": "15 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**The 39th's lines are not identified in either machine text.** The two-column OCR runs regiments together. May 1798: no line reads as a George D'Arcy; Joseph D'Arcy of the Royal Artillery and other D'Arcys (a Pomeroy D'Arcey, a Thomas D'Arcy) are read. March 1799: one line reads «George D'arcy» in a block of lieutenants' names whose regiment the OCR does not give, so it is not counted as the 39th. **The control:** Joseph D'Arcy of the artillery is re-found in both, so the lists are in the text. The nil says only that the OCR did not place him; the March 1799 page needs a plate-read, and the 1794 commission itself is still unseen.",
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "army-list",
+        "internet-archive",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
