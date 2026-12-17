@@ -8554,6 +8554,34 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "Papers Past (National Library of New Zealand), newspapers 1860 to 1930: Sneyd, with Baptist and Auckland, for the man who died at Mount Eden in 1908",
+      "url": "https://paperspast.natlib.govt.nz/newspapers?query=Sneyd&start_date=01-07-1908&end_date=31-12-1908",
+      "what": "The New Zealand end of a tree man who died in Auckland in August 1908: the day of his death, his church, when he came",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "the 1908 results read in full (54), the 1881 to 1908 Baptist results sampled",
+      "got": "**He is the Rev. J. B. Sneyd, pastor of the Mount Eden Baptist Church, who died on Thursday 13 August 1908; the family tree's 15 August is the day of the burial at Waikumete.** Auckland Star death notices of 13 and 14 August 1908 and its report of 17 August say so, and the Press Association telegram of 17 August (printed in at least five papers) announces the death. The New Zealand Herald of 3 September 1901 says the Rev. J. B. Sneyd of Sandgate, Queensland, had accepted the unanimous call of the Mount Eden church; the Auckland Star of 20 September 1901 has a church meeting to meet the cost of bringing him and his wife to Auckland. The age in the 1908 notice is too corrupt in the machine text to read, so it is not used. The 1881 to 1897 Baptist results were mostly the Sneyd Street of Kaiapoi and a Sneyd's Arms hotel, not him. Not read: Papers Past's other 1901 to 1908 notices of his ministry, and any funeral report beyond the Auckland Star's.",
+      "ev": [
+        [
+          "/people/john-braidwood-sneyd/",
+          "the Papers Past lines"
+        ]
+      ],
+      "for": [
+        [
+          "/people/john-braidwood-sneyd/",
+          "John Braidwood Sneyd"
+        ]
+      ],
+      "tags": [
+        "sneyd",
+        "new-zealand",
+        "papers-past",
+        "baptist",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

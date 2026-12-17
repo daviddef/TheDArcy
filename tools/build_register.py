@@ -829,6 +829,13 @@ rec("Samuel Charles Sneyd", "four letters to the New South Wales Colonial Secret
     "record \u00b7 Colonial Secretary letters received 1826-1894, name index (Museums of History NSW)",
     "https://mhnsw.au/indexes/colonial-secretary/colonial-secretary-letters-received-1826-1896/?query=Sneyd")
 
+# --- Papers Past (New Zealand), 17 December 2026 -------------------------------------------------------------------------------
+PP = "https://paperspast.natlib.govt.nz/newspapers/"
+rec("John Braidwood Sneyd", "“The Rev. J. B. Sneyd, of Sandgate, Queensland, has accepted the unanimous call of the Mount Eden Baptist Church. He is expected to arrive early in October” · New Zealand Herald, 3 September 1901, page 6 · the Auckland Star of 20 September 1901 reports the church meeting to meet the cost of bringing “the Rev. J. B. Sneyd and his wife” to Auckland",
+    "record \u00b7 Papers Past, New Zealand Herald 3 Sep 1901 and Auckland Star 20 Sep 1901", PP + "NZH19010903.2.53")
+rec("John Braidwood Sneyd", "DEATH · “On August 13th, at his residence, Mount Eden, the Rev. J. B. Sneyd, late pastor, Mount Eden Baptist Church” (Auckland Star, 13 and 14 August 1908; the age is not read, the text is too corrupt) · the Star of 17 August says he died on Thursday 13 August after an illness that began soon after the opening of the new church, and that on Saturday his remains were taken to Waikumete after a memorial service at the church · so 15 August is the day of the burial, not of the death",
+    "record \u00b7 Papers Past, Auckland Star 13, 14 and 17 Aug 1908", PP + "AS19080817.2.46")
+
 # --- The AIF Project (UNSW Canberra), 17 December 2026 ---------------------------------------------------------------
 AIFP = "https://aif.adfa.edu.au/showPerson?pid="
 for n, says, pid, no in [
