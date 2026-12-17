@@ -1,10 +1,10 @@
 {
-"entries": 1429,
+"entries": 1435,
 "distinct": 942,
-"records": 626,
+"records": 632,
 "tree": 803,
 "grafted": 98,
-"linked": 1392,
+"linked": 1398,
 "surnames": 370,
 "groups": [
 {
@@ -7373,6 +7373,41 @@
 ]
 },
 {
+"surname": "EALES",
+"n": 4,
+"rows": [
+{
+"name": "Francis Edgar Eales",
+"says": "birth · 10 May 1879 · MOTHER MARY ANN THOMPSON, FATHER GEORGE EALES · the day the Isis Recorder obituary gives; the family tree has 5 October 1879",
+"source": "record · Queensland birth index 1879/C/4041",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Francis Edgar Eales",
+"says": "death · 12 June 1943 · MOTHER MARY ANN THOMPSON, FATHER GEORGE · the day the obituary gives; the family tree has 6 December 1943",
+"source": "record · Queensland death index 1943/C/2385",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Francis Edgar Eales",
+"says": "obituary · died on Saturday 12 June 1943 in the Wondai District Hospital, after five weeks there; born at Maryborough on 10 May 1879, married Miss Mary Taylor 28 years later, lived in the Childers-Booyal district until 1922 and then at Kinbombi, in the timber industry; a Mason and a Boer War veteran; funeral from the Goomeri Methodist Church · Isis Recorder, 22 Jun 1943, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article287954125",
+"kind": "record"
+},
+{
+"name": "Violet Annie Eales",
+"says": "1875–1969 · Queensland, Australia",
+"source": "family tree",
+"link": "/people/violet-annie-eales",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "KEELING",
 "n": 4,
 "rows": [
@@ -7613,6 +7648,41 @@
 "says": "1645–1693 · Hertogenbosch, The Netherlands",
 "source": "family tree",
 "link": "/people/karl-von-schonberg",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
+"surname": "WEABER",
+"n": 4,
+"rows": [
+{
+"name": "Henry George Weaber",
+"says": "birth · 12 February 1875 · MOTHER ANNIE RUTH RICHARDS, FATHER WILLIAM WEABER · the tree's day",
+"source": "record · Queensland birth index 1875/C/1844",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Henry George Weaber",
+"says": "death · 1 March 1934 (born 1875) · MOTHER ANNIE RUTH RICHARDS, FATHER WILLIAM WEABER · the family tree records no death for him; the probate notice of December 1934 is the Courier-Mail's",
+"source": "record · Queensland death index 1934/B/23454",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Henry George Weaber",
+"says": "probate notice · late of Buccan, farmer; realty £1,894, personalty £932 · Courier-Mail, 20 Dec 1934, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35645612",
+"kind": "record"
+},
+{
+"name": "Matilda Carrie Weaber",
+"says": "1873–1959 · Logan Village, Queensland, Australia",
+"source": "family tree",
+"link": "/people/matilda-carrie-weaber",
 "kind": "tree",
 "relative": true
 }
@@ -7972,6 +8042,33 @@
 "source": "family tree · above the Hornby graft",
 "link": "/people/hedwig-von-oldenburg",
 "kind": "tree"
+}
+]
+},
+{
+"surname": "RODE",
+"n": 3,
+"rows": [
+{
+"name": "Charles Joseph Rode",
+"says": "birth · 31 May 1861 · MOTHER ELLEN TRUNDLE, FATHER JOHN JULIUS FRANZ RODE · the tree's day",
+"source": "record · Queensland birth index 1861/B/600",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Charles Joseph Rode",
+"says": "death · 6 April 1922 · MOTHER ELLEN TRUNDLE, FATHER JOHN JULIUS FRANZ RODE · the tree's day; he was alive for the 1916 Homann will suit",
+"source": "record · Queensland death index 1922/B/36841",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Charles Joseph Rode",
+"says": "plaintiff and executor, with William John Rode, in the Supreme Court suit to establish the will (5 August 1915) of Maria Homann, late of Hamilton, Brisbane, who died on 8 August 1915; questioned in the witness box on the second day · Daily Mail, Brisbane, 2 Dec 1916, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article215512602",
+"kind": "record"
 }
 ]
 },
@@ -8412,27 +8509,6 @@
 "says": "1721–1801 · The Hague, South Holland, The Netherlands",
 "source": "family tree",
 "link": "/people/mary-doublet",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "EALES",
-"n": 2,
-"rows": [
-{
-"name": "Francis Edgar Eales",
-"says": "obituary · died on Saturday 12 June 1943 in the Wondai District Hospital, after five weeks there; born at Maryborough on 10 May 1879, married Miss Mary Taylor 28 years later, lived in the Childers-Booyal district until 1922 and then at Kinbombi, in the timber industry; a Mason and a Boer War veteran; funeral from the Goomeri Methodist Church · Isis Recorder, 22 Jun 1943, p.2",
-"source": "record · Trove, Australian newspapers",
-"link": "https://nla.gov.au/nla.news-article287954125",
-"kind": "record"
-},
-{
-"name": "Violet Annie Eales",
-"says": "1875–1969 · Queensland, Australia",
-"source": "family tree",
-"link": "/people/violet-annie-eales",
 "kind": "tree",
 "relative": true
 }
@@ -9015,27 +9091,6 @@
 "says": "1695–1696",
 "source": "family tree",
 "link": "/people/von-schomberg",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "WEABER",
-"n": 2,
-"rows": [
-{
-"name": "Henry George Weaber",
-"says": "probate notice · late of Buccan, farmer; realty £1,894, personalty £932 · Courier-Mail, 20 Dec 1934, p.10",
-"source": "record · Trove, Australian newspapers",
-"link": "https://nla.gov.au/nla.news-article35645612",
-"kind": "record"
-},
-{
-"name": "Matilda Carrie Weaber",
-"says": "1873–1959 · Logan Village, Queensland, Australia",
-"source": "family tree",
-"link": "/people/matilda-carrie-weaber",
 "kind": "tree",
 "relative": true
 }
@@ -11661,19 +11716,6 @@
 "link": "/people/wilfred-robertson",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "RODE",
-"n": 1,
-"rows": [
-{
-"name": "Charles Joseph Rode",
-"says": "plaintiff and executor, with William John Rode, in the Supreme Court suit to establish the will (5 August 1915) of Maria Homann, late of Hamilton, Brisbane, who died on 8 August 1915; questioned in the witness box on the second day · Daily Mail, Brisbane, 2 Dec 1916, p.3",
-"source": "record · Trove, Australian newspapers",
-"link": "https://nla.gov.au/nla.news-article215512602",
-"kind": "record"
 }
 ]
 },

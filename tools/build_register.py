@@ -256,6 +256,20 @@ rec("George Lindsay D'Arcy", "married Eliza Keeling · 7 June 1863",
 rec("Eliza Keeling", "married George Lindsay D'Arcy · 7 June 1863",
     "record · Queensland marriage index 1863/B/604", QBDM_L)
 
+# --- Three men read from Trove on 17 December 2026, settled in the Queensland index ---
+rec("Francis Edgar Eales", "birth · 10 May 1879 · MOTHER MARY ANN THOMPSON, FATHER GEORGE EALES · the day the Isis Recorder obituary gives; the family tree has 5 October 1879",
+    "record · Queensland birth index 1879/C/4041", QBDM_L)
+rec("Francis Edgar Eales", "death · 12 June 1943 · MOTHER MARY ANN THOMPSON, FATHER GEORGE · the day the obituary gives; the family tree has 6 December 1943",
+    "record · Queensland death index 1943/C/2385", QBDM_L)
+rec("Henry George Weaber", "birth · 12 February 1875 · MOTHER ANNIE RUTH RICHARDS, FATHER WILLIAM WEABER · the tree's day",
+    "record · Queensland birth index 1875/C/1844", QBDM_L)
+rec("Henry George Weaber", "death · 1 March 1934 (born 1875) · MOTHER ANNIE RUTH RICHARDS, FATHER WILLIAM WEABER · the family tree records no death for him; the probate notice of December 1934 is the Courier-Mail's",
+    "record · Queensland death index 1934/B/23454", QBDM_L)
+rec("Charles Joseph Rode", "birth · 31 May 1861 · MOTHER ELLEN TRUNDLE, FATHER JOHN JULIUS FRANZ RODE · the tree's day",
+    "record · Queensland birth index 1861/B/600", QBDM_L)
+rec("Charles Joseph Rode", "death · 6 April 1922 · MOTHER ELLEN TRUNDLE, FATHER JOHN JULIUS FRANZ RODE · the tree's day; he was alive for the 1916 Homann will suit",
+    "record · Queensland death index 1922/B/36841", QBDM_L)
+
 # --- FreeREG, Berkeley St Mary, Gloucestershire (transcript 1600–1677) -------
 FR = "https://www.freereg.org.uk/"
 for n, says in [
