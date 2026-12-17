@@ -7298,6 +7298,33 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "A private family interview (undated transcript, read in full) set against Trove: the Morning Bulletin and Longreach Leader, 1931 to 1934 (research week)",
+      "url": "https://trove.nla.gov.au/newspaper/article/39308362",
+      "what": "Whether an uncle named in the interview was the Queensland National Bank manager at Muttaburra, and in which years; and what else the interview adds or tests on the Brisbane line",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**The uncle was the Queensland National Bank manager at Muttaburra from before September 1931 to July 1934**, when he was farewelled and transferred to Haden (Morning Bulletin 11 September 1931, nla.news-article57626499, with his sister «Miss N. Sneyd»; Longreach Leader 28 July 1934, nla.news-article39308362; Morning Bulletin 27 July 1934, nla.news-article55598651). **But the tree has him dying on 4 February 1935,** so he cannot have been the manager when the nephew applied to the bank in the early 1940s: the interview has run two periods together. The same read finds that the interview agrees with the records on the father's death (a Tuesday), his return from the war (1919), the three boys' names (all Ivy's brothers) and the mother's age; it disagrees with the eulogy on the family parrot (a «Mexican (??)» on the veranda, not an African Grey in a cage); the gassing and the Navy years rest on the interview alone.",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "brisbane",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/kenneth-lindsay-d-arcy/",
+          "Kenneth Lindsay D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/kenneth-lindsay-d-arcy/",
+          "Kenneth Lindsay D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
