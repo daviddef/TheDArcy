@@ -8273,6 +8273,50 @@
           "John Braidwood Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Queensland State Archives, ArchivesSearch: keyword pairs (surname with a given name) for the Wakefield, Atkinson, D'Arcy, Atwell and Blum people of Queensland, results read and the items that name them opened",
+      "url": "https://www.archivessearch.qld.gov.au/",
+      "what": "The free ArchivesSearch catalogue searched on a surname plus a given name for Aaron and Ephraim Wakefield, Paul Cole and Henry Wallace Atkinson, George Lindsay, Edwin Francis and Lindesay Atkinson D'Arcy, James Atwell and John Blum. The catalogue's keyword search is fuzzy and returns many modern namesakes, so only items that name a person of the tree, in a series and a year that fit, were opened. Catalogue entries only: no file was ordered or downloaded",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**Four catalogue entries are new to the pages.** A Coroner's inquest file for George Lindsay D'Arcy (item 293, dated 1901), in the year of the death the tree gives; a will file for Henry Wallace Atkinson (item 799, 1938); and, for Lindesay Atkinson D'Arcy, an audit insolvency file at the Public Curator Office (2297, 15 October 1926 to 14 July 1928), which agrees with the insolvency notice the page already carries, and a court transcript (13 May to 20 September 1927) whose catalogue entry gives no case title. **Found but not put on a page:** a Coroner's inquest file for Ephraim Wakefield (item 126, dated 1868, the year of his death), because his page is folded into the /who/ dossier by a ruling and a third record line would unfold it; the record is ITM2721531. **Held back, not claimed:** a will file and a Dalby selection file (591, 1868 to 1887) for an Aaron Wakefield, whose catalogue dates are too broad to tie to the plumber who died in 1896; two property papers (Parish of Tinana, 1867; North Brisbane, 1875) for a Paul Atkinson, who may or may not be Paul Cole; and a wills file for a Samuel Sneyd. **Nothing found** under the full name for Edwin Francis D'Arcy, James Atwell or John Blum, but these are fuzzy-search nulls, not proof that no record exists; no nil is logged for them.",
+      "tags": [
+        "darcy",
+        "wakefield",
+        "atkinson",
+        "queensland",
+        "qsa",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
