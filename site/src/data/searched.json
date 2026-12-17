@@ -8446,6 +8446,86 @@
         "queensland",
         "internet-archive"
       ]
+    },
+    {
+      "src": "The AIF Project (UNSW Canberra): surname searches for the Sneyd, D'Arcy, Atkinson, Chambers and other tree men of military age, then the person pages",
+      "url": "https://aif.adfa.edu.au/",
+      "what": "Which tree men are in the First AIF database: the nominal roll with embarkation, unit, next of kin and fate",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "person pages read for six men",
+      "got": "**Two lines added; the rest were already held.** Lindesay Atkinson D'Arcy is AIF 11335 (sergeant, 12th Depot Unit of Supply, enlisted 13 Dec 1915, sailed 18 May 1916, home 7 Jul 1919; the roll spells him Lindsay Darcy). Roy Sneyd is AIF 50710 (engine driver born in Mackay, aged 18, mother Mrs J B Sneyd of North Eton as next of kin, sailed 8 May 1918, home 8 Jul 1919): the mother is a Jessie, which agrees with the birth index and not with the Annie of the tree's parents. Not put on a page: Percy Norman Chambers, AIF 36510, a Brisbane clerk, driver in Field Artillery Reinforcement 29, sailed 5 Nov 1917, home 8 Jul 1919, wife Hilda Georgina as next of kin (his page is folded into a /who/ dossier); and two Mackay Sneyds who are not in the tree and whose mother is the same Mrs Sneyd: Rex Sneyd (AIF 5202, killed in action 14 June 1918, aged 20, Villers-Bretonneux Military Cemetery) and Norman Leslie Sneyd (AIF 3487, a draper, home 24 Jan 1919). Already on the pages from the National Archives files: Arthur Hartley Sneyd, Vivian Claude Sneyd and Ernest Vivian William Sneyd. Cecil George Sneyd's AIF namesake (2731, born in Brisbane, aged 19, sister Mrs Vera Ballard) does not fit the tree's Cecil George of 1891, so he is not claimed.",
+      "ev": [
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "the AIF Project line"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "the AIF Project line"
+        ]
+      ],
+      "for": [
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "Roy Sneyd"
+        ]
+      ],
+      "tags": [
+        "sneyd",
+        "darcy",
+        "chambers",
+        "aif",
+        "great-war"
+      ]
+    },
+    {
+      "src": "The AIF Project (UNSW Canberra): the surname lists SNEYD, SNEAD, D'ARCY, DARCY, D'ARCEY, BLUM, ATWELL, BURNARD, PERRINS read in full, set against the tree's men",
+      "url": "https://aif.adfa.edu.au/",
+      "what": "Tree men of military age missing from the AIF database",
+      "when": "17 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "got": "**No AIF entry for these tree men, searched under Sneyd (13 entries) and the lead Snead (none):** Kenneth Seigfried, Greville William, Maurice Norman Fitzroy, Brindley Stoke, James Hyland Corbett, William Charles Henry Corbett, Walter Reginald Brisbane and William Joseph George Sneyd; and, under D'Arcy, D'Arcey and Darcy (36, 2 and 40 entries), Edwin Francis, Robert Lindesay and William Arthur D'Arcy; no Blum, Atwell, Burnard or Perrins of the tree's given names. Typed for the D'Arcy line: D'Arcy, D'Arcey, Darcy, Dosey and the lead Dossie (the last two gave no entry). **The control:** Vivian Claude Sneyd, Arthur Hartley Sneyd and Lindesay Atkinson D'Arcy are each re-found in the same lists. The AIF database holds the First AIF only, so it says nothing about the militia, the navy or the Second World War, and its spellings are the compilers' own.",
+      "tags": [
+        "sneyd",
+        "darcy",
+        "aif",
+        "great-war",
+        "web"
+      ]
+    },
+    {
+      "src": "Museums of History NSW (State Archives indexes): the Colonial Secretary's letters received 1826-1894, name index, for Sneyd",
+      "url": "https://mhnsw.au/indexes/colonial-secretary/colonial-secretary-letters-received-1826-1896/?query=Sneyd",
+      "what": "Letters to the New South Wales Colonial Secretary about the gaol governor, from the year he reached Moreton Bay to the year he became gaoler",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "6 results, read in full",
+      "got": "**Four indexed letters for Samuel Sneyd: 1849 (Ex 4th Regiment), 1850 (Police Moreton Bay), 1856 (Re lighthouse), 1859 (Police Brisbane).** The index (190,655 entries) filtered for Sneyd gave 6 results; the other two are a Richard Sneyd (Mangles, 1827) and a 'Constable Sneyd' of the Brisbane police in 1856 with no given name, neither counted. Only the index entries were read: the letters themselves are on State Archives reels 4/2869, 4/2883, 4/3336 and 4/3412 and have not been seen. The same filter for Mulcahy and Hyland would not apply in the pane, so those two are not searched.",
+      "ev": [
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "the Colonial Secretary letter index entries"
+        ]
+      ],
+      "for": [
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "Samuel Charles Sneyd"
+        ]
+      ],
+      "tags": [
+        "sneyd",
+        "nsw",
+        "colonial-secretary",
+        "moreton-bay",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
