@@ -37,6 +37,9 @@ export const CORRECTIONS = {
     born: ["about October 1890", "the tree says between 1890 and 1892. He gave his age as 25 years 2 months on 4 December 1915", "/great-war"],
     died: ["16 February 1920", "the tree says between 1919 and 1921. Queensland death registration 1920/B/31382", "/great-war"],
   },
+  "francis-claudius-frank-murdoch": {
+    born: ["29 October 1891", "the tree says 29 October 1892. The Queensland birth index registers him as Francis Claudious Murdock, mother Katherine Jane Matson, father William Murdock, born 29 October 1891 (registration 1891/C/5677): the same day and month, a year earlier, and the same parents the tree gives him", "/searched"],
+  },
   "vivian-claude-sneyd": {
     bornPlace: ["Windsor, Brisbane", "the tree says Rockhampton. His own Service and Casualty Form gives Windsor, Brisbane", "/great-war"],
   },

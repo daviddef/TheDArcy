@@ -64,7 +64,12 @@
 ],
 "rows": [
 {
-"says": "death · Miss Catherine D'Arcy, “eldest daughter of the late Mr. G. L. D'Arcy of the Home Secretary's Department”, died 24 Sep 1939; the notice says she was born in Brisbane on 30 January 1876 (the family tree has 1867) and was survived by her brother, E. F. D'Arcy, secretary of the Royal Queensland Yacht Club, and a sister, Miss Ida D'Arcy · Telegraph (Brisbane), 25 Sep 1939, p.12",
+"says": "birth · 30 January 1867, Brisbane · MOTHER ELIZA KEELING, FATHER GEORGE LINDESAY D'ARCY · the tree's 1867 Catherine, so the Telegraph's «30 January 1876» of 1939 is a slip of the year",
+"source": "Queensland birth index 1867/B/6573",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+},
+{
+"says": "death · Miss Catherine D'Arcy, “eldest daughter of the late Mr. G. L. D'Arcy of the Home Secretary's Department”, died 24 Sep 1939; the notice says she was born in Brisbane on 30 January 1876 (the family tree has 1867, and the Queensland birth index settles it: registered with the event date 30 January 1867, so the notice's year is a slip) and was survived by her brother, E. F. D'Arcy, secretary of the Royal Queensland Yacht Club, and a sister, Miss Ida D'Arcy · Telegraph (Brisbane), 25 Sep 1939, p.12",
 "source": "Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article191599139"
 }
@@ -926,6 +931,11 @@
 "link": "https://www.archivessearch.qld.gov.au/items/ITM1412361"
 },
 {
+"says": "death · event date 28 September 1916, registered 1922 under the prefix F; no parents and no place are printed · the tree has 20 August 1916 at Pozières",
+"source": "Queensland death index 1922/F/8216",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+},
+{
 "says": "in memoriam · “killed in action at Pozieres, 20th August, 1916”, inserted by his father, sisters and brothers · Telegraph (Brisbane), 20 Aug 1918, p.4",
 "source": "Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article174828526"
@@ -968,6 +978,41 @@
 }
 ]
 },
+"edith-blanche-sneyd-1867": {
+"name": "Edith Blanche Sneyd",
+"shared": false,
+"alsoNamed": [
+"edith-blanche-sneyd"
+],
+"rows": [
+{
+"says": "birth · 26 April 1887, Brisbane · registered as EDITH BLANCH SNEYD · MOTHER ELLEN MARION CORBETT, FATHER JOSEPH SAMUEL SNEYD · a baby of the tree's Joseph Samuel and Ellen Marian Corbett, so the tree's birth year «1867» is a slip for 1887",
+"source": "Queensland birth index 1887/B/38728",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+},
+{
+"says": "death · 2 November 1887, Brisbane · registered as EDITH BLANCHE CORBETT SNEYD · MOTHER ELLEN MARION CORBETT, FATHER JOSEPH SAMUEL SNEYD · six months after her birth",
+"source": "Queensland death index 1887/B/20313",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"settled": true
+},
+"edith-blanche-sneyd": {
+"name": "Edith Blanche Sneyd",
+"shared": false,
+"alsoNamed": [
+"edith-blanche-sneyd-1867"
+],
+"rows": [
+{
+"says": "birth · 30 June 1867 · MOTHER MARGARET McDOWALL, FATHER SAMUEL SNEYD · the 1867 Edith Blanche, a different child from the baby of 1887",
+"source": "Queensland birth index 1867/B/7303",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"settled": true
+},
 "eliza-anne-corbett-sneyd-1875-2": {
 "name": "Eliza Anne Corbett Sneyd",
 "shared": false,
@@ -997,6 +1042,18 @@
 "says": "Line Repairer, Electric Telegraph · £120 rising to £140 · entered 9 Jan 1884",
 "source": "Queensland Blue Books (civil establishment lists)",
 "link": "https://archive.org/search?query=queensland+blue+book"
+}
+]
+},
+"eva-maud-sneyd": {
+"name": "Eva Maud Sneyd",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "birth · 17 June 1875, Brisbane (registered 1876) · registered as EVA MAUD DAVIES · MOTHER ELLEN MARY SNEYD, FATHER CHARLES DAVIES · the surname the tree gives, Sneyd, is her mother's maiden name",
+"source": "Queensland birth index 1876/B/20747",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
 }
 ]
 },
@@ -1110,6 +1167,18 @@
 ],
 "settled": true
 },
+"robert-mcdowell-sneyd": {
+"name": "Robert Mcdowell Sneyd",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "birth · 5 June 1863, Brisbane · registered as ROBERT McDOWELL SNEYD · MOTHER MARGARET HYLAND, FATHER SAMUEL SNEYD · inside the tree's range of 1862 to 1864",
+"source": "Queensland birth index 1863/B/1885",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+]
+},
 "roy-sneyd": {
 "name": "Roy Sneyd",
 "shared": false,
@@ -1124,6 +1193,11 @@
 "says": "alias Raymond Smith · photographic record and criminal history, 29 Apr 1922 — NOT published on this site",
 "source": "QSA ITM86903",
 "link": "https://www.archivessearch.qld.gov.au/items/ITM86903"
+},
+{
+"says": "birth · 6 November 1899 (registered 1900) · MOTHER JESSIE STEELE, FATHER ROBERT McDOWALL SNEYD — NOT Thomas George Sneyd and Annie Spalding, the parents the tree gives; the date is the tree's own date. The same index has a ROY REGINALD SNEYD, born 30 June 1900, MOTHER ANNIE SPALDING, FATHER THOMAS GEORGE SNEYD (1900/C/4241)",
+"source": "Queensland birth index 1900/C/7461",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
 }
 ]
 },
@@ -1256,6 +1330,11 @@
 {
 "says": "died 16/02/1920 · parents: Annie Spalding · Thomas George Sneyd",
 "source": "Queensland death index 1920/B/31382",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+},
+{
+"says": "birth · 15 October 1891 · MOTHER ANNIE SPALDING, FATHER THOMAS GEROGE [sic] SNEYD · inside the tree's range of 1890 to 1892, and a year after the «about October 1890» that his age on 4 December 1915 gives; the two are not reconciled here",
+"source": "Queensland birth index 1891/C/10781",
 "link": "https://www.familyhistory.bdm.qld.gov.au/"
 }
 ]
@@ -1883,6 +1962,18 @@
 {
 "says": "died 27/04/1985, NOT 1988 as this archive had it · registration 1985/3063 · father: Raffaele Falco",
 "source": "Queensland death index 1985/3063",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+]
+},
+"francis-claudius-frank-murdoch": {
+"name": "Francis Claudius \"Frank\" Murdoch",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "birth · 29 October 1891 · registered as FRANCIS CLAUDIOUS MURDOCK · MOTHER KATHERINE JANE MATSON, FATHER WILLIAM MURDOCK · the tree has the same day and month in 1892",
+"source": "Queensland birth index 1891/C/5677",
 "link": "https://www.familyhistory.bdm.qld.gov.au/"
 }
 ]

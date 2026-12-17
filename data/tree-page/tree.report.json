@@ -1,11 +1,11 @@
 {
- "individuals": 794,
- "kept": 749,
+ "individuals": 787,
+ "kept": 742,
  "living": 31,
  "living_policy": "omit",
  "undated_dropped": 6,
  "birth_year_estimated": 153,
- "death_year_estimated": 274,
+ "death_year_estimated": 272,
  "placed_from_relative": 269,
  "dropped_unplaced": 14,
  "unresolved_places": {
@@ -82,15 +82,15 @@
  },
  "undrawn": {
   "living-style (no death recorded, born 1900 or later)": 34,
+  "dead, unplaced (a declared copy)": 16,
   "dead, unplaced": 34,
-  "dead, unplaced (a declared copy)": 9,
   "living (named on their bare page)": 41,
-  "record only (a /who/ page, not in the tree)": 218,
-  "total": 336
+  "record only (a /who/ page, not in the tree)": 224,
+  "total": 349
  },
- "declared_copies_folded_into_primary": 9,
+ "declared_copies_folded_into_primary": 16,
  "export": {
-  "corrected_years": 24,
+  "corrected_years": 25,
   "corrected_places": 5,
   "withdrawn_places": 4
  },

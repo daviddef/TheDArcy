@@ -6,6 +6,7 @@ import { u } from "../lib/url.js";
 import { publishable, isLiving } from "../lib/people.js";
 import families from "../data/families.json";
 import { byId } from "../lib/people.js";
+import { lifeOf } from "../lib/corrections.js";
 const f = families.find((x) => x.surname === "Murdoch");
 const shown = publishable(f.members);
 ---
@@ -86,7 +87,7 @@ const shown = publishable(f.members);
         return (
           <a class="cardlink" href={u(`/people/${o ? o.slug : ""}`)}>
             <div class="nm">{m.name}</div>
-            <p class="small" style="margin-top:.3rem">{isLiving(m) ? (m.place || "living") : (m.life || "dates unknown")}
+            <p class="small" style="margin-top:.3rem">{isLiving(m) ? (m.place || "living") : (lifeOf({ slug: o ? o.slug : "", life: m.life || "" }) || "dates unknown")}
             {!isLiving(m) && m.bornPlace ? ` · ${m.bornPlace.split(",")[0]}` : ""}</p>
           </a>
         );

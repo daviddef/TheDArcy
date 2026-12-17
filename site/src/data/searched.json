@@ -7616,6 +7616,91 @@
         "internet-archive",
         "web"
       ]
+    },
+    {
+      "src": "Queensland BDM family history index: births, marriages and deaths of the Sneyd, Atkinson, Wakefield, Murdoch, Atwell, Davies and D'Arcy families, 1829 to 1996",
+      "url": "https://www.familyhistory.bdm.qld.gov.au/",
+      "what": "Every Queensland-linked, published, dead person of those families who fell in the index's years, looked up by full name with a one-year event window (131 people; 123 birth searches, 109 death searches), and each result compared with the tree's dates and parents",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**The index confirms most of the tree.** 86 of 123 births and 59 of 109 deaths match the tree's year, and where parents are printed they match the tree's in nearly every case. **Eight records change what a page says:** Catherine D'Arcy is born 30 January 1867 (1867/B/6573; mother Keeling, father D'Arcy), so the 1939 notice's «1876» is a slip of the year. The baby Edith Blanche Sneyd of the tree is registered 26 April 1887 (1887/B/38728) and died 2 November 1887 (1887/B/20313), six months later, to Joseph Samuel Sneyd and Ellen Marion Corbett: the tree's «1867» is a slip for 1887, and a different Edith Blanche (born 30 June 1867, parents Samuel Sneyd and Margaret McDowall) is in the same index. Roy Sneyd's 6 November 1899 birth (1900/C/7461) names MOTHER JESSIE STEELE and FATHER ROBERT McDOWALL SNEYD, not the Thomas George Sneyd and Annie Spalding the tree gives; a Roy Reginald Sneyd of Thomas George and Annie, born 30 June 1900 (1900/C/4241), is also indexed, so the page says which is which and decides nothing. Eva Maud is registered as EVA MAUD DAVIES (1876/B/20747): her mother is a Sneyd, her father Charles Davies. Francis Claudius Murdoch's index birth is 29 October 1891 (1891/C/5677), a year before the tree's 1892; Arthur Hartley Sneyd's index death (1922/F/8216) gives 28 September 1916 against the tree's 20 August 1916, filed in 1922 with no parents; Vivian Ernest William's birth (15 October 1891) and Robert McDowell's (5 June 1863) fall inside the tree's ranges. **Not changed:** the index gives the year of William Hartley Sneyd's birth as 1837 (the tree has 1838) and Eva Jane (1875/C/412), a Sneyd of another family, is not Eva Maud.",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "atkinson",
+        "wakefield",
+        "murdoch",
+        "queensland",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/catherine-d-arcy-1867/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/edith-blanche-sneyd-1867/",
+          "Edith Blanche Sneyd"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "Roy Sneyd"
+        ],
+        [
+          "/people/eva-maud-sneyd/",
+          "Eva Maud Sneyd"
+        ],
+        [
+          "/people/vivian-ernest-william-sneyd/",
+          "Vivian Ernest William Sneyd"
+        ],
+        [
+          "/people/francis-claudius-frank-murdoch/",
+          "Francis Claudius \"Frank\" Murdoch"
+        ],
+        [
+          "/people/robert-mcdowell-sneyd/",
+          "Robert Mcdowell Sneyd"
+        ],
+        [
+          "/people/arthur-hartley-sneyd/",
+          "Arthur Hartley Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/catherine-d-arcy-1867/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/edith-blanche-sneyd-1867/",
+          "Edith Blanche Sneyd"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "Roy Sneyd"
+        ],
+        [
+          "/people/eva-maud-sneyd/",
+          "Eva Maud Sneyd"
+        ],
+        [
+          "/people/vivian-ernest-william-sneyd/",
+          "Vivian Ernest William Sneyd"
+        ],
+        [
+          "/people/francis-claudius-frank-murdoch/",
+          "Francis Claudius \"Frank\" Murdoch"
+        ],
+        [
+          "/people/robert-mcdowell-sneyd/",
+          "Robert Mcdowell Sneyd"
+        ],
+        [
+          "/people/arthur-hartley-sneyd/",
+          "Arthur Hartley Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
