@@ -8526,6 +8526,34 @@
         "moreton-bay",
         "web"
       ]
+    },
+    {
+      "src": "The Army Lists of May 1798 and March 1799 (Internet Archive): the page of the 39th Foot, read as an image after the machine text had not placed the regiment",
+      "url": "https://archive.org/details/armylist1799mar",
+      "what": "Whether a George D'Arcy stands among the 39th's officers five years after the 1794 commission",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "printed p. 25 of each",
+      "got": "**Yes: «George D'Arcy» is a Lieutenant of the 39th (East Middlesex), then at Demerara and Berbice, in both lists.** In May 1798 he follows Richard Meller and John Spedding and comes before James Hamilton; in March 1799 the order is Hall, Carruthers, Meller, D'Arcy, Lacey. The March page (the 38th to the 43rd Regiments of Foot) lists the 39th's Lieutenants as John Hall, Joseph Carruthers, Richard Meller, George D'Arcy, James Lacey, William Bourchier and others, under Colonel N. Balfour, with a Captain Charles Bruce in the same column. This settles the earlier null, which had said the machine text did not place the line. It is the same name in the same regiment, five years after the Ensign's commission of 1794 that the Royal Military Calendar gives; the line is taken to be the Major, not proved. Other D'Arcys in the same list (Joseph and Robert of the artillery and engineers, an Ensign Henry Humble D'Arcy, Peter D'Arcy, a surgeon Lewis D'Arcy) are not claimed. The Lieutenant's own commission date is not on the page.",
+      "ev": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "the Army List line"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-pitt-d-arcy-1783/",
+          "George Pitt D'Arcy"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "george-pitt",
+        "army-list",
+        "internet-archive",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

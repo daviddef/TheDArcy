@@ -819,6 +819,11 @@ for n, says, vol in [
 ]:
     rec(n, says, BBS + " " + vol.replace("blue-book-", "").replace("_202305", ""), "https://archive.org/details/" + vol)
 
+# --- The Army List of March 1799, read at the page (17 December 2026) ---------------------------------------------------------------
+rec("George Pitt D'Arcy", "ARMY LIST, MAY 1798 AND MARCH 1799 · among the Lieutenants of the 39th (East Middlesex), then at Demerara and Berbice, in both lists: \u00abGeorge D'Arcy\u00bb, after Richard Meller (and John Spedding in 1798) and before James Lacey or James Hamilton · read on the printed pages (the machine text had not placed the regiment) · a Lieutenant five years after the Ensigncy of 1794 that the Royal Military Calendar gives; the same name in the same regiment, taken to be him",
+    "record \u00b7 The Army List, March 1799 (Internet Archive), p. 25; May 1798, p. 25",
+    "https://archive.org/details/armylist1799mar")
+
 # --- NSW Colonial Secretary's letters received, 1826-1894: the Museums of History NSW name index (17 December 2026) ------------
 rec("Samuel Charles Sneyd", "four letters to the New South Wales Colonial Secretary indexed under Samuel Sneyd (index entries only; the letters are not read): no. 49/11708 of 1849, \u201cEx 4th Regiment\u201d (reel 4/2869) \u00b7 no. 50/50 of 1850, \u201cPolice Moreton Bay\u201d (4/2883) \u00b7 no. 56/7185 of 1856, \u201cRe lighthouse\u201d (4/3336) \u00b7 no. 59/6488 of 1859, \u201cPolice Brisbane\u201d (4/3412), the year he became gaoler \u00b7 a fifth, no. 56/2010 of 1856, is indexed as \u201cConstable Sneyd, Police Brisbane\u201d with no given name, and is not counted",
     "record \u00b7 Colonial Secretary letters received 1826-1894, name index (Museums of History NSW)",
