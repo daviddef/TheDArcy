@@ -8170,6 +8170,35 @@
           "Mary Ann O'Brien"
         ]
       ]
+    },
+    {
+      "src": "Queensland BDM family history index: births and deaths of the Eales, Weaber and Rode families, read to settle three men first met in Trove obituaries and notices",
+      "url": "https://www.familyhistory.bdm.qld.gov.au/",
+      "what": "The three relatives whose Trove notices were placed on /who/ pages on 17 December 2026, each looked up by full name for the birth and the death",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**The Isis Recorder's dates for Francis Edgar Eales are the registered ones, and the family tree's are wrong.** His birth is registered 10 May 1879 (1879/C/4041; mother Mary Ann Thompson, father George Eales) and his death 12 June 1943 (1943/C/2385); the tree has 5 October 1879 and 6 December 1943. The tree is not edited; the /who/ page prints both. **Henry George Weaber** died on 1 March 1934 (1934/B/23454; born 1875, mother Annie Ruth Richards, father William Weaber), which the tree does not record; his birth of 12 February 1875 (1875/C/1844) is the tree's. **Charles Joseph Rode** is born 31 May 1861 (1861/B/600) and died 6 April 1922 (1922/B/36841), the tree's days, to Ellen Trundle and John Julius Franz Rode.",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "queensland",
+        "web"
+      ],
+      "ev": [
+        [
+          "/who/francis-edgar-eales/",
+          "Francis Edgar Eales"
+        ],
+        [
+          "/who/henry-george-weaber/",
+          "Henry George Weaber"
+        ],
+        [
+          "/who/charles-joseph-rode/",
+          "Charles Joseph Rode"
+        ]
+      ],
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
