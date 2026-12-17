@@ -8199,6 +8199,80 @@
         ]
       ],
       "nobody": true
+    },
+    {
+      "src": "Queensland State Archives, ArchivesSearch: keyword Sneyd, all 42 results over five pages, the items that name the family opened one by one",
+      "url": "https://www.archivessearch.qld.gov.au/",
+      "what": "The free ArchivesSearch catalogue searched on the one word Sneyd, every result read, and each item that names a person of the tree opened for its series, dates and file number. Only the catalogue entry is read: no file was ordered, and nothing was downloaded",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**Ten catalogue entries are new to the pages.** Joseph Samuel Sneyd's land selection file at Bundaberg (879, about 1868 to 1887); Arthur William Hartley Sneyd's dead farm file at Aramac (142, 1892 to 1895), his land purchase file at Gympie (1913 to 1915) and a will file dated 1922; Kenneth Seigfried's will file of 1935 (indexed «Seigfred»); Alice Catherine Irene's intestacy file (295/1914, running to 1935); a Coroner's register entry for 9 February 1941 naming Dulcie Equator's father, whose subject line reads «No inquest file»; William Hartley's 1863 purchase from Mary Ann Campbell and 1864 mortgage; and John Braidwood's 1865 mortgage, both to the Queensland Building Society Number One. **Already on the pages and not repeated:** the 1902 inquest, William Hartley's 1873 insolvency, Arthur Hartley's 1916 intestacy, the two police staff files, and Samuel's mortgages and trusteeship. **Not claimed:** a will file indexed to Samuel Sneyd, dated broadly 1857 to 1900, which more than one man of the name could own; a 1937 protective-management file for a Wilfred Sneyd, who is not in the tree; and the later entries (1959 onward), which are for people the archive does not publish. The Gympie purchase and the Aramac file match what /sneyd/ already says of Arthur William Hartley, and add the file numbers.",
+      "tags": [
+        "sneyd",
+        "queensland",
+        "qsa",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/arthur-william-hartley-sneyd/",
+          "Arthur William Hartley Sneyd"
+        ],
+        [
+          "/people/kenneth-seigfried-sneyd/",
+          "Kenneth Seigfried Sneyd"
+        ],
+        [
+          "/people/alice-catherine-irene-sneyd/",
+          "Alice Catherine Irene Sneyd"
+        ],
+        [
+          "/people/dulcie-equator-sneyd/",
+          "Dulcie Equator Sneyd"
+        ],
+        [
+          "/people/william-hartley-sneyd/",
+          "William Hartley Sneyd"
+        ],
+        [
+          "/people/john-braidwood-sneyd/",
+          "John Braidwood Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/arthur-william-hartley-sneyd/",
+          "Arthur William Hartley Sneyd"
+        ],
+        [
+          "/people/kenneth-seigfried-sneyd/",
+          "Kenneth Seigfried Sneyd"
+        ],
+        [
+          "/people/alice-catherine-irene-sneyd/",
+          "Alice Catherine Irene Sneyd"
+        ],
+        [
+          "/people/dulcie-equator-sneyd/",
+          "Dulcie Equator Sneyd"
+        ],
+        [
+          "/people/william-hartley-sneyd/",
+          "William Hartley Sneyd"
+        ],
+        [
+          "/people/john-braidwood-sneyd/",
+          "John Braidwood Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
