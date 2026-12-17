@@ -38,8 +38,11 @@
   },
 
   "catherine d'arcy": {
-    "_why": "All six records are one woman at Brighton between 1841 and 1876, aged 86 at death and born Barbadoes — which is the 1789 Catherine. The 1867 Catherine was born in Brisbane and outlived all of it.",
-    "default": "catherine-d-arcy-1789"
+    "_why": "All six records are one woman at Brighton between 1841 and 1876, aged 86 at death and born Barbadoes — which is the 1789 Catherine. The 1867 Catherine was born in Brisbane and outlived all of it. The Telegraph's 1939 notice (died 24 Sep 1939, 'eldest daughter of the late Mr. G. L. D'Arcy') is the Brisbane Catherine's.",
+    "default": "catherine-d-arcy-1789",
+    "rules": [
+      { "match": "eldest daughter of the late Mr. G. L. D'Arcy", "slug": "catherine-d-arcy-1867" }
+    ]
   },
 
   "constantine d'arcy": {

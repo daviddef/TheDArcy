@@ -7325,6 +7325,137 @@
           "Kenneth Lindsay D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: a full-name phrase search for each of the 396 people of the tree with an Australian life dated 1954 or earlier (research week)",
+      "url": "https://trove.nla.gov.au/search/category/newspapers",
+      "what": "Whether the archive has missed newspaper notices (deaths, funerals, inquiries, probate, insolvency) for the people it holds, in the D'Arcy, Sneyd, Atkinson, Wakefield, Garling and allied lines",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**Twelve people gain a newspaper record they did not have, read in the article text and delivered to their pages.** The two most useful: **Lindesay Atkinson D'Arcy was insolvent in 1927** (Telegraph 20 September 1927: of Sandgate, formerly a grocer at Cavendish Road, Coorparoo; examination of witnesses in the Supreme Court, the Bank of New South Wales and the trustee giving evidence); and **Catherine D'Arcy's 1939 death notice gives her birth as 30 January 1876, the tree has 1867** (Telegraph 25 September 1939: «eldest daughter of the late Mr. G. L. D'Arcy», survived by E. F. D'Arcy and Miss Ida D'Arcy; the 1867 date is not corrected anywhere yet: Queensland BDM would settle it). Also: George Lindsay D'Arcy's fall from a tram on 13 July 1901 (Brisbane Courier 15 July 1901), Ida Grace D'Arcy's obituary (totally blind since early childhood, schooled at the Newtown blind institution, Telegraph 13 June 1941), Florence Isabel D'Arcy's funeral notices (23 August 1918), Edwin Francis D'Arcy as adjutant of the 8th Infantry (1913), Vivian Claude Sneyd's Toowong house fire of 1 September 1926 (inquiry closed, nothing suspicious), Aaron Wakefield's obituary (a plumber 32 years, died 21 September 1896 of Bright's disease, arrived by the General Hewitt 1854), and four death, funeral or probate notices for Arthur Oliver, Thomas George and Arthur Hartley Sneyd and Henry Wallace Atkinson. **Not claimed:** a Robert Joseph D'Arcy, grazier of Gatton (died 17 August 1950, born Rockhampton, married a Miss Haynes) is another man, not the tree's 1864 to 1910 Robert Joseph; Nicholas Garling's administration notice (Government Gazette 20 June 1848, by his brother Frederick) does not date his death and the tree says 1840. Searches that returned nothing for a name are NOT written as nils: only the full-name phrase was typed, not initials or spellings, and Trove's search is fuzzy.",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "atkinson",
+        "wakefield",
+        "garling",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/catherine-d-arcy-1867/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/ida-grace-d-arcy/",
+          "Ida Grace D'Arcy"
+        ],
+        [
+          "/people/florence-isabel-d-arcy/",
+          "Florence Isabel D'Arcy"
+        ],
+        [
+          "/people/edwin-francis-d-arcy/",
+          "Edwin Francis D'Arcy"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/vivian-claude-sneyd/",
+          "Vivian Claude Sneyd"
+        ],
+        [
+          "/people/arthur-oliver-sneyd/",
+          "Arthur Oliver Sneyd"
+        ],
+        [
+          "/people/thomas-george-sneyd/",
+          "Thomas George Sneyd"
+        ],
+        [
+          "/people/arthur-hartley-sneyd/",
+          "Arthur Hartley Sneyd"
+        ],
+        [
+          "/people/aaron-wakefield/",
+          "Aaron Wakefield"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/catherine-d-arcy-1867/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/ida-grace-d-arcy/",
+          "Ida Grace D'Arcy"
+        ],
+        [
+          "/people/florence-isabel-d-arcy/",
+          "Florence Isabel D'Arcy"
+        ],
+        [
+          "/people/edwin-francis-d-arcy/",
+          "Edwin Francis D'Arcy"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/vivian-claude-sneyd/",
+          "Vivian Claude Sneyd"
+        ],
+        [
+          "/people/arthur-oliver-sneyd/",
+          "Arthur Oliver Sneyd"
+        ],
+        [
+          "/people/thomas-george-sneyd/",
+          "Thomas George Sneyd"
+        ],
+        [
+          "/people/arthur-hartley-sneyd/",
+          "Arthur Hartley Sneyd"
+        ],
+        [
+          "/people/aaron-wakefield/",
+          "Aaron Wakefield"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast, Bailiwick of Guernsey parish registers and civil records (Priaulx Library and Island Archives partnership), opened for a 1785 baptism and an 1805 marriage",
+      "url": "https://www.findmypast.co.uk/guernsey",
+      "what": "A search of the Guernsey parish marriages and baptisms for the Ludlam family of St Peter Port, 1785 and 1805",
+      "when": "17 Dec 2026",
+      "outcome": "blocked",
+      "got": "Findmypast answered the Browser pane with a security check («Just a moment…», HTTP 403) before showing any search page; it was not worked around and nothing was searched. The registers are on Findmypast, not FamilySearch (announced by the Priaulx Library on 16 April 2025). The look-ups are left to David, on his own Findmypast sign-in.",
+      "tags": [
+        "darcy",
+        "guernsey",
+        "findmypast",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
