@@ -1,11 +1,11 @@
 {
-"entries": 1349,
-"distinct": 937,
-"records": 546,
+"entries": 1360,
+"distinct": 942,
+"records": 557,
 "tree": 803,
 "grafted": 98,
-"linked": 1312,
-"surnames": 368,
+"linked": 1323,
+"surnames": 370,
 "groups": [
 {
 "surname": "D'ARCY",
@@ -1556,7 +1556,7 @@
 },
 {
 "surname": "SNEYD",
-"n": 183,
+"n": 187,
 "rows": [
 {
 "name": "Alice Catherine Irene Sneyd",
@@ -1657,6 +1657,13 @@
 "kind": "record"
 },
 {
+"name": "Eliza Anne Corbett Sneyd",
+"says": "claimant under the will of James Hyland Corbett Sneyd, of East Brisbane (died 11 June 1936), described as Eliza Ann Corbett Sneyd, spinster, of the same place · Courier-Mail, 11 Apr 1938, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article39748500",
+"kind": "record"
+},
+{
 "name": "Ernest Ephraim Sneyd",
 "says": "died 20/10/1946 · parents: Miriam Wakefield · William Hartley",
 "source": "record · Queensland death index 1946/B/8931",
@@ -1706,6 +1713,13 @@
 "kind": "record"
 },
 {
+"name": "James Hyland Corbett Sneyd",
+"says": "transmission by death · late of East Brisbane, died 11 June 1936; claimant Eliza Ann Corbett Sneyd of the same place, spinster; will dated 26 October 1931; sub-divisions 59 and 60, section 3, block B, portion 129, parish of Bulimba · Courier-Mail, 11 Apr 1938, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article39748500",
+"kind": "record"
+},
+{
 "name": "James Sneyd",
 "says": "son, aged 33, ENGRAVER · born Hanley — Samuel Charles Sneyd's brother, who stayed and kept the shop",
 "source": "record · 1851 census, Well Street, Hanley — HO107/2004 f.138 p.13 sch.46 (FindMyPast)",
@@ -1724,6 +1738,13 @@
 "says": "died 18/07/1905 · parents: Catherine Mulcahy · Samuel Sneyd",
 "source": "record · Queensland death index 1905/B/5838",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Joseph Samuel1 Sneyd",
+"says": "obituary · died 18 July 1905 aged 58, senior warder at His Majesty's gaol, Brisbane, in the public service 34 years; his father Samuel Sneyd was one of the first superintendents of the old Brisbane gaol for 42 years; brother of the Rev. John B. Sneyd, late of the Sandgate Baptist Church, then in New Zealand; left a wife and a grown family of seven; funeral to Toowong Cemetery from William Street, Woolloongabba · Telegraph, Brisbane, 19 Jul 1905, p.6",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article174291202",
 "kind": "record"
 },
 {
@@ -1948,6 +1969,13 @@
 "says": "died 16/02/1920 · parents: Annie Spalding · Thomas George Sneyd",
 "source": "record · Queensland death index 1920/B/31382",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Charles Henry Corbett Sneyd",
+"says": "estate · late of Ipswich, Queensland, carriage builder, died 17 June 1911 intestate; the New South Wales Public Trustee filed his election to administer the estate · NSW Government Gazette, 3 Mar 1933, p.943",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article223045559",
 "kind": "record"
 },
 {
@@ -4214,7 +4242,7 @@
 },
 {
 "surname": "MURDOCH",
-"n": 26,
+"n": 27,
 "rows": [
 {
 "name": "Barbara Murdoch, née Atwell",
@@ -4235,6 +4263,13 @@
 "says": "death notice · died 29 August 2026",
 "source": "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
 "link": "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/",
+"kind": "record"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article286404021",
 "kind": "record"
 },
 {
@@ -7651,6 +7686,27 @@
 ]
 },
 {
+"surname": "BURNARD",
+"n": 2,
+"rows": [
+{
+"name": "John Edwin Burnard",
+"says": "probate granted · Kedron, manufacturer; realty £1,135, personalty £1,366 (gross) · Courier-Mail, 24 May 1938, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article41007915",
+"kind": "record"
+},
+{
+"name": "John Edwin Burnard",
+"says": "1866–1937 · Sydenham, England, United Kingdom",
+"source": "family tree",
+"link": "/people/john-edwin-burnard",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "CHAMBERS",
 "n": 2,
 "rows": [
@@ -7833,6 +7889,27 @@
 "says": "1721–1801 · The Hague, South Holland, The Netherlands",
 "source": "family tree",
 "link": "/people/mary-doublet",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
+"surname": "EALES",
+"n": 2,
+"rows": [
+{
+"name": "Francis Edgar Eales",
+"says": "obituary · died on Saturday 12 June 1943 in the Wondai District Hospital, after five weeks there; born at Maryborough on 10 May 1879, married Miss Mary Taylor 28 years later, lived in the Childers-Booyal district until 1922 and then at Kinbombi, in the timber industry; a Mason and a Boer War veteran; funeral from the Goomeri Methodist Church · Isis Recorder, 22 Jun 1943, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article287954125",
+"kind": "record"
+},
+{
+"name": "Violet Annie Eales",
+"says": "1875–1969 · Queensland, Australia",
+"source": "family tree",
+"link": "/people/violet-annie-eales",
 "kind": "tree",
 "relative": true
 }
@@ -8169,6 +8246,26 @@
 ]
 },
 {
+"surname": "NEWELL",
+"n": 2,
+"rows": [
+{
+"name": "James Joseph Newell",
+"says": "obituary · “Mr. James Newell (80)” of Bimbi died in the Sacred Heart Hospital on Thursday 26 March 1936; retired farmer and grazier, born at Forbes, began farming at Carcoar and went to Bimbi in 1913; survived by his second wife (nee Rose O'Reilly), married at Blayney, and by children of both marriages · Cowra Free Press, 30 Mar 1936, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article262331375",
+"kind": "record"
+},
+{
+"name": "Lawrence Benjamin Newell",
+"says": "obituary · Police Sergeant Newell, aged 46, died on duty at Liverpool on the night of Thursday 13 September 1945; a native of Bimbi near Blayney, he joined the police in 1921 (No. 4 station, Sydney; then Warren, Gilgandra and Picton), came to Liverpool as a constable and was told of his promotion to sergeant, third class, in June 1942; full police funeral from All Saints’ Catholic Church · Biz, Fairfield, 20 Sep 1945, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article76281130",
+"kind": "record"
+}
+]
+},
+{
 "surname": "O'BRIEN",
 "n": 2,
 "rows": [
@@ -8435,6 +8532,27 @@
 "says": "1695–1696",
 "source": "family tree",
 "link": "/people/von-schomberg",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
+"surname": "WEABER",
+"n": 2,
+"rows": [
+{
+"name": "Henry George Weaber",
+"says": "probate notice · late of Buccan, farmer; realty £1,894, personalty £932 · Courier-Mail, 20 Dec 1934, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35645612",
+"kind": "record"
+},
+{
+"name": "Matilda Carrie Weaber",
+"says": "1873–1959 · Logan Village, Queensland, Australia",
+"source": "family tree",
+"link": "/people/matilda-carrie-weaber",
 "kind": "tree",
 "relative": true
 }
@@ -8835,20 +8953,6 @@
 "source": "family tree · above the Hornby graft",
 "link": "/people/ingeborg-of-brunswick",
 "kind": "tree"
-}
-]
-},
-{
-"surname": "BURNARD",
-"n": 1,
-"rows": [
-{
-"name": "John Edwin Burnard",
-"says": "1866–1937 · Sydenham, England, United Kingdom",
-"source": "family tree",
-"link": "/people/john-edwin-burnard",
-"kind": "tree",
-"relative": true
 }
 ]
 },
@@ -9348,20 +9452,6 @@
 "says": "1869–1955 · Edmonton, Middlesex, England",
 "source": "family tree",
 "link": "/people/robert-rouse-dyson",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "EALES",
-"n": 1,
-"rows": [
-{
-"name": "Violet Annie Eales",
-"says": "1875–1969 · Queensland, Australia",
-"source": "family tree",
-"link": "/people/violet-annie-eales",
 "kind": "tree",
 "relative": true
 }
@@ -11092,6 +11182,19 @@
 ]
 },
 {
+"surname": "RODE",
+"n": 1,
+"rows": [
+{
+"name": "Charles Joseph Rode",
+"says": "plaintiff and executor, with William John Rode, in the Supreme Court suit to establish the will (5 August 1915) of Maria Homann, late of Hamilton, Brisbane, who died on 8 August 1915; questioned in the witness box on the second day · Daily Mail, Brisbane, 2 Dec 1916, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article215512602",
+"kind": "record"
+}
+]
+},
+{
 "surname": "RUBY",
 "n": 1,
 "rows": [
@@ -11841,20 +11944,6 @@
 "link": "",
 "kind": "record",
 "page": "/swonhungre/"
-}
-]
-},
-{
-"surname": "WEABER",
-"n": 1,
-"rows": [
-{
-"name": "Matilda Carrie Weaber",
-"says": "1873–1959 · Logan Village, Queensland, Australia",
-"source": "family tree",
-"link": "/people/matilda-carrie-weaber",
-"kind": "tree",
-"relative": true
 }
 ]
 },

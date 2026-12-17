@@ -26,7 +26,9 @@
   {"who": "margaret-birch", "to": "margaret-birch", "rows": [0], "kind": "agrees",
    "evidence": "The line: married Hiram Wakefield 29 March 1861; death registration 1898/B/30356. The page: married 29 March 1861 Hiram Wakefield; died 12 February 1898, Brisbane."},
   {"who": "thomas-saniger", "to": "thomas-saniger-1808", "rows": [0, 1, 2, 3], "kind": "ruled",
-   "evidence": "Four Thomas Sanigers are in the tree. The archive's own rule (tools/record-owners.json, '3 JULY 1808' and 'THOMAS SINEGAR, 30') gives these four lines to the Thomas baptised at Berkeley 3 July 1808, son of John, Hannah's brother. The page of 1808: born 1808, Berkeley, father John Saniger (1769-1825); died 1 October 1881, Waterloo Lane, Bristol, which is line 2 word for word."}
+   "evidence": "Four Thomas Sanigers are in the tree. The archive's own rule (tools/record-owners.json, '3 JULY 1808' and 'THOMAS SINEGAR, 30') gives these four lines to the Thomas baptised at Berkeley 3 July 1808, son of John, Hannah's brother. The page of 1808: born 1808, Berkeley, father John Saniger (1769-1825); died 1 October 1881, Waterloo Lane, Bristol, which is line 2 word for word."},
+  {"who": "john-edwin-burnard", "to": "john-edwin-burnard", "rows": [0], "kind": "only", "since": "17 December 2026",
+   "evidence": "The line: probate notice of 24 May 1938 for John Edwin Burnard of Kedron, manufacturer. The page: born 1866 at Sydenham, died 25 January 1937 at Brisbane (probate about sixteen months later). Nothing in the line agrees or conflicts; the only person of the name in the tree."}
  ],
  "pointer": [
   {"who": "edward-saniger", "to": ["edward-saniger"], "why": "other",

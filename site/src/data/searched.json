@@ -7514,6 +7514,92 @@
           "Hugh Herbert Hanley Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: obituaries, estate and court notices for the Sneyd, Burnard, Eales, Murdoch, Newell, Rode and Weaber families, 1905 to 1946 (research week, third pass)",
+      "url": "https://trove.nla.gov.au/newspaper/article/174291202",
+      "what": "The held-back leads of the full-name sweep, read in the article text and tied to the tree by dates and relationships",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**A senior warder's death and his family (Telegraph, 19 July 1905):** the Joseph Samuel Sneyd of the tree died on 18 July 1905 aged 58, senior warder at the Brisbane gaol, 34 years in the public service; his father Samuel was one of the first superintendents of the old gaol for 42 years, and his brother was a Baptist minister. His children, James Hyland Corbett Sneyd (died 11 June 1936, will dated 26 October 1931, land at Bulimba claimed by his spinster sister) and William Charles Henry Corbett Sneyd (carriage builder of Ipswich, died 17 June 1911 intestate), have their estate notices of 1938 and 1933. Also read and placed on a page: obituaries of James Joseph Newell (Bimbi, 1936) and his son Sergeant Lawrence Benjamin Newell (died on duty at Liverpool, 1945), of Francis Edgar Eales (Kinbombi, 1943), of William James Fraser Murdoch (Brisbane, 1946), the 1916 Homann will suit with Charles Joseph Rode as plaintiff and executor, and the probate notices of John Edwin Burnard (1938) and Henry George Weaber (1934). **On /who/ pages, not family pages:** the Newell, Eales, Rode and Weaber men are relatives two steps out, and the archive names nobody beyond one step from the family it holds, so each has a /who/ page of the record that names them and no /people/ page. **Declared one person entered twice:** six more pairs in the tree (the Sneyd children, William Samuel Davies three times, Lydia Jones).",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/william-charles-henry-corbett-sneyd/",
+          "William Charles Henry Corbett Sneyd"
+        ],
+        [
+          "/people/james-hyland-corbett-sneyd-1885-2/",
+          "James Hyland Corbett Sneyd"
+        ],
+        [
+          "/people/eliza-anne-corbett-sneyd-1875-2/",
+          "Eliza Anne Corbett Sneyd"
+        ],
+        [
+          "/people/john-edwin-burnard/",
+          "John Edwin Burnard"
+        ],
+        [
+          "/people/william-james-fraser-bill-murdoch/",
+          "William James Fraser \"Bill\" Murdoch"
+        ],
+        [
+          "/who/james-joseph-newell/",
+          "James Joseph Newell"
+        ],
+        [
+          "/who/lawrence-benjamin-newell/",
+          "Lawrence Benjamin Newell"
+        ],
+        [
+          "/who/francis-edgar-eales/",
+          "Francis Edgar Eales"
+        ],
+        [
+          "/who/charles-joseph-rode/",
+          "Charles Joseph Rode"
+        ],
+        [
+          "/who/henry-george-weaber/",
+          "Henry George Weaber"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/william-charles-henry-corbett-sneyd/",
+          "William Charles Henry Corbett Sneyd"
+        ],
+        [
+          "/people/james-hyland-corbett-sneyd-1885-2/",
+          "James Hyland Corbett Sneyd"
+        ],
+        [
+          "/people/eliza-anne-corbett-sneyd-1875-2/",
+          "Eliza Anne Corbett Sneyd"
+        ],
+        [
+          "/people/john-edwin-burnard/",
+          "John Edwin Burnard"
+        ],
+        [
+          "/people/william-james-fraser-bill-murdoch/",
+          "William James Fraser \"Bill\" Murdoch"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

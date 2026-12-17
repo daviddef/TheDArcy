@@ -37,6 +37,14 @@
     "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" } ]
   },
 
+  "james hyland corbett sneyd": {
+    "_why": "The tree holds him twice (declared one person in same-person.json, 17 December 2026); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
+    "default": "james-hyland-corbett-sneyd-1885-2"
+  },
+  "eliza anne corbett sneyd": {
+    "_why": "The tree holds her twice (declared one person in same-person.json, 17 December 2026); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
+    "default": "eliza-anne-corbett-sneyd-1875-2"
+  },
   "catherine d'arcy": {
     "_why": "All six records are one woman at Brighton between 1841 and 1876, aged 86 at death and born Barbadoes — which is the 1789 Catherine. The 1867 Catherine was born in Brisbane and outlived all of it. The Telegraph's 1939 notice (died 24 Sep 1939, 'eldest daughter of the late Mr. G. L. D'Arcy') is the Brisbane Catherine's.",
     "default": "catherine-d-arcy-1789",

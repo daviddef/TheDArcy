@@ -1920,6 +1920,21 @@
 "slug": "john-biddulph",
 "n": 1
 },
+"john-edwin-burnard": {
+"name": "John Edwin Burnard",
+"surname": "BURNARD",
+"rows": [
+{
+"says": "probate granted · Kedron, manufacturer; realty £1,135, personalty £1,366 (gross) · Courier-Mail, 24 May 1938, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article41007915"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "john-edwin-burnard",
+"n": 1
+},
 "john-chapman": {
 "name": "John Chapman",
 "surname": "CHAPMAN",
@@ -1978,6 +1993,21 @@
 "inTree": false,
 "treeLink": "",
 "slug": "mary-doublet",
+"n": 1
+},
+"francis-edgar-eales": {
+"name": "Francis Edgar Eales",
+"surname": "EALES",
+"rows": [
+{
+"says": "obituary · died on Saturday 12 June 1943 in the Wondai District Hospital, after five weeks there; born at Maryborough on 10 May 1879, married Miss Mary Taylor 28 years later, lived in the Childers-Booyal district until 1922 and then at Kinbombi, in the timber industry; a Mason and a Boer War veteran; funeral from the Goomeri Methodist Church · Isis Recorder, 22 Jun 1943, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article287954125"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "francis-edgar-eales",
 "n": 1
 },
 "martha-golding": {
@@ -2128,6 +2158,36 @@
 "slug": "j-a-mcintyre",
 "n": 1
 },
+"james-joseph-newell": {
+"name": "James Joseph Newell",
+"surname": "NEWELL",
+"rows": [
+{
+"says": "obituary · “Mr. James Newell (80)” of Bimbi died in the Sacred Heart Hospital on Thursday 26 March 1936; retired farmer and grazier, born at Forbes, began farming at Carcoar and went to Bimbi in 1913; survived by his second wife (nee Rose O'Reilly), married at Blayney, and by children of both marriages · Cowra Free Press, 30 Mar 1936, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article262331375"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "james-joseph-newell",
+"n": 1
+},
+"lawrence-benjamin-newell": {
+"name": "Lawrence Benjamin Newell",
+"surname": "NEWELL",
+"rows": [
+{
+"says": "obituary · Police Sergeant Newell, aged 46, died on duty at Liverpool on the night of Thursday 13 September 1945; a native of Bimbi near Blayney, he joined the police in 1921 (No. 4 station, Sydney; then Warren, Gilgandra and Picton), came to Liverpool as a constable and was told of his promotion to sergeant, third class, in June 1942; full police funeral from All Saints’ Catholic Church · Biz, Fairfield, 20 Sep 1945, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article76281130"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "lawrence-benjamin-newell",
+"n": 1
+},
 "arthur-ashley-ruck": {
 "name": "Arthur Ashley Ruck",
 "surname": "RUCK",
@@ -2246,6 +2306,21 @@
 "inTree": false,
 "treeLink": "",
 "slug": "isabel-swonhunger",
+"n": 1
+},
+"henry-george-weaber": {
+"name": "Henry George Weaber",
+"surname": "WEABER",
+"rows": [
+{
+"says": "probate notice · late of Buccan, farmer; realty £1,894, personalty £932 · Courier-Mail, 20 Dec 1934, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35645612"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "henry-george-weaber",
 "n": 1
 },
 "elizabeth-webb": {
@@ -3264,6 +3339,21 @@
 "slug": "p-r-rhead",
 "n": 1
 },
+"charles-joseph-rode": {
+"name": "Charles Joseph Rode",
+"surname": "RODE",
+"rows": [
+{
+"says": "plaintiff and executor, with William John Rode, in the Supreme Court suit to establish the will (5 August 1915) of Maria Homann, late of Hamilton, Brisbane, who died on 8 August 1915; questioned in the witness box on the second day · Daily Mail, Brisbane, 2 Dec 1916, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article215512602"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "charles-joseph-rode",
+"n": 1
+},
 "ruby": {
 "name": "Ruby",
 "surname": "RUBY",
@@ -3743,9 +3833,9 @@
 }
 },
 "counts": {
-"named": 302,
-"withTreePage": 74,
-"ownPage": 229,
-"mentions": 546
+"named": 313,
+"withTreePage": 79,
+"ownPage": 235,
+"mentions": 557
 }
 }
