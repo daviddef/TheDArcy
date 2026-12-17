@@ -8317,6 +8317,33 @@
           "Henry Wallace Atkinson"
         ]
       ]
+    },
+    {
+      "src": "Queensland State Archives, ArchivesSearch: keyword pairs for the Wakefield, Davies and Chambers people of Queensland, results read and the items that name them opened",
+      "url": "https://www.archivessearch.qld.gov.au/",
+      "what": "The free ArchivesSearch catalogue searched on a surname plus a given name for Hiram, Jabez and Miriam Wakefield, Charles Augustus Davies and Ebenezer Charles Chambers. The keyword search is fuzzy and returns many modern namesakes, so only items that name a person of the tree, in a series and a year that fit, were opened. Catalogue entries only: no file was ordered or downloaded",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**Seven catalogue entries are new to Hiram Wakefield's page:** four Property Transfer Office papers of the 1860s (a purchase from Richard Ash Kingsford in July 1863, one from John Downing in March 1864, a mortgage with William John Hamer Cooksley to James Swan in February 1867, and a purchase of Portion 86, Parish of Nundah, from Julius William Stirke in 1868), a sale of a South Brisbane lot to William Thornton (1871 to 1886), and two Public Curator audit files of 1893 to 1895 (file 595 and item 816). **Found but not put on a page:** for Ebenezer Charles Chambers an insolvency file (3779/1894, 2 March 1894 to 13 November 1902, ITM1060801), a Gympie land purchase file shared with John Edwin Burnard (10 June 1908 to 9 September 1910, ITM82643) and a Gympie mining lease file (22 July 1936 to 7 April 1941, ITM3981279). Both men's pages are folded into /who/ dossiers by a ruling, and an extra record line there would unfold them. **Not claimed:** Jabez Wakefield's entries are as a trustee of an Oddfellows lodge, not his own affairs; a Miriam Wakefield search returned nothing the catalogue could display; and Charles Augustus Davies returned only modern namesakes, which is a fuzzy-search null, not proof that no record exists.",
+      "tags": [
+        "wakefield",
+        "chambers",
+        "queensland",
+        "qsa",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/hiram-wakefield/",
+          "Hiram Wakefield"
+        ]
+      ],
+      "for": [
+        [
+          "/people/hiram-wakefield/",
+          "Hiram Wakefield"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
