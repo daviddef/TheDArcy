@@ -7600,6 +7600,22 @@
           "William James Fraser \"Bill\" Murdoch"
         ]
       ]
+    },
+    {
+      "src": "Internet Archive: Papers relating to the state of Ireland, ordered printed 13 June 1822, full text, for a Major D'Arcy in the 1822 dispatches (research week, free source)",
+      "url": "https://archive.org/details/op1243805-1001",
+      "what": "A second source for the January 1822 attack at Millstreet beyond the 39th's printed history; the dispatches begin in February 1822",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "logOnly": true,
+      "nobody": true,
+      "got": "**A namesake to keep apart:** the volume's dispatches name a «Major D'Arcy, Dalystown» three times (20 February, 6 March and 16 May 1822) as the chief magistrate of the County of Galway, reporting that the county is «perfectly tranquil». A chief magistrate of police is a civil office, so he is very probably not the 39th's brevet-major, who was in County Cork in January 1822, and that is an inference. **Millstreet:** the volume has one letter from a Millstreet magistrate (the barony of Duhallow, the parish of Dromliriff) about whiteboyism and the Insurrection Act, and it names no officer; the attack of January 1822 itself falls before the volume's first dispatch. The text searched for D'Arcy, D'Arcey and Darcy (the Atlas catalogue's forms bar Dosey, which does not occur), by machine text only.",
+      "tags": [
+        "darcy",
+        "ireland",
+        "internet-archive",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
