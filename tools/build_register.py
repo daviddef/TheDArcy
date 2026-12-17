@@ -338,6 +338,10 @@ rec("William Sneyd", "weaver of Madeley · thirteen children baptised there 1769
     "record · FreeREG, Madeley All Saints parish register", FR)
 rec("Samuel Charles Sneyd", "born 13 March 1811 · baptised Hanley St John the Evangelist 28 April 1811 · father Samuel · mother Elizabeth · abode Hanley — the tree says 15 March 1810",
     "record · FreeREG, Hanley St John the Evangelist, Bishop's Transcript", FR)
+# The Statistical Registers of Queensland, 1860-67 (Internet Archive, full text), the civil-establishment lists
+SR_L = "https://archive.org/details/1862-statistical-register-1862"
+rec("Samuel Charles Sneyd", "Gaoler of Brisbane Gaol, appointed by the Sheriff, in the Queensland civil establishment list for 1862 and every year to 1867 (salary £270 in 1864) · and from November 1860 Superintendent of the Lunatic Asylum, Brisbane, without a salary · the lists give his entry to the public service as 1 May 1832, the year he came to New South Wales with the 4th (King's Own) — so he was still gaoler in 1867 · the same lists name Margaret Sneyd as Matron of the gaol, appointed 25 November 1859, the day after the marriage",
+    "record \u00b7 Statistical Register of Queensland 1862 (and the volumes 1860-67)", SR_L)
 rec("Mary Sneyd", "baptised Hanley 18 February 1814 · father Samuel, a SERVANT · mother Elizabeth — sister to Samuel Charles",
     "record · FreeREG, Hanley St John the Evangelist, Bishop's Transcript", FR)
 rec("William Sneyd", "baptised Madeley All Saints, 12 September 1742 · father William Sneyd — and a William son of William buried there 29 September 1744",
@@ -803,6 +807,18 @@ for n, says in [
 ]:
     rec(n, says, "record · Queensland Blue Books (civil establishment lists)", BB)
 
+# --- Queensland Blue Books, 1869-1902: the D'Arcy, Atkinson and Wakefield entries (17 December 2026) ---------------------------
+BBS = "record \u00b7 Queensland Blue Book (civil establishment list)"
+for n, says, vol in [
+    ("George Lindsay D'Arcy", "Clerk, Colonial Secretary's Office, in the Blue Books for 1869 to 1901 (the volumes read), called Correspondence Clerk from 1884 · first appointed 1 April 1863 and in his post from 1 March 1864 (1899 and 1884 volumes), the dates his obituary gives · £350 in 1878 and 1884, £375 by 1891 · the 1901 volume still lists him; he died on 13 July 1901", "blue-book-1884_202305"),
+    ("George Pitt D'Arcy", "Clerk, Department of Railways, in the Blue Books for 1884 to 1899 (listed from 1879) · entered the public service 1 January 1879, at 14 · his present post dated 27 July 1889 (1891 volume) · £300 in 1902, the Commissioner for Railways his appointing authority", "blue-book-1891_202305"),
+    ("Edwin Francis D'Arcy", "Clerk in the Railway Commissioners' office · first appointed 1 February 1897, at 23 · £100, then £110 in the 1901 volume", "blue-book-1901"),
+    ("Catherine D'Arcy", "a State School Teacher named Kate D'Arcy stands in the Blue Books for 1890 to 1899 · the 1891 school list puts her at Duaringa, with 21 May 1883 and 21 May 1885 beside her name · taken to be this Catherine, who was 16 in 1883, from the name, the colony and the age; nothing in the list names her father", "blue-book-1891_202305"),
+    ("Henry Wallace Atkinson", "Draftsman, Department of Public Works, listed as Atkinson, Henry W. in the Blue Books for 1884 to 1890, at 18 to 24 · taken to be him, the only man of the name in the lists, whose trade the page gives as architect", "blue-book-1885_202305"),
+    ("Hiram Wakefield", "Member of the Legislative Assembly for Moreton, elected 13 May 1885 in the seat Thomas Macdonald-Paterson left for the Legislative Council: the Blue Books for 1886 to 1888 list him among the Members · the Wikipedia article on that member gives his dates as 7 May 1837 and 25 June 1905, the tree's, and the tree's note already says he sat in the Assembly", "blue-book-1888"),
+]:
+    rec(n, says, BBS + " " + vol.replace("blue-book-", "").replace("_202305", ""), "https://archive.org/details/" + vol)
+
 # --- Queensland State Archives, other series -------------------------------
 QSA = "https://www.archivessearch.qld.gov.au/"
 for n, says, item in [
@@ -829,6 +845,7 @@ for n, says, item in [
     ("Hiram Wakefield", "vendor to William Thornton · Lot 5, Allotment 31, Parish of South Brisbane · 1871 – 1886 · item 26424", "ITM3606"),
     ("Hiram Wakefield", "audit file, Public Curator Office Brisbane · file 595 · 31 Jan 1893 – 2 Jan 1895", "ITM1616205"),
     ("Hiram Wakefield", "audit file, Public Curator Office Brisbane · item 816 · 7 Dec 1893 · filed with another man's folder", "ITM1616480"),
+    ("William James Fraser \"Bill\" Murdoch", "Coroner's register entry · 26 May 1946 · item 200 · entered as aged 52, a year over what his birth on 25 October 1894 gives · his wife named · the item's own subject is \u201cNo inquest file\u201d, so the register entry is all the catalogue holds", "ITM2311801"),
     ("Samuel Sneyd", "mortgagor to James Gibbon · Subdivision 3, Portions 152–153, Parish of North Brisbane, 1870", "ITM3248152"),
     ("Samuel Sneyd", "mortgagor to the Brisbane Mutual Building and Investment Society · Allotment 293, Parish of North Brisbane, 1872", "ITM3622143"),
     ("Samuel Sneyd", "one of three trustees, with James Voller and William Bell, Parish of Enoggera, 1872", "ITM3621487"),

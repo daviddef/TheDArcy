@@ -34,7 +34,7 @@
   "george pitt d'arcy": {
     "_why": "The major of the 39th Foot, 1783-1849, and his grandson the railway clerk, 1864-1931. Everything military is the major's; the Queensland death registration is the clerk's.",
     "default": "george-pitt-d-arcy-1783",
-    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" }, { "match": "married Ida Kathleen Atkinson", "slug": "george-pitt-d-arcy-1864" } ]
+    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" }, { "match": "married Ida Kathleen Atkinson", "slug": "george-pitt-d-arcy-1864" }, { "match": "Department of Railways", "slug": "george-pitt-d-arcy-1864" } ]
   },
 
   "james hyland corbett sneyd": {
@@ -57,7 +57,8 @@
     "default": "catherine-d-arcy-1789",
     "rules": [
       { "match": "eldest daughter of the late Mr. G. L. D'Arcy", "slug": "catherine-d-arcy-1867" },
-      { "match": "MOTHER ELIZA KEELING", "slug": "catherine-d-arcy-1867" }
+      { "match": "MOTHER ELIZA KEELING", "slug": "catherine-d-arcy-1867" },
+      { "match": "State School Teacher named Kate", "slug": "catherine-d-arcy-1867" }
     ]
   },
 
