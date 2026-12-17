@@ -807,6 +807,18 @@ for n, says in [
 ]:
     rec(n, says, "record · Queensland Blue Books (civil establishment lists)", BB)
 
+# --- Queensland Blue Books, 1869-1902: the D'Arcy, Atkinson and Wakefield entries (17 December 2026) ---------------------------
+BBS = "record \u00b7 Queensland Blue Book (civil establishment list)"
+for n, says, vol in [
+    ("George Lindsay D'Arcy", "Clerk, Colonial Secretary's Office, in the Blue Books for 1869 to 1901 (the volumes read), called Correspondence Clerk from 1884 · first appointed 1 April 1863 and in his post from 1 March 1864 (1899 and 1884 volumes), the dates his obituary gives · £350 in 1878 and 1884, £375 by 1891 · the 1901 volume still lists him; he died on 13 July 1901", "blue-book-1884_202305"),
+    ("George Pitt D'Arcy", "Clerk, Department of Railways, in the Blue Books for 1884 to 1899 (listed from 1879) · entered the public service 1 January 1879, at 14 · his present post dated 27 July 1889 (1891 volume) · £300 in 1902, the Commissioner for Railways his appointing authority", "blue-book-1891_202305"),
+    ("Edwin Francis D'Arcy", "Clerk in the Railway Commissioners' office · first appointed 1 February 1897, at 23 · £100, then £110 in the 1901 volume", "blue-book-1901"),
+    ("Catherine D'Arcy", "a State School Teacher named Kate D'Arcy stands in the Blue Books for 1890 to 1899 · the 1891 school list puts her at Duaringa, with 21 May 1883 and 21 May 1885 beside her name · taken to be this Catherine, who was 16 in 1883, from the name, the colony and the age; nothing in the list names her father", "blue-book-1891_202305"),
+    ("Henry Wallace Atkinson", "Draftsman, Department of Public Works, listed as Atkinson, Henry W. in the Blue Books for 1884 to 1890, at 18 to 24 · taken to be him, the only man of the name in the lists, whose trade the page gives as architect", "blue-book-1885_202305"),
+    ("Hiram Wakefield", "Member of the Legislative Assembly for Moreton, elected 13 May 1885 in the seat Thomas Macdonald-Paterson left for the Legislative Council: the Blue Books for 1886 to 1888 list him among the Members · the Wikipedia article on that member gives his dates as 7 May 1837 and 25 June 1905, the tree's, and the tree's note already says he sat in the Assembly", "blue-book-1888"),
+]:
+    rec(n, says, BBS + " " + vol.replace("blue-book-", "").replace("_202305", ""), "https://archive.org/details/" + vol)
+
 # --- Queensland State Archives, other series -------------------------------
 QSA = "https://www.archivessearch.qld.gov.au/"
 for n, says, item in [

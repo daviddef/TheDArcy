@@ -8379,6 +8379,73 @@
         "internet-archive",
         "trove"
       ]
+    },
+    {
+      "src": "Internet Archive: the Queensland Blue Books for 1869 to 1902, full text, searched for the D'Arcy, Atkinson, Wakefield and other tree names (the 1870 to 1900 sweep of September covered the Sneyds only)",
+      "url": "https://archive.org/details/blue-book-1884_202305",
+      "what": "The civil establishment lists, volumes 1869 to 1902 (1897 is not on the Archive): George Lindsay D'Arcy is a Colonial Secretary's Office clerk in every volume to 1901 (first appointed 1 April 1863, in his post from 1 March 1864, £350 then £375); George Pitt D'Arcy is a Railways clerk from 1 January 1879; Edwin Francis D'Arcy joins the Railway Commissioners' office on 1 February 1897; a Kate D'Arcy is a State School Teacher at Duaringa (taken to be Catherine, not proved); Henry W. Atkinson is a Public Works draftsman 1884 to 1890; and Hiram Wakefield sits as Member for Moreton from 13 May 1885. Not claimed: the Atwells (a William Atwell is a Railways inspector first appointed 1867, too early for the tree's William of 1864), a James Wakefield, and the Eales, Price, Bright and McDougall names, which are relatives without a page here. A name-and-initial search of OCR text can miss a line, so no nil is written.",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "civil establishment lists 1869-1902",
+      "ev": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "the Blue Book line"
+        ],
+        [
+          "/people/george-pitt-d-arcy-1864/",
+          "the Blue Book line"
+        ],
+        [
+          "/people/edwin-francis-d-arcy/",
+          "the Blue Book line"
+        ],
+        [
+          "/people/catherine-d-arcy-1867/",
+          "the Blue Book line"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "the Blue Book line"
+        ],
+        [
+          "/people/hiram-wakefield/",
+          "the Blue Book line"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/george-pitt-d-arcy-1864/",
+          "George Pitt D'Arcy"
+        ],
+        [
+          "/people/edwin-francis-d-arcy/",
+          "Edwin Francis D'Arcy"
+        ],
+        [
+          "/people/catherine-d-arcy-1867/",
+          "Catherine D'Arcy"
+        ],
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ],
+        [
+          "/people/hiram-wakefield/",
+          "Hiram Wakefield"
+        ]
+      ],
+      "tags": [
+        "darcy",
+        "atkinson",
+        "wakefield",
+        "queensland",
+        "internet-archive"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
