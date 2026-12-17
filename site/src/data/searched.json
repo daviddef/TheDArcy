@@ -8344,6 +8344,41 @@
           "Hiram Wakefield"
         ]
       ]
+    },
+    {
+      "src": "Internet Archive: the Statistical Registers of Queensland for 1859 to 1867, full text, civil-establishment lists and indexes, read for the Sneyd gaol staff",
+      "url": "https://archive.org/details/1862-statistical-register-1862",
+      "what": "The Brisbane Gaol and Lunatic Asylum staff lists, 1860 to 1867: Samuel Sneyd is Gaoler, appointed by the Sheriff, in every volume from 1860 to 1867 (salary about £270 in 1864), and Superintendent of the Lunatic Asylum from November 1860; Margaret Sneyd is Matron of the gaol (entered 25 November 1859); the lists give his entry to the public service as 1 May 1832; an Ellen Sneyd is a female warder at the asylum from 1 January 1863 (not claimed for any one Ellen). This answers the Blue Book gap on /sergeant-sneyd/: he was still gaoler in 1867. The 1859 volume lists a Chief Constable and a Gaoler for Brisbane without names the machine text can join. Found on a Queensland Archives item too: Bill Murdoch's 1946 Coroner's register entry (ITM2311801, 'No inquest file', age entered 52, tree 51) was read in the QSA catalogue, and John Edwin Burnard's and Ebenezer Chambers's items stay in this log only.",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "pages": "1860-1867 civil establishment lists",
+      "ev": [
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "the Statistical Register lines"
+        ],
+        [
+          "/people/william-james-fraser-bill-murdoch/",
+          "the 1946 Coroner's register entry"
+        ]
+      ],
+      "for": [
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "Samuel Charles Sneyd"
+        ],
+        [
+          "/people/william-james-fraser-bill-murdoch/",
+          "William James Fraser Murdoch"
+        ]
+      ],
+      "tags": [
+        "sneyd",
+        "murdoch",
+        "queensland",
+        "internet-archive",
+        "trove"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

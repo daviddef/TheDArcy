@@ -338,6 +338,10 @@ rec("William Sneyd", "weaver of Madeley · thirteen children baptised there 1769
     "record · FreeREG, Madeley All Saints parish register", FR)
 rec("Samuel Charles Sneyd", "born 13 March 1811 · baptised Hanley St John the Evangelist 28 April 1811 · father Samuel · mother Elizabeth · abode Hanley — the tree says 15 March 1810",
     "record · FreeREG, Hanley St John the Evangelist, Bishop's Transcript", FR)
+# The Statistical Registers of Queensland, 1860-67 (Internet Archive, full text), the civil-establishment lists
+SR_L = "https://archive.org/details/1862-statistical-register-1862"
+rec("Samuel Charles Sneyd", "Gaoler of Brisbane Gaol, appointed by the Sheriff, in the Queensland civil establishment list for 1862 and every year to 1867 (salary £270 in 1864) · and from November 1860 Superintendent of the Lunatic Asylum, Brisbane, without a salary · the lists give his entry to the public service as 1 May 1832, the year he came to New South Wales with the 4th (King's Own) — so he was still gaoler in 1867 · the same lists name Margaret Sneyd as Matron of the gaol, appointed 25 November 1859, the day after the marriage",
+    "record \u00b7 Statistical Register of Queensland 1862 (and the volumes 1860-67)", SR_L)
 rec("Mary Sneyd", "baptised Hanley 18 February 1814 · father Samuel, a SERVANT · mother Elizabeth — sister to Samuel Charles",
     "record · FreeREG, Hanley St John the Evangelist, Bishop's Transcript", FR)
 rec("William Sneyd", "baptised Madeley All Saints, 12 September 1742 · father William Sneyd — and a William son of William buried there 29 September 1744",
@@ -829,6 +833,7 @@ for n, says, item in [
     ("Hiram Wakefield", "vendor to William Thornton · Lot 5, Allotment 31, Parish of South Brisbane · 1871 – 1886 · item 26424", "ITM3606"),
     ("Hiram Wakefield", "audit file, Public Curator Office Brisbane · file 595 · 31 Jan 1893 – 2 Jan 1895", "ITM1616205"),
     ("Hiram Wakefield", "audit file, Public Curator Office Brisbane · item 816 · 7 Dec 1893 · filed with another man's folder", "ITM1616480"),
+    ("William James Fraser \"Bill\" Murdoch", "Coroner's register entry · 26 May 1946 · item 200 · entered as aged 52, a year over what his birth on 25 October 1894 gives · his wife named · the item's own subject is \u201cNo inquest file\u201d, so the register entry is all the catalogue holds", "ITM2311801"),
     ("Samuel Sneyd", "mortgagor to James Gibbon · Subdivision 3, Portions 152–153, Parish of North Brisbane, 1870", "ITM3248152"),
     ("Samuel Sneyd", "mortgagor to the Brisbane Mutual Building and Investment Society · Allotment 293, Parish of North Brisbane, 1872", "ITM3622143"),
     ("Samuel Sneyd", "one of three trustees, with James Voller and William Bell, Parish of Enoggera, 1872", "ITM3621487"),
