@@ -1,15 +1,15 @@
 {
-"entries": 1332,
-"distinct": 937,
-"records": 529,
+"entries": 1360,
+"distinct": 942,
+"records": 557,
 "tree": 803,
 "grafted": 98,
-"linked": 1295,
-"surnames": 368,
+"linked": 1323,
+"surnames": 370,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 214,
+"n": 220,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -72,6 +72,13 @@
 "says": "burial · died 23 JANUARY 1876 · ST ANDREW'S OLD CHURCH, HOVE, Sussex · the exact date the Horsham paper printed a fortnight later",
 "source": "record · Sussex Burials, TNA RG 37/65/2 p.47",
 "link": "https://www.findmypast.co.uk/",
+"kind": "record"
+},
+{
+"name": "Catherine D'Arcy",
+"says": "death · Miss Catherine D'Arcy, “eldest daughter of the late Mr. G. L. D'Arcy of the Home Secretary's Department”, died 24 Sep 1939; the notice says she was born in Brisbane on 30 January 1876 (the family tree has 1867) and was survived by her brother, E. F. D'Arcy, secretary of the Royal Queensland Yacht Club, and a sister, Miss Ida D'Arcy · Telegraph (Brisbane), 25 Sep 1939, p.12",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article191599139",
 "kind": "record"
 },
 {
@@ -180,6 +187,13 @@
 "kind": "record"
 },
 {
+"name": "Edwin Francis D'Arcy",
+"says": "“Edwin Francis D'Arcy, adjutant 8th Infantry,” brought the Defence Act prosecutions heard in the South Brisbane Summons Court on 2 Oct 1913 · Telegraph (Brisbane), 3 Oct 1913, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article175464330",
+"kind": "record"
+},
+{
 "name": "Eliza D'Arcy, née Keeling",
 "says": "died 01/07/1918 · parents: — · — Keeling",
 "source": "record · Queensland death index 1918/B/27431",
@@ -191,6 +205,13 @@
 "says": "MARRIED ARTHUR ASHLEY RUCK · PENZANCE, September quarter 1877 · GRO volume 5c page 381, both parties indexed to the same page · the quarter is marked >99% transcribed — THE TREE ASSERTED THE RUCK CONNECTION AND NOTHING HAD EVER DOCUMENTED IT",
 "source": "record · FreeBMD, GRO index of marriages, Sep quarter 1877, 5c 381",
 "link": "https://www.freebmd.org.uk/",
+"kind": "record"
+},
+{
+"name": "Florence Isabel D'Arcy",
+"says": "funeral notices · “Florence Isabel (Jim)”, daughter of Mr and Mrs G. P. D'Arcy and sister of Mrs P. N. Chambers, from her parents' residence, Robinson Street, Eagle Junction, to Nundah Cemetery on Friday 23 Aug 1918; a second notice from her uncle and aunt, Mr and Mrs E. F. D'Arcy · Brisbane Courier, 23 Aug 1918, p.6",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article20248708",
 "kind": "record"
 },
 {
@@ -362,6 +383,13 @@
 "kind": "record"
 },
 {
+"name": "George Lindsay D'Arcy",
+"says": "sudden death · fell backwards on the wood paving after alighting from a tram near the Treasury Building, Brisbane, on Saturday morning 13 July 1901; taken home to Sussex Street, South Brisbane, and died; “71 years of age”, a clerk in the correspondence branch of the Home Secretary's Department, in the public service since 1 April 1863 · Brisbane Courier, 15 Jul 1901, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article19097372",
+"kind": "record"
+},
+{
 "name": "George Pitt D'Arcy",
 "says": "died 21/03/1931 · parents: Eliza Keeling · George Lindesay D'Arcy",
 "source": "record · Queensland death index 1931/B/13634",
@@ -429,6 +457,13 @@
 "says": "obituary · died Parramatta 22 Jul 1849, aged 69 · verdict “gout which had flown to the head”",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article59769271",
+"kind": "record"
+},
+{
+"name": "Ida Grace D'Arcy",
+"says": "obituary · died early on Wednesday 11 Jun 1941; “youngest daughter of the late Mr. George Lindsay D'Arcy of the Home Secretary's Office”; totally blind after an operation on her eyes in early childhood; educated at the Deaf, Dumb and Blind Institution, Newtown, Sydney, in piano, singing and braille; knitted comforts for soldiers in both wars · Telegraph (Brisbane), 13 Jun 1941, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article186642222",
 "kind": "record"
 },
 {
@@ -681,6 +716,13 @@
 "says": "burial · 17 Aug 1927 – 3 Mar 2010, aged 82 · CENTENARY MEMORIAL GARDENS, 353 Wacol Station Road, Brisbane · plot SECRET GARDEN",
 "source": "record · Find a Grave memorial 286540042 · Centenary Memorial Gardens, Brisbane",
 "link": "https://www.findagrave.com/memorial/286540042",
+"kind": "record"
+},
+{
+"name": "Lindesay Atkinson D'Arcy",
+"says": "insolvency · “of Sandgate, who formerly carried on a grocery business at Cavendish Road, Coorparoo”; examination of witnesses continued before Mr Justice Macrossan in the Supreme Court; the trustee and the Bank of New South Wales, South Brisbane branch, gave evidence about when the debtor knew he was insolvent (July 1927) · Telegraph (Brisbane), 20 Sep 1927, p.12",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article182244281",
 "kind": "record"
 },
 {
@@ -1514,13 +1556,20 @@
 },
 {
 "surname": "SNEYD",
-"n": 174,
+"n": 187,
 "rows": [
 {
 "name": "Alice Catherine Irene Sneyd",
 "says": "died 12/10/1914 · parents: Ellen Maria Corbett · Joseph Samuel Sneyd",
 "source": "record · Queensland death index 1914/B/20133",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Alice Catherine Irene Sneyd",
+"says": "administration · “late of East Brisbane, spinster”, named in the Supreme Court's orders to administer, 12 Nov 1914; she died 12 Oct 1914 intestate · Telegraph (Brisbane), 12 Nov 1914, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article176414261",
 "kind": "record"
 },
 {
@@ -1535,6 +1584,20 @@
 "says": "intestacy file, Public Trust Office, 26 Mar 1916 – 30 Nov 1917 · file 687/1917",
 "source": "record · QSA ITM1412361",
 "link": "https://www.archivessearch.qld.gov.au/items/ITM1412361",
+"kind": "record"
+},
+{
+"name": "Arthur Hartley Sneyd",
+"says": "in memoriam · “killed in action at Pozieres, 20th August, 1916”, inserted by his father, sisters and brothers · Telegraph (Brisbane), 20 Aug 1918, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article174828526",
+"kind": "record"
+},
+{
+"name": "Arthur Oliver Sneyd",
+"says": "death notice · “On September 16, Arthur Oliver (Olley) Sneyd, aged 39 years” · Telegraph (Brisbane), 17 Sep 1896, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article172142748",
 "kind": "record"
 },
 {
@@ -1587,6 +1650,20 @@
 "kind": "record"
 },
 {
+"name": "Cecil George Sneyd",
+"says": "marriage · “only son of Mr. and Mrs. T. Sneyd, Brisbane”, to Miss Evelyn Clark, second daughter of Mr and Mrs R. Clark, Albion, at Holy Trinity Church, Fortitude Valley, on 30 June 1923, the Rev. S. Watkins officiating · Brisbane Courier, 20 Jul 1923, p.14",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article20633833",
+"kind": "record"
+},
+{
+"name": "Eliza Anne Corbett Sneyd",
+"says": "claimant under the will of James Hyland Corbett Sneyd, of East Brisbane (died 11 June 1936), described as Eliza Ann Corbett Sneyd, spinster, of the same place · Courier-Mail, 11 Apr 1938, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article39748500",
+"kind": "record"
+},
+{
 "name": "Ernest Ephraim Sneyd",
 "says": "died 20/10/1946 · parents: Miriam Wakefield · William Hartley",
 "source": "record · Queensland death index 1946/B/8931",
@@ -1622,6 +1699,27 @@
 "kind": "record"
 },
 {
+"name": "Greville William Sneyd",
+"says": "marriage · “only son of Mr. E. E. and the late Mrs. Sneyd, of Wynnum South, Brisbane”, to Miss Lavillia Kirk, eldest daughter of Mr A. E. Kirk and the late Mrs Kirk of Newcastle, N.S.W., at St John's Church of England, Port Moresby, on a Saturday in early November 1931 · Papuan Courier, 13 Nov 1931, p.7",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article250504897",
+"kind": "record"
+},
+{
+"name": "Hugh Herbert Hanley Sneyd",
+"says": "funeral notice · cremation service at the Crematorium Chapel, Mount Thompson, at 11 a.m. on Monday 22 Apr 1935; private cremation, no flowers · Courier-Mail, 22 Apr 1935, p.1",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35885648",
+"kind": "record"
+},
+{
+"name": "James Hyland Corbett Sneyd",
+"says": "transmission by death · late of East Brisbane, died 11 June 1936; claimant Eliza Ann Corbett Sneyd of the same place, spinster; will dated 26 October 1931; sub-divisions 59 and 60, section 3, block B, portion 129, parish of Bulimba · Courier-Mail, 11 Apr 1938, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article39748500",
+"kind": "record"
+},
+{
 "name": "James Sneyd",
 "says": "son, aged 33, ENGRAVER · born Hanley — Samuel Charles Sneyd's brother, who stayed and kept the shop",
 "source": "record · 1851 census, Well Street, Hanley — HO107/2004 f.138 p.13 sch.46 (FindMyPast)",
@@ -1643,10 +1741,24 @@
 "kind": "record"
 },
 {
+"name": "Joseph Samuel1 Sneyd",
+"says": "obituary · died 18 July 1905 aged 58, senior warder at His Majesty's gaol, Brisbane, in the public service 34 years; his father Samuel Sneyd was one of the first superintendents of the old Brisbane gaol for 42 years; brother of the Rev. John B. Sneyd, late of the Sandgate Baptist Church, then in New Zealand; left a wife and a grown family of seven; funeral to Toowong Cemetery from William Street, Woolloongabba · Telegraph, Brisbane, 19 Jul 1905, p.6",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article174291202",
+"kind": "record"
+},
+{
 "name": "Kenneth Seigfred Sneyd",
 "says": "died 04/02/1935 · parents: Martha Blum · Arthur William Hartley",
 "source": "record · Queensland death index 1935/B/26753",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Kenneth Seigfried Sneyd",
+"says": "marriage · “Mr. Kenneth Siefreid Sneyd (second son of the late Mr. and Mrs. Sneyd, Toowong)” to Miss Alys Maud Farrow, only daughter of Mr and Mrs E. Farrow, Nash Street, Gympie, at St Peter's Church of England, Gympie, on Wednesday 7 May 1924, the Rev. Hobbs officiating · Brisbane Courier, 17 May 1924, p.22",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article20732770",
 "kind": "record"
 },
 {
@@ -1818,6 +1930,13 @@
 "kind": "record"
 },
 {
+"name": "Thomas George Sneyd",
+"says": "funeral notice · “the late Thomas George Sneyd (late of Red Hill)”, to the Toowong Cemetery on Wednesday 19 Oct 1927 · Telegraph (Brisbane), 18 Oct 1927, p.8",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article180768143",
+"kind": "record"
+},
+{
 "name": "Vivian Claud Sneyd",
 "says": "1696 · L/Cpl, 3rd Aust. Fld. Ambce. · Bar to the Military Medal, Westhoek, 4 Oct 1917 · endorsed “Awarded”",
 "source": "record · AWM 28 recommendation file",
@@ -1839,10 +1958,24 @@
 "kind": "record"
 },
 {
+"name": "Vivian Claude Sneyd",
+"says": "fire · a fire on 1 Sep 1926 destroyed his house at the corner of Dean and Horace Streets, Toowong, and damaged the butcher's shop next door, also his; he was on holiday at Maroochydore and had been paid £1,800 insurance; the police found nothing suspicious and the inquiry was closed · Brisbane Courier, 8 Oct 1926, p.19",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article21092643",
+"kind": "record"
+},
+{
 "name": "Vivian Ernest William Sneyd",
 "says": "died 16/02/1920 · parents: Annie Spalding · Thomas George Sneyd",
 "source": "record · Queensland death index 1920/B/31382",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Charles Henry Corbett Sneyd",
+"says": "estate · late of Ipswich, Queensland, carriage builder, died 17 June 1911 intestate; the New South Wales Public Trustee filed his election to administer the estate · NSW Government Gazette, 3 Mar 1933, p.943",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article223045559",
 "kind": "record"
 },
 {
@@ -3186,7 +3319,7 @@
 },
 {
 "surname": "WAKEFIELD",
-"n": 57,
+"n": 58,
 "rows": [
 {
 "name": "Aaron Wakefield",
@@ -3221,6 +3354,13 @@
 "says": "son, aged 10, errand boy",
 "source": "record · 1851 census, Drivers Fields, St Paul, Bristol — HO107/1949 f.478 p.14 sch.66 (FindMyPast)",
 "link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "Aaron Wakefield",
+"says": "obituary · a plumber in Elizabeth Street for thirty-two years; died about 1 a.m. on 21 Sep 1896 at his home in Ann Street, off Cooksley Street, Breakfast Creek, aged 56, “a sufferer from Bright's disease”; came to Brisbane in the General Hewitt in 1854 · Telegraph (Brisbane), 21 Sep 1896, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article172145224",
 "kind": "record"
 },
 {
@@ -4102,7 +4242,7 @@
 },
 {
 "surname": "MURDOCH",
-"n": 26,
+"n": 27,
 "rows": [
 {
 "name": "Barbara Murdoch, née Atwell",
@@ -4123,6 +4263,13 @@
 "says": "death notice · died 29 August 2026",
 "source": "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
 "link": "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/",
+"kind": "record"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article286404021",
 "kind": "record"
 },
 {
@@ -4284,6 +4431,187 @@
 "says": "1856–1918 · Engineer · St Quivox, Ayrshire, Scotland, United Kingdom",
 "source": "family tree · direct line",
 "link": "/people/william-murdoch",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "ATKINSON",
+"n": 25,
+"rows": [
+{
+"name": "Henry Wallace Atkinson",
+"says": "probate granted · Coorparoo, architect; realty £3,597, personalty £13,793 (gross) · Courier-Mail, 3 Dec 1938, p.9",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article38730487",
+"kind": "record"
+},
+{
+"name": "Jane Atkinson, née Creech",
+"says": "died 16/08/1885 · parents: — · Samuel Creech",
+"source": "record · Queensland death index 1885/B/18064",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Paul Cole Atkinson",
+"says": "died 14/05/1906 · parents: Ann Kent · Richard Atkinson",
+"source": "record · Queensland death index 1906/B/6762",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Alice Harriet Atkinson",
+"says": "1864–1894 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/alice-harriet-atkinson",
+"kind": "tree"
+},
+{
+"name": "Ann Atkinson",
+"says": "1846–1928",
+"source": "family tree",
+"link": "/people/ann-atkinson",
+"kind": "tree"
+},
+{
+"name": "Ann Creech Atkinson",
+"says": "1858–1863 · Limerick, Ireland",
+"source": "family tree",
+"link": "/people/ann-creech-atkinson",
+"kind": "tree"
+},
+{
+"name": "Charles Atkinson",
+"says": "1838–1840",
+"source": "family tree",
+"link": "/people/charles-atkinson",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Atkinson",
+"says": "1854–1936 · Limerick, Ireland",
+"source": "family tree",
+"link": "/people/elizabeth-atkinson",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Mary ATKINSON",
+"says": "b. 1838 · Limerick, Ireland",
+"source": "family tree",
+"link": "/people/elizabeth-mary-atkinson",
+"kind": "tree"
+},
+{
+"name": "Frances Charlotte Atkinson",
+"says": "b. 1860 · Limerick, Ireland",
+"source": "family tree",
+"link": "/people/frances-charlotte-atkinson",
+"kind": "tree"
+},
+{
+"name": "George Frederick Handel Atkinson",
+"says": "b. 1871 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/george-frederick-handel-atkinson",
+"kind": "tree"
+},
+{
+"name": "Henry Atkinson",
+"says": "1843–1916 · Strand, Limerick, Ireland",
+"source": "family tree",
+"link": "/people/henry-atkinson",
+"kind": "tree"
+},
+{
+"name": "Henry Wallace Atkinson",
+"says": "1866–1938 · Architect · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/henry-wallace-atkinson",
+"kind": "tree"
+},
+{
+"name": "Ida Kathleen Atkinson",
+"says": "1869–1937 · Brisbane, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/ida-kathleen-atkinson",
+"kind": "tree"
+},
+{
+"name": "Jane Atkinson",
+"says": "b. 1862 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/jane-atkinson",
+"kind": "tree"
+},
+{
+"name": "Paul Cole Atkinson",
+"says": "1832–1906 · Organist · ST. MARY'S, Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/paul-cole-atkinson",
+"kind": "tree"
+},
+{
+"name": "Pauline Brenda Atkinson",
+"says": "1886–1969 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/pauline-brenda-atkinson",
+"kind": "tree"
+},
+{
+"name": "Richard Atkinson",
+"says": "b. 1725",
+"source": "family tree · direct line",
+"link": "/people/richard-atkinson-1725",
+"kind": "tree"
+},
+{
+"name": "Richard Atkinson",
+"says": "1765–1826 · Limerick, County Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/richard-atkinson-1765",
+"kind": "tree"
+},
+{
+"name": "Richard Atkinson",
+"says": "1801–1865 · Music teacher · Limerick City, Ireland",
+"source": "family tree · direct line",
+"link": "/people/richard-atkinson-1801",
+"kind": "tree"
+},
+{
+"name": "Richard Kent Atkinson",
+"says": "1836–1888",
+"source": "family tree",
+"link": "/people/richard-kent-atkinson",
+"kind": "tree"
+},
+{
+"name": "Rosanna Atkinson",
+"says": "1827–1895 · Limerick City, Ireland",
+"source": "family tree",
+"link": "/people/rosanna-atkinson",
+"kind": "tree"
+},
+{
+"name": "Ruby Kathleen Atkinson",
+"says": "b. 1888 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/ruby-kathleen-atkinson",
+"kind": "tree"
+},
+{
+"name": "William Atkinson",
+"says": "1829–1838",
+"source": "family tree",
+"link": "/people/william-atkinson",
+"kind": "tree"
+},
+{
+"name": "William Robert Atkinson",
+"says": "1856–1883 · Limerick, Ireland",
+"source": "family tree",
+"link": "/people/william-robert-atkinson",
 "kind": "tree"
 }
 ]
@@ -4667,180 +4995,6 @@
 "source": "record · FreeREG, parish register transcript",
 "link": "https://www.freereg.org.uk/",
 "kind": "record"
-}
-]
-},
-{
-"surname": "ATKINSON",
-"n": 24,
-"rows": [
-{
-"name": "Jane Atkinson, née Creech",
-"says": "died 16/08/1885 · parents: — · Samuel Creech",
-"source": "record · Queensland death index 1885/B/18064",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Paul Cole Atkinson",
-"says": "died 14/05/1906 · parents: Ann Kent · Richard Atkinson",
-"source": "record · Queensland death index 1906/B/6762",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Alice Harriet Atkinson",
-"says": "1864–1894 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/alice-harriet-atkinson",
-"kind": "tree"
-},
-{
-"name": "Ann Atkinson",
-"says": "1846–1928",
-"source": "family tree",
-"link": "/people/ann-atkinson",
-"kind": "tree"
-},
-{
-"name": "Ann Creech Atkinson",
-"says": "1858–1863 · Limerick, Ireland",
-"source": "family tree",
-"link": "/people/ann-creech-atkinson",
-"kind": "tree"
-},
-{
-"name": "Charles Atkinson",
-"says": "1838–1840",
-"source": "family tree",
-"link": "/people/charles-atkinson",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Atkinson",
-"says": "1854–1936 · Limerick, Ireland",
-"source": "family tree",
-"link": "/people/elizabeth-atkinson",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Mary ATKINSON",
-"says": "b. 1838 · Limerick, Ireland",
-"source": "family tree",
-"link": "/people/elizabeth-mary-atkinson",
-"kind": "tree"
-},
-{
-"name": "Frances Charlotte Atkinson",
-"says": "b. 1860 · Limerick, Ireland",
-"source": "family tree",
-"link": "/people/frances-charlotte-atkinson",
-"kind": "tree"
-},
-{
-"name": "George Frederick Handel Atkinson",
-"says": "b. 1871 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/george-frederick-handel-atkinson",
-"kind": "tree"
-},
-{
-"name": "Henry Atkinson",
-"says": "1843–1916 · Strand, Limerick, Ireland",
-"source": "family tree",
-"link": "/people/henry-atkinson",
-"kind": "tree"
-},
-{
-"name": "Henry Wallace Atkinson",
-"says": "1866–1938 · Architect · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/henry-wallace-atkinson",
-"kind": "tree"
-},
-{
-"name": "Ida Kathleen Atkinson",
-"says": "1869–1937 · Brisbane, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/ida-kathleen-atkinson",
-"kind": "tree"
-},
-{
-"name": "Jane Atkinson",
-"says": "b. 1862 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/jane-atkinson",
-"kind": "tree"
-},
-{
-"name": "Paul Cole Atkinson",
-"says": "1832–1906 · Organist · ST. MARY'S, Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/paul-cole-atkinson",
-"kind": "tree"
-},
-{
-"name": "Pauline Brenda Atkinson",
-"says": "1886–1969 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/pauline-brenda-atkinson",
-"kind": "tree"
-},
-{
-"name": "Richard Atkinson",
-"says": "b. 1725",
-"source": "family tree · direct line",
-"link": "/people/richard-atkinson-1725",
-"kind": "tree"
-},
-{
-"name": "Richard Atkinson",
-"says": "1765–1826 · Limerick, County Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/richard-atkinson-1765",
-"kind": "tree"
-},
-{
-"name": "Richard Atkinson",
-"says": "1801–1865 · Music teacher · Limerick City, Ireland",
-"source": "family tree · direct line",
-"link": "/people/richard-atkinson-1801",
-"kind": "tree"
-},
-{
-"name": "Richard Kent Atkinson",
-"says": "1836–1888",
-"source": "family tree",
-"link": "/people/richard-kent-atkinson",
-"kind": "tree"
-},
-{
-"name": "Rosanna Atkinson",
-"says": "1827–1895 · Limerick City, Ireland",
-"source": "family tree",
-"link": "/people/rosanna-atkinson",
-"kind": "tree"
-},
-{
-"name": "Ruby Kathleen Atkinson",
-"says": "b. 1888 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/ruby-kathleen-atkinson",
-"kind": "tree"
-},
-{
-"name": "William Atkinson",
-"says": "1829–1838",
-"source": "family tree",
-"link": "/people/william-atkinson",
-"kind": "tree"
-},
-{
-"name": "William Robert Atkinson",
-"says": "1856–1883 · Limerick, Ireland",
-"source": "family tree",
-"link": "/people/william-robert-atkinson",
-"kind": "tree"
 }
 ]
 },
@@ -7532,6 +7686,27 @@
 ]
 },
 {
+"surname": "BURNARD",
+"n": 2,
+"rows": [
+{
+"name": "John Edwin Burnard",
+"says": "probate granted · Kedron, manufacturer; realty £1,135, personalty £1,366 (gross) · Courier-Mail, 24 May 1938, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article41007915",
+"kind": "record"
+},
+{
+"name": "John Edwin Burnard",
+"says": "1866–1937 · Sydenham, England, United Kingdom",
+"source": "family tree",
+"link": "/people/john-edwin-burnard",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "CHAMBERS",
 "n": 2,
 "rows": [
@@ -7714,6 +7889,27 @@
 "says": "1721–1801 · The Hague, South Holland, The Netherlands",
 "source": "family tree",
 "link": "/people/mary-doublet",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
+"surname": "EALES",
+"n": 2,
+"rows": [
+{
+"name": "Francis Edgar Eales",
+"says": "obituary · died on Saturday 12 June 1943 in the Wondai District Hospital, after five weeks there; born at Maryborough on 10 May 1879, married Miss Mary Taylor 28 years later, lived in the Childers-Booyal district until 1922 and then at Kinbombi, in the timber industry; a Mason and a Boer War veteran; funeral from the Goomeri Methodist Church · Isis Recorder, 22 Jun 1943, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article287954125",
+"kind": "record"
+},
+{
+"name": "Violet Annie Eales",
+"says": "1875–1969 · Queensland, Australia",
+"source": "family tree",
+"link": "/people/violet-annie-eales",
 "kind": "tree",
 "relative": true
 }
@@ -8050,6 +8246,26 @@
 ]
 },
 {
+"surname": "NEWELL",
+"n": 2,
+"rows": [
+{
+"name": "James Joseph Newell",
+"says": "obituary · “Mr. James Newell (80)” of Bimbi died in the Sacred Heart Hospital on Thursday 26 March 1936; retired farmer and grazier, born at Forbes, began farming at Carcoar and went to Bimbi in 1913; survived by his second wife (nee Rose O'Reilly), married at Blayney, and by children of both marriages · Cowra Free Press, 30 Mar 1936, p.5",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article262331375",
+"kind": "record"
+},
+{
+"name": "Lawrence Benjamin Newell",
+"says": "obituary · Police Sergeant Newell, aged 46, died on duty at Liverpool on the night of Thursday 13 September 1945; a native of Bimbi near Blayney, he joined the police in 1921 (No. 4 station, Sydney; then Warren, Gilgandra and Picton), came to Liverpool as a constable and was told of his promotion to sergeant, third class, in June 1942; full police funeral from All Saints’ Catholic Church · Biz, Fairfield, 20 Sep 1945, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article76281130",
+"kind": "record"
+}
+]
+},
+{
 "surname": "O'BRIEN",
 "n": 2,
 "rows": [
@@ -8316,6 +8532,27 @@
 "says": "1695–1696",
 "source": "family tree",
 "link": "/people/von-schomberg",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
+"surname": "WEABER",
+"n": 2,
+"rows": [
+{
+"name": "Henry George Weaber",
+"says": "probate notice · late of Buccan, farmer; realty £1,894, personalty £932 · Courier-Mail, 20 Dec 1934, p.10",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35645612",
+"kind": "record"
+},
+{
+"name": "Matilda Carrie Weaber",
+"says": "1873–1959 · Logan Village, Queensland, Australia",
+"source": "family tree",
+"link": "/people/matilda-carrie-weaber",
 "kind": "tree",
 "relative": true
 }
@@ -8716,20 +8953,6 @@
 "source": "family tree · above the Hornby graft",
 "link": "/people/ingeborg-of-brunswick",
 "kind": "tree"
-}
-]
-},
-{
-"surname": "BURNARD",
-"n": 1,
-"rows": [
-{
-"name": "John Edwin Burnard",
-"says": "1866–1937 · Sydenham, England, United Kingdom",
-"source": "family tree",
-"link": "/people/john-edwin-burnard",
-"kind": "tree",
-"relative": true
 }
 ]
 },
@@ -9229,20 +9452,6 @@
 "says": "1869–1955 · Edmonton, Middlesex, England",
 "source": "family tree",
 "link": "/people/robert-rouse-dyson",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "EALES",
-"n": 1,
-"rows": [
-{
-"name": "Violet Annie Eales",
-"says": "1875–1969 · Queensland, Australia",
-"source": "family tree",
-"link": "/people/violet-annie-eales",
 "kind": "tree",
 "relative": true
 }
@@ -10973,6 +11182,19 @@
 ]
 },
 {
+"surname": "RODE",
+"n": 1,
+"rows": [
+{
+"name": "Charles Joseph Rode",
+"says": "plaintiff and executor, with William John Rode, in the Supreme Court suit to establish the will (5 August 1915) of Maria Homann, late of Hamilton, Brisbane, who died on 8 August 1915; questioned in the witness box on the second day · Daily Mail, Brisbane, 2 Dec 1916, p.3",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article215512602",
+"kind": "record"
+}
+]
+},
+{
 "surname": "RUBY",
 "n": 1,
 "rows": [
@@ -11722,20 +11944,6 @@
 "link": "",
 "kind": "record",
 "page": "/swonhungre/"
-}
-]
-},
-{
-"surname": "WEABER",
-"n": 1,
-"rows": [
-{
-"name": "Matilda Carrie Weaber",
-"says": "1873–1959 · Logan Village, Queensland, Australia",
-"source": "family tree",
-"link": "/people/matilda-carrie-weaber",
-"kind": "tree",
-"relative": true
 }
 ]
 },

@@ -72,10 +72,14 @@ def main():
     site = origin()
 
     # ids: exist, once each, never their own copy
+    # A COPY is declared once; a PRIMARY may have several copies (the tree holds some people three times, 17 December 2026), but no id is
+    # both a copy and a primary, so there is never a chain.
     seen = collections.Counter()
     for x in pairs:
         seen[x["copy"]] += 1
-        seen[x["primary"]] += 1
+    for x in pairs:
+        if x["primary"] in seen:
+            fails.append(f"{x['primary']} is declared a primary and is also a copy: the declarations form a chain")
         if x["copy"] == x["primary"]:
             fails.append(f"{x['copy']} is declared the copy of itself")
         for role in ("copy", "primary"):
@@ -85,7 +89,7 @@ def main():
                 fails.append(f"the declared {role} {x[role]} should have /people/{sl[x[role]]}/ and it is not built")
     for i, n in seen.items():
         if n > 1:
-            fails.append(f"{i} is declared {n} times; each id may appear once, or the declarations form a chain")
+            fails.append(f"{i} is declared {n} times; each copy may be declared once")
 
     sitemap = read(os.path.join(DIST, "sitemap.xml")) if os.path.exists(os.path.join(DIST, "sitemap.xml")) else ""
     locs = {l.rstrip("/") for l in re.findall(r"<loc>([^<]*)</loc>", sitemap)}
@@ -147,7 +151,7 @@ def main():
         for m in fails[:8]:
             print(f"          {m}")
         return 1
-    print(f"  ok    sameperson {len(pairs)} pair(s): every id has a page and is declared once; {len(copies)} "
+    print(f"  ok    sameperson {len(pairs)} pair(s): every id has a page and every copy is declared once; {len(copies)} "
           f"cop{'y' if len(copies)==1 else 'ies'} carry the notice and a canonical to the primary and are in "
           f"neither sitemap nor search; {len(primaries)} primar{'y' if len(primaries)==1 else 'ies'} carry neither "
           f"and are in both; no other page names a foreign canonical ({len(pages)} checked)")

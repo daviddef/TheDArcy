@@ -56,6 +56,7 @@ HAND_EDITED = {
     "decisions.json",  # decisions, declared by hand and recomputed by a gate
     "errands.json",  # the errands page
     "flag-countries.json",  # the ribbon flags' today's-country table: card place text -> country code, each with the archive's evidence
+    "interviews.json",  # a family interview told on a person page, written by hand from the relative's write-up; living people and names outside the family left out
     "flag-places.json",  # the ribbon flags' place table: card place text -> the place as the era table prints it, each with its evidence
     "family-lines.json",  # which surnames get a family page, and the rule that chose them; holds surnames, no people
     "falco-families.json",  # link-outs to the Falco archive's family pages; names and addresses, no people
