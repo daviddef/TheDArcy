@@ -136,6 +136,126 @@ for n, says, reg in [
 ]:
     rec(n, says, f"record · {QMAR} {reg}", QBDM_L)
 
+# --- The Queensland marriage index, swept 17 December 2026 (a marriage is searched by one party, so every couple was looked up by the husband) ---
+rec("Lindesay Atkinson D'Arcy", "married Ivy Miriam Sneyd · 18 March 1916",
+    "record · Queensland marriage index 1916/C/297", QBDM_L)
+rec("Ivy Miriam Sneyd", "married Lindesay Atkinson D'Arcy · 18 March 1916",
+    "record · Queensland marriage index 1916/C/297", QBDM_L)
+rec("William James Fraser \"Bill\" Murdoch", "married Barbara (nickname 'Goldie') Atwell · 11 April 1922",
+    "record · Queensland marriage index 1922/C/1665", QBDM_L)
+rec("Barbara (nickname 'Goldie') Atwell", "married William James Fraser Murdoch · 11 April 1922",
+    "record · Queensland marriage index 1922/C/1665", QBDM_L)
+rec("George Pitt D'Arcy", "married Ida Kathleen Atkinson · 10 October 1888",
+    "record · Queensland marriage index 1888/B/12701", QBDM_L)
+rec("Ida Kathleen Atkinson", "married George Pitt D'Arcy · 10 October 1888",
+    "record · Queensland marriage index 1888/B/12701", QBDM_L)
+rec("Arthur William Hartley Sneyd", "married Martha Blum · 20 January 1891",
+    "record · Queensland marriage index 1891/C/1", QBDM_L)
+rec("Martha Blum", "married Arthur William Hartley Sneyd · 20 January 1891",
+    "record · Queensland marriage index 1891/C/1", QBDM_L)
+rec("Hilda Georgina D'Arcy", "married Percy Norman Chambers · 20 February 1917",
+    "record · Queensland marriage index 1917/B/19833", QBDM_L)
+rec("John Blum", "married Mary Ann O'Brien · 8 June 1867",
+    "record · Queensland marriage index 1867/C/457", QBDM_L)
+rec("Mary Ann O'Brien", "married John Blum · 8 June 1867",
+    "record · Queensland marriage index 1867/C/457", QBDM_L)
+rec("Vivian Claude Sneyd", "married Florence Elsie Hickman Knight · 21 June 1924 · the tree has only the year",
+    "record · Queensland marriage index 1924/B/34957", QBDM_L)
+rec("Kenneth Seigfried Sneyd", "married Alys Maud Farrow · 7 May 1924",
+    "record · Queensland marriage index 1924/C/1241", QBDM_L)
+rec("Catherine Isabel Sneyd", "married Ebenezer Charles Chambers · 6 March 1889 · the index writes the bride «Catharine Isabel Sneyd»",
+    "record · Queensland marriage index 1889/B/13064", QBDM_L)
+rec("Joseph Samuel1 Sneyd", "married Ellen Marian Corbett · 6 April 1871",
+    "record · Queensland marriage index 1871/B/3232", QBDM_L)
+rec("Thomas George Sneyd", "married Annie Spaulding · 11 December 1884 · the index writes the bride «Annie Spalding»",
+    "record · Queensland marriage index 1884/B/9345", QBDM_L)
+rec("Louisa Miriam Sneyd", "married Daniel McNaught · 20 September 1887",
+    "record · Queensland marriage index 1887/B/11740", QBDM_L)
+rec("Ernest Ephraim Sneyd", "married Maude Equator Carter · 28 September 1894 · the index writes the bride «Maud Equator Carter»; the tree has 20 September 1894, eight days earlier",
+    "record · Queensland marriage index 1894/C/1835", QBDM_L)
+rec("Ernest Ephraim Sneyd", "married Mabel Catherine McCasskill · 1 July 1933 · the index writes the bride «Mabel Catherine McCaskill»",
+    "record · Queensland marriage index 1933/B/15983", QBDM_L)
+rec("Ada Zillah Sneyd", "married John Edwin Burnard · 9 November 1897",
+    "record · Queensland marriage index 1897/B/18945", QBDM_L)
+rec("William Charles Henry Corbett Sneyd", "married Matilda Carrie Weaber · 9 October 1899",
+    "record · Queensland marriage index 1899/B/20317", QBDM_L)
+rec("Jessie Camile Corbett Sneyd", "married Ernest William Drew · 16 November 1912 · the tree has only the year",
+    "record · Queensland marriage index 1912/B/12490", QBDM_L)
+rec("Samuel Charles Sneyd", "married Margaret Hyland · 24 November 1859",
+    "record · Queensland marriage index 1859/B/244", QBDM_L)
+rec("Ellen Mary Sneyd", "married Charles Augustus Davies · 5 July 1866",
+    "record · Queensland marriage index 1866/B/1780", QBDM_L)
+rec("Elizabeth Margaret Sneyd", "married James Alexander McIntyre · 9 October 1872",
+    "record · Queensland marriage index 1872/C/151", QBDM_L)
+rec("Arthur Oliver Sneyd", "married Annie Mary Chapman · 12 August 1882 · the tree has only the year",
+    "record · Queensland marriage index 1882/B/7872", QBDM_L)
+rec("Hugh Herbert Hanley Sneyd", "married Violet Annie Eales · 25 June 1898 · the index writes the groom «Herbert Hugh Hanley Sneyd»",
+    "record · Queensland marriage index 1898/C/758", QBDM_L)
+rec("Vera Evelyn Sneyd", "married Charles Richard Ballard · 24 February 1910",
+    "record · Queensland marriage index 1910/B/8560", QBDM_L)
+rec("John Nelson Sneyd", "married Pearley Raymond · 22 April 1933",
+    "record · Queensland marriage index 1933/C/1417", QBDM_L)
+rec("Robert Raymond Sneyd", "married Elsie Eileen Scott · 14 December 1935 · the tree has only the year",
+    "record · Queensland marriage index 1935/C/4365", QBDM_L)
+rec("Ada Isabell Corbett Sneyd", "married Robert Rouse Dyson · 25 February 1896",
+    "record · Queensland marriage index 1896/B/17878", QBDM_L)
+rec("Roy Sneyd", "married Alice Lucy Howard · 27 July 1926",
+    "record · Queensland marriage index 1926/C/2407", QBDM_L)
+rec("James Atwell", "married Sarah Wright · 23 July 1879",
+    "record · Queensland marriage index 1879/C/320", QBDM_L)
+rec("Sarah Wright", "married James Atwell · 23 July 1879",
+    "record · Queensland marriage index 1879/C/320", QBDM_L)
+rec("William Murdoch", "married Catherine Jane Matson · 26 December 1890",
+    "record · Queensland marriage index 1890/C/1616", QBDM_L)
+rec("Catherine Jane Matson", "married William Murdoch · 26 December 1890",
+    "record · Queensland marriage index 1890/C/1616", QBDM_L)
+rec("Jessie Atwell", "married Ernest Page · 21 April 1924 · the tree has only the year",
+    "record · Queensland marriage index 1924/C/1738", QBDM_L)
+rec("Sarah Atwell", "married Vincent Smith · 23 June 1919 · the tree has only the year",
+    "record · Queensland marriage index 1919/B/23150", QBDM_L)
+rec("George Atwell", "married Mabel Martha Dean · 3 June 1913",
+    "record · Queensland marriage index 1913/C/4015", QBDM_L)
+rec("Robert Leslie Atwell", "married Fanny May Patterson · 21 April 1930 · the index writes the bride «Fanny May Paterson»",
+    "record · Queensland marriage index 1930/C/1232", QBDM_L)
+rec("Lily Atwell", "married Gilbert Arthur Perrins · 19 May 1925 · the index writes the bride «Lilly Atwell»",
+    "record · Queensland marriage index 1925/C/1882", QBDM_L)
+rec("Emma Atwell", "married Hiram Philp · 21 November 1888",
+    "record · Queensland marriage index 1888/C/683", QBDM_L)
+rec("Beryl Alice Atwell", "married Bernard Kearney · 27 March 1937 · the tree has only the year",
+    "record · Queensland marriage index 1937/C/2259", QBDM_L)
+rec("Emma Martha Sneyd", "married Robert Bruce Brady · 14 November 1867",
+    "record · Queensland marriage index 1867/B/2267", QBDM_L)
+rec("William Joseph George Sneyd", "married Margaret Matilda Mayo · 29 October 1927",
+    "record · Queensland marriage index 1927/B/2121", QBDM_L)
+rec("Robert Mcdowell Sneyd", "married Jessie Brown Steele · 24 December 1894 · the tree has only the year",
+    "record · Queensland marriage index 1894/C/1266", QBDM_L)
+rec("Marion Janet Murdoch", "married Eric Monty Perina · 14 July 1938 · the index writes the groom «Montie Perina»",
+    "record · Queensland marriage index 1938/C/3639", QBDM_L)
+rec("Annie Kathleen Murdoch", "married George Henry Arthur Perina · 19 April 1924 · the tree has only the year",
+    "record · Queensland marriage index 1924/C/1733", QBDM_L)
+rec("Vivian Lindsay D'Arcy", "married Hazel Isobel Keir · 15 January 1944",
+    "record · Queensland marriage index 1944/B/57942", QBDM_L)
+rec("Henry Wallace Atkinson", "married Martha Jane Hipwood · 30 April 1891",
+    "record · Queensland marriage index 1891/C/1672", QBDM_L)
+rec("Kenneth Seigfried Sneyd", "married Ellen (Nell) Olive Blake · 15 September 1934",
+    "record · Queensland marriage index 1934/C/3326", QBDM_L)
+rec("Paul Cole Atkinson", "married Mary Ann Cochrane · 3 February 1886 · the index writes the bride «Mary Ann Craig» — the widow of Robert Jackson Craig, whom she married as Mary Ann Cochrane on 4 October 1865 (Queensland marriage index 1865/B/1448); the tree has her under the maiden name",
+    "record · Queensland marriage index 1886/B/10331", QBDM_L)
+rec("Paul Cole Atkinson", "married Eliza · 29 June 1898 · the index writes the bride «Eliza Hendren»; the tree gives her no surname",
+    "record · Queensland marriage index 1898/B/19336", QBDM_L)
+rec("Ida Joyce D'Arcy", "married Cecil George Edgar · 26 April 1930",
+    "record · Queensland marriage index 1930/B/8454", QBDM_L)
+rec("Edwin Francis D'Arcy", "married Elizabeth Mary Harries · 26 April 1894",
+    "record · Queensland marriage index 1894/B/16778", QBDM_L)
+rec("Charlotte Maria D'Arcy", "married Thomas Edward Jones · 14 January 1888",
+    "record · Queensland marriage index 1888/B/12057", QBDM_L)
+rec("John Blum", "married Margaret Jackson · 3 August 1895 · the index writes the bride «Maggie Jackson»",
+    "record · Queensland marriage index 1895/C/1157", QBDM_L)
+rec("George Lindsay D'Arcy", "married Eliza Keeling · 7 June 1863",
+    "record · Queensland marriage index 1863/B/604", QBDM_L)
+rec("Eliza Keeling", "married George Lindsay D'Arcy · 7 June 1863",
+    "record · Queensland marriage index 1863/B/604", QBDM_L)
+
 # --- FreeREG, Berkeley St Mary, Gloucestershire (transcript 1600–1677) -------
 FR = "https://www.freereg.org.uk/"
 for n, says in [

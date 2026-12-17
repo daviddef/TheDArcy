@@ -1,15 +1,15 @@
 {
-"entries": 1370,
+"entries": 1429,
 "distinct": 942,
-"records": 567,
+"records": 626,
 "tree": 803,
 "grafted": 98,
-"linked": 1333,
+"linked": 1392,
 "surnames": 370,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 221,
+"n": 229,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -139,6 +139,13 @@
 },
 {
 "name": "Charlotte Maria D'Arcy",
+"says": "married Thomas Edward Jones · 14 January 1888",
+"source": "record · Queensland marriage index 1888/B/12057",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Charlotte Maria D'Arcy",
 "says": "christened “Charlotte” · born 29 April 1825 · baptised Chatham 31 March 1826 · father GEORGE PITT D'ARCY, Bt: Major 39th Foot · mother MARIA · eight days before the England sailed",
 "source": "record · FreeREG, Chatham St Mary the Virgin",
 "link": "https://www.freereg.org.uk/",
@@ -191,6 +198,13 @@
 "says": "death notice · “the son of Col. D'Arcy, chief engineer of Chatham lines; his remains were interred with military honours”",
 "source": "record · Kentish Gazette, 14 May 1805, p.4",
 "link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "Edwin Francis D'Arcy",
+"says": "married Elizabeth Mary Harries · 26 April 1894",
+"source": "record · Queensland marriage index 1894/B/16778",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -391,6 +405,13 @@
 },
 {
 "name": "George Lindsay D'Arcy",
+"says": "married Eliza Keeling · 7 June 1863",
+"source": "record · Queensland marriage index 1863/B/604",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "George Lindsay D'Arcy",
 "says": "sudden death · fell backwards on the wood paving after alighting from a tram near the Treasury Building, Brisbane, on Saturday morning 13 July 1901; taken home to Sussex Street, South Brisbane, and died; “71 years of age”, a clerk in the correspondence branch of the Home Secretary's Department, in the public service since 1 April 1863 · Brisbane Courier, 15 Jul 1901, p.2",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article19097372",
@@ -400,6 +421,13 @@
 "name": "George Pitt D'Arcy",
 "says": "died 21/03/1931 · parents: Eliza Keeling · George Lindesay D'Arcy",
 "source": "record · Queensland death index 1931/B/13634",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "married Ida Kathleen Atkinson · 10 October 1888",
+"source": "record · Queensland marriage index 1888/B/12701",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -467,10 +495,24 @@
 "kind": "record"
 },
 {
+"name": "Hilda Georgina D'Arcy",
+"says": "married Percy Norman Chambers · 20 February 1917",
+"source": "record · Queensland marriage index 1917/B/19833",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Ida Grace D'Arcy",
 "says": "obituary · died early on Wednesday 11 Jun 1941; “youngest daughter of the late Mr. George Lindsay D'Arcy of the Home Secretary's Office”; totally blind after an operation on her eyes in early childhood; educated at the Deaf, Dumb and Blind Institution, Newtown, Sydney, in piano, singing and braille; knitted comforts for soldiers in both wars · Telegraph (Brisbane), 13 Jun 1941, p.4",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article186642222",
+"kind": "record"
+},
+{
+"name": "Ida Joyce D'Arcy",
+"says": "married Cecil George Edgar · 26 April 1930",
+"source": "record · Queensland marriage index 1930/B/8454",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -723,6 +765,13 @@
 "says": "burial · 17 Aug 1927 – 3 Mar 2010, aged 82 · CENTENARY MEMORIAL GARDENS, 353 Wacol Station Road, Brisbane · plot SECRET GARDEN",
 "source": "record · Find a Grave memorial 286540042 · Centenary Memorial Gardens, Brisbane",
 "link": "https://www.findagrave.com/memorial/286540042",
+"kind": "record"
+},
+{
+"name": "Lindesay Atkinson D'Arcy",
+"says": "married Ivy Miriam Sneyd · 18 March 1916",
+"source": "record · Queensland marriage index 1916/C/297",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -1081,6 +1130,13 @@
 "says": "marriage · 1846, BOMBAY · carries his mother's family name — Lady Catherine Georgiana WEST · indexed, transcript paywalled even on a paid trial",
 "source": "record · British India Office Marriages",
 "link": "https://www.findmypast.co.uk/",
+"kind": "record"
+},
+{
+"name": "Vivian Lindsay D'Arcy",
+"says": "married Hazel Isobel Keir · 15 January 1944",
+"source": "record · Queensland marriage index 1944/B/57942",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -1563,8 +1619,22 @@
 },
 {
 "surname": "SNEYD",
-"n": 195,
+"n": 222,
 "rows": [
+{
+"name": "Ada Isabell Corbett Sneyd",
+"says": "married Robert Rouse Dyson · 25 February 1896",
+"source": "record · Queensland marriage index 1896/B/17878",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ada Zillah Sneyd",
+"says": "married John Edwin Burnard · 9 November 1897",
+"source": "record · Queensland marriage index 1897/B/18945",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
 {
 "name": "Alice Catherine Irene Sneyd",
 "says": "died 12/10/1914 · parents: Ellen Maria Corbett · Joseph Samuel Sneyd",
@@ -1609,6 +1679,13 @@
 },
 {
 "name": "Arthur Oliver Sneyd",
+"says": "married Annie Mary Chapman · 12 August 1882 · the tree has only the year",
+"source": "record · Queensland marriage index 1882/B/7872",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Arthur Oliver Sneyd",
 "says": "death notice · “On September 16, Arthur Oliver (Olley) Sneyd, aged 39 years” · Telegraph (Brisbane), 17 Sep 1896, p.4",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article172142748",
@@ -1643,9 +1720,23 @@
 "kind": "record"
 },
 {
+"name": "Arthur William Hartley Sneyd",
+"says": "married Martha Blum · 20 January 1891",
+"source": "record · Queensland marriage index 1891/C/1",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Beryl Sneyd",
 "says": "died 13/08/1905 · parents: Martha Blume · Arthur Sneyd",
 "source": "record · Queensland death index 1905/C/3798",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Catherine Isabel Sneyd",
+"says": "married Ebenezer Charles Chambers · 6 March 1889 · the index writes the bride «Catharine Isabel Sneyd»",
+"source": "record · Queensland marriage index 1889/B/13064",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1699,9 +1790,44 @@
 "kind": "record"
 },
 {
+"name": "Elizabeth Margaret Sneyd",
+"says": "married James Alexander McIntyre · 9 October 1872",
+"source": "record · Queensland marriage index 1872/C/151",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ellen Mary Sneyd",
+"says": "married Charles Augustus Davies · 5 July 1866",
+"source": "record · Queensland marriage index 1866/B/1780",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Emma Martha Sneyd",
+"says": "married Robert Bruce Brady · 14 November 1867",
+"source": "record · Queensland marriage index 1867/B/2267",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Ernest Ephraim Sneyd",
 "says": "died 20/10/1946 · parents: Miriam Wakefield · William Hartley",
 "source": "record · Queensland death index 1946/B/8931",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ernest Ephraim Sneyd",
+"says": "married Maude Equator Carter · 28 September 1894 · the index writes the bride «Maud Equator Carter»; the tree has 20 September 1894, eight days earlier",
+"source": "record · Queensland marriage index 1894/C/1835",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ernest Ephraim Sneyd",
+"says": "married Mabel Catherine McCasskill · 1 July 1933 · the index writes the bride «Mabel Catherine McCaskill»",
+"source": "record · Queensland marriage index 1933/B/15983",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1749,9 +1875,23 @@
 },
 {
 "name": "Hugh Herbert Hanley Sneyd",
+"says": "married Violet Annie Eales · 25 June 1898 · the index writes the groom «Herbert Hugh Hanley Sneyd»",
+"source": "record · Queensland marriage index 1898/C/758",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Hugh Herbert Hanley Sneyd",
 "says": "funeral notice · cremation service at the Crematorium Chapel, Mount Thompson, at 11 a.m. on Monday 22 Apr 1935; private cremation, no flowers · Courier-Mail, 22 Apr 1935, p.1",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article35885648",
+"kind": "record"
+},
+{
+"name": "Ivy Miriam Sneyd",
+"says": "married Lindesay Atkinson D'Arcy · 18 March 1916",
+"source": "record · Queensland marriage index 1916/C/297",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -1776,9 +1916,30 @@
 "kind": "record"
 },
 {
+"name": "Jessie Camile Corbett Sneyd",
+"says": "married Ernest William Drew · 16 November 1912 · the tree has only the year",
+"source": "record · Queensland marriage index 1912/B/12490",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "John Nelson Sneyd",
+"says": "married Pearley Raymond · 22 April 1933",
+"source": "record · Queensland marriage index 1933/C/1417",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Joseph Samuel Sneyd",
 "says": "died 18/07/1905 · parents: Catherine Mulcahy · Samuel Sneyd",
 "source": "record · Queensland death index 1905/B/5838",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Joseph Samuel1 Sneyd",
+"says": "married Ellen Marian Corbett · 6 April 1871",
+"source": "record · Queensland marriage index 1871/B/3232",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1798,9 +1959,30 @@
 },
 {
 "name": "Kenneth Seigfried Sneyd",
+"says": "married Alys Maud Farrow · 7 May 1924",
+"source": "record · Queensland marriage index 1924/C/1241",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Kenneth Seigfried Sneyd",
+"says": "married Ellen (Nell) Olive Blake · 15 September 1934",
+"source": "record · Queensland marriage index 1934/C/3326",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Kenneth Seigfried Sneyd",
 "says": "marriage · “Mr. Kenneth Siefreid Sneyd (second son of the late Mr. and Mrs. Sneyd, Toowong)” to Miss Alys Maud Farrow, only daughter of Mr and Mrs E. Farrow, Nash Street, Gympie, at St Peter's Church of England, Gympie, on Wednesday 7 May 1924, the Rev. Hobbs officiating · Brisbane Courier, 17 May 1924, p.22",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article20732770",
+"kind": "record"
+},
+{
+"name": "Louisa Miriam Sneyd",
+"says": "married Daniel McNaught · 20 September 1887",
+"source": "record · Queensland marriage index 1887/B/11740",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -1819,8 +2001,22 @@
 },
 {
 "name": "Robert Mcdowell Sneyd",
+"says": "married Jessie Brown Steele · 24 December 1894 · the tree has only the year",
+"source": "record · Queensland marriage index 1894/C/1266",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Robert Mcdowell Sneyd",
 "says": "birth · 5 June 1863, Brisbane · registered as ROBERT McDOWELL SNEYD · MOTHER MARGARET HYLAND, FATHER SAMUEL SNEYD · inside the tree's range of 1862 to 1864",
 "source": "record · Queensland birth index 1863/B/1885",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Robert Raymond Sneyd",
+"says": "married Elsie Eileen Scott · 14 December 1935 · the tree has only the year",
+"source": "record · Queensland marriage index 1935/C/4365",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1835,6 +2031,13 @@
 "name": "Roy Sneyd",
 "says": "died 07/09/1964 · parents: Jessie Steel · Robert McDowall",
 "source": "record · Queensland death index 1964/C/4344",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Roy Sneyd",
+"says": "married Alice Lucy Howard · 27 July 1926",
+"source": "record · Queensland marriage index 1926/C/2407",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1870,6 +2073,13 @@
 "name": "Samuel Charles Sneyd",
 "says": "died 04/07/1885 · parents: — · Samuel Sneyd",
 "source": "record · Queensland death index 1885/C/4045",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Samuel Charles Sneyd",
+"says": "married Margaret Hyland · 24 November 1859",
+"source": "record · Queensland marriage index 1859/B/244",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -1980,6 +2190,13 @@
 },
 {
 "name": "Thomas George Sneyd",
+"says": "married Annie Spaulding · 11 December 1884 · the index writes the bride «Annie Spalding»",
+"source": "record · Queensland marriage index 1884/B/9345",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Thomas George Sneyd",
 "says": "of Landsborough, Queensland · named as next of kin (father) on the attestation of 3891",
 "source": "record · NAA B2455, item 8087517",
 "link": "https://recordsearch.naa.gov.au/",
@@ -1993,6 +2210,13 @@
 "kind": "record"
 },
 {
+"name": "Vera Evelyn Sneyd",
+"says": "married Charles Richard Ballard · 24 February 1910",
+"source": "record · Queensland marriage index 1910/B/8560",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Vivian Claud Sneyd",
 "says": "1696 · L/Cpl, 3rd Aust. Fld. Ambce. · Bar to the Military Medal, Westhoek, 4 Oct 1917 · endorsed “Awarded”",
 "source": "record · AWM 28 recommendation file",
@@ -2003,6 +2227,13 @@
 "name": "Vivian Claude Sneyd",
 "says": "died 10/02/1949 · parents: Martha Blum · Arthur",
 "source": "record · Queensland death index 1949/B/20695",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Vivian Claude Sneyd",
+"says": "married Florence Elsie Hickman Knight · 21 June 1924 · the tree has only the year",
+"source": "record · Queensland marriage index 1924/B/34957",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -2031,6 +2262,13 @@
 "name": "Vivian Ernest William Sneyd",
 "says": "birth · 15 October 1891 · MOTHER ANNIE SPALDING, FATHER THOMAS GEROGE [sic] SNEYD · inside the tree's range of 1890 to 1892, and a year after the «about October 1890» that his age on 4 December 1915 gives; the two are not reconciled here",
 "source": "record · Queensland birth index 1891/C/10781",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Charles Henry Corbett Sneyd",
+"says": "married Matilda Carrie Weaber · 9 October 1899",
+"source": "record · Queensland marriage index 1899/B/20317",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -2074,6 +2312,13 @@
 "says": "insolvency, Public Curator Office Brisbane · file 230/1873 · 6 Oct – 3 Nov 1873",
 "source": "record · QSA ITM1056950",
 "link": "https://www.archivessearch.qld.gov.au/items/ITM1056950",
+"kind": "record"
+},
+{
+"name": "William Joseph George Sneyd",
+"says": "married Margaret Matilda Mayo · 29 October 1927",
+"source": "record · Queensland marriage index 1927/B/2121",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -3795,8 +4040,36 @@
 },
 {
 "surname": "ATWELL",
-"n": 37,
+"n": 46,
 "rows": [
+{
+"name": "Barbara (nickname 'Goldie') Atwell",
+"says": "married William James Fraser Murdoch · 11 April 1922",
+"source": "record · Queensland marriage index 1922/C/1665",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Beryl Alice Atwell",
+"says": "married Bernard Kearney · 27 March 1937 · the tree has only the year",
+"source": "record · Queensland marriage index 1937/C/2259",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Emma Atwell",
+"says": "married Hiram Philp · 21 November 1888",
+"source": "record · Queensland marriage index 1888/C/683",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "George Atwell",
+"says": "married Mabel Martha Dean · 3 June 1913",
+"source": "record · Queensland marriage index 1913/C/4015",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
 {
 "name": "James Atwell",
 "says": "died 16/07/1907 · parents: Maria Rossiter · John Atwell",
@@ -3805,9 +4078,44 @@
 "kind": "record"
 },
 {
+"name": "James Atwell",
+"says": "married Sarah Wright · 23 July 1879",
+"source": "record · Queensland marriage index 1879/C/320",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Jessie Atwell",
+"says": "married Ernest Page · 21 April 1924 · the tree has only the year",
+"source": "record · Queensland marriage index 1924/C/1738",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Lily Atwell",
+"says": "married Gilbert Arthur Perrins · 19 May 1925 · the index writes the bride «Lilly Atwell»",
+"source": "record · Queensland marriage index 1925/C/1882",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
 "name": "Maria Atwell, née Rossiter",
 "says": "died 24/03/1889 · parents: Maria Beecham · James Rossiter",
 "source": "record · Queensland death index 1889/B/21863",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Robert Leslie Atwell",
+"says": "married Fanny May Patterson · 21 April 1930 · the index writes the bride «Fanny May Paterson»",
+"source": "record · Queensland marriage index 1930/C/1232",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Sarah Atwell",
+"says": "married Vincent Smith · 23 June 1919 · the tree has only the year",
+"source": "record · Queensland marriage index 1919/B/23150",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -4059,6 +4367,236 @@
 ]
 },
 {
+"surname": "MURDOCH",
+"n": 32,
+"rows": [
+{
+"name": "Annie Kathleen Murdoch",
+"says": "married George Henry Arthur Perina · 19 April 1924 · the tree has only the year",
+"source": "record · Queensland marriage index 1924/C/1733",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Barbara Murdoch, née Atwell",
+"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
+"source": "record · Queensland death index 1989/58109",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Catherine Jane Murdoch, née Matson",
+"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
+"source": "record · Queensland death index 1914/B/19789",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Francis Claudius \"Frank\" Murdoch",
+"says": "birth · 29 October 1891 · registered as FRANCIS CLAUDIOUS MURDOCK · MOTHER KATHERINE JANE MATSON, FATHER WILLIAM MURDOCK · the tree has the same day and month in 1892",
+"source": "record · Queensland birth index 1891/C/5677",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Jeffrey Murdoch",
+"says": "death notice · died 29 August 2026",
+"source": "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
+"link": "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/",
+"kind": "record"
+},
+{
+"name": "Marion Janet Murdoch",
+"says": "married Eric Monty Perina · 14 July 1938 · the index writes the groom «Montie Perina»",
+"source": "record · Queensland marriage index 1938/C/3639",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "married Barbara (nickname 'Goldie') Atwell · 11 April 1922",
+"source": "record · Queensland marriage index 1922/C/1665",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article286404021",
+"kind": "record"
+},
+{
+"name": "William James Frazer Murdoch",
+"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
+"source": "record · Queensland death index 1946/B/6628",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Murdoch",
+"says": "died 22/04/1918 · parents: Marion Fleming Watt · Francis Murdoch",
+"source": "record · Queensland death index 1918/C/2318",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Murdoch",
+"says": "married Catherine Jane Matson · 26 December 1890",
+"source": "record · Queensland marriage index 1890/C/1616",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Allan George Murdoch",
+"says": "1896–1907 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/allan-george-murdoch",
+"kind": "tree"
+},
+{
+"name": "Annie Kathleen Murdoch",
+"says": "1898–1964 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/annie-kathleen-murdoch",
+"kind": "tree"
+},
+{
+"name": "Audrey \"Dell\" Murdoch",
+"says": "1929–2022 · Toowoomba Q'ld  Australia",
+"source": "family tree · direct line",
+"link": "/people/audrey-dell-murdoch",
+"kind": "tree"
+},
+{
+"name": "Claud Murdoch",
+"says": "1799–1872 · Farmer · Ayr, Scotland",
+"source": "family tree · direct line",
+"link": "/people/claud-murdoch",
+"kind": "tree"
+},
+{
+"name": "Francis Claudius \"Frank\" Murdoch",
+"says": "1892–1958 · Gympie, Queensland, Australia",
+"source": "family tree",
+"link": "/people/francis-claudius-frank-murdoch",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "1824–1909 · Labourer · of St Quivox, Ayr, Sctl",
+"source": "family tree · direct line",
+"link": "/people/francis-murdoch-1824",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "b. 1863 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/francis-murdoch-1863",
+"kind": "tree"
+},
+{
+"name": "Francis Murdoch",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/francis-murdoch",
+"kind": "tree"
+},
+{
+"name": "George Murdoch",
+"says": "b. 1868 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/george-murdoch",
+"kind": "tree"
+},
+{
+"name": "James \"Fraser\" Murdoch",
+"says": "1923–2003",
+"source": "family tree",
+"link": "/people/james-fraser-murdoch",
+"kind": "tree"
+},
+{
+"name": "James Murdoch",
+"says": "b. 1861 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/james-murdoch",
+"kind": "tree"
+},
+{
+"name": "Janet Murdoch",
+"says": "b. 1867 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/janet-murdoch",
+"kind": "tree"
+},
+{
+"name": "Jeanie Murdoch",
+"says": "b. 1870 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/jeanie-murdoch",
+"kind": "tree"
+},
+{
+"name": "Jeffrey Murdoch",
+"says": "1955–2026",
+"source": "family tree",
+"link": "/people/jeffrey-murdoch",
+"kind": "tree"
+},
+{
+"name": "Keith William Murdoch",
+"says": "1925–1996 · Toowoomba",
+"source": "family tree",
+"link": "/people/keith-william-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marian Jean Murdoch",
+"says": "toowoomba, qld, australia",
+"source": "family tree",
+"link": "/people/marian-jean-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion \"Jean\" Murdoch",
+"says": "1927–2010 · Toowoomba Q'ld  Australia",
+"source": "family tree",
+"link": "/people/marion-jean-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion Fleming Murdoch",
+"says": "b. 1859 · Ayr, Ayr, Scotland",
+"source": "family tree",
+"link": "/people/marion-fleming-murdoch",
+"kind": "tree"
+},
+{
+"name": "Marion Janet Murdoch",
+"says": "1893–1972 · Toowoomba, Queensland, Australia",
+"source": "family tree",
+"link": "/people/marion-janet-murdoch",
+"kind": "tree"
+},
+{
+"name": "William James Fraser \"Bill\" Murdoch",
+"says": "1894–1946 · Gympie, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/william-james-fraser-bill-murdoch",
+"kind": "tree"
+},
+{
+"name": "William Murdoch",
+"says": "1856–1918 · Engineer · St Quivox, Ayrshire, Scotland, United Kingdom",
+"source": "family tree · direct line",
+"link": "/people/william-murdoch",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "FALCO",
 "n": 31,
 "rows": [
@@ -4304,216 +4842,28 @@
 ]
 },
 {
-"surname": "MURDOCH",
-"n": 28,
-"rows": [
-{
-"name": "Barbara Murdoch, née Atwell",
-"says": "died 17/10/1989 · b. 1898 · parents: Sarah Wright · James Atwell",
-"source": "record · Queensland death index 1989/58109",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Catherine Jane Murdoch, née Matson",
-"says": "died 07/08/1914 · parents: Mary Abbot · William Matson",
-"source": "record · Queensland death index 1914/B/19789",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Francis Claudius \"Frank\" Murdoch",
-"says": "birth · 29 October 1891 · registered as FRANCIS CLAUDIOUS MURDOCK · MOTHER KATHERINE JANE MATSON, FATHER WILLIAM MURDOCK · the tree has the same day and month in 1892",
-"source": "record · Queensland birth index 1891/C/5677",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Jeffrey Murdoch",
-"says": "death notice · died 29 August 2026",
-"source": "record · My Tributes death notice (The Courier-Mail), listed 19 September 2026",
-"link": "https://www.mytributes.com.au/notice/death-notices/murdoch-jeff/6377045/",
-"kind": "record"
-},
-{
-"name": "William James Fraser \"Bill\" Murdoch",
-"says": "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4",
-"source": "record · Trove, Australian newspapers",
-"link": "https://nla.gov.au/nla.news-article286404021",
-"kind": "record"
-},
-{
-"name": "William James Frazer Murdoch",
-"says": "died 26/05/1946 · parents: Catherine Jane Matson · William",
-"source": "record · Queensland death index 1946/B/6628",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "William Murdoch",
-"says": "died 22/04/1918 · parents: Marion Fleming Watt · Francis Murdoch",
-"source": "record · Queensland death index 1918/C/2318",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Allan George Murdoch",
-"says": "1896–1907 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/allan-george-murdoch",
-"kind": "tree"
-},
-{
-"name": "Annie Kathleen Murdoch",
-"says": "1898–1964 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/annie-kathleen-murdoch",
-"kind": "tree"
-},
-{
-"name": "Audrey \"Dell\" Murdoch",
-"says": "1929–2022 · Toowoomba Q'ld  Australia",
-"source": "family tree · direct line",
-"link": "/people/audrey-dell-murdoch",
-"kind": "tree"
-},
-{
-"name": "Claud Murdoch",
-"says": "1799–1872 · Farmer · Ayr, Scotland",
-"source": "family tree · direct line",
-"link": "/people/claud-murdoch",
-"kind": "tree"
-},
-{
-"name": "Francis Claudius \"Frank\" Murdoch",
-"says": "1892–1958 · Gympie, Queensland, Australia",
-"source": "family tree",
-"link": "/people/francis-claudius-frank-murdoch",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "1824–1909 · Labourer · of St Quivox, Ayr, Sctl",
-"source": "family tree · direct line",
-"link": "/people/francis-murdoch-1824",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "b. 1863 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/francis-murdoch-1863",
-"kind": "tree"
-},
-{
-"name": "Francis Murdoch",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/francis-murdoch",
-"kind": "tree"
-},
-{
-"name": "George Murdoch",
-"says": "b. 1868 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/george-murdoch",
-"kind": "tree"
-},
-{
-"name": "James \"Fraser\" Murdoch",
-"says": "1923–2003",
-"source": "family tree",
-"link": "/people/james-fraser-murdoch",
-"kind": "tree"
-},
-{
-"name": "James Murdoch",
-"says": "b. 1861 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/james-murdoch",
-"kind": "tree"
-},
-{
-"name": "Janet Murdoch",
-"says": "b. 1867 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/janet-murdoch",
-"kind": "tree"
-},
-{
-"name": "Jeanie Murdoch",
-"says": "b. 1870 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/jeanie-murdoch",
-"kind": "tree"
-},
-{
-"name": "Jeffrey Murdoch",
-"says": "1955–2026",
-"source": "family tree",
-"link": "/people/jeffrey-murdoch",
-"kind": "tree"
-},
-{
-"name": "Keith William Murdoch",
-"says": "1925–1996 · Toowoomba",
-"source": "family tree",
-"link": "/people/keith-william-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marian Jean Murdoch",
-"says": "toowoomba, qld, australia",
-"source": "family tree",
-"link": "/people/marian-jean-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion \"Jean\" Murdoch",
-"says": "1927–2010 · Toowoomba Q'ld  Australia",
-"source": "family tree",
-"link": "/people/marion-jean-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion Fleming Murdoch",
-"says": "b. 1859 · Ayr, Ayr, Scotland",
-"source": "family tree",
-"link": "/people/marion-fleming-murdoch",
-"kind": "tree"
-},
-{
-"name": "Marion Janet Murdoch",
-"says": "1893–1972 · Toowoomba, Queensland, Australia",
-"source": "family tree",
-"link": "/people/marion-janet-murdoch",
-"kind": "tree"
-},
-{
-"name": "William James Fraser \"Bill\" Murdoch",
-"says": "1894–1946 · Gympie, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/william-james-fraser-bill-murdoch",
-"kind": "tree"
-},
-{
-"name": "William Murdoch",
-"says": "1856–1918 · Engineer · St Quivox, Ayrshire, Scotland, United Kingdom",
-"source": "family tree · direct line",
-"link": "/people/william-murdoch",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "ATKINSON",
-"n": 25,
+"n": 29,
 "rows": [
+{
+"name": "Henry Wallace Atkinson",
+"says": "married Martha Jane Hipwood · 30 April 1891",
+"source": "record · Queensland marriage index 1891/C/1672",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
 {
 "name": "Henry Wallace Atkinson",
 "says": "probate granted · Coorparoo, architect; realty £3,597, personalty £13,793 (gross) · Courier-Mail, 3 Dec 1938, p.9",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article38730487",
+"kind": "record"
+},
+{
+"name": "Ida Kathleen Atkinson",
+"says": "married George Pitt D'Arcy · 10 October 1888",
+"source": "record · Queensland marriage index 1888/B/12701",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
 {
@@ -4527,6 +4877,20 @@
 "name": "Paul Cole Atkinson",
 "says": "died 14/05/1906 · parents: Ann Kent · Richard Atkinson",
 "source": "record · Queensland death index 1906/B/6762",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Paul Cole Atkinson",
+"says": "married Mary Ann Cochrane · 3 February 1886 · the index writes the bride «Mary Ann Craig» — the widow of Robert Jackson Craig, whom she married as Mary Ann Cochrane on 4 October 1865 (Queensland marriage index 1865/B/1448); the tree has her under the maiden name",
+"source": "record · Queensland marriage index 1886/B/10331",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Paul Cole Atkinson",
+"says": "married Eliza · 29 June 1898 · the index writes the bride «Eliza Hendren»; the tree gives her no surname",
+"source": "record · Queensland marriage index 1898/B/19336",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
 },
@@ -5552,6 +5916,89 @@
 ]
 },
 {
+"surname": "BLUM",
+"n": 11,
+"rows": [
+{
+"name": "John Blum",
+"says": "married Mary Ann O'Brien · 8 June 1867",
+"source": "record · Queensland marriage index 1867/C/457",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "John Blum",
+"says": "married Margaret Jackson · 3 August 1895 · the index writes the bride «Maggie Jackson»",
+"source": "record · Queensland marriage index 1895/C/1157",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Martha Blum",
+"says": "married Arthur William Hartley Sneyd · 20 January 1891",
+"source": "record · Queensland marriage index 1891/C/1",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ann Elizabeth Blum",
+"says": "1868–1951",
+"source": "family tree",
+"link": "/people/ann-elizabeth-blum",
+"kind": "tree"
+},
+{
+"name": "Conrad Blum",
+"says": "Shoemaker and Farmer",
+"source": "family tree · direct line",
+"link": "/people/conrad-blum",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "1842–1899 · Carrier · Germany",
+"source": "family tree · direct line",
+"link": "/people/john-blum-1842",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "1872–1898 · Clermont, Queensland, Australia",
+"source": "family tree",
+"link": "/people/john-blum-1872",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "b. 1895 · Queensland",
+"source": "family tree",
+"link": "/people/john-blum-1895",
+"kind": "tree"
+},
+{
+"name": "Martha Blum",
+"says": "1870–1904 · Rockhampton, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/martha-blum",
+"kind": "tree"
+},
+{
+"name": "Mary Ann Blum",
+"says": "d. 1875",
+"source": "family tree",
+"link": "/people/mary-ann-blum",
+"kind": "tree"
+},
+{
+"name": "Robert Blum",
+"says": "b. 1897 · Queensland",
+"source": "family tree",
+"link": "/people/robert-blum",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "JONES",
 "n": 11,
 "rows": [
@@ -6111,68 +6558,6 @@
 "says": "1824–1889 · Long Ashton, Somerset, Eng",
 "source": "family tree · direct line",
 "link": "/people/maria-rossiter",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "BLUM",
-"n": 8,
-"rows": [
-{
-"name": "Ann Elizabeth Blum",
-"says": "1868–1951",
-"source": "family tree",
-"link": "/people/ann-elizabeth-blum",
-"kind": "tree"
-},
-{
-"name": "Conrad Blum",
-"says": "Shoemaker and Farmer",
-"source": "family tree · direct line",
-"link": "/people/conrad-blum",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "1842–1899 · Carrier · Germany",
-"source": "family tree · direct line",
-"link": "/people/john-blum-1842",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "1872–1898 · Clermont, Queensland, Australia",
-"source": "family tree",
-"link": "/people/john-blum-1872",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "b. 1895 · Queensland",
-"source": "family tree",
-"link": "/people/john-blum-1895",
-"kind": "tree"
-},
-{
-"name": "Martha Blum",
-"says": "1870–1904 · Rockhampton, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/martha-blum",
-"kind": "tree"
-},
-{
-"name": "Mary Ann Blum",
-"says": "d. 1875",
-"source": "family tree",
-"link": "/people/mary-ann-blum",
-"kind": "tree"
-},
-{
-"name": "Robert Blum",
-"says": "b. 1897 · Queensland",
-"source": "family tree",
-"link": "/people/robert-blum",
 "kind": "tree"
 }
 ]
@@ -6988,6 +7373,40 @@
 ]
 },
 {
+"surname": "KEELING",
+"n": 4,
+"rows": [
+{
+"name": "Eliza Keeling",
+"says": "married George Lindsay D'Arcy · 7 June 1863",
+"source": "record · Queensland marriage index 1863/B/604",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Eliza Keeling",
+"says": "1837–1918 · London, Middlesex, England, United Kingdom",
+"source": "family tree · direct line",
+"link": "/people/eliza-keeling",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Keeling",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/elizabeth-keeling",
+"kind": "tree"
+},
+{
+"name": "George Keeling",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/george-keeling",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "MAIONE",
 "n": 4,
 "rows": [
@@ -7235,6 +7654,40 @@
 ]
 },
 {
+"surname": "WRIGHT",
+"n": 4,
+"rows": [
+{
+"name": "Sarah Wright",
+"says": "married James Atwell · 23 July 1879",
+"source": "record · Queensland marriage index 1879/C/320",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Anges Wright",
+"says": "1496–1565 · Hartland, Devon, England, United Kingdom",
+"source": "family tree",
+"link": "/people/anges-wright",
+"kind": "tree"
+},
+{
+"name": "John Wright",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/john-wright",
+"kind": "tree"
+},
+{
+"name": "Sarah Wright",
+"says": "1862–1941 · Douglas, Lanarkshire, Scotland",
+"source": "family tree · direct line",
+"link": "/people/sarah-wright",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "—",
 "n": 4,
 "rows": [
@@ -7442,28 +7895,55 @@
 ]
 },
 {
-"surname": "KEELING",
+"surname": "MATSON",
 "n": 3,
 "rows": [
 {
-"name": "Eliza Keeling",
-"says": "1837–1918 · London, Middlesex, England, United Kingdom",
+"name": "Catherine Jane Matson",
+"says": "married William Murdoch · 26 December 1890",
+"source": "record · Queensland marriage index 1890/C/1616",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Catherine Jane Matson",
+"says": "1862–1914 · Cornacrieve Cornacreeve, Co. Monaghan, Ireland",
 "source": "family tree · direct line",
-"link": "/people/eliza-keeling",
+"link": "/people/catherine-jane-matson",
 "kind": "tree"
 },
 {
-"name": "Elizabeth Keeling",
-"says": "no dates, no place — a name and a position in the tree",
+"name": "William Matson",
+"says": "Ireland",
 "source": "family tree · direct line",
-"link": "/people/elizabeth-keeling",
+"link": "/people/william-matson",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "O'BRIEN",
+"n": 3,
+"rows": [
+{
+"name": "Mary Ann O'Brien",
+"says": "married John Blum · 8 June 1867",
+"source": "record · Queensland marriage index 1867/C/457",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Mary Ann O'Brien",
+"says": "1845–1927 · Domestic Servant · Cork, Ireland",
+"source": "family tree · direct line",
+"link": "/people/mary-ann-o-brien",
 "kind": "tree"
 },
 {
-"name": "George Keeling",
+"name": "Timothy O'Brien",
 "says": "no dates, no place — a name and a position in the tree",
 "source": "family tree · direct line",
-"link": "/people/george-keeling",
+"link": "/people/timothy-o-brien",
 "kind": "tree"
 }
 ]
@@ -7660,33 +8140,6 @@
 "says": "no dates, no place — a name and a position in the tree",
 "source": "family tree · direct line",
 "link": "/people/william-watt",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "WRIGHT",
-"n": 3,
-"rows": [
-{
-"name": "Anges Wright",
-"says": "1496–1565 · Hartland, Devon, England, United Kingdom",
-"source": "family tree",
-"link": "/people/anges-wright",
-"kind": "tree"
-},
-{
-"name": "John Wright",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/john-wright",
-"kind": "tree"
-},
-{
-"name": "Sarah Wright",
-"says": "1862–1941 · Douglas, Lanarkshire, Scotland",
-"source": "family tree · direct line",
-"link": "/people/sarah-wright",
 "kind": "tree"
 }
 ]
@@ -8233,26 +8686,6 @@
 ]
 },
 {
-"surname": "MATSON",
-"n": 2,
-"rows": [
-{
-"name": "Catherine Jane Matson",
-"says": "1862–1914 · Cornacrieve Cornacreeve, Co. Monaghan, Ireland",
-"source": "family tree · direct line",
-"link": "/people/catherine-jane-matson",
-"kind": "tree"
-},
-{
-"name": "William Matson",
-"says": "Ireland",
-"source": "family tree · direct line",
-"link": "/people/william-matson",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "MCINTYRE",
 "n": 2,
 "rows": [
@@ -8332,26 +8765,6 @@
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article76281130",
 "kind": "record"
-}
-]
-},
-{
-"surname": "O'BRIEN",
-"n": 2,
-"rows": [
-{
-"name": "Mary Ann O'Brien",
-"says": "1845–1927 · Domestic Servant · Cork, Ireland",
-"source": "family tree · direct line",
-"link": "/people/mary-ann-o-brien",
-"kind": "tree"
-},
-{
-"name": "Timothy O'Brien",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/timothy-o-brien",
-"kind": "tree"
 }
 ]
 },

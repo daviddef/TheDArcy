@@ -34,7 +34,7 @@
   "george pitt d'arcy": {
     "_why": "The major of the 39th Foot, 1783-1849, and his grandson the railway clerk, 1864-1931. Everything military is the major's; the Queensland death registration is the clerk's.",
     "default": "george-pitt-d-arcy-1783",
-    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" } ]
+    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" }, { "match": "married Ida Kathleen Atkinson", "slug": "george-pitt-d-arcy-1864" } ]
   },
 
   "james hyland corbett sneyd": {
@@ -85,5 +85,25 @@
     "_why": "NOT SETTLED, and deliberately left so. Four men of this name are in the tree and the records will not separate cleanly: the weaver who married Mary Blackbourne at Madeley in 1769 has a baptism of 1742 in the record and a birth of 1746 in the tree, and the two burials — 1819 aged 88 and 1827 aged 84 — give births of about 1731 and about 1743, so at most one of them can be his. Choosing here would be inventing a man. These stay filed under the name until the Madeley register settles them.",
     "unsettled": true
   },
- "charlotte maria d'arcy": {"_why": "The one record under this name is the Chatham baptism of 31 March 1826 of a girl born 29 April 1825: the elder Charlotte Maria. The younger was born in Brisbane in 1869.", "default": "charlotte-maria-d-arcy-1825"}
+ "charlotte maria d'arcy": {"_why": "The one record under this name is the Chatham baptism of 31 March 1826 of a girl born 29 April 1825: the elder Charlotte Maria. The younger was born in Brisbane in 1869.", "default": "charlotte-maria-d-arcy-1825", "rules": [ { "match": "married Thomas Edward Jones", "slug": "charlotte-maria-d-arcy-1869" } ]}
+,
+  "john blum": {
+    "_why": "THREE men of the name in the tree (1842, 1872 and 1895). The 17 December 2026 marriage lines name the wife: Mary Ann O'Brien (8 June 1867) is the 1842 man, Margaret Jackson (3 August 1895) the 1872 man.",
+    "rules": [
+      { "match": "married Mary Ann O'Brien", "slug": "john-blum-1842" },
+      { "match": "married Margaret Jackson", "slug": "john-blum-1872" }
+    ]
+  },
+  "james atwell": {
+    "_why": "Two men of the name in the tree: the husband of Sarah Wright (married 23 July 1879, born 1853) and another.",
+    "rules": [ { "match": "married Sarah Wright", "slug": "james-atwell-1853" } ]
+  },
+  "jessie camile corbett sneyd": {
+    "_why": "The tree holds her twice (declared one person in same-person.json); the record is delivered to the primary.",
+    "default": "jessie-camile-corbett-sneyd-1883"
+  },
+  "ada isabell corbett sneyd": {
+    "_why": "The tree holds her twice (declared one person in same-person.json); the record is delivered to the primary.",
+    "default": "ada-isabell-corbett-sneyd-1873"
+  }
 }
