@@ -1244,6 +1244,11 @@ for n, says, art in [
     ("Arthur Hartley Sneyd", "in memoriam · “killed in action at Pozieres, 20th August, 1916”, inserted by his father, sisters and brothers · Telegraph (Brisbane), 20 Aug 1918, p.4", "174828526"),
     ("Aaron Wakefield", "obituary · a plumber in Elizabeth Street for thirty-two years; died about 1 a.m. on 21 Sep 1896 at his home in Ann Street, off Cooksley Street, Breakfast Creek, aged 56, “a sufferer from Bright's disease”; came to Brisbane in the General Hewitt in 1854 · Telegraph (Brisbane), 21 Sep 1896, p.4", "172145224"),
     ("Henry Wallace Atkinson", "probate granted · Coorparoo, architect; realty £3,597, personalty £13,793 (gross) · Courier-Mail, 3 Dec 1938, p.9", "38730487"),
+    ("Kenneth Seigfried Sneyd", "marriage · “Mr. Kenneth Siefreid Sneyd (second son of the late Mr. and Mrs. Sneyd, Toowong)” to Miss Alys Maud Farrow, only daughter of Mr and Mrs E. Farrow, Nash Street, Gympie, at St Peter's Church of England, Gympie, on Wednesday 7 May 1924, the Rev. Hobbs officiating · Brisbane Courier, 17 May 1924, p.22", "20732770"),
+    ("Cecil George Sneyd", "marriage · “only son of Mr. and Mrs. T. Sneyd, Brisbane”, to Miss Evelyn Clark, second daughter of Mr and Mrs R. Clark, Albion, at Holy Trinity Church, Fortitude Valley, on 30 June 1923, the Rev. S. Watkins officiating · Brisbane Courier, 20 Jul 1923, p.14", "20633833"),
+    ("Greville William Sneyd", "marriage · “only son of Mr. E. E. and the late Mrs. Sneyd, of Wynnum South, Brisbane”, to Miss Lavillia Kirk, eldest daughter of Mr A. E. Kirk and the late Mrs Kirk of Newcastle, N.S.W., at St John's Church of England, Port Moresby, on a Saturday in early November 1931 · Papuan Courier, 13 Nov 1931, p.7", "250504897"),
+    ("Alice Catherine Irene Sneyd", "administration · “late of East Brisbane, spinster”, named in the Supreme Court's orders to administer, 12 Nov 1914; she died 12 Oct 1914 intestate · Telegraph (Brisbane), 12 Nov 1914, p.2", "176414261"),
+    ("Hugh Herbert Hanley Sneyd", "funeral notice · cremation service at the Crematorium Chapel, Mount Thompson, at 11 a.m. on Monday 22 Apr 1935; private cremation, no flowers · Courier-Mail, 22 Apr 1935, p.1", "35885648"),
 ]:
     rec(n, says, "record · Trove, Australian newspapers", f"https://nla.gov.au/nla.news-article{art}")
 

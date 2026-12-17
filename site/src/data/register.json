@@ -1,10 +1,10 @@
 {
-"entries": 1344,
+"entries": 1349,
 "distinct": 937,
-"records": 541,
+"records": 546,
 "tree": 803,
 "grafted": 98,
-"linked": 1307,
+"linked": 1312,
 "surnames": 368,
 "groups": [
 {
@@ -1556,13 +1556,20 @@
 },
 {
 "surname": "SNEYD",
-"n": 178,
+"n": 183,
 "rows": [
 {
 "name": "Alice Catherine Irene Sneyd",
 "says": "died 12/10/1914 · parents: Ellen Maria Corbett · Joseph Samuel Sneyd",
 "source": "record · Queensland death index 1914/B/20133",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Alice Catherine Irene Sneyd",
+"says": "administration · “late of East Brisbane, spinster”, named in the Supreme Court's orders to administer, 12 Nov 1914; she died 12 Oct 1914 intestate · Telegraph (Brisbane), 12 Nov 1914, p.2",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article176414261",
 "kind": "record"
 },
 {
@@ -1643,6 +1650,13 @@
 "kind": "record"
 },
 {
+"name": "Cecil George Sneyd",
+"says": "marriage · “only son of Mr. and Mrs. T. Sneyd, Brisbane”, to Miss Evelyn Clark, second daughter of Mr and Mrs R. Clark, Albion, at Holy Trinity Church, Fortitude Valley, on 30 June 1923, the Rev. S. Watkins officiating · Brisbane Courier, 20 Jul 1923, p.14",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article20633833",
+"kind": "record"
+},
+{
 "name": "Ernest Ephraim Sneyd",
 "says": "died 20/10/1946 · parents: Miriam Wakefield · William Hartley",
 "source": "record · Queensland death index 1946/B/8931",
@@ -1678,6 +1692,20 @@
 "kind": "record"
 },
 {
+"name": "Greville William Sneyd",
+"says": "marriage · “only son of Mr. E. E. and the late Mrs. Sneyd, of Wynnum South, Brisbane”, to Miss Lavillia Kirk, eldest daughter of Mr A. E. Kirk and the late Mrs Kirk of Newcastle, N.S.W., at St John's Church of England, Port Moresby, on a Saturday in early November 1931 · Papuan Courier, 13 Nov 1931, p.7",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article250504897",
+"kind": "record"
+},
+{
+"name": "Hugh Herbert Hanley Sneyd",
+"says": "funeral notice · cremation service at the Crematorium Chapel, Mount Thompson, at 11 a.m. on Monday 22 Apr 1935; private cremation, no flowers · Courier-Mail, 22 Apr 1935, p.1",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article35885648",
+"kind": "record"
+},
+{
 "name": "James Sneyd",
 "says": "son, aged 33, ENGRAVER · born Hanley — Samuel Charles Sneyd's brother, who stayed and kept the shop",
 "source": "record · 1851 census, Well Street, Hanley — HO107/2004 f.138 p.13 sch.46 (FindMyPast)",
@@ -1703,6 +1731,13 @@
 "says": "died 04/02/1935 · parents: Martha Blum · Arthur William Hartley",
 "source": "record · Queensland death index 1935/B/26753",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Kenneth Seigfried Sneyd",
+"says": "marriage · “Mr. Kenneth Siefreid Sneyd (second son of the late Mr. and Mrs. Sneyd, Toowong)” to Miss Alys Maud Farrow, only daughter of Mr and Mrs E. Farrow, Nash Street, Gympie, at St Peter's Church of England, Gympie, on Wednesday 7 May 1924, the Rev. Hobbs officiating · Brisbane Courier, 17 May 1924, p.22",
+"source": "record · Trove, Australian newspapers",
+"link": "https://nla.gov.au/nla.news-article20732770",
 "kind": "record"
 },
 {

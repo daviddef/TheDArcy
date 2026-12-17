@@ -7456,6 +7456,64 @@
         "findmypast",
         "web"
       ]
+    },
+    {
+      "src": "Trove, Australian newspapers: wedding, administration and funeral notices for the Sneyd family of Brisbane, 1914 to 1935 (research week, second pass)",
+      "url": "https://trove.nla.gov.au/newspaper/article/20732770",
+      "what": "The held-back leads from the full-name sweep, read in the article text: weddings of three Sneyd brothers, an estate notice and a cremation notice",
+      "when": "17 Dec 2026",
+      "outcome": "yield",
+      "got": "**Kenneth Seigfried Sneyd (Ken's uncle, the Muttaburra bank manager) married Alys Maud Farrow at St Peter's, Gympie, on 7 May 1924** («second son of the late Mr. and Mrs. Sneyd, Toowong», Brisbane Courier 17 May 1924), which dates his marriage and puts it before the Muttaburra years (1931 to 1934). Also: Cecil George Sneyd married Evelyn Clark at Holy Trinity, Fortitude Valley, on 30 June 1923 (Brisbane Courier 20 July 1923); Greville William Sneyd, «only son of Mr. E. E. and the late Mrs. Sneyd, of Wynnum South», married Lavillia Kirk at Port Moresby in November 1931 (Papuan Courier 13 November 1931); Alice Catherine Irene Sneyd's estate went to the Supreme Court in November 1914 (she died 12 October 1914, intestate, of East Brisbane); Hugh Herbert Hanley Sneyd's cremation notice of 22 April 1935. **Left off the site on purpose:** the same sweep found obituaries, probate and court notices for Murdoch, Newell, Eales, Rode, Burnard and Weaber people, but those people are listed here as relatives with no page of their own, so their records stay in the working notes. The two Sneyds with two tree entries each (Joseph Samuel, James Hyland Corbett) were not given records until the duplicate entries are settled.",
+      "tags": [
+        "darcy",
+        "sneyd",
+        "trove",
+        "web"
+      ],
+      "ev": [
+        [
+          "/people/kenneth-seigfried-sneyd/",
+          "Kenneth Seigfried Sneyd"
+        ],
+        [
+          "/people/cecil-george-sneyd/",
+          "Cecil George Sneyd"
+        ],
+        [
+          "/people/greville-william-sneyd/",
+          "Greville William Sneyd"
+        ],
+        [
+          "/people/alice-catherine-irene-sneyd/",
+          "Alice Catherine Irene Sneyd"
+        ],
+        [
+          "/people/hugh-herbert-hanley-sneyd/",
+          "Hugh Herbert Hanley Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/kenneth-seigfried-sneyd/",
+          "Kenneth Seigfried Sneyd"
+        ],
+        [
+          "/people/cecil-george-sneyd/",
+          "Cecil George Sneyd"
+        ],
+        [
+          "/people/greville-william-sneyd/",
+          "Greville William Sneyd"
+        ],
+        [
+          "/people/alice-catherine-irene-sneyd/",
+          "Alice Catherine Irene Sneyd"
+        ],
+        [
+          "/people/hugh-herbert-hanley-sneyd/",
+          "Hugh Herbert Hanley Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
