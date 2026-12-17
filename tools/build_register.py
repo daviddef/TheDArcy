@@ -819,6 +819,14 @@ for n, says, vol in [
 ]:
     rec(n, says, BBS + " " + vol.replace("blue-book-", "").replace("_202305", ""), "https://archive.org/details/" + vol)
 
+# --- The AIF Project (UNSW Canberra), 17 December 2026 ---------------------------------------------------------------
+AIFP = "https://aif.adfa.edu.au/showPerson?pid="
+for n, says, pid, no in [
+    ("Lindesay Atkinson D'Arcy", "AIF 11335 · Sergeant, 12th Depot Unit of Supply, previous service in the 24th AASC · clerk, aged 23, married · enlisted 13 Dec 1915 · embarked Sydney on HMAT A64 Demosthenes 18 May 1916 · returned to Australia 7 Jul 1919 · the Nominal Roll spells him \u201cLindsay Darcy\u201d · his marriage was 18 March 1916, nine weeks before he sailed", "70872", "11335"),
+    ("Roy Sneyd", "AIF 50710 · Private, Queensland Reinforcement 1, later the 5th Machine Gun Battalion · engine driver born in Mackay, aged 18, single · next of kin his mother, \u201cMrs J B Sneyd\u201d of North Eton, Mackay \u2014 a Jessie, as the birth index of 6 November 1899 gives, not the Annie of the tree's parents · enlisted 3 Dec 1917 · embarked Sydney on RMS Osterley 8 May 1918 · returned to Australia 8 Jul 1919", "282833", "50710"),
+]:
+    rec(n, says, "record \u00b7 The AIF Project, UNSW Canberra, regimental number " + no, AIFP + pid)
+
 # --- Queensland State Archives, other series -------------------------------
 QSA = "https://www.archivessearch.qld.gov.au/"
 for n, says, item in [

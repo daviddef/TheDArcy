@@ -1,15 +1,15 @@
 {
-"entries": 1464,
+"entries": 1466,
 "distinct": 942,
-"records": 661,
+"records": 663,
 "tree": 803,
 "grafted": 98,
-"linked": 1427,
+"linked": 1429,
 "surnames": 370,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 236,
+"n": 237,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -807,6 +807,13 @@
 "says": "married Ivy Miriam Sneyd · 18 March 1916",
 "source": "record · Queensland marriage index 1916/C/297",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Lindesay Atkinson D'Arcy",
+"says": "AIF 11335 · Sergeant, 12th Depot Unit of Supply, previous service in the 24th AASC · clerk, aged 23, married · enlisted 13 Dec 1915 · embarked Sydney on HMAT A64 Demosthenes 18 May 1916 · returned to Australia 7 Jul 1919 · the Nominal Roll spells him “Lindsay Darcy” · his marriage was 18 March 1916, nine weeks before he sailed",
+"source": "record · The AIF Project, UNSW Canberra, regimental number 11335",
+"link": "https://aif.adfa.edu.au/showPerson?pid=70872",
 "kind": "record"
 },
 {
@@ -1668,7 +1675,7 @@
 },
 {
 "surname": "SNEYD",
-"n": 233,
+"n": 234,
 "rows": [
 {
 "name": "Ada Isabell Corbett Sneyd",
@@ -2144,6 +2151,13 @@
 "says": "married Alice Lucy Howard · 27 July 1926",
 "source": "record · Queensland marriage index 1926/C/2407",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Roy Sneyd",
+"says": "AIF 50710 · Private, Queensland Reinforcement 1, later the 5th Machine Gun Battalion · engine driver born in Mackay, aged 18, single · next of kin his mother, “Mrs J B Sneyd” of North Eton, Mackay — a Jessie, as the birth index of 6 November 1899 gives, not the Annie of the tree's parents · enlisted 3 Dec 1917 · embarked Sydney on RMS Osterley 8 May 1918 · returned to Australia 8 Jul 1919",
+"source": "record · The AIF Project, UNSW Canberra, regimental number 50710",
+"link": "https://aif.adfa.edu.au/showPerson?pid=282833",
 "kind": "record"
 },
 {
