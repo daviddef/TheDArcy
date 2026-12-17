@@ -750,6 +750,26 @@ rec("Martha Millingen", "death · 19 July 1898 · parents HENRY WAKEFIELD and CA
     "record · Queensland death index 1898/B/30782", "https://www.familyhistory.bdm.qld.gov.au/")
 rec("Martha Wakefield", "marriage · 31 July 1887, to PHILIP MILLINGEN — the only Martha Wakefield marriage in the Queensland index",
     "record · Queensland marriage index 1887/B/11632", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Catherine D'Arcy", "birth · 30 January 1867, Brisbane · MOTHER ELIZA KEELING, FATHER GEORGE LINDESAY D'ARCY · the tree's 1867 Catherine, so the Telegraph's «30 January 1876» of 1939 is a slip of the year",
+    "record · Queensland birth index 1867/B/6573", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Edith Blanche Sneyd", "birth · 26 April 1887, Brisbane · registered as EDITH BLANCH SNEYD · MOTHER ELLEN MARION CORBETT, FATHER JOSEPH SAMUEL SNEYD · a baby of the tree's Joseph Samuel and Ellen Marian Corbett, so the tree's birth year «1867» is a slip for 1887",
+    "record \u00b7 Queensland birth index 1887/B/38728", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Edith Blanche Sneyd", "death · 2 November 1887, Brisbane · registered as EDITH BLANCHE CORBETT SNEYD · MOTHER ELLEN MARION CORBETT, FATHER JOSEPH SAMUEL SNEYD · six months after her birth",
+    "record \u00b7 Queensland death index 1887/B/20313", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Edith Blanche Sneyd", "birth · 30 June 1867 · MOTHER MARGARET McDOWALL, FATHER SAMUEL SNEYD · the 1867 Edith Blanche, a different child from the baby of 1887",
+    "record \u00b7 Queensland birth index 1867/B/7303", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Vivian Ernest William Sneyd", "birth · 15 October 1891 · MOTHER ANNIE SPALDING, FATHER THOMAS GEROGE [sic] SNEYD · inside the tree's range of 1890 to 1892, and a year after the «about October 1890» that his age on 4 December 1915 gives; the two are not reconciled here",
+    "record \u00b7 Queensland birth index 1891/C/10781", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Robert Mcdowell Sneyd", "birth · 5 June 1863, Brisbane · registered as ROBERT McDOWELL SNEYD · MOTHER MARGARET HYLAND, FATHER SAMUEL SNEYD · inside the tree's range of 1862 to 1864",
+    "record \u00b7 Queensland birth index 1863/B/1885", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Roy Sneyd", "birth · 6 November 1899 (registered 1900) · MOTHER JESSIE STEELE, FATHER ROBERT McDOWALL SNEYD — NOT Thomas George Sneyd and Annie Spalding, the parents the tree gives; the date is the tree's own date. The same index has a ROY REGINALD SNEYD, born 30 June 1900, MOTHER ANNIE SPALDING, FATHER THOMAS GEORGE SNEYD (1900/C/4241)",
+    "record \u00b7 Queensland birth index 1900/C/7461", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Francis Claudius \"Frank\" Murdoch", "birth · 29 October 1891 · registered as FRANCIS CLAUDIOUS MURDOCK · MOTHER KATHERINE JANE MATSON, FATHER WILLIAM MURDOCK · the tree has the same day and month in 1892",
+    "record \u00b7 Queensland birth index 1891/C/5677", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Eva Maud Sneyd", "birth · 17 June 1875, Brisbane (registered 1876) · registered as EVA MAUD DAVIES · MOTHER ELLEN MARY SNEYD, FATHER CHARLES DAVIES · the surname the tree gives, Sneyd, is her mother's maiden name",
+    "record \u00b7 Queensland birth index 1876/B/20747", "https://www.familyhistory.bdm.qld.gov.au/")
+rec("Arthur Hartley Sneyd", "death · event date 28 September 1916, registered 1922 under the prefix F; no parents and no place are printed · the tree has 20 August 1916 at Pozières",
+    "record \u00b7 Queensland death index 1922/F/8216", "https://www.familyhistory.bdm.qld.gov.au/")
 
 # --- The Sussex sisters, 14 September 2026 -----------------------------------
 rec("Charlotte D'Arcy", "death · aged 73 · Brighton district, Sussex, Q2 1869 · vol 2B p.152",
@@ -1233,7 +1253,7 @@ for n, says, art in [
     ("J. A. McIntyre", "wrote the letter to the Brisbane Courier, 7 Jul 1885, from which the obituary was taken", "3443970"),
     # --- Trove, full-name sweep of the people with an Australian life, 17 December 2026 (research week) ---
     ("George Lindsay D'Arcy", "sudden death · fell backwards on the wood paving after alighting from a tram near the Treasury Building, Brisbane, on Saturday morning 13 July 1901; taken home to Sussex Street, South Brisbane, and died; “71 years of age”, a clerk in the correspondence branch of the Home Secretary's Department, in the public service since 1 April 1863 · Brisbane Courier, 15 Jul 1901, p.2", "19097372"),
-    ("Catherine D'Arcy", "death · Miss Catherine D'Arcy, “eldest daughter of the late Mr. G. L. D'Arcy of the Home Secretary's Department”, died 24 Sep 1939; the notice says she was born in Brisbane on 30 January 1876 (the family tree has 1867) and was survived by her brother, E. F. D'Arcy, secretary of the Royal Queensland Yacht Club, and a sister, Miss Ida D'Arcy · Telegraph (Brisbane), 25 Sep 1939, p.12", "191599139"),
+    ("Catherine D'Arcy", "death · Miss Catherine D'Arcy, “eldest daughter of the late Mr. G. L. D'Arcy of the Home Secretary's Department”, died 24 Sep 1939; the notice says she was born in Brisbane on 30 January 1876 (the family tree has 1867, and the Queensland birth index settles it: registered with the event date 30 January 1867, so the notice's year is a slip) and was survived by her brother, E. F. D'Arcy, secretary of the Royal Queensland Yacht Club, and a sister, Miss Ida D'Arcy · Telegraph (Brisbane), 25 Sep 1939, p.12", "191599139"),
     ("Ida Grace D'Arcy", "obituary · died early on Wednesday 11 Jun 1941; “youngest daughter of the late Mr. George Lindsay D'Arcy of the Home Secretary's Office”; totally blind after an operation on her eyes in early childhood; educated at the Deaf, Dumb and Blind Institution, Newtown, Sydney, in piano, singing and braille; knitted comforts for soldiers in both wars · Telegraph (Brisbane), 13 Jun 1941, p.4", "186642222"),
     ("Florence Isabel D'Arcy", "funeral notices · “Florence Isabel (Jim)”, daughter of Mr and Mrs G. P. D'Arcy and sister of Mrs P. N. Chambers, from her parents' residence, Robinson Street, Eagle Junction, to Nundah Cemetery on Friday 23 Aug 1918; a second notice from her uncle and aunt, Mr and Mrs E. F. D'Arcy · Brisbane Courier, 23 Aug 1918, p.6", "20248708"),
     ("Edwin Francis D'Arcy", "“Edwin Francis D'Arcy, adjutant 8th Infantry,” brought the Defence Act prosecutions heard in the South Brisbane Summons Court on 2 Oct 1913 · Telegraph (Brisbane), 3 Oct 1913, p.4", "175464330"),

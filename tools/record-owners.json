@@ -45,11 +45,19 @@
     "_why": "The tree holds her twice (declared one person in same-person.json, 17 December 2026); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
     "default": "eliza-anne-corbett-sneyd-1875-2"
   },
+  "edith blanche sneyd": {
+    "_why": "TWO children of the name in the tree: the baby of Joseph Samuel Sneyd and Ellen Marian Corbett (registered 26 April 1887, died 2 November 1887; the tree gives her birth as 1867, a slip) and the daughter of Samuel Charles Sneyd and Margaret Hyland (born 30 June 1867). The Queensland index names the mother on each record.",
+    "rules": [
+      { "match": "MOTHER ELLEN MARION CORBETT", "slug": "edith-blanche-sneyd-1867" },
+      { "match": "MOTHER MARGARET McDOWALL", "slug": "edith-blanche-sneyd" }
+    ]
+  },
   "catherine d'arcy": {
     "_why": "All six records are one woman at Brighton between 1841 and 1876, aged 86 at death and born Barbadoes — which is the 1789 Catherine. The 1867 Catherine was born in Brisbane and outlived all of it. The Telegraph's 1939 notice (died 24 Sep 1939, 'eldest daughter of the late Mr. G. L. D'Arcy') is the Brisbane Catherine's.",
     "default": "catherine-d-arcy-1789",
     "rules": [
-      { "match": "eldest daughter of the late Mr. G. L. D'Arcy", "slug": "catherine-d-arcy-1867" }
+      { "match": "eldest daughter of the late Mr. G. L. D'Arcy", "slug": "catherine-d-arcy-1867" },
+      { "match": "MOTHER ELIZA KEELING", "slug": "catherine-d-arcy-1867" }
     ]
   },
 
