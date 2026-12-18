@@ -34,12 +34,24 @@
   "george pitt d'arcy": {
     "_why": "The major of the 39th Foot, 1783-1849, and his grandson the railway clerk, 1864-1931. Everything military is the major's; the Queensland death registration is the clerk's.",
     "default": "george-pitt-d-arcy-1783",
-    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" }, { "match": "married Ida Kathleen Atkinson", "slug": "george-pitt-d-arcy-1864" }, { "match": "Department of Railways", "slug": "george-pitt-d-arcy-1864" } ]
+    "rules": [ { "match": "21/03/1931", "slug": "george-pitt-d-arcy-1864" }, { "match": "Mon 8B, plot 435", "slug": "george-pitt-d-arcy-1864" }, { "match": "married Ida Kathleen Atkinson", "slug": "george-pitt-d-arcy-1864" }, { "match": "Department of Railways", "slug": "george-pitt-d-arcy-1864" } ]
   },
 
   "james hyland corbett sneyd": {
     "_why": "The tree holds him twice (declared one person in same-person.json, 17 December 2026); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
     "default": "james-hyland-corbett-sneyd-1885-2"
+  },
+  "brindley stoke sneyd": {
+    "_why": "Declared one person in same-person.json (the tree enters the child twice, under two copies of the father); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
+    "default": "brindley-stoke-sneyd-1888-2"
+  },
+  "maurice norman fitzroy sneyd": {
+    "_why": "Declared one person in same-person.json (the tree enters the child twice, under two copies of the father); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
+    "default": "maurice-norman-fitzroy-sneyd-1879-2"
+  },
+  "walter reginald brisbane sneyd": {
+    "_why": "Declared one person in same-person.json (the tree enters the child twice, under two copies of the father); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
+    "default": "walter-reginald-brisbane-sneyd-1877-2"
   },
   "eliza anne corbett sneyd": {
     "_why": "The tree holds her twice (declared one person in same-person.json, 17 December 2026); the record is delivered to the primary, whose page is the one in the sitemap and the search.",
@@ -49,6 +61,7 @@
     "_why": "TWO children of the name in the tree: the baby of Joseph Samuel Sneyd and Ellen Marian Corbett (registered 26 April 1887, died 2 November 1887; the tree gives her birth as 1867, a slip) and the daughter of Samuel Charles Sneyd and Margaret Hyland (born 30 June 1867). The Queensland index names the mother on each record.",
     "rules": [
       { "match": "MOTHER ELLEN MARION CORBETT", "slug": "edith-blanche-sneyd-1867" },
+      { "match": "EDITH BLANCHE CORBETT SNEYD", "slug": "edith-blanche-sneyd-1867" },
       { "match": "MOTHER MARGARET McDOWALL", "slug": "edith-blanche-sneyd" }
     ]
   },
@@ -58,7 +71,8 @@
     "rules": [
       { "match": "eldest daughter of the late Mr. G. L. D'Arcy", "slug": "catherine-d-arcy-1867" },
       { "match": "MOTHER ELIZA KEELING", "slug": "catherine-d-arcy-1867" },
-      { "match": "State School Teacher named Kate", "slug": "catherine-d-arcy-1867" }
+      { "match": "State School Teacher named Kate", "slug": "catherine-d-arcy-1867" },
+      { "match": "next to the plot of her father George Lindsay D'Arcy", "slug": "catherine-d-arcy-1867" }
     ]
   },
 

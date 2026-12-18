@@ -829,6 +829,47 @@ rec("Samuel Charles Sneyd", "four letters to the New South Wales Colonial Secret
     "record \u00b7 Colonial Secretary letters received 1826-1894, name index (Museums of History NSW)",
     "https://mhnsw.au/indexes/colonial-secretary/colonial-secretary-letters-received-1826-1896/?query=Sneyd")
 
+# --- Brisbane City Council cemetery database (EverAfter), 18 December 2026 --------------------------------------------------------
+BCC_SRC = "record \u00b7 Brisbane City Council Memorial Search (EverAfter), cemetery database"
+BCC = "https://brisbane.discovereverafter.com/profile/"
+P1 = "the plot Mon 13 - 17, plot 1, which also holds Samuel Sneyd (1885), Arthur Oliver Sneyd (1896), Samuel Hauley Stafford Sneyd (1901), a Margaret Sneyd (1921), an Annie Eda McDowall Sneyd (1950) and a Brindley Stoke Sneyd, aged 89 (1951)"
+for n, says, pid in [
+    ("Samuel Charles Sneyd", "burial \u00b7 6 July 1885 \u00b7 Toowong Cemetery, Mon 13 - 17, plot 1 \u00b7 entered as SAMUEL SNEYD, age not given \u00b7 taken to be him: the same plot holds his son Arthur Oliver (1896) and a Margaret Sneyd (1921)", "31680171"),
+    ("Arthur Oliver Sneyd", "burial \u00b7 18 September 1896 \u00b7 Toowong Cemetery, Mon 13 - 17, plot 1, with Samuel Sneyd (1885) \u00b7 no age given", "31875073"),
+    ("Joseph Samuel1 Sneyd", "burial \u00b7 19 July 1905 \u00b7 Toowong Cemetery, Mon 13 - 58, plots 13 and 14 \u00b7 age 58, a year under what a birth on 10 June 1846 gives \u00b7 the plot of his wife Ellen Marian (1931), his daughter Alice Catherine Irene (1914) and five of their children who died as babies", "32006937"),
+    ("Alice Catherine Irene Sneyd", "burial \u00b7 13 October 1914 \u00b7 Toowong Cemetery, Mon 13 - 58, plots 13 and 14, her father's plot \u00b7 age 42", "31907518"),
+    ("Thomas George Sneyd", "burial \u00b7 19 October 1927 \u00b7 Toowong Cemetery, Mon 1 - 50A, plot 2 \u00b7 age 68, which a birth on 16 October 1859 gives \u00b7 a different plot from his children Gladys Beryl, Roy Reginald and Ernest William Vivian (Mon 13 - 1)", "31829213"),
+    ("Arthur William Hartley Sneyd", "burial \u00b7 29 May 1922 \u00b7 Toowong Cemetery, Mon 4 - 35, plots 3 and 4, the plot of Kenneth Seigfred Sneyd (1935)", "31771970"),
+    ("Kenneth Seigfried Sneyd", "burial \u00b7 5 February 1935 \u00b7 Toowong Cemetery, Mon 4 - 35, plots 3 and 4 \u00b7 entered as KENNETH SEIGFRED SNEYD, age 37 \u00b7 the plot of Arthur William Hartley Sneyd (1922)", "31986458"),
+    ("Gladys Beryl Sneyd", "burial \u00b7 14 December 1897 \u00b7 Toowong Cemetery, Mon 13 - 1, plot 1 \u00b7 the plot also holds Annie Sneyd (1907), Roy Reginald Sneyd (1919) and Ernest William Vivian Sneyd (1920)", "32014469"),
+    ("Vivian Ernest William Sneyd", "burial \u00b7 18 February 1920 \u00b7 Toowong Cemetery, Mon 13 - 1, plot 1 \u00b7 entered as ERNEST WILLIAM VIVIAN SNEYD, age not given \u00b7 taken to be him: the plot is his sister Gladys Beryl's, with Annie Sneyd (1907) and Roy Reginald Sneyd (1919) \u00b7 a day within the years 1919 to 1921 that his page gives for his death", "31772339"),
+    ("Roy Sneyd", "A ROY REGINALD SNEYD, burial \u00b7 27 January 1919 \u00b7 Toowong Cemetery, Mon 13 - 1, plot 1 \u00b7 funeral director CANNCRIPP, age and date of death not given \u00b7 the plot is that of Gladys Beryl, Annie and Ernest William Vivian Sneyd, the family of Thomas George Sneyd, whose son Roy Reginald was born on 30 June 1900 (Queensland index) \u00b7 the page's Roy of Mackay died at Sarina, so this burial is not shown here to be his", "31974994"),
+    ("Brindley Stoke Sneyd", "birth \u00b7 15 July 1888 \u00b7 death and burial \u00b7 26 December 1888 \u00b7 Toowong Cemetery, Mon 13 - 58, plot 14, the plot of Joseph Samuel Sneyd (1905)", "32024009"),
+    ("James Hyland2 Sneyd", "birth \u00b7 27 April 1881 \u00b7 death \u00b7 3 January 1882 \u00b7 burial \u00b7 4 January 1882 \u00b7 Toowong Cemetery, Mon 13 - 58, plot 14", "31906698"),
+    ("Maurice Norman Fitzroy Sneyd", "birth \u00b7 25 March 1879 \u00b7 death \u00b7 30 September 1879 \u00b7 burial \u00b7 1 October 1879 \u00b7 Toowong Cemetery, Mon 13 - 58, plot 14", "31831336"),
+    ("Walter Reginald Brisbane Sneyd", "birth \u00b7 9 December 1877 \u00b7 death \u00b7 10 February 1878 \u00b7 burial \u00b7 11 February 1878 \u00b7 Toowong Cemetery, Mon 13 - 58, plot 14", "31703646"),
+    ("Edith Blanche Sneyd", "birth \u00b7 26 April 1887 \u00b7 death \u00b7 2 November 1887 \u00b7 burial \u00b7 3 November 1887 \u00b7 entered as EDITH BLANCHE CORBETT SNEYD \u00b7 Toowong Cemetery, Mon 13 - 58, plot 14, the plot of Joseph Samuel Sneyd", "31727441"),
+]:
+    rec(n, says, BCC_SRC, BCC + pid)
+
+# Brisbane City Council cemetery database: the other surnames, 18 December 2026
+for n, says, pid in [
+    ("George Lindsay D'Arcy", "burial \u00b7 14 July 1901 \u00b7 South Brisbane Cemetery (Dutton Park), Mon 8B, plot 333 \u00b7 entered as GEORGE L D'ARCY, no age given \u00b7 the plot also holds Ida Grace D'Arcy (1941) and a Robert L D'Arcy (1913)", "31760647"),
+    ("Ida Grace D'Arcy", "burial \u00b7 12 June 1941 \u00b7 South Brisbane Cemetery (Dutton Park), Mon 8B, plot 333, the plot of George Lindsay D'Arcy (1901) \u00b7 age 69, which a birth on 1 April 1872 gives", "31700367"),
+    ("Catherine D'Arcy", "burial \u00b7 25 September 1939 \u00b7 South Brisbane Cemetery (Dutton Park), Mon 8B, plot 332, next to the plot of her father George Lindsay D'Arcy \u00b7 the plot also holds an Eliza D'Arcy buried on 2 July 1918", "31886324"),
+    ("George Pitt D'Arcy", "burial \u00b7 23 March 1931 \u00b7 South Brisbane Cemetery (Dutton Park), Mon 8B, plot 435 \u00b7 entered as GEORGE P D'ARCY, no age given \u00b7 the plot also holds Ida Kathleen D'Arcy (1937)", "31976023"),
+    ("Ida Kathleen Atkinson", "burial \u00b7 14 January 1937 \u00b7 South Brisbane Cemetery (Dutton Park), Mon 8B, plot 435, entered as IDA KATHLEEN D'ARCY \u00b7 the plot of George P D'Arcy (1931)", "31714523"),
+    ("Lindesay Atkinson D'Arcy", "burial \u00b7 11 November 1936 \u00b7 Toowong Cemetery, Mon 4 - 35, plots 3 and 4 \u00b7 entered as LINDSAY ATKINSON D'ARCY, age 44 \u00b7 the plot of Arthur William Hartley Sneyd (1922) and Kenneth Seigfred Sneyd (1935)", "31902679"),
+    ("Florence Isabel D'Arcy", "burial \u00b7 24 August 1918 \u00b7 Nundah Cemetery, Mon 10 - 6, plot 115 \u00b7 entered as FLORENCE J D'ARCY, no age given \u00b7 taken to be her: the date, the cemetery and the surname agree, and the initial does not", "31777098"),
+    ("Frederick Robert D'Arcy", "burial \u00b7 21 September 1875 \u00b7 Toowong Cemetery, Mon 1 - 31, plot 16 \u00b7 the plot also holds a Norman D'Arcy (1876), Robert Joseph D'Arcy (1910) and, in the next plots, a Mary Elizabeth D'Arcy (1914)", "31809525"),
+    ("Robert Joseph D'Arcy", "burial \u00b7 8 March 1910 \u00b7 Toowong Cemetery, Mon 1 - 31, plot 16, the plot of Frederick Robert D'Arcy (1875) \u00b7 taken to be him on the plot; a burial in March cannot follow a death on 7 July 1910, so one of the two dates is wrong", "31833207"),
+    ("Hiram Wakefield", "burial \u00b7 26 June 1905 \u00b7 Toowong Cemetery, Mon 13 - 73, plot 1 \u00b7 age 68, which a birth on 7 May 1837 gives \u00b7 the plot also holds a Margaret Wakefield (1898) and a William Albert Wakefield (1916)", "32010528"),
+    ("Aaron Wakefield", "burial \u00b7 22 September 1896 \u00b7 Toowong Cemetery, Mon 13 - 73, plot 12, no age given \u00b7 the plot also holds an Ann Eliza (1888), James Charles (1890), George Thomas (1892), Gilbert Fitzroy (1900) and Elizabeth Ann Wakefield (1917)", "31989295"),
+    ("Miriam Wakefield", "burial \u00b7 13 August 1909 \u00b7 Lutwyche Cemetery, GP5 - 42A, plot 78 \u00b7 entered as MIRIAM SNEYD, age 69 \u00b7 the plot also holds a Martha Sneyd (1904)", "31849699"),
+    ("Henry Wallace Atkinson", "burial \u00b7 27 April 1938 \u00b7 Balmoral Cemetery, Mon 8, plot 290 \u00b7 age 72, which a birth on 22 April 1866 gives", "31799214"),
+]:
+    rec(n, says, BCC_SRC, BCC + pid)
+
 # --- Papers Past (New Zealand), 17 December 2026 -------------------------------------------------------------------------------
 PP = "https://paperspast.natlib.govt.nz/newspapers/"
 rec("John Braidwood Sneyd", "“The Rev. J. B. Sneyd, of Sandgate, Queensland, has accepted the unanimous call of the Mount Eden Baptist Church. He is expected to arrive early in October” · New Zealand Herald, 3 September 1901, page 6 · the Auckland Star of 20 September 1901 reports the church meeting to meet the cost of bringing “the Rev. J. B. Sneyd and his wife” to Auckland",
@@ -1477,8 +1518,20 @@ for n, says, art in [
     ("Eliza Anne Corbett Sneyd", "claimant under the will of James Hyland Corbett Sneyd, of East Brisbane (died 11 June 1936), described as Eliza Ann Corbett Sneyd, spinster, of the same place \u00b7 Courier-Mail, 11 Apr 1938, p.10", "39748500"),
     ("John Edwin Burnard", "probate granted · Kedron, manufacturer; realty £1,135, personalty £1,366 (gross) · Courier-Mail, 24 May 1938, p.5", "41007915"),
     ("William James Fraser \"Bill\" Murdoch", "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4", "286404021"),
+    # --- Hiram Wakefield, from the sources David gave on 18 December 2026 ---
+    ("Hiram Wakefield", "funeral · Brisbane Courier, 27 Jun 1905, p.4 · held on Monday 26 June 1905 from the house of his daughter Mrs Mackergow, Moray Street, New Farm, with a service by the Rev. G. M. Rice of the City Tabernacle, where he and his family worshipped, and burial at Toowong · his sons William and Ernest followed the hearse; the directors and staff of the Brisbane Permanent Building and Banking Company, two aldermen and many of his employees attended · a member of the Brisbane Fire Brigade Board, and as an employer \u201cheld in the highest esteem\u201d · the paper adds that he sat for some time in the Legislative Council as well as the Assembly; the Blue Books and the by-election of 1885 name only the Assembly, so that is not taken up", "19354631"),
+    ("Hiram Wakefield", "funeral notice · Brisbane Courier, 26 Jun 1905, p.4 · to move from the residence of his daughter, Mrs Mackergow, 12 Moray Street, New Farm, on the afternoon of Monday 26 June 1905 at 2.30, for Toowong Cemetery · John Hislop, funeral director", "19328551"),
+    ("Hiram Wakefield", "death reported · Brisbane Courier, Summary of News, 26 Jun 1905 · an old resident of Brisbane and at one time member for Moreton in the Legislative Assembly, dead on the morning of Sunday 25 June 1905", "19328520"),
+    ("Hiram Wakefield", "the Moreton by-election · returns printed in the Brisbane Courier of 15 May 1885, p.5, under another heading: Wakefield 494, Raff 193, a majority of 301, across eighteen polling places (Brisbane 160 to 95)", "3441997"),
+    ("Hiram Wakefield", "mayor of Sandgate · Western Star and Roma Advertiser, 15 Feb 1888, p.3 · he is called M.L.A. and was unanimously re-elected mayor on Saturday 11 February 1888, giving a banquet to his fellow aldermen afterwards", "102551041"),
 ]:
     rec(n, says, "record · Trove, Australian newspapers", f"https://nla.gov.au/nla.news-article{art}")
+
+# Hiram Wakefield: two local-history texts, 18 December 2026 (secondary, read at the page)
+rec("Hiram Wakefield", "apprentice plumber's master · James Ross Wyllie, born 16 December 1858, began work in 1875 as an apprentice plumber with him (a family history by David Teague in the society's journal)",
+    "record \u00b7 Windsor & Districts' Historical Society Journal, August 2020, pp.15-16", "https://windsorhistorical.org.au/wp-content/uploads/2021/03/2020-August-Part-2.pdf")
+rec("Hiram Wakefield", "bought a plumber's business · a local-history text on Brisbane street names says Henry Howard Payne, who reached Moreton Bay in January 1851, kept a plumber's shop in Queen Street and then Elizabeth Street for about ten years and \u201cdisposed of his business to Hiram Wakefield\u201d \u00b7 no source and no year of sale are given",
+    "record \u00b7 The Streets of Brisbane (a transcribed local-history text on a family-history site)", "https://www.chapelhill.homeip.net/FamilyHistory/Other/QueenslandHistory/TheStreetsofBrisbane.htm")
 
 
 BCM = "Berkeley Castle Muniments, via TNA Discovery"
