@@ -8582,6 +8582,76 @@
         "baptist",
         "web"
       ]
+    },
+    {
+      "src": "Brisbane City Council Memorial Search (EverAfter), the council cemetery database: name search for Sneyd, Wakefield, D'Arcy and five Atkinson and Chambers names",
+      "url": "https://brisbane.discovereverafter.com/",
+      "what": "Burial days and family plots at the Brisbane council cemeteries (Toowong, Lutwyche, South Brisbane, Nundah, Balmoral) for the Sneyd, D'Arcy, Wakefield and Atkinson lines",
+      "when": "18 Dec 2026",
+      "outcome": "yield",
+      "pages": "32 Sneyd results, 79 Wakefield, 77 D'Arcy, read in full; Atkinson, Chambers, Murdoch, Atwell, Price and Blum by full name",
+      "got": "**28 record lines on 28 pages: the burial day and the plot, with who else lies in it.** The plots tie families together: the Sneyd babies of 1877 to 1888 and their parents Joseph Samuel and Ellen Marian lie in one Toowong plot (Mon 13-58); Thomas George Sneyd's family in another (Mon 13-1); Lindesay Atkinson D'Arcy (11 Nov 1936) lies in the plot of Arthur William Hartley and Kenneth Sneyd (Mon 4-35); George Lindsay D'Arcy and his daughters in South Brisbane Mon 8B 332-333; Hiram Wakefield (26 Jun 1905) and Aaron Wakefield (22 Sep 1896) in Mon 13-73. Three conflicts, none settled by changing the tree: Robert Joseph D'Arcy is buried on 8 March 1910 in his father's plot, before the 7 July 1910 death the page gives; Ebenezer Charles Chambers is buried on 23 June 1948, three days before the 26 June death in the tree (his page is folded into a /who/ dossier, so only here); a Roy Reginald Sneyd (the Queensland index's son of Thomas George) is buried on 27 January 1919 in Thomas George's plot, while the page's Roy of Mackay died at Sarina in 1964. Not claimed: Samuel Hauley Stafford Sneyd (1901), Elizabeth Sneyd Murray (1883), Adelia Frances, Annie Eda McDowall and a second Brindley Stoke Sneyd (1951); a Catherine Jane Price of 1913 (not the Catherine Jane who died in 1943). The search lists at most 100 results, so a common surname shows only the newest; full-name searches for James Atwell, Emma Atwell, Martha Blum, Alice Harriet Atkinson and William James Fraser Murdoch found nothing, which is not a nil (the database holds council cemeteries only, and cremation records of the 1940s are not in it).",
+      "ev": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "burial and plot"
+        ],
+        [
+          "/people/thomas-george-sneyd/",
+          "burial and plot"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "burial and plot"
+        ],
+        [
+          "/people/george-lindsay-d-arcy/",
+          "burial and plot"
+        ],
+        [
+          "/people/hiram-wakefield/",
+          "burial and plot"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "the Roy Reginald burial"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel Sneyd"
+        ],
+        [
+          "/people/thomas-george-sneyd/",
+          "Thomas George Sneyd"
+        ],
+        [
+          "/people/lindesay-atkinson-d-arcy/",
+          "Lindesay Atkinson D'Arcy"
+        ],
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/hiram-wakefield/",
+          "Hiram Wakefield"
+        ],
+        [
+          "/people/roy-sneyd/",
+          "Roy Sneyd"
+        ]
+      ],
+      "tags": [
+        "sneyd",
+        "darcy",
+        "wakefield",
+        "atkinson",
+        "brisbane",
+        "cemetery",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
