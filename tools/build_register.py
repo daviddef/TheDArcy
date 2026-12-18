@@ -1518,8 +1518,20 @@ for n, says, art in [
     ("Eliza Anne Corbett Sneyd", "claimant under the will of James Hyland Corbett Sneyd, of East Brisbane (died 11 June 1936), described as Eliza Ann Corbett Sneyd, spinster, of the same place \u00b7 Courier-Mail, 11 Apr 1938, p.10", "39748500"),
     ("John Edwin Burnard", "probate granted · Kedron, manufacturer; realty £1,135, personalty £1,366 (gross) · Courier-Mail, 24 May 1938, p.5", "41007915"),
     ("William James Fraser \"Bill\" Murdoch", "obituary · died suddenly in Brisbane on Sunday 26 May 1946, collapsing at about 1 p.m. while playing in a return tennis match between veteran players of Toowoomba and Brisbane; in 1924 one of the leading four tennis players in Toowoomba · Toowoomba Chronicle, 27 May 1946, p.4", "286404021"),
+    # --- Hiram Wakefield, from the sources David gave on 18 December 2026 ---
+    ("Hiram Wakefield", "funeral · Brisbane Courier, 27 Jun 1905, p.4 · held on Monday 26 June 1905 from the house of his daughter Mrs Mackergow, Moray Street, New Farm, with a service by the Rev. G. M. Rice of the City Tabernacle, where he and his family worshipped, and burial at Toowong · his sons William and Ernest followed the hearse; the directors and staff of the Brisbane Permanent Building and Banking Company, two aldermen and many of his employees attended · a member of the Brisbane Fire Brigade Board, and as an employer \u201cheld in the highest esteem\u201d · the paper adds that he sat for some time in the Legislative Council as well as the Assembly; the Blue Books and the by-election of 1885 name only the Assembly, so that is not taken up", "19354631"),
+    ("Hiram Wakefield", "funeral notice · Brisbane Courier, 26 Jun 1905, p.4 · to move from the residence of his daughter, Mrs Mackergow, 12 Moray Street, New Farm, on the afternoon of Monday 26 June 1905 at 2.30, for Toowong Cemetery · John Hislop, funeral director", "19328551"),
+    ("Hiram Wakefield", "death reported · Brisbane Courier, Summary of News, 26 Jun 1905 · an old resident of Brisbane and at one time member for Moreton in the Legislative Assembly, dead on the morning of Sunday 25 June 1905", "19328520"),
+    ("Hiram Wakefield", "the Moreton by-election · returns printed in the Brisbane Courier of 15 May 1885, p.5, under another heading: Wakefield 494, Raff 193, a majority of 301, across eighteen polling places (Brisbane 160 to 95)", "3441997"),
+    ("Hiram Wakefield", "mayor of Sandgate · Western Star and Roma Advertiser, 15 Feb 1888, p.3 · he is called M.L.A. and was unanimously re-elected mayor on Saturday 11 February 1888, giving a banquet to his fellow aldermen afterwards", "102551041"),
 ]:
     rec(n, says, "record · Trove, Australian newspapers", f"https://nla.gov.au/nla.news-article{art}")
+
+# Hiram Wakefield: two local-history texts, 18 December 2026 (secondary, read at the page)
+rec("Hiram Wakefield", "apprentice plumber's master · James Ross Wyllie, born 16 December 1858, began work in 1875 as an apprentice plumber with him (a family history by David Teague in the society's journal)",
+    "record \u00b7 Windsor & Districts' Historical Society Journal, August 2020, pp.15-16", "https://windsorhistorical.org.au/wp-content/uploads/2021/03/2020-August-Part-2.pdf")
+rec("Hiram Wakefield", "bought a plumber's business · a local-history text on Brisbane street names says Henry Howard Payne, who reached Moreton Bay in January 1851, kept a plumber's shop in Queen Street and then Elizabeth Street for about ten years and \u201cdisposed of his business to Hiram Wakefield\u201d \u00b7 no source and no year of sale are given",
+    "record \u00b7 The Streets of Brisbane (a transcribed local-history text on a family-history site)", "https://www.chapelhill.homeip.net/FamilyHistory/Other/QueenslandHistory/TheStreetsofBrisbane.htm")
 
 
 BCM = "Berkeley Castle Muniments, via TNA Discovery"

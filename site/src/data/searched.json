@@ -8652,6 +8652,47 @@
         "cemetery",
         "web"
       ]
+    },
+    {
+      "src": "Trove (newspapers): the funeral, death and election notices for one Brisbane plumber and member of the Assembly, 1885 to 1905; two local-history texts",
+      "url": "https://trove.nla.gov.au/newspaper/article/19354631",
+      "what": "The 1905 funeral, the 1885 by-election returns and the 1888 mayoral re-election of Hiram Wakefield, with two local-history mentions of him as a plumber",
+      "when": "18 Dec 2026",
+      "outcome": "yield",
+      "pages": "five Trove articles read in full (Brisbane Courier 15 May 1885, 26 and 27 Jun 1905; Western Star 15 Feb 1888); the Windsor Historical Society journal of August 2020 and a transcribed street-names text read at the page",
+      "got": "**Seven record lines on his page.** The funeral of Monday 26 June 1905 went from his daughter's house in Moray Street, New Farm, to Toowong; his sons William and Ernest followed, and the Rev. G. M. Rice of the City Tabernacle took the service. He died on the morning of Sunday 25 June. The Moreton by-election of 13 May 1885 gave him 494 votes to George Raff's 193. On 11 February 1888 he was re-elected mayor of Sandgate unopposed and, as member for Moreton, gave his aldermen a banquet. A Windsor historian records an apprentice plumber under him in 1875, and a street-names text says Henry Howard Payne sold him his plumbing business. Two things not taken up: the funeral report's remark that he also sat in the Legislative Council (the Blue Books and the by-election name only the Assembly), and Wikipedia's Sandgate alderman of 1881, mayor of 1887 and £2,000 in the Townsville ice works of 1877, all of which Wikipedia takes from the Parliament of Queensland's former-members entry that could not be opened (the site was down). A sweep of the Brisbane Courier's article numbers around 26 June 1905 did not find the longer obituary the funeral report refers to.",
+      "ev": [
+        [
+          "/people/hiram-wakefield/",
+          "Trove and two local-history lines"
+        ]
+      ],
+      "for": [
+        [
+          "/people/hiram-wakefield/",
+          "Hiram Wakefield"
+        ]
+      ],
+      "tags": [
+        "wakefield",
+        "brisbane",
+        "trove",
+        "web"
+      ]
+    },
+    {
+      "src": "AustLII (Australasian Legal Information Institute): a name search for Hiram Wakefield",
+      "url": "https://www.austlii.edu.au/cgi-bin/sinosrch.cgi?method=auto&query=Hiram+Wakefield",
+      "what": "Court and legislation hits for Hiram Wakefield, offered as a source by David",
+      "when": "18 Dec 2026",
+      "outcome": "blocked",
+      "got": "The search page answers an automated reader with HTTP 403 and the words \\u00abAccess denied for AI crawlers\\u00bb, so nothing was read and no way round it was tried. The results are free for a person; the hits need to be read by David and passed on, and the Atlas had no row for AustLII until this one.",
+      "tags": [
+        "wakefield",
+        "austlii",
+        "blocked",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
