@@ -106,7 +106,10 @@
     "_why": "THREE men of the name in the tree (1842, 1872 and 1895). The 17 December 2026 marriage lines name the wife: Mary Ann O'Brien (8 June 1867) is the 1842 man, Margaret Jackson (3 August 1895) the 1872 man.",
     "rules": [
       { "match": "married Mary Ann O'Brien", "slug": "john-blum-1842" },
-      { "match": "married Margaret Jackson", "slug": "john-blum-1872" }
+      { "match": "married Margaret Jackson", "slug": "john-blum-1872" },
+      { "match": "17 JANUARY 1899", "slug": "john-blum-1842" },
+      { "match": "A TIMBER LICENCE", "slug": "john-blum-1842" },
+      { "match": "A CATTLE BRAND", "slug": "john-blum-1842" }
     ]
   },
   "james atwell": {
@@ -120,5 +123,41 @@
   "ada isabell corbett sneyd": {
     "_why": "The tree holds her twice (declared one person in same-person.json); the record is delivered to the primary.",
     "default": "ada-isabell-corbett-sneyd-1873"
+  },
+  "ralph sneyd": {
+    "_why": "Eight of the name in the tree. The Keele baptism of 9 October 1793 (parents Walter and Louisa) is the Keele Hall man's; the other Ralph Sneyd of 1793 is not touched (see same-person.json, work list 151).",
+    "default": null,
+    "rules": [
+      { "match": "16 OCTOBER 1793", "slug": "ralph-sneyd-1793" }
+    ]
+  },
+  "walter sneyd": {
+    "_why": "Three of the name in the tree (1752, 1809 and the dossier of Walter Sneyd of Keele Hall). The Keele baptism of 1809 is the 1809 man's.",
+    "default": null,
+    "rules": [
+      { "match": "20 AUGUST 1809", "slug": "walter-sneyd-1809" }
+    ]
+  },
+  "francis murdoch": {
+    "_why": "THREE of the name in the tree: the labourer born about 1824 who died at Ayr in 1909, his son born at Ayr in 1863, and a third with no dates. The births of 1863 are the son's.",
+    "default": null,
+    "rules": [
+      { "match": "BORN 1863 AT AYR", "slug": "francis-murdoch-1863" }
+    ]
+  },
+  "john atwell": {
+    "_why": "Two men of the name in the tree: the labourer, 1824 to 1873, and his son born at Yeovil in 1848. The 1851 census lists both in one household and says which is which.",
+    "rules": [
+      { "match": "THE HEAD, 35", "slug": "john-atwell-1824" },
+      { "match": "THE SON JOHN, 3", "slug": "john-atwell-1848" }
+    ]
+  },
+  "richard atkinson": {
+    "_why": "THREE men of the name in the tree: 1725, 1765 (buried 24 January 1826) and 1801 (the music teacher, died 1865). The Limerick parish registers separate them on a date: the 1802 baptism and the 1826 marriage are the son's; the 1826 burial is the father's.",
+    "rules": [
+      { "match": "6 JANUARY 1802", "slug": "richard-atkinson-1801" },
+      { "match": "2 JANUARY 1826", "slug": "richard-atkinson-1801" },
+      { "match": "24 JANUARY 1826", "slug": "richard-atkinson-1765" }
+    ]
   }
 }
