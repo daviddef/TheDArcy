@@ -1196,6 +1196,21 @@
 "slug": "william-sainger",
 "n": 3
 },
+"r-kent": {
+"name": "R. Kent",
+"surname": "KENT",
+"rows": [
+{
+"says": "Pte, B Coy, 9th Battalion · the man who said he saw Sneyd killed",
+"source": "record · AWM 1DRL/0428, Wounded and Missing file for 5050 Sneyd",
+"link": "https://www.awm.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "r-kent",
+"n": 1
+},
 "john-maddock-jones": {
 "name": "John Maddock Jones",
 "surname": "JONES",
@@ -1230,21 +1245,6 @@
 "treeLink": "",
 "slug": "john-maddock-jones",
 "n": 5
-},
-"r-kent": {
-"name": "R. Kent",
-"surname": "KENT",
-"rows": [
-{
-"says": "Pte, B Coy, 9th Battalion · the man who said he saw Sneyd killed",
-"source": "record · AWM 1DRL/0428, Wounded and Missing file for 5050 Sneyd",
-"link": "https://www.awm.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "r-kent",
-"n": 1
 },
 "david-oliver": {
 "name": "David Oliver",
@@ -3898,9 +3898,9 @@
 }
 },
 "counts": {
-"named": 359,
-"withTreePage": 123,
+"named": 374,
+"withTreePage": 138,
 "ownPage": 237,
-"mentions": 717
+"mentions": 753
 }
 }
