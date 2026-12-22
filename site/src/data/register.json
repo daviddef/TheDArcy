@@ -1,15 +1,15 @@
 {
-"entries": 1574,
+"entries": 1580,
 "distinct": 944,
-"records": 771,
+"records": 777,
 "tree": 803,
 "grafted": 98,
-"linked": 1537,
+"linked": 1543,
 "surnames": 371,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 265,
+"n": 271,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -923,6 +923,20 @@
 },
 {
 "name": "Joseph William D'Arcy",
+"says": "DIED 19 OCTOBER 1883 AT TWICKENHAM, MIDDLESEX, AGED 42 · the death notice in the St James's Gazette of 23 October 1883 (page 14) gives the date, the place and the age, and the General Register Office's death index has a Joseph William D'Arcy, aged 42, in the Brentford district (which takes in Twickenham) for the December quarter of 1883, volume 3A, page 44 · the page prints 1882 and Brentwood, the family tree's year and place, and does not agree; the burial at Twickenham on his page fits the notice · a second notice in the Homeward Mail of 26 October 1883 (page 21), indexed as a marriage, has the same date and place and is taken to be the same death notice misfiled, not counted",
+"source": "record · British Newspaper Death & In Memoriam Notices and England & Wales Deaths 1837-2007 (via FindMyPast; index entries)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Joseph William D'Arcy",
+"says": "A MARRIAGE IN THE CHELSEA DISTRICT, DECEMBER QUARTER 1871 · volume 1A, page 411 · the index names no bride; the Findmypast Finder lists two names that share the page, Mary Elizabeth Clark and Maria Preece, and Mary Elizabeth Clark is the wife his page names, which fits but is the Finder's list and not a stated spouse · a Joseph William D'Arcy who passed a Civil Service clerkship examination on 19 October 1880 (London Gazette, page 5572) is not counted, as no age is given",
+"source": "record · England & Wales Marriages 1837-2005, Chelsea (General Register Office index, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Joseph William D'Arcy",
 "says": "baptism · 6 July 1841, Milford · father JOSEPH, mother KATHERINE LUCY ELIZA",
 "source": "record · Hampshire Baptisms (Hampshire Genealogical Society)",
 "link": "https://www.findmypast.co.uk/",
@@ -1041,10 +1055,38 @@
 "kind": "record"
 },
 {
+"name": "Mary Catherine Georgina D'Arcy",
+"says": "THE 1891 CENSUS, THE WORKING GIRLS' HOME, 49 NELSON SQUARE, CHRIST CHURCH, SOUTHWARK · head, single, aged 41, BORN AT LYMINGTON, HAMPSHIRE, a SISTER OF MERCY · piece RG12/341, folio 10, page 16, schedule 1 · the age fits her birth on 28 March 1850 at Lymington on her page, and the three given names are the same; the rest of the household was not read here",
+"source": "record · 1891 England, Wales & Scotland Census, RG12/341 (via FindMyPast; a transcript)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Mary Catherine Georgina D'Arcy",
+"says": "THE SOUTHWARK POOR RATE BOOKS, CHRIST CHURCH PARISH, MARCH 1895 · the occupier of 49 (and 23 Surrey Row) Nelson Square, folio 110, in the book for 1893-95 · the address of the Working Girls' Home in 1891; the index lists her at Christ Church again in 1900, not opened here · her page places her death in West Ham in 1927 and names no home or vocation",
+"source": "record · Southwark Rate Books (Southwark Archives, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
 "name": "Richard D'Arcy",
 "says": "death notice · “At St Helier's, Jersey, RICHARD, THIRD SON of the late LIEUT. COL. D'ARCY, ROYAL ARTILLERY, and LADY CATHERINE, SISTER OF THE PRESENT EARL DE LA WARR, aged 33” · 13 May 1857",
 "source": "record · Saint James's Chronicle, 23 May 1857, p.1; Clare Journal, 28 May 1857",
 "link": "https://www.findmypast.co.uk/",
+"kind": "record"
+},
+{
+"name": "Richard Wellesley D'Arcy",
+"says": "BAPTISED 17 MARCH 1824 AT WALCOT, BATH, SOMERSET · father Joseph, Lieutenant Colonel in the Royal Artillery, of No. 33 Marlborough Buildings; mother Catharine Georgina · the Bishop's transcript for 1819-33, page 263 (Somerset Archives D/D/RR 430A), two months after the birth on 23 January his page gives, and the year of his mother's death on her page",
+"source": "record · Somerset Baptisms, Walcot, Bishop's transcripts (Somerset Archives, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Richard Wellesley D'Arcy",
+"says": "A SECOND DEATH NOTICE, THE CARLISLE JOURNAL, 29 MAY 1857, PAGE 8 · died at Jersey on 13 May 1857, aged 33 · the date, the place and the age of the St James's Chronicle notice his page prints, in a second paper; the index transcript names the family and no first name beyond Richard, and a sibling « Earl », so it is taken to be the same notice sent to more than one paper",
+"source": "record · British Newspaper Death & In Memoriam Notices (British Newspaper Archive index, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
 "kind": "record"
 },
 {

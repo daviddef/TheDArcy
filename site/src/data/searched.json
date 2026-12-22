@@ -9334,6 +9334,85 @@
           "Henry Atkinson"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the General Register Office indexes and the British newspaper death notices, for a D'Arcy son of the Lymington family",
+      "url": "https://www.findmypast.com/",
+      "what": "A death date and place that disagree with the page, and a marriage that fits it",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "England & Wales Deaths 1837-2007 (Brentford, 1883); British Newspaper Death & In Memoriam Notices (St James's Gazette); England & Wales Marriages 1837-2005 (Chelsea, 1871); London Gazette (Civil Service Commission)",
+      "got": "**Two record lines on one page, both worded as index entries.** A Joseph William D'Arcy died on 19 October 1883 at Twickenham, aged 42 (St James's Gazette, 23 October 1883, page 14; the General Register Office index has him in the Brentford district for the December quarter of 1883). His page prints 1882 and Brentwood, which these do not support, and a burial at Twickenham, which they do; the dispute is stated on the page, not settled. A second notice in the Homeward Mail of 26 October 1883, indexed as a marriage with the same date and place, is taken to be the same death notice misfiled. A Joseph William D'Arcy married in the Chelsea district in the December quarter of 1871; the index names no bride, and one of the two names the Finder lists for that page is the wife his page names. A Civil Service clerkship candidate of 1880 under the same name is not counted. Not searched for him: the 1861 census at Lewisham (a Joseph, born about 1840) and the 1841 census at Milford, both listed and not opened.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "twickenham"
+      ],
+      "ev": [
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast (signed in): the Somerset bishop's transcripts and the British newspaper death notices, for a D'Arcy son of the Royal Artillery colonel",
+      "url": "https://www.findmypast.com/",
+      "what": "A baptism and a second newspaper death notice for the son whose death date the page already corrects",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "Somerset Baptisms (Walcot, Somerset Archives D/D/RR 430A, page 263); British Newspaper Death & In Memoriam Notices (Carlisle Journal)",
+      "got": "**Two record lines on one page, both worded as index entries.** He was baptised on 17 March 1824 at Walcot, Bath, to a Lieutenant Colonel of the Royal Artillery at 33 Marlborough Buildings and a Catharine Georgina; the page gives a birth on 23 January 1824 and a mother who died the same year. The Carlisle Journal of 29 May 1857 (page 8) prints a death at Jersey on 13 May 1857, aged 33, the date, place and age of the St James's Chronicle notice the page already carries. The index transcript names a sibling Earl; it is taken to be the same notice. The page's death was corrected earlier from the notice, so nothing here changes a date.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "somerset",
+        "jersey"
+      ],
+      "ev": [
+        [
+          "/people/richard-wellesley-d-arcy/",
+          "Richard Wellesley D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/richard-wellesley-d-arcy/",
+          "Richard Wellesley D'Arcy"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast (signed in): the 1891 census and the Southwark poor rate books, for a daughter of the D'Arcy family at Lymington",
+      "url": "https://www.findmypast.com/",
+      "what": "A vocation and a home in Southwark for a D'Arcy daughter whose page held none",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "1891 England, Wales & Scotland Census (RG12/341); Southwark Rate Books (Christ Church, 1895)",
+      "got": "**Two record lines on one page, both worded as index entries.** A Mary C. G. Darcy, 41, single, born at Lymington, Hampshire, a sister of mercy, was head of the Working Girls' Home at 49 Nelson Square, Southwark, in 1891; she was the occupier of that address in the Christ Church rate book of March 1895. The three initials, the age and the birthplace fit her page, which gives a birth on 28 March 1850 at Lymington and a death at West Ham in 1927, and which names no vocation. Not counted: a Josephine D'Arcy whose marriage in November 1858 to a man named Anderson names a father Conal, which is not the colonel's daughter.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "southwark"
+      ],
+      "ev": [
+        [
+          "/people/mary-catherine-georgina-d-arcy/",
+          "Mary Catherine Georgina D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/mary-catherine-georgina-d-arcy/",
+          "Mary Catherine Georgina D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
