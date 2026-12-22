@@ -9413,6 +9413,98 @@
           "Mary Catherine Georgina D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the Staffordshire baptism index and the General Register Office birth index, for two Sneyd daughters born in England",
+      "url": "https://www.findmypast.com/",
+      "what": "A Keele baptism that confirms one page and a Kingswinford baptism that may belong to another family",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "Staffordshire Baptisms (Keele, D3514/1/5 page 12); England & Wales Births 1837-2006 (Headington); England Births & Baptisms 1538-1975 (Kingswinford)",
+      "got": "**Two record lines on two pages, both worded as index entries.** Isabel Clara Sneyd was born on 12 December 1862 and baptised on 22 January 1863 at Keele to Walter and Henrietta Elizabeth, which is the date her page prints; her birth was registered in the Headington district of Oxfordshire in the March quarter of 1863, the district that takes in Denton. The Kingswinford baptism of 6 April 1892 is the date and church the Julia Hetty Sneyd page gives, but it names a father William and a mother Martha, where the page names Arthur William Hartley Sneyd and Martha Blum, who married in Queensland in 1891. The two could be one family with a clerk's slip, or two families whose daughters share a name; the page may have joined a Staffordshire baptism to a Queensland pair. The archive does not decide it and no page text is changed.",
+      "tags": [
+        "sneyd",
+        "findmypast",
+        "staffordshire"
+      ],
+      "ev": [
+        [
+          "/people/isabel-clara-sneyd/",
+          "Isabel Clara Sneyd"
+        ],
+        [
+          "/people/julia-hetty-sneyd/",
+          "Julia Hetty Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/isabel-clara-sneyd/",
+          "Isabel Clara Sneyd"
+        ],
+        [
+          "/people/julia-hetty-sneyd/",
+          "Julia Hetty Sneyd"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast (signed in): the 1841 census at Milford, Hampshire, for the household of the Royal Artillery colonel's family",
+      "url": "https://www.findmypast.com/",
+      "what": "The first census record of five D'Arcy children, with the household around them",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "1841 England, Wales & Scotland Census (HO107/393, Priestlands, Milford)",
+      "got": "**Five record lines on five pages, all worded as a transcript.** The household of 20 at Priestlands, Milford, Lymington, lists Joseph D'Arcy (61), Catherine (42), a Richard D'Arcy (57), the children Catherine (9), John (8), Josephine (6), Frank (2) and Joseph (under 1), and twelve others of other surnames, among them a Joseph Hyde (44). Each age fits the birth the child's page gives. The transcript gives Frank no birthplace, where his page has Madeira. The Richard D'Arcy of 57 is not placed in the tree here; he is not added to any page. The mother's maiden name Hyde recurs in the household and is not read into it.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "hampshire"
+      ],
+      "ev": [
+        [
+          "/people/catherine-lucy-jane-d-arcy/",
+          "Catherine Lucy Jane D'Arcy"
+        ],
+        [
+          "/people/john-hyde-d-arcy/",
+          "John Hyde D'Arcy"
+        ],
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ],
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/catherine-lucy-jane-d-arcy/",
+          "Catherine Lucy Jane D'Arcy"
+        ],
+        [
+          "/people/john-hyde-d-arcy/",
+          "John Hyde D'Arcy"
+        ],
+        [
+          "/people/josephine-d-arcy/",
+          "Josephine D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ],
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
