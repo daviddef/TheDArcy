@@ -1,10 +1,10 @@
 {
-"entries": 1561,
+"entries": 1574,
 "distinct": 944,
-"records": 758,
+"records": 771,
 "tree": 803,
 "grafted": 98,
-"linked": 1524,
+"linked": 1537,
 "surnames": 371,
 "groups": [
 {
@@ -4677,7 +4677,7 @@
 },
 {
 "surname": "ATWELL",
-"n": 48,
+"n": 51,
 "rows": [
 {
 "name": "Barbara (nickname 'Goldie') Atwell",
@@ -4705,6 +4705,27 @@
 "says": "married Mabel Martha Dean · 3 June 1913",
 "source": "record · Queensland marriage index 1913/C/4015",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Gregory Haines Atwell",
+"says": "BAPTISED 26 FEBRUARY 1837 AT KENNINGTON · father Joseph, mother Elizabeth · the parents his page names; the baptism does not say where in Surrey or London the family lived",
+"source": "record · England Births & Baptisms 1538-1975, Kennington (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Gregory Haines Atwell",
+"says": "A SURGEON AND PHYSICIAN · the Medical Register entry (registered 27 October 1860, printed again in the 1881 volume) gives a Member of the Royal College of Surgeons of England from 1859, a licence in midwifery from 1860 and a Licentiate of the Royal College of Physicians of London from 1862, at Altrincham, Cheshire; the 1866 Medical Directory lists him there as Resident Medical Officer, Church Street · his page names no profession; the name is a rare one and the baptism above names his parents, so the entries are taken to be his",
+"source": "record · The Medical Register 1860 and the London (and Provincial) Medical Directory 1866 (University College London copies, via FindMyPast; index entries)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Gregory Haines Atwell",
+"says": "A MARRIAGE NOTICE, LONDON EVENING STANDARD, 13 OCTOBER 1868, PAGE 5 · at Lewisham, Kent, to Elizabeth Louisa, daughter of John Fitzgerald Booth; his residence is given as Cheshire, which fits Altrincham · his page names no wife, and the notice is the index's transcription, not the newspaper's page",
+"source": "record · British Newspaper Marriage Notices (British Newspaper Archive index, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
 "kind": "record"
 },
 {
@@ -5019,8 +5040,29 @@
 },
 {
 "surname": "ATKINSON",
-"n": 45,
+"n": 48,
 "rows": [
+{
+"name": "Charles Atkinson",
+"says": "BAPTISED 18 MAY 1839 AT LIMERICK, ST MICHAEL · father Richd, mother Anne · taken to be the child on this page, whose birth the page puts a year earlier; the two are not reconciled here. Two other Atkinson baptisms in St Michael, Richard William (25 November 1838) and Paul (4 July 1841), name a mother Jane and are a different couple's, not counted",
+"source": "record · Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Henry Atkinson",
+"says": "THE 1871 CENSUS, BROAD STREET, SOMERTON, SOMERSET · head, aged 27, BORN IN IRELAND, FOREMAN IN COLLAR FACTORY; wife Grace A., 27, born in Ireland, dealer in earthenware; children born at Somerton: Henry W. (2), Kathleen (1), Eleanor G. (under 1); two more in the household not read here · piece RG10/2392, folio 14, page 19, schedule 101 · taken to be him because the 1911 census gives the same name, place and a Limerick birth; the ages put his birth about 1844 where the page prints 1843, the family tree's year, and the two are not reconciled",
+"source": "record · 1871 England, Wales & Scotland Census, RG10/2392 (via FindMyPast; a transcript)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Henry Atkinson",
+"says": "THE 1911 CENSUS, SOMERTON, SOMERSET · head, aged 67, BORN IN LIMERICK CITY, an employer and a director of a linen collar factory (the occupation is cut short in the index), married twice, twelve years in the present marriage, married in 1899, two in the household · piece RG14/14328, schedule 270 · the page puts his death at Somerton in 1916, which fits; the index also lists him at Somerton in 1881, 1891 and 1901, not opened here",
+"source": "record · 1911 Census for England & Wales, RG14/14328 (via FindMyPast; a transcript)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
 {
 "name": "Henry Wallace Atkinson",
 "says": "married Martha Jane Hipwood · 30 April 1891",
@@ -6527,6 +6569,117 @@
 ]
 },
 {
+"surname": "ROSSITER",
+"n": 15,
+"rows": [
+{
+"name": "Charlotte Rossiter",
+"says": "BAPTISED 4 DECEMBER 1825 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the date the page prints as her birth is this baptism date",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Elizabeth Rossiter",
+"says": "BAPTISED 28 DECEMBER 1817 AT LONG ASHTON, SOMERSET · father James, a labourer, and a mother written Harriet · the parents' marriage is dated 18 May 1817 on the page, so the timing fits; the page's mother is Maria, and the index's Harriet is not reconciled with it here",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Emma Rossiter",
+"says": "BAPTISED 21 FEBRUARY 1836 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the page dates her birth to 1836 only",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Louisa Rossiter",
+"says": "BORN 5 DECEMBER 1827, BAPTISED 13 MARCH 1828, AT LONG ASHTON, SOMERSET · father James Rossiter, a labourer · register L ASH 2/1/3, page 51, in the Somerset Archives · the page gives 1828 only; the mother's name is not in the part of the entry read here",
+"source": "record · Somerset Archives, Long Ashton baptisms, L ASH 2/1/3 (via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Maria Rossiter",
+"says": "THE 1851 CENSUS AT LONG ASHTON, as Maria ATWELL, 27, born Long Ashton, wife of John Atwell, an excavator, with sons William (8, born West Leigh, Devon) and John (3, born Yeovil) · HO 107/1946, folio 45, Bedminster registration district · it agrees with the tree's birth year and place and with the marriage of 1841",
+"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Maria Rossiter",
+"says": "SHE CAME TO QUEENSLAND IN 1874 · the Queensland Register of Immigrants lists Maria Atwell, 48 (born about 1826), arriving 4 September 1874, the applicant or depositor named as William Atwell · a William Atwell is the eldest son in the 1851 household, so the applicant may be her son, but the register does not say so; her age is two years off the page's 1824, which is the family tree's",
+"source": "record · Queensland Register of Immigrants 1864-1878 (Queensland State Archives, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Aaron Rossiter",
+"says": "1754–1795 · of Aller, Som., Eng.",
+"source": "family tree · direct line",
+"link": "/people/aaron-rossiter",
+"kind": "tree"
+},
+{
+"name": "Carolina Rossiter",
+"says": "1825–1889 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/carolina-rossiter",
+"kind": "tree"
+},
+{
+"name": "Charlotte Rossiter",
+"says": "b. 1825 · Long Ashton, Somerset, England",
+"source": "family tree",
+"link": "/people/charlotte-rossiter",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Rossiter",
+"says": "b. 1817 · Long Ashton, Somerset, Eng",
+"source": "family tree",
+"link": "/people/elizabeth-rossiter",
+"kind": "tree"
+},
+{
+"name": "Emma Rossiter",
+"says": "b. 1836 · Long Ashton, Somerset",
+"source": "family tree",
+"link": "/people/emma-rossiter",
+"kind": "tree"
+},
+{
+"name": "James Rossiter",
+"says": "1794–1883 · Aller, Somerset, England",
+"source": "family tree · direct line",
+"link": "/people/james-rossiter-1794",
+"kind": "tree"
+},
+{
+"name": "James Rossiter",
+"says": "b. 1834 · Long Ashton, Somerset, Eng",
+"source": "family tree",
+"link": "/people/james-rossiter-1834",
+"kind": "tree"
+},
+{
+"name": "Louisa Rossiter",
+"says": "1828–1871 · Long Ashton, Somerset, England",
+"source": "family tree",
+"link": "/people/louisa-rossiter",
+"kind": "tree"
+},
+{
+"name": "Maria Rossiter",
+"says": "1824–1889 · Long Ashton, Somerset, Eng",
+"source": "family tree · direct line",
+"link": "/people/maria-rossiter",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "BLUM",
 "n": 14,
 "rows": [
@@ -7106,89 +7259,6 @@
 ]
 },
 {
-"surname": "ROSSITER",
-"n": 11,
-"rows": [
-{
-"name": "Maria Rossiter",
-"says": "THE 1851 CENSUS AT LONG ASHTON, as Maria ATWELL, 27, born Long Ashton, wife of John Atwell, an excavator, with sons William (8, born West Leigh, Devon) and John (3, born Yeovil) · HO 107/1946, folio 45, Bedminster registration district · it agrees with the tree's birth year and place and with the marriage of 1841",
-"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Maria Rossiter",
-"says": "SHE CAME TO QUEENSLAND IN 1874 · the Queensland Register of Immigrants lists Maria Atwell, 48 (born about 1826), arriving 4 September 1874, the applicant or depositor named as William Atwell · a William Atwell is the eldest son in the 1851 household, so the applicant may be her son, but the register does not say so; her age is two years off the page's 1824, which is the family tree's",
-"source": "record · Queensland Register of Immigrants 1864-1878 (Queensland State Archives, via FindMyPast; an index entry)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Aaron Rossiter",
-"says": "1754–1795 · of Aller, Som., Eng.",
-"source": "family tree · direct line",
-"link": "/people/aaron-rossiter",
-"kind": "tree"
-},
-{
-"name": "Carolina Rossiter",
-"says": "1825–1889 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/carolina-rossiter",
-"kind": "tree"
-},
-{
-"name": "Charlotte Rossiter",
-"says": "b. 1825 · Long Ashton, Somerset, England",
-"source": "family tree",
-"link": "/people/charlotte-rossiter",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Rossiter",
-"says": "b. 1817 · Long Ashton, Somerset, Eng",
-"source": "family tree",
-"link": "/people/elizabeth-rossiter",
-"kind": "tree"
-},
-{
-"name": "Emma Rossiter",
-"says": "b. 1836 · Long Ashton, Somerset",
-"source": "family tree",
-"link": "/people/emma-rossiter",
-"kind": "tree"
-},
-{
-"name": "James Rossiter",
-"says": "1794–1883 · Aller, Somerset, England",
-"source": "family tree · direct line",
-"link": "/people/james-rossiter-1794",
-"kind": "tree"
-},
-{
-"name": "James Rossiter",
-"says": "b. 1834 · Long Ashton, Somerset, Eng",
-"source": "family tree",
-"link": "/people/james-rossiter-1834",
-"kind": "tree"
-},
-{
-"name": "Louisa Rossiter",
-"says": "1828–1871 · Long Ashton, Somerset, England",
-"source": "family tree",
-"link": "/people/louisa-rossiter",
-"kind": "tree"
-},
-{
-"name": "Maria Rossiter",
-"says": "1824–1889 · Long Ashton, Somerset, Eng",
-"source": "family tree · direct line",
-"link": "/people/maria-rossiter",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "VON DEGENFELD",
 "n": 10,
 "rows": [
@@ -7420,6 +7490,68 @@
 "link": "/people/william-samuel-davies-1867-2",
 "kind": "tree",
 "relative": true
+}
+]
+},
+{
+"surname": "CREECH",
+"n": 8,
+"rows": [
+{
+"name": "Anne Creech",
+"says": "BAPTISED 11 JULY 1834 AT BALLYMODAN (Bandon), COUNTY CORK · mother Elizabeth; the father's name is not in the part of the entry read here · taken to be the daughter on this page, who is dated only to 1834; a second Anne Creech was baptised there in 1837 and is not counted",
+"source": "record · Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Jane Creech",
+"says": "BAPTISED 3 MAY 1830 AT BALLYMODAN (Bandon), COUNTY CORK · father Samuel, mother Elizabeth · the parents are the ones her page names, so the record is taken to be hers; her page places her birth at Limerick, and this register is Bandon's, so the two are not reconciled here",
+"source": "record · Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Samuel Creech",
+"says": "BURIED 20 JANUARY 1847 AT BALLYMODAN (Bandon), COUNTY CORK · the date and the parish her father's page gives for his death; the index gives no age and no wife, so the match rests on the date and parish alone",
+"source": "record · Irish Parish Register Burials, Ffolliott Collection (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Anne Creech",
+"says": "b. 1834",
+"source": "family tree",
+"link": "/people/anne-creech",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Creech",
+"says": "b. 1800 · County Cork, Ireland",
+"source": "family tree · direct line",
+"link": "/people/elizabeth-creech",
+"kind": "tree"
+},
+{
+"name": "Jane Creech",
+"says": "1830–1885 · Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/jane-creech",
+"kind": "tree"
+},
+{
+"name": "Samuel Creech",
+"says": "1799–1847 · Bandon, County Cork, Ireland",
+"source": "family tree · direct line",
+"link": "/people/samuel-creech",
+"kind": "tree"
+},
+{
+"name": "William Creech",
+"says": "b. 1832 · Ballymodan, Bandon, Cor, Ireland",
+"source": "family tree",
+"link": "/people/william-creech",
+"kind": "tree"
 }
 ]
 },
@@ -7720,47 +7852,6 @@
 "link": "/people/william-blackbourne",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "CREECH",
-"n": 5,
-"rows": [
-{
-"name": "Anne Creech",
-"says": "b. 1834",
-"source": "family tree",
-"link": "/people/anne-creech",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Creech",
-"says": "b. 1800 · County Cork, Ireland",
-"source": "family tree · direct line",
-"link": "/people/elizabeth-creech",
-"kind": "tree"
-},
-{
-"name": "Jane Creech",
-"says": "1830–1885 · Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/jane-creech",
-"kind": "tree"
-},
-{
-"name": "Samuel Creech",
-"says": "1799–1847 · Bandon, County Cork, Ireland",
-"source": "family tree · direct line",
-"link": "/people/samuel-creech",
-"kind": "tree"
-},
-{
-"name": "William Creech",
-"says": "b. 1832 · Ballymodan, Bandon, Cor, Ireland",
-"source": "family tree",
-"link": "/people/william-creech",
-"kind": "tree"
 }
 ]
 },
