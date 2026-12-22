@@ -9633,6 +9633,40 @@
           "Henry Atkinson"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the 1841 census at Milford, Hampshire, and the New South Wales marriage index, for a Royal Artillery colonel and his granddaughter",
+      "url": "https://www.findmypast.com/",
+      "what": "The colonel's own place in the 1841 census and a New South Wales index entry for a granddaughter's marriage",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "1841 England, Wales & Scotland Census (HO107/393); New South Wales Marriages 1788-1945 (volume V18541126 41B, Tamworth)",
+      "got": "**Two record lines on two pages.** Joseph D'Arcy appears as head of the Priestlands household at Milford in 1841, aged 61, the same transcript that gives five of his children their first census lines. The New South Wales index has a Charlotte M. D'Arcy marrying a William C. Johnson in 1854 in the Tamworth district, in step with the 10 May 1854 marriage to William Cox Johnson her page gives. The Chatham baptism of 31 March 1826 that Findmypast also lists for her is already on her page, as is the 1806 Chatham marriage of Margaret Maria Isabella D'Arcy. Not found: any record for Robert Edward D'Arcy beyond a name in the Army List of 1798 and the Royal Calendars, which the transcript cannot tie to him.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "hampshire"
+      ],
+      "ev": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ],
+        [
+          "/people/charlotte-maria-d-arcy-1825/",
+          "Charlotte Maria D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ],
+        [
+          "/people/charlotte-maria-d-arcy-1825/",
+          "Charlotte Maria D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
