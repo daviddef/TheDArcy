@@ -9667,6 +9667,108 @@
           "Charlotte Maria D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): an 1862 Queensland passenger list, the Queensland inquest index, Staffordshire registers and censuses, and a New South Wales marriage index, for the Atkinson, Wakefield, Sneyd and D'Arcy lines",
+      "url": "https://www.findmypast.com/",
+      "what": "The Chatsworth passenger list of 1862, an 1868 inquest file, the Keele registers and censuses for two Keele Sneyds, and an 1846 Parramatta marriage index entry",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Australia, Inward, Outward & Coastal Passenger Lists 1826-1972 (Chatsworth, Brisbane, 4 September 1862); Queensland, Inquests 1859-1897 (JUS/N19); Staffordshire Baptisms and Marriages and Banns (Keele); 1881, 1891 and 1901 censuses; GRO and probate indexes; Surrey Marriages (Chiddingfold); New South Wales Marriages 1788-1945; Billion Graves index",
+      "got": "**Eighteen record lines on ten pages.** (1) The emigration of 1862 now has its passenger list: the Chatsworth sailed from Liverpool on 5 April, called at Queenstown on 11 April, where the family joined, and reached Brisbane on 4 September 1862 with Paul Atkinson (31, labourer, married), a wife of 32 and four children, Eliza 7, William 5, Ann C 3 and Francis 2. The ages fit Paul Cole Atkinson, Jane Creech and the four children born 1854 to 1860, and the three-year-old Ann C is the child who died in October 1863; the list gives the trade as labourer where the page has an organist, writes the youngest child as a boy named Francis, and has the 4th as the arrival day where the page prints 2 September. None of these is reconciled. (2) The Queensland State Archives inquest index lists an Ephraim Wakefield for 1868 (file 126, JUS/N19), in step with the page's death by a fall from his horse; the file itself is not read. (3) Louisa Georgina Sneyd of the Keele line: the Keele baptism of 26 June 1861 (born 30 May), the marriage at Keele on 6 October 1881 to Robert Mowbray Howard, the 1901 census at Seale, and a 1910 probate, burial and inscription trail; her husband's remarriage in 1912 calls him a widower. The GRO births index registers her in the Hardingstone district of Northamptonshire and the 1901 census gives her birthplace as Dinton, where the page has Denton, Oxfordshire: neither is reconciled, and the probate index prints her death year as 1903. (4) Ralph Sneyd of 1863: the Keele baptism of 25 January 1864, the censuses of 1881 (a scholar at Hyde Hall, Sawbridgeworth) and 1891 (head and married at Keele Hall) and a Warminster death registration of December quarter 1949. (5) Catherine Maria D'Arcy: the 1846 Parramatta marriage index entry to John F McDougall and a Toowong grave-index entry for 1900, which sits beside the page's Toowoomba burial place and is not reconciled. Robert Mowbray Howard is held as a relative with no lines of his own; his 1912 marriage is recorded here and in the line for Louisa Georgina. Looked at and already covered: the Limerick baptisms, marriage and burials of the Atkinsons, Paul Cole Atkinson's own Queensland records, and the Wakefield siblings' Bristol baptisms and burials. Not found: an inquest index entry for any Sneyd or Saniger in the exact spellings typed.",
+      "tags": [
+        "atkinson",
+        "wakefield",
+        "sneyd",
+        "darcy",
+        "findmypast",
+        "queensland",
+        "staffordshire"
+      ],
+      "ev": [
+        [
+          "/people/paul-cole-atkinson/",
+          "Paul Cole Atkinson"
+        ],
+        [
+          "/people/jane-creech/",
+          "Jane Creech"
+        ],
+        [
+          "/people/elizabeth-atkinson/",
+          "Elizabeth Atkinson"
+        ],
+        [
+          "/people/william-robert-atkinson/",
+          "William Robert Atkinson"
+        ],
+        [
+          "/people/ann-creech-atkinson/",
+          "Ann Creech Atkinson"
+        ],
+        [
+          "/people/frances-charlotte-atkinson/",
+          "Frances Charlotte Atkinson"
+        ],
+        [
+          "/people/ephraim-wakefield/",
+          "Ephraim Wakefield"
+        ],
+        [
+          "/people/louisa-georgina-sneyd/",
+          "Louisa Georgina Sneyd"
+        ],
+        [
+          "/people/ralph-sneyd-1863/",
+          "Ralph Sneyd"
+        ],
+        [
+          "/people/catherine-maria-d-arcy/",
+          "Catherine Maria D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/paul-cole-atkinson/",
+          "Paul Cole Atkinson"
+        ],
+        [
+          "/people/jane-creech/",
+          "Jane Creech"
+        ],
+        [
+          "/people/elizabeth-atkinson/",
+          "Elizabeth Atkinson"
+        ],
+        [
+          "/people/william-robert-atkinson/",
+          "William Robert Atkinson"
+        ],
+        [
+          "/people/ann-creech-atkinson/",
+          "Ann Creech Atkinson"
+        ],
+        [
+          "/people/frances-charlotte-atkinson/",
+          "Frances Charlotte Atkinson"
+        ],
+        [
+          "/people/ephraim-wakefield/",
+          "Ephraim Wakefield"
+        ],
+        [
+          "/people/louisa-georgina-sneyd/",
+          "Louisa Georgina Sneyd"
+        ],
+        [
+          "/people/ralph-sneyd-1863/",
+          "Ralph Sneyd"
+        ],
+        [
+          "/people/catherine-maria-d-arcy/",
+          "Catherine Maria D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
