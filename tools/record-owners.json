@@ -128,14 +128,20 @@
     "_why": "Eight of the name in the tree. The Keele baptism of 9 October 1793 (parents Walter and Louisa) is the Keele Hall man's; the other Ralph Sneyd of 1793 is not touched (see same-person.json, work list 151).",
     "default": null,
     "rules": [
-      { "match": "16 OCTOBER 1793", "slug": "ralph-sneyd-1793" }
+      { "match": "16 OCTOBER 1793", "slug": "ralph-sneyd-1793" },
+      { "match": "10 DECEMBER 1863", "slug": "ralph-sneyd-1863" },
+      { "match": "HYDE HALL, SAWBRIDGEWORTH", "slug": "ralph-sneyd-1863" },
+      { "match": "AGED 27, MARRIED, LIVING ON HIS OWN MEANS", "slug": "ralph-sneyd-1863" },
+      { "match": "REGISTERED AT WARMINSTER", "slug": "ralph-sneyd-1863" }
     ]
   },
   "walter sneyd": {
     "_why": "Three of the name in the tree (1752, 1809 and the dossier of Walter Sneyd of Keele Hall). The Keele baptism of 1809 is the 1809 man's.",
     "default": null,
     "rules": [
-      { "match": "20 AUGUST 1809", "slug": "walter-sneyd-1809" }
+      { "match": "20 AUGUST 1809", "slug": "walter-sneyd-1809" },
+      { "match": "BUCKS HERALD, 25 OCTOBER 1856", "slug": "walter-sneyd-1809" },
+      { "match": "A DEATH AT MARYLEBONE, LONDON, 1888", "slug": "walter-sneyd-1809" }
     ]
   },
   "francis murdoch": {
