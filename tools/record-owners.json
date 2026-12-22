@@ -135,7 +135,9 @@
     "_why": "Three of the name in the tree (1752, 1809 and the dossier of Walter Sneyd of Keele Hall). The Keele baptism of 1809 is the 1809 man's.",
     "default": null,
     "rules": [
-      { "match": "20 AUGUST 1809", "slug": "walter-sneyd-1809" }
+      { "match": "20 AUGUST 1809", "slug": "walter-sneyd-1809" },
+      { "match": "BUCKS HERALD, 25 OCTOBER 1856", "slug": "walter-sneyd-1809" },
+      { "match": "A DEATH AT MARYLEBONE, LONDON, 1888", "slug": "walter-sneyd-1809" }
     ]
   },
   "francis murdoch": {

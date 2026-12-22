@@ -9505,6 +9505,100 @@
           "Joseph William D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the Queensland marriage index, the New South Wales death index, the Warwickshire marriage index and the British newspaper marriage notices, for two Sneyd children",
+      "url": "https://www.findmypast.com/",
+      "what": "A husband for Richard Malone Sneyd's daughter, and a marriage and a death that fit another Sneyd son's page",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Queensland Marriages 1829-1939; Australia, Civil Deaths & Burials (NSW, Emmaville); Warwickshire Marriages 1538-1900; British Newspaper Marriage Notices (Leamington Advertiser)",
+      "got": "**Four record lines on two pages, all worded as index entries.** A James Goulbourn Sneyd married Elizabeth Ann Goulding in Queensland on 18 June 1861, the wife his page names, and a James G. Sneyd aged 85 died at Emmaville in 1925, which fits the page. Louisa Caroline Sneyd, a daughter of Richard Malone Sneyd, married Charles John Wise, son of Mathew Wise, at Warwick St Mary on 7 June 1859, with the Leamington Advertiser of 9 June 1859 (page 3) printing it; her page names no husband. Her sister Henrietta Elizabeth appears on another page as the mother of Isabel Clara. Not searched: the Wise family; the other children of Richard Malone Sneyd; the Sneyd entries in the 1861 Queensland index beyond the marriage.",
+      "tags": [
+        "sneyd",
+        "findmypast",
+        "warwickshire"
+      ],
+      "ev": [
+        [
+          "/people/james-goulbourn-sneyd/",
+          "James Goulbourn Sneyd"
+        ],
+        [
+          "/people/louisa-caroline-sneyd/",
+          "Louisa Caroline Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/james-goulbourn-sneyd/",
+          "James Goulbourn Sneyd"
+        ],
+        [
+          "/people/louisa-caroline-sneyd/",
+          "Louisa Caroline Sneyd"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast (signed in): the British newspaper death notices and the Staffordshire monumental inscriptions, for a Sneyd who served as a judge in Ceylon",
+      "url": "https://www.findmypast.com/",
+      "what": "The first records behind the Ceylon judge, and a namesake kept apart from him",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British Newspaper Death & In Memoriam Notices (The Sun, 24 October 1861); Staffordshire Monumental Inscriptions (Keele); Cheshire Marriage Licence Bonds 1606-1905",
+      "got": "**Two record lines on one page, both worded as index entries.** The Sun of 24 October 1861 (page 8) prints a death at Leamington, the day after the 23 October his page gives, and the Keele monumental inscriptions have a Richard Malone Sneyd who died in 1861. The General Register Office death index, the death-duty register and the Irish Landed Estates Court rentals each list a Richard Malone Sneyd and were not opened. A Cheshire marriage licence of 29 December 1838 for a groom of 21 is not his, since a man born about 1817 cannot have married at Colombo in 1827; it is recorded on his page as a namesake, not counted.",
+      "tags": [
+        "sneyd",
+        "findmypast",
+        "ceylon"
+      ],
+      "ev": [
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast (signed in): the 1856 marriage notice, the 1888 death and burial indexes and the 1911 census, for a Keele-born Sneyd and his daughter",
+      "url": "https://www.findmypast.com/",
+      "what": "The marriage, death and a later census for the Keele branch's Walter and his daughter",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British Newspaper Marriage Notices (Bucks Herald, 25 October 1856); England & Wales Deaths 1837-2007; Staffordshire Burials; 1911 Census (RG14/518)",
+      "got": "**Three record lines on two pages, worded as index entries and a transcript.** The Bucks Herald of 25 October 1856 (page 3) prints the marriage of 14 October 1856 to Henrietta Elizabeth Sneyd, naming the place as Aylesbury, where the page has St George, Hanover Square; the two are not reconciled. The General Register Office and Staffordshire burial indexes each list a Walter Sneyd dying in 1888 about the age of 78, at Marylebone and at Keele, not opened. In the 1911 census her daughter Isabel Clara, 48, born at Cuddesdon, lives with her widowed mother of 82, born in Ceylon, at Marylebone with servants. Henrietta Elizabeth is held in the archive as a relative with no page of her own, so her 1911 and 1913 entries are in this row only.",
+      "tags": [
+        "sneyd",
+        "findmypast",
+        "marylebone"
+      ],
+      "ev": [
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/isabel-clara-sneyd/",
+          "Isabel Clara Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/isabel-clara-sneyd/",
+          "Isabel Clara Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
