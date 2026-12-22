@@ -106,7 +106,10 @@
     "_why": "THREE men of the name in the tree (1842, 1872 and 1895). The 17 December 2026 marriage lines name the wife: Mary Ann O'Brien (8 June 1867) is the 1842 man, Margaret Jackson (3 August 1895) the 1872 man.",
     "rules": [
       { "match": "married Mary Ann O'Brien", "slug": "john-blum-1842" },
-      { "match": "married Margaret Jackson", "slug": "john-blum-1872" }
+      { "match": "married Margaret Jackson", "slug": "john-blum-1872" },
+      { "match": "17 JANUARY 1899", "slug": "john-blum-1842" },
+      { "match": "A TIMBER LICENCE", "slug": "john-blum-1842" },
+      { "match": "A CATTLE BRAND", "slug": "john-blum-1842" }
     ]
   },
   "james atwell": {

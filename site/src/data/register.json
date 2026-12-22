@@ -1,15 +1,15 @@
 {
-"entries": 1556,
+"entries": 1561,
 "distinct": 944,
-"records": 753,
+"records": 758,
 "tree": 803,
 "grafted": 98,
-"linked": 1519,
+"linked": 1524,
 "surnames": 371,
 "groups": [
 {
 "surname": "D'ARCY",
-"n": 263,
+"n": 265,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -1368,6 +1368,20 @@
 "says": "marriage · 1846, BOMBAY · carries his mother's family name — Lady Catherine Georgiana WEST · indexed, transcript paywalled even on a paid trial",
 "source": "record · British India Office Marriages",
 "link": "https://www.findmypast.co.uk/",
+"kind": "record"
+},
+{
+"name": "Sophia Maria Louisa D'Arcy",
+"says": "HER BAPTISM, JULY 1844, AT MARSFIELD, NEW SOUTH WALES · father Frederick Robert Darcy, mother Sophia (no surname given), born, the index says, in Van Diemen's Land (Tasmania) · the parents are the surveyor and his wife, so the record is hers; the page gives a birth in New South Wales on 1 June 1842, and the index's birth place and the page's differ, and the two are not reconciled here",
+"source": "record · Australia, Births & Baptisms 1792-1981 (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Sophia Maria Louisa D'Arcy",
+"says": "A CANDIDATE, NOT COUNTED: the Sydney marriage index of 1860 has a Sophia Maria E. Darcy marrying Farquhar Alexander M. Macqueen, registration 403 of 1860 · the name and an age of eighteen would fit, but the middle initial is E where her page has Louisa, the index gives no parents, and nothing else ties the couple to this family",
+"source": "record · New South Wales Marriages 1788-1945 (via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
 "kind": "record"
 },
 {
@@ -6513,6 +6527,110 @@
 ]
 },
 {
+"surname": "BLUM",
+"n": 14,
+"rows": [
+{
+"name": "John Blum",
+"says": "married Mary Ann O'Brien · 8 June 1867",
+"source": "record · Queensland marriage index 1867/C/457",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "John Blum",
+"says": "married Margaret Jackson · 3 August 1895 · the index writes the bride «Maggie Jackson»",
+"source": "record · Queensland marriage index 1895/C/1157",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "John Blum",
+"says": "BURIED 17 JANUARY 1899 AT CHARTERS TOWERS (the Lynd register), AGED 56 · register reference 27 in the Genealogical Society of Queensland's burial indexes · the page has held 17 January 1899 as a death date only “if this is the correct John Blum”; the age fits a birth in 1842 or 1843, and the date is a burial date, so it is the burial that this record gives, not the death",
+"source": "record · Queensland Burials & Memorials (Genealogical Society of Queensland, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "John Blum",
+"says": "A TIMBER LICENCE AT CLERMONT, 1 MAY 1886 · granted, to cut and split, fifteen shillings, page 1590 of the Queensland licences index · a John Blum of this district is taken to be him, because his son of the same name was fourteen; the index gives no trade or birth and it is not proved",
+"source": "record · Queensland Licences (Queensland Family History Society, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "John Blum",
+"says": "A CATTLE BRAND AT CHARTERS TOWERS, 23 MAY 1893 · brand L4Q, certificate B33814, the run called Gold Fields, page 203 of Queensland Horse and Cattle Brands 1872-1899 · taken to be the father, who was buried at Charters Towers in 1899; a son of the same name was twenty-one, so the brand may be his, and it is not proved",
+"source": "record · Queensland Brands Directories (Queensland Family History Society, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Martha Blum",
+"says": "married Arthur William Hartley Sneyd · 20 January 1891",
+"source": "record · Queensland marriage index 1891/C/1",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Ann Elizabeth Blum",
+"says": "1868–1951",
+"source": "family tree",
+"link": "/people/ann-elizabeth-blum",
+"kind": "tree"
+},
+{
+"name": "Conrad Blum",
+"says": "Shoemaker and Farmer",
+"source": "family tree · direct line",
+"link": "/people/conrad-blum",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "1842–1899 · Carrier · Germany",
+"source": "family tree · direct line",
+"link": "/people/john-blum-1842",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "1872–1898 · Clermont, Queensland, Australia",
+"source": "family tree",
+"link": "/people/john-blum-1872",
+"kind": "tree"
+},
+{
+"name": "John Blum",
+"says": "b. 1895 · Queensland",
+"source": "family tree",
+"link": "/people/john-blum-1895",
+"kind": "tree"
+},
+{
+"name": "Martha Blum",
+"says": "1870–1904 · Rockhampton, Queensland, Australia",
+"source": "family tree · direct line",
+"link": "/people/martha-blum",
+"kind": "tree"
+},
+{
+"name": "Mary Ann Blum",
+"says": "d. 1875",
+"source": "family tree",
+"link": "/people/mary-ann-blum",
+"kind": "tree"
+},
+{
+"name": "Robert Blum",
+"says": "b. 1897 · Queensland",
+"source": "family tree",
+"link": "/people/robert-blum",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "HOWARD",
 "n": 13,
 "rows": [
@@ -6813,89 +6931,6 @@
 "says": "no dates, no place — a name and a position in the tree",
 "source": "family tree · direct line",
 "link": "/people/zampiello",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "BLUM",
-"n": 11,
-"rows": [
-{
-"name": "John Blum",
-"says": "married Mary Ann O'Brien · 8 June 1867",
-"source": "record · Queensland marriage index 1867/C/457",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "John Blum",
-"says": "married Margaret Jackson · 3 August 1895 · the index writes the bride «Maggie Jackson»",
-"source": "record · Queensland marriage index 1895/C/1157",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Martha Blum",
-"says": "married Arthur William Hartley Sneyd · 20 January 1891",
-"source": "record · Queensland marriage index 1891/C/1",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Ann Elizabeth Blum",
-"says": "1868–1951",
-"source": "family tree",
-"link": "/people/ann-elizabeth-blum",
-"kind": "tree"
-},
-{
-"name": "Conrad Blum",
-"says": "Shoemaker and Farmer",
-"source": "family tree · direct line",
-"link": "/people/conrad-blum",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "1842–1899 · Carrier · Germany",
-"source": "family tree · direct line",
-"link": "/people/john-blum-1842",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "1872–1898 · Clermont, Queensland, Australia",
-"source": "family tree",
-"link": "/people/john-blum-1872",
-"kind": "tree"
-},
-{
-"name": "John Blum",
-"says": "b. 1895 · Queensland",
-"source": "family tree",
-"link": "/people/john-blum-1895",
-"kind": "tree"
-},
-{
-"name": "Martha Blum",
-"says": "1870–1904 · Rockhampton, Queensland, Australia",
-"source": "family tree · direct line",
-"link": "/people/martha-blum",
-"kind": "tree"
-},
-{
-"name": "Mary Ann Blum",
-"says": "d. 1875",
-"source": "family tree",
-"link": "/people/mary-ann-blum",
-"kind": "tree"
-},
-{
-"name": "Robert Blum",
-"says": "b. 1897 · Queensland",
-"source": "family tree",
-"link": "/people/robert-blum",
 "kind": "tree"
 }
 ]

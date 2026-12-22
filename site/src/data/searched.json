@@ -9144,6 +9144,41 @@
           "Walter Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the Queensland burial, licence and brand indexes for the Blum family, and a New South Wales baptism for the D'Arcy family",
+      "url": "https://www.findmypast.com/",
+      "what": "A burial that settles a conditional death date, two licence and brand index entries taken to be the same man, and a baptism that names a surveyor as father",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "Queensland Burials & Memorials (Charters Towers, Lynd register); Queensland Licences (Clermont, 1886); Queensland Brands Directories (1893); Australia, Births & Baptisms 1792-1981 (Marsfield, 1844); New South Wales Marriages 1788-1945",
+      "got": "**Five record lines on two pages, all worded as index entries.** John Blum's burial is indexed at Charters Towers on 17 January 1899, aged 56, which gives the date the page had held only conditionally, as a burial date. A timber licence at Clermont (1 May 1886) and a cattle brand at Charters Towers (23 May 1893) are taken to be him, but a son of the same name was 14 and 21, so neither is proved. A daughter of the surveyor Frederick Robert Darcy and a mother named Sophia is indexed as baptised at Marsfield in July 1844 with a birth place of Van Diemen's Land, where her page has New South Wales on 1 June 1842; the two are not reconciled. A Sydney marriage of 1860 to a Macqueen under the name Sophia Maria E. Darcy is a candidate only, since the initial is E and no parents are given. Not added: two Queensland Early Pioneers entries for a Catherine Maria Darcy (24 March 1857 and 7 September 1859), typed as births or christenings with no child's name. Eliza Keeling's 1836 Kennington baptism names a father Thomas, not the tree's George, so it is not counted.",
+      "tags": [
+        "blum",
+        "darcy",
+        "findmypast",
+        "queensland"
+      ],
+      "ev": [
+        [
+          "/people/john-blum-1842/",
+          "John Blum"
+        ],
+        [
+          "/people/sophia-maria-louisa-d-arcy/",
+          "Sophia Maria Louisa D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/john-blum-1842/",
+          "John Blum"
+        ],
+        [
+          "/people/sophia-maria-louisa-d-arcy/",
+          "Sophia Maria Louisa D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
