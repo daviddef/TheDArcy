@@ -8730,6 +8730,33 @@
         "trove",
         "web"
       ]
+    },
+    {
+      "src": "The AIF Project (UNSW Canberra): a son of the architect in the Atkinson line, found from his father's 1938 obituary (\"one son, Captain J. V. Atkinson, was killed in the war\")",
+      "url": "https://aif.adfa.edu.au/showPerson?pid=8992",
+      "what": "The architect Henry Wallace Atkinson's son, a Captain of the 49th Battalion AIF, killed on 5 April 1918",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "AIF Project entry, regimental number 182, read in full",
+      "got": "**One record line on one page.** Captain James Victor Atkinson, 49th Battalion, killed in action at Dernancourt, France, on 5 April 1918, aged 23; enlisted 22 August 1914 in the 9th Battalion, B Company, embarked from Brisbane on the Omrah on 24 September 1914, served in Egypt, at Gallipoli and on the Western Front, and rose to Captain on 26 July 1917. His next of kin was Henry Wallace Atkinson of Cavendish Road, Coorparoo, and the cemetery record names his parents as Henry Wallace and Martha Jane Atkinson, so the father is the architect, whose Courier-Mail obituary names a son Captain J. V. Atkinson killed in the war. Buried at Dernancourt Communal Cemetery Extension. The same entry names a brother-in-law, Lt Reginald Herbert Verry of the 49th Battalion, killed the same day; the obituary names a daughter, Mrs R. H. Verry. The AIF Project's printed birth date (November 1869) cannot stand beside an age of 19 at embarkation and is not used; other sources give his birth as about 1894, which I have not checked. He is not in the family tree and has no page of his own, so the finding sits on his father's page. The State Library of Queensland and the Commonwealth War Graves Commission each have an entry for him, seen in a web search and not read.",
+      "ev": [
+        [
+          "/people/henry-wallace-atkinson/",
+          "son killed 1918"
+        ]
+      ],
+      "for": [
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ]
+      ],
+      "tags": [
+        "atkinson",
+        "aif",
+        "brisbane",
+        "great-war"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
