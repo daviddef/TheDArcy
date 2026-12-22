@@ -8785,6 +8785,59 @@
         ]
       ],
       "walked": false
+    },
+    {
+      "src": "Findmypast (signed in): the New South Wales Government Gazette index, the Queensland Intestacies and Wills index, the India Office marriage transcripts and the death duty index, for six D'Arcy relatives",
+      "url": "https://www.findmypast.com/",
+      "what": "Index and transcript entries the free indexes did not show: a surveyor's insolvencies in Queensland, a Bombay marriage the archive had called paywalled, and a death duty entry",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "NSW Government Gazette Indexes 1832-1863 (the whole D'Arcy block, entries 0533001 to 0533078); Queensland Intestacies & Wills (1862, 1867, 1868); British India Office Marriages and British In India (Bombay, 1846); Index to Death Duty Registers 1796-1903 (1868)",
+      "got": "**Four record lines on four pages, plus one correction of a date.** The Gazette index gives the surveyor Frederick Robert D'Arcy, taken to be the 1811 Chatham baptism, at Sydney (1836, 1838), Melbourne (land, 1839), Pokataroo (1847), Wagga Wagga (1848), Hartley (seven entries 1849-1851, bankruptcy 28 July 1852), Rylstone (1855) and the Sydney post office (1855); the Queensland index adds four insolvency entries as a surveyor (4 October 1862, 12 October 1867, 26 October 1867, 28 March 1868). A G L D'Arcy is a New South Wales postal entry at Bingera, Rocky River, Jerrys Plains and Sydney between 1855 and 1860, before the Queensland clerkship. The India Office's Bombay transcript of Robert West D'Arcy's marriage gives 26 January 1846 (the Gentleman's Magazine index the archive used gave the 20th), the bride Anne Hewish Adams and her father Edward Hewish Adams, and his father Joseph, folio 65 of N/3/20; the archive had called this transcript paywalled. The death duty index gives Frank Hyde D'Arcy's 1868 grant at Claines, Worcestershire (IR 27/364), with a newspaper death notice of 26 June 1868. All are index or transcript entries; no register or file was opened. The Gazette index is read by entry number, not searched, so other D'Arcy-spelled entries outside the block (Darcy, Dorcy) were not read.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "nsw-gazette",
+        "queensland",
+        "india-office"
+      ],
+      "ev": [
+        [
+          "/people/frederick-robert-d-arcy/",
+          "Frederick Robert D'Arcy"
+        ],
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/robert-west-d-arcy/",
+          "Robert West D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/frederick-robert-d-arcy/",
+          "Frederick Robert D'Arcy"
+        ],
+        [
+          "/people/george-lindsay-d-arcy/",
+          "George Lindsay D'Arcy"
+        ],
+        [
+          "/people/robert-west-d-arcy/",
+          "Robert West D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ]
+      ],
+      "walked": false
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
