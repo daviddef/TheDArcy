@@ -8693,6 +8693,43 @@
         "blocked",
         "web"
       ]
+    },
+    {
+      "src": "Trove (newspapers) and Wikipedia: the architect and the Rockhampton mayor in the Atkinson and Wakefield lines, from the articles Wikipedia cites; a Wikipedia sweep of the other surnames",
+      "url": "https://trove.nla.gov.au/newspaper/article/39750314",
+      "what": "Henry Wallace Atkinson's career and death, his father-in-law the Mayor of Brisbane, and Jabez Wakefield's Rockhampton mayoralty of 1885 and death at Emu Park",
+      "when": "22 Dec 2026",
+      "outcome": "yield",
+      "pages": "Courier-Mail 27 Apr 1938 p.3; Brisbane Courier 5 Jan 1907 p.5; Morning Bulletin (Rockhampton) 10 Feb 1903 p.5, all read in full",
+      "got": "**Three record lines on two pages.** Henry Wallace Atkinson, architect: foundation student of the Brisbane Technical College in 1883, a draughtsman in the Colonial Architect's Department from 1882 to 1890, in practice from 1890, with Charles McLay from 1907 and with A. H. Conrad from June 1918; Queensland champion cyclist in 1887; his wife was a daughter of James Hipwood, a former Mayor of Brisbane, and died before him; died at Coorparoo on 26 April 1938. Jabez Wakefield, plumber: Mayor of Rockhampton in 1885, chairman of the Gogango Divisional Board and for many years superintendent of the Rockhampton Fire Brigade (his brother Hiram sat on the Brisbane Fire Brigade Board); died at Emu Park at 8 p.m. on Sunday 8 February 1903. Wikipedia has articles on Henry Wallace Atkinson, Hiram Wakefield and James Hipwood, and lists Jabez as mayor; it has none for the other Sneyd, D'Arcy, Atkinson or Wakefield names tried, which is not a nil, only a search of Wikipedia's text. The 1891 marriage notice that Wikipedia cites (Trove 3525816) could not be opened because Trove was unavailable.",
+      "ev": [
+        [
+          "/people/henry-wallace-atkinson/",
+          "architect's obituary and partnership"
+        ],
+        [
+          "/people/jabez-wakefield/",
+          "Rockhampton obituary"
+        ]
+      ],
+      "for": [
+        [
+          "/people/henry-wallace-atkinson/",
+          "Henry Wallace Atkinson"
+        ],
+        [
+          "/people/jabez-wakefield/",
+          "Jabez Wakefield"
+        ]
+      ],
+      "tags": [
+        "atkinson",
+        "wakefield",
+        "brisbane",
+        "rockhampton",
+        "trove",
+        "web"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
