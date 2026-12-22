@@ -9769,6 +9769,65 @@
           "Catherine Maria D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the New South Wales births index for the children of a gaoler's family, 1844 to 1855",
+      "url": "https://www.findmypast.com/",
+      "what": "The New South Wales birth registrations for four children of the Sneyd gaoler and his wife",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "New South Wales Births (volume references V18441223 134, V18461840 63, V18481228 65, V18554497 42B)",
+      "got": "**Five record lines on five pages.** The index registers four children of Samuel and Catherine Sneyd at four places: Ellen M at Sydney St Mary's in 1844, Joseph S at East Maitland in 1846 and Emma at Goulburn in 1848, all Roman Catholic, and Arthur O at Brisbane St John's in 1855, Church of England. They give the family's registering places across eleven years, and the pages' own places differ in three of the four (Joseph is put at Goulburn on one page and in Staffordshire on the other; Emma's page has 1847; Arthur's death age of 39 in 1896 suits a birth a little after 1855); none is reconciled. A Thomas G Sneyd, 1859, Brisbane, father William H, is in the same index, and no page of this archive carries him: it is not claimed. Looked at and not added: the New South Wales marriage index for the surname, whose twentieth-century Sneyds (Emmaville, Tenterfield, Marrickville and others) are not shown to be this tree's, and a Queensland death entry of 1858 for a Catherine Sneyd, which the archive's death-index sweeps already hold.",
+      "tags": [
+        "sneyd",
+        "findmypast",
+        "new-south-wales",
+        "queensland"
+      ],
+      "ev": [
+        [
+          "/people/ellen-mary-sneyd/",
+          "Ellen Mary Sneyd"
+        ],
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/emma-martha-sneyd/",
+          "Emma Martha Sneyd"
+        ],
+        [
+          "/people/arthur-oliver-sneyd/",
+          "Arthur Oliver Sneyd"
+        ],
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "Samuel Charles Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/ellen-mary-sneyd/",
+          "Ellen Mary Sneyd"
+        ],
+        [
+          "/people/joseph-samuel1-sneyd/",
+          "Joseph Samuel1 Sneyd"
+        ],
+        [
+          "/people/emma-martha-sneyd/",
+          "Emma Martha Sneyd"
+        ],
+        [
+          "/people/arthur-oliver-sneyd/",
+          "Arthur Oliver Sneyd"
+        ],
+        [
+          "/people/samuel-charles-sneyd-1810/",
+          "Samuel Charles Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
