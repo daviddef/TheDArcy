@@ -1762,6 +1762,46 @@
 "slug": "francis-edgar-eales",
 "n": 3
 },
+"mary-ludlam": {
+"name": "Mary Ludlam",
+"surname": "LUDLAM",
+"rows": [
+{
+"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
+"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
+"link": "https://www.findmypast.com.au/search-newspapers"
+},
+{
+"says": "baptised 20 April 1785 at St Peter Port Town Church, born 14 April, daughter of Pierre Ludlam and Rachel le Mesurier (Marie in the register) · married George D'Arcy there on 7 August 1805 · her brothers and sister baptised at the same church: William Henry (born 21 October 1783), Marthe (born 26 September 1786) and Jean (born 19 September 1790, his father written Jean Pierre)",
+"source": "record · Bailiwick of Guernsey, Parish Baptisms (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/transcript?id=PRS%2FGUERNSEY%2FPAR%2FFHS%2FBAP%2F060913"
+},
+{
+"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
+"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "mary-ludlam",
+"n": 3
+},
+"pierre-ludlam": {
+"name": "Pierre Ludlam",
+"surname": "LUDLAM",
+"rows": [
+{
+"says": "of St Peter Port, Guernsey · married Rachel le Mesurier at the Town Church on 25 September 1776 · father of Mary (baptised 1785) · a Peter Ludlam was buried there on 16 May 1807 and his will is indexed in the Guernsey wills of 27 June 1807",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "pierre-ludlam",
+"n": 1
+},
 "alice-de-swonhongre": {
 "name": "Alice de Swonhongre",
 "surname": "SWONHONGRE",
@@ -2182,26 +2222,6 @@
 "treeLink": "",
 "slug": "john-de-lorewynge",
 "n": 1
-},
-"mary-ludlam": {
-"name": "Mary Ludlam",
-"surname": "LUDLAM",
-"rows": [
-{
-"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
-"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
-"link": "https://www.findmypast.com.au/search-newspapers"
-},
-{
-"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
-"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
-"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "mary-ludlam",
-"n": 2
 },
 "j-a-mcintyre": {
 "name": "J. A. McIntyre",
@@ -3124,6 +3144,21 @@
 "slug": "vivian-maynard",
 "n": 1
 },
+"rachel-le-mesurier": {
+"name": "Rachel le Mesurier",
+"surname": "MESURIER",
+"rows": [
+{
+"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "rachel-le-mesurier",
+"n": 1
+},
 "mary-millard": {
 "name": "Mary Millard",
 "surname": "MILLARD",
@@ -3863,9 +3898,9 @@
 }
 },
 "counts": {
-"named": 357,
+"named": 359,
 "withTreePage": 123,
-"ownPage": 235,
-"mentions": 706
+"ownPage": 237,
+"mentions": 712
 }
 }

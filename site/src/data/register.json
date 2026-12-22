@@ -1,11 +1,11 @@
 {
-"entries": 1509,
-"distinct": 942,
-"records": 706,
+"entries": 1515,
+"distinct": 944,
+"records": 712,
 "tree": 803,
 "grafted": 98,
-"linked": 1472,
-"surnames": 370,
+"linked": 1478,
+"surnames": 371,
 "groups": [
 {
 "surname": "SNEYD",
@@ -1779,7 +1779,7 @@
 },
 {
 "surname": "D'ARCY",
-"n": 246,
+"n": 249,
 "rows": [
 {
 "name": "Audrey Dell D'Arcy",
@@ -2276,6 +2276,27 @@
 "says": "“Lately, Captain GEORGE D'ARCY, [of] the [—] foot, SON [of] LIEUT. COLONEL D'ARCY, [to] MISS LUDLAM, OF GUERNSEY” · the first record to make him anyone's son, and Robert D'Arcy had been gazetted Lieutenant-Colonel six months before",
 "source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
 "link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "married MARY LUDLAM at St Peter Port Town Church, Guernsey, 7 August 1805 · the register's transcript indexes the groom as «George D'Arcy.», parish «Foot» (a regiment, not a parish), and gives the bride's father as Peter — the wedding the Salisbury and Winchester Journal announced six weeks later",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/transcript?id=PRS%2FGUERNSEY%2FPAR%2FFHS%2FMAR%2F027463%2F2",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "in the Guernsey conveyances as «Geo Pitt Darcy»: bought from Thos H Le Messurier on 28 October 1815 and sold to Danl Moullin the same day; sold to Marthe Allez on 10 December 1815; bought from Jean Ludlam and from J T H Le Messurier on 11 September 1818 · two of the sellers carry his wife's brother's name and her mother's family name, which is why the entries are taken to be the Major's",
+"source": "record · Guernsey, Land Records, Conveyances 1800-1840 (Greffe, via FindMyPast; an index entry: buyer or seller and the other party)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "George Pitt D'Arcy",
+"says": "in the New South Wales Government Gazette index: land transactions on 24 March 1834 (Argyle County) and 4 December 1835 (place indexed «Cottle Wolley»), a second 1834 entry not opened, and a bankruptcy on 30 October 1847 at Parramatta · two years before his death there",
+"source": "record · New South Wales Government Gazette Indexes 1832-1863 (Society of Australian Genealogists, via FindMyPast; an index entry, the notice itself not read)",
+"link": "https://www.findmypast.com/",
 "kind": "record"
 },
 {
@@ -7960,6 +7981,40 @@
 ]
 },
 {
+"surname": "LUDLAM",
+"n": 4,
+"rows": [
+{
+"name": "Mary Ludlam",
+"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
+"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
+"link": "https://www.findmypast.com.au/search-newspapers",
+"kind": "record"
+},
+{
+"name": "Mary Ludlam",
+"says": "baptised 20 April 1785 at St Peter Port Town Church, born 14 April, daughter of Pierre Ludlam and Rachel le Mesurier (Marie in the register) · married George D'Arcy there on 7 August 1805 · her brothers and sister baptised at the same church: William Henry (born 21 October 1783), Marthe (born 26 September 1786) and Jean (born 19 September 1790, his father written Jean Pierre)",
+"source": "record · Bailiwick of Guernsey, Parish Baptisms (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/transcript?id=PRS%2FGUERNSEY%2FPAR%2FFHS%2FBAP%2F060913",
+"kind": "record"
+},
+{
+"name": "Mary Ludlam",
+"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
+"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
+"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
+"kind": "record"
+},
+{
+"name": "Pierre Ludlam",
+"says": "of St Peter Port, Guernsey · married Rachel le Mesurier at the Town Church on 25 September 1776 · father of Mary (baptised 1785) · a Peter Ludlam was buried there on 16 May 1807 and his will is indexed in the Guernsey wills of 27 June 1807",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+}
+]
+},
+{
 "surname": "MAIONE",
 "n": 4,
 "rows": [
@@ -9215,26 +9270,6 @@
 "link": "",
 "kind": "record",
 "page": "/swonhungre/"
-}
-]
-},
-{
-"surname": "LUDLAM",
-"n": 2,
-"rows": [
-{
-"name": "Mary Ludlam",
-"says": "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY",
-"source": "record · Salisbury and Winchester Journal, 23 September 1805, p.3 (British Newspaper Archive)",
-"link": "https://www.findmypast.com.au/search-newspapers",
-"kind": "record"
-},
-{
-"name": "Mary Ludlam",
-"says": "very probably her death, which is an inference · «At Duval, in France, Mrs. G. D'Arcy, wife of Major George D'Arcy, of the 39th regiment» (under Deaths; no forename and no date of death is printed)",
-"source": "record · Hampshire Chronicle, 12 August 1816, page 3 (British Newspaper Archive via FindMyPast, page image)",
-"link": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
-"kind": "record"
 }
 ]
 },
@@ -11693,6 +11728,19 @@
 "link": "/people/annie-melville",
 "kind": "tree",
 "relative": true
+}
+]
+},
+{
+"surname": "MESURIER",
+"n": 1,
+"rows": [
+{
+"name": "Rachel le Mesurier",
+"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
 }
 ]
 },

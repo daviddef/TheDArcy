@@ -674,6 +674,20 @@ BNA2 = "https://www.findmypast.com.au/search-newspapers"
 rec("George Pitt D'Arcy", "“Lately, Captain GEORGE D'ARCY, [of] the [—] foot, SON [of] LIEUT. COLONEL D'ARCY, [to] MISS LUDLAM, OF GUERNSEY” · the first record to make him anyone's son, and Robert D'Arcy had been gazetted Lieutenant-Colonel six months before", SWJ, BNA2)
 rec("Mary Ludlam", "of GUERNSEY · married Captain George D'Arcy, announced September 1805 — the Chatham baptism of 1811 gives Frederick Robert's mother as MARY", SWJ, BNA2)
 
+# --- Guernsey registers and conveyances, and the NSW Gazette index, read on FindMyPast, 22 December 2026 -------------------
+_FMPT = "https://www.findmypast.com/transcript?id="
+GPM = "record \u00b7 Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Soci\u00e9t\u00e9 Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)"
+GPB = "record \u00b7 Bailiwick of Guernsey, Parish Baptisms (FindMyPast; La Soci\u00e9t\u00e9 Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)"
+GPU = "record \u00b7 Bailiwick of Guernsey, Parish Burials (FindMyPast; La Soci\u00e9t\u00e9 Guernesiaise transcript, Priaulx Library)"
+GLR = "record \u00b7 Guernsey, Land Records, Conveyances 1800-1840 (Greffe, via FindMyPast; an index entry: buyer or seller and the other party)"
+NSWGG = "record \u00b7 New South Wales Government Gazette Indexes 1832-1863 (Society of Australian Genealogists, via FindMyPast; an index entry, the notice itself not read)"
+rec("George Pitt D'Arcy", "married MARY LUDLAM at St Peter Port Town Church, Guernsey, 7 August 1805 \u00b7 the register's transcript indexes the groom as \u00abGeorge D'Arcy.\u00bb, parish \u00abFoot\u00bb (a regiment, not a parish), and gives the bride's father as Peter \u2014 the wedding the Salisbury and Winchester Journal announced six weeks later", GPM, _FMPT + "PRS%2FGUERNSEY%2FPAR%2FFHS%2FMAR%2F027463%2F2")
+rec("Mary Ludlam", "baptised 20 April 1785 at St Peter Port Town Church, born 14 April, daughter of Pierre Ludlam and Rachel le Mesurier (Marie in the register) \u00b7 married George D'Arcy there on 7 August 1805 \u00b7 her brothers and sister baptised at the same church: William Henry (born 21 October 1783), Marthe (born 26 September 1786) and Jean (born 19 September 1790, his father written Jean Pierre)", GPB, _FMPT + "PRS%2FGUERNSEY%2FPAR%2FFHS%2FBAP%2F060913")
+rec("Pierre Ludlam", "of St Peter Port, Guernsey \u00b7 married Rachel le Mesurier at the Town Church on 25 September 1776 \u00b7 father of Mary (baptised 1785) \u00b7 a Peter Ludlam was buried there on 16 May 1807 and his will is indexed in the Guernsey wills of 27 June 1807", GPM, "https://www.findmypast.com/")
+rec("Rachel le Mesurier", "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 \u00b7 mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there", GPM, "https://www.findmypast.com/")
+rec("George Pitt D'Arcy", "in the Guernsey conveyances as \u00abGeo Pitt Darcy\u00bb: bought from Thos H Le Messurier on 28 October 1815 and sold to Danl Moullin the same day; sold to Marthe Allez on 10 December 1815; bought from Jean Ludlam and from J T H Le Messurier on 11 September 1818 \u00b7 two of the sellers carry his wife's brother's name and her mother's family name, which is why the entries are taken to be the Major's", GLR, "https://www.findmypast.com/")
+rec("George Pitt D'Arcy", "in the New South Wales Government Gazette index: land transactions on 24 March 1834 (Argyle County) and 4 December 1835 (place indexed \u00abCottle Wolley\u00bb), a second 1834 entry not opened, and a bankruptcy on 30 October 1847 at Parramatta \u00b7 two years before his death there", NSWGG, "https://www.findmypast.com/")
+
 # --- three notices read on FindMyPast, 1 December 2026 (page images; link only) -------------------------------------
 MR1820 = "record · Military Register, 3 December 1820, page 6 (British Newspaper Archive via FindMyPast, page image)"
 MR1820_L = "https://www.findmypast.com.au/image-viewer?issue=BL%2F0002048%2F18201203&page=6&article=010"
