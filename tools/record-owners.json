@@ -165,7 +165,8 @@
     "rules": [
       { "match": "6 JANUARY 1802", "slug": "richard-atkinson-1801" },
       { "match": "2 JANUARY 1826", "slug": "richard-atkinson-1801" },
-      { "match": "24 JANUARY 1826", "slug": "richard-atkinson-1765" }
+      { "match": "24 JANUARY 1826", "slug": "richard-atkinson-1765" },
+      { "match": "14 MAY 1750", "slug": "richard-atkinson-1725" }
     ]
   }
 }
