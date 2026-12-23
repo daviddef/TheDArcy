@@ -1,10 +1,10 @@
 {
-"entries": 1643,
+"entries": 1657,
 "distinct": 945,
-"records": 840,
+"records": 854,
 "tree": 803,
 "grafted": 98,
-"linked": 1606,
+"linked": 1620,
 "surnames": 371,
 "groups": [
 {
@@ -6909,6 +6909,124 @@
 ]
 },
 {
+"surname": "ROSSITER",
+"n": 16,
+"rows": [
+{
+"name": "Aaron Rossiter",
+"says": "HIS MARRIAGE IN BOYD’S INDEX, 1776, AT ALLER, SOMERSET · Boyd’s Marriage Index has Aron Rositer and Eln Gillard marrying at Aller in 1776, which reads as Aaron Rossiter and Ellen Gillard · the index gives the year only, where the tree has 10 April 1776; read in the index transcript, not at the register image",
+"source": "record · England, Boyd’s Marriage Indexes, 1538-1850 (Findmypast; Society of Genealogists)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Charlotte Rossiter",
+"says": "BAPTISED 4 DECEMBER 1825 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the date the page prints as her birth is this baptism date",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Elizabeth Rossiter",
+"says": "BAPTISED 28 DECEMBER 1817 AT LONG ASHTON, SOMERSET · father James, a labourer, and a mother written Harriet · the parents' marriage is dated 18 May 1817 on the page, so the timing fits; the page's mother is Maria, and the index's Harriet is not reconciled with it here",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Emma Rossiter",
+"says": "BAPTISED 21 FEBRUARY 1836 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the page dates her birth to 1836 only",
+"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Louisa Rossiter",
+"says": "BORN 5 DECEMBER 1827, BAPTISED 13 MARCH 1828, AT LONG ASHTON, SOMERSET · father James Rossiter, a labourer · register L ASH 2/1/3, page 51, in the Somerset Archives · the page gives 1828 only; the mother's name is not in the part of the entry read here",
+"source": "record · Somerset Archives, Long Ashton baptisms, L ASH 2/1/3 (via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Maria Rossiter",
+"says": "THE 1851 CENSUS AT LONG ASHTON, as Maria ATWELL, 27, born Long Ashton, wife of John Atwell, an excavator, with sons William (8, born West Leigh, Devon) and John (3, born Yeovil) · HO 107/1946, folio 45, Bedminster registration district · it agrees with the tree's birth year and place and with the marriage of 1841",
+"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Maria Rossiter",
+"says": "SHE CAME TO QUEENSLAND IN 1874 · the Queensland Register of Immigrants lists Maria Atwell, 48 (born about 1826), arriving 4 September 1874, the applicant or depositor named as William Atwell · a William Atwell is the eldest son in the 1851 household, so the applicant may be her son, but the register does not say so; her age is two years off the page's 1824, which is the family tree's",
+"source": "record · Queensland Register of Immigrants 1864-1878 (Queensland State Archives, via FindMyPast; an index entry)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Aaron Rossiter",
+"says": "1754–1795 · of Aller, Som., Eng.",
+"source": "family tree · direct line",
+"link": "/people/aaron-rossiter",
+"kind": "tree"
+},
+{
+"name": "Carolina Rossiter",
+"says": "1825–1889 · Brisbane, Queensland, Australia",
+"source": "family tree",
+"link": "/people/carolina-rossiter",
+"kind": "tree"
+},
+{
+"name": "Charlotte Rossiter",
+"says": "b. 1825 · Long Ashton, Somerset, England",
+"source": "family tree",
+"link": "/people/charlotte-rossiter",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Rossiter",
+"says": "b. 1817 · Long Ashton, Somerset, Eng",
+"source": "family tree",
+"link": "/people/elizabeth-rossiter",
+"kind": "tree"
+},
+{
+"name": "Emma Rossiter",
+"says": "b. 1836 · Long Ashton, Somerset",
+"source": "family tree",
+"link": "/people/emma-rossiter",
+"kind": "tree"
+},
+{
+"name": "James Rossiter",
+"says": "1794–1883 · Aller, Somerset, England",
+"source": "family tree · direct line",
+"link": "/people/james-rossiter-1794",
+"kind": "tree"
+},
+{
+"name": "James Rossiter",
+"says": "b. 1834 · Long Ashton, Somerset, Eng",
+"source": "family tree",
+"link": "/people/james-rossiter-1834",
+"kind": "tree"
+},
+{
+"name": "Louisa Rossiter",
+"says": "1828–1871 · Long Ashton, Somerset, England",
+"source": "family tree",
+"link": "/people/louisa-rossiter",
+"kind": "tree"
+},
+{
+"name": "Maria Rossiter",
+"says": "1824–1889 · Long Ashton, Somerset, Eng",
+"source": "family tree · direct line",
+"link": "/people/maria-rossiter",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "SUTTON",
 "n": 16,
 "rows": [
@@ -7038,117 +7156,6 @@
 ]
 },
 {
-"surname": "ROSSITER",
-"n": 15,
-"rows": [
-{
-"name": "Charlotte Rossiter",
-"says": "BAPTISED 4 DECEMBER 1825 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the date the page prints as her birth is this baptism date",
-"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Elizabeth Rossiter",
-"says": "BAPTISED 28 DECEMBER 1817 AT LONG ASHTON, SOMERSET · father James, a labourer, and a mother written Harriet · the parents' marriage is dated 18 May 1817 on the page, so the timing fits; the page's mother is Maria, and the index's Harriet is not reconciled with it here",
-"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Emma Rossiter",
-"says": "BAPTISED 21 FEBRUARY 1836 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the page dates her birth to 1836 only",
-"source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Louisa Rossiter",
-"says": "BORN 5 DECEMBER 1827, BAPTISED 13 MARCH 1828, AT LONG ASHTON, SOMERSET · father James Rossiter, a labourer · register L ASH 2/1/3, page 51, in the Somerset Archives · the page gives 1828 only; the mother's name is not in the part of the entry read here",
-"source": "record · Somerset Archives, Long Ashton baptisms, L ASH 2/1/3 (via FindMyPast; an index entry)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Maria Rossiter",
-"says": "THE 1851 CENSUS AT LONG ASHTON, as Maria ATWELL, 27, born Long Ashton, wife of John Atwell, an excavator, with sons William (8, born West Leigh, Devon) and John (3, born Yeovil) · HO 107/1946, folio 45, Bedminster registration district · it agrees with the tree's birth year and place and with the marriage of 1841",
-"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Maria Rossiter",
-"says": "SHE CAME TO QUEENSLAND IN 1874 · the Queensland Register of Immigrants lists Maria Atwell, 48 (born about 1826), arriving 4 September 1874, the applicant or depositor named as William Atwell · a William Atwell is the eldest son in the 1851 household, so the applicant may be her son, but the register does not say so; her age is two years off the page's 1824, which is the family tree's",
-"source": "record · Queensland Register of Immigrants 1864-1878 (Queensland State Archives, via FindMyPast; an index entry)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Aaron Rossiter",
-"says": "1754–1795 · of Aller, Som., Eng.",
-"source": "family tree · direct line",
-"link": "/people/aaron-rossiter",
-"kind": "tree"
-},
-{
-"name": "Carolina Rossiter",
-"says": "1825–1889 · Brisbane, Queensland, Australia",
-"source": "family tree",
-"link": "/people/carolina-rossiter",
-"kind": "tree"
-},
-{
-"name": "Charlotte Rossiter",
-"says": "b. 1825 · Long Ashton, Somerset, England",
-"source": "family tree",
-"link": "/people/charlotte-rossiter",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Rossiter",
-"says": "b. 1817 · Long Ashton, Somerset, Eng",
-"source": "family tree",
-"link": "/people/elizabeth-rossiter",
-"kind": "tree"
-},
-{
-"name": "Emma Rossiter",
-"says": "b. 1836 · Long Ashton, Somerset",
-"source": "family tree",
-"link": "/people/emma-rossiter",
-"kind": "tree"
-},
-{
-"name": "James Rossiter",
-"says": "1794–1883 · Aller, Somerset, England",
-"source": "family tree · direct line",
-"link": "/people/james-rossiter-1794",
-"kind": "tree"
-},
-{
-"name": "James Rossiter",
-"says": "b. 1834 · Long Ashton, Somerset, Eng",
-"source": "family tree",
-"link": "/people/james-rossiter-1834",
-"kind": "tree"
-},
-{
-"name": "Louisa Rossiter",
-"says": "1828–1871 · Long Ashton, Somerset, England",
-"source": "family tree",
-"link": "/people/louisa-rossiter",
-"kind": "tree"
-},
-{
-"name": "Maria Rossiter",
-"says": "1824–1889 · Long Ashton, Somerset, Eng",
-"source": "family tree · direct line",
-"link": "/people/maria-rossiter",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "BLUM",
 "n": 14,
 "rows": [
@@ -7249,6 +7256,117 @@
 "source": "family tree",
 "link": "/people/robert-blum",
 "kind": "tree"
+}
+]
+},
+{
+"surname": "KENT",
+"n": 14,
+"rows": [
+{
+"name": "Ann Kent",
+"says": "HER MARRIAGE, 2 JANUARY 1826, at St Mary's (the Cathedral), Limerick, to Richard Atkinson · written Anne Kent in both indexes, the ffolliott transcript of the St Mary's register and the Ireland Marriages 1619-1898 index; the tree had the day with no record behind it",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection, and Ireland Marriages 1619-1898 (via FindMyPast; index entries, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "R. Kent",
+"says": "Pte, B Coy, 9th Battalion · the man who said he saw Sneyd killed",
+"source": "record · AWM 1DRL/0428, Wounded and Missing file for 5050 Sneyd",
+"link": "https://www.awm.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Kent",
+"says": "HIS BAPTISM, 19 JUNE 1767, AT ST JOHN’S, LIMERICK · the ffolliott transcript has William, son of Robert Kent, baptised on 19 June 1767 at St John’s, Limerick; it names no mother · the father’s name and the year agree with the tree’s Robert Kent and his son William of 1767, and with the marriage of Anne Peevers and Robbert Kent there in 1763; read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Baptisms and Confirmations, Ffolliott Collection (Findmypast; Limerick, St John, register of baptisms, marriages and burials, 1697-1837)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "William Kent",
+"says": "HIS MARRIAGE TO MARY BOWEN, 11 JANUARY 1799, AT ST JOHN’S, LIMERICK · the ffolliott transcript has Mary Bowen (bride) and William Kent marrying on 11 January 1799 at St John’s, Limerick, and the Ireland Marriages 1619-1898 index repeats it · the index gives no age or parents for either; read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection (Findmypast; Limerick, St John, register of baptisms, marriages and burials, 1697-1837)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Ann Kent",
+"says": "1805–1880 · Limerick, Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/ann-kent",
+"kind": "tree"
+},
+{
+"name": "Elizabeth Kent",
+"says": "b. 1766 · Surlingham, England, United Kingdom",
+"source": "family tree",
+"link": "/people/elizabeth-kent",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "John Kent",
+"says": "b. 1764",
+"source": "family tree",
+"link": "/people/john-kent",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Mary Kent",
+"says": "1759–1759 · England, United Kingdom",
+"source": "family tree",
+"link": "/people/mary-kent",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Mary Kent",
+"says": "b. 1761 · England, United Kingdom",
+"source": "family tree",
+"link": "/people/mary-kent-1761",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Robert Kent",
+"says": "1740–1775 · Limerick, County Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/robert-kent",
+"kind": "tree"
+},
+{
+"name": "Robert Kent",
+"says": "b. 1768 · Norwich, England, United Kingdom",
+"source": "family tree",
+"link": "/people/robert-kent-1768",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Thomas Kent",
+"says": "b. 1774 · Norwich, England, United Kingdom",
+"source": "family tree",
+"link": "/people/thomas-kent",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "William Kent",
+"says": "b. 1767 · Limerick, Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/william-kent",
+"kind": "tree"
+},
+{
+"name": "Willm. Kent",
+"says": "b. 1761 · England, United Kingdom",
+"source": "family tree",
+"link": "/people/willm-kent",
+"kind": "tree",
+"relative": true
 }
 ]
 },
@@ -7356,103 +7474,6 @@
 "says": "no dates, no place — a name and a position in the tree",
 "source": "family tree",
 "link": "/people/william-howard",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "KENT",
-"n": 12,
-"rows": [
-{
-"name": "Ann Kent",
-"says": "HER MARRIAGE, 2 JANUARY 1826, at St Mary's (the Cathedral), Limerick, to Richard Atkinson · written Anne Kent in both indexes, the ffolliott transcript of the St Mary's register and the Ireland Marriages 1619-1898 index; the tree had the day with no record behind it",
-"source": "record · Irish Parish Register Marriages, Ffolliott Collection, and Ireland Marriages 1619-1898 (via FindMyPast; index entries, the register not seen)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "R. Kent",
-"says": "Pte, B Coy, 9th Battalion · the man who said he saw Sneyd killed",
-"source": "record · AWM 1DRL/0428, Wounded and Missing file for 5050 Sneyd",
-"link": "https://www.awm.gov.au/",
-"kind": "record"
-},
-{
-"name": "Ann Kent",
-"says": "1805–1880 · Limerick, Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/ann-kent",
-"kind": "tree"
-},
-{
-"name": "Elizabeth Kent",
-"says": "b. 1766 · Surlingham, England, United Kingdom",
-"source": "family tree",
-"link": "/people/elizabeth-kent",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "John Kent",
-"says": "b. 1764",
-"source": "family tree",
-"link": "/people/john-kent",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Mary Kent",
-"says": "1759–1759 · England, United Kingdom",
-"source": "family tree",
-"link": "/people/mary-kent",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Mary Kent",
-"says": "b. 1761 · England, United Kingdom",
-"source": "family tree",
-"link": "/people/mary-kent-1761",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Robert Kent",
-"says": "1740–1775 · Limerick, County Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/robert-kent",
-"kind": "tree"
-},
-{
-"name": "Robert Kent",
-"says": "b. 1768 · Norwich, England, United Kingdom",
-"source": "family tree",
-"link": "/people/robert-kent-1768",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Thomas Kent",
-"says": "b. 1774 · Norwich, England, United Kingdom",
-"source": "family tree",
-"link": "/people/thomas-kent",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "William Kent",
-"says": "b. 1767 · Limerick, Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/william-kent",
-"kind": "tree"
-},
-{
-"name": "Willm. Kent",
-"says": "b. 1761 · England, United Kingdom",
-"source": "family tree",
-"link": "/people/willm-kent",
 "kind": "tree",
 "relative": true
 }
@@ -8032,6 +8053,63 @@
 ]
 },
 {
+"surname": "BLACKBOURNE",
+"n": 7,
+"rows": [
+{
+"name": "Mary Blackbourne",
+"says": "married William Sneyd, weaver · Madeley All Saints, 27 March 1769",
+"source": "record · FreeREG, Madeley All Saints parish register",
+"link": "https://www.freereg.org.uk/",
+"kind": "record"
+},
+{
+"name": "Mary Blackbourne",
+"says": "HER BAPTISM, 18 SEPTEMBER 1748, AT MADELEY · the England Births and Baptisms index has Mary, daughter of Samuel Blackbourne, baptised at Madeley, Staffordshire, on 18 September 1748; the mother is not named · the date, place and father agree with this page’s birth of 18 September 1748 and its father Samuel Blackbourne; read in the index transcript, not at the register image",
+"source": "record · England Births and Baptisms 1538-1975 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Mary Blackbourne",
+"says": "HER MARRIAGE TO WILLIAM SNEYD, 27 MARCH 1769, AT MADELEY · the England Marriages 1538-1973 index and the Staffordshire Marriages and Banns index have Mary Blackbourne and William Sneyd marrying at Madeley (All Saints) on 27 March 1769; the index gives no ages or residences · read in the index transcripts, not at the register image",
+"source": "record · England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch); Staffordshire Marriages and Banns (Findmypast)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Anne Blackbourne",
+"says": "b. 1757 · Madeley, Stafford, England",
+"source": "family tree",
+"link": "/people/anne-blackbourne",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Mary Blackbourne",
+"says": "1748–1835 · Staffordshire, England",
+"source": "family tree · direct line",
+"link": "/people/mary-blackbourne",
+"kind": "tree"
+},
+{
+"name": "Samuel Blackbourne",
+"says": "b. 1717 · Miller · Castle Church, Stafford, England",
+"source": "family tree · direct line",
+"link": "/people/samuel-blackbourne",
+"kind": "tree"
+},
+{
+"name": "William Blackbourne",
+"says": "b. 1750 · Madeley, Staffordshire, England, United Kingdom",
+"source": "family tree",
+"link": "/people/william-blackbourne",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "STONE",
 "n": 7,
 "rows": [
@@ -8283,49 +8361,6 @@
 "says": "1838–1898 · Brisbane, Queensland, Australia",
 "source": "family tree",
 "link": "/people/margaret-birch",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "BLACKBOURNE",
-"n": 5,
-"rows": [
-{
-"name": "Mary Blackbourne",
-"says": "married William Sneyd, weaver · Madeley All Saints, 27 March 1769",
-"source": "record · FreeREG, Madeley All Saints parish register",
-"link": "https://www.freereg.org.uk/",
-"kind": "record"
-},
-{
-"name": "Anne Blackbourne",
-"says": "b. 1757 · Madeley, Stafford, England",
-"source": "family tree",
-"link": "/people/anne-blackbourne",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Mary Blackbourne",
-"says": "1748–1835 · Staffordshire, England",
-"source": "family tree · direct line",
-"link": "/people/mary-blackbourne",
-"kind": "tree"
-},
-{
-"name": "Samuel Blackbourne",
-"says": "b. 1717 · Miller · Castle Church, Stafford, England",
-"source": "family tree · direct line",
-"link": "/people/samuel-blackbourne",
-"kind": "tree"
-},
-{
-"name": "William Blackbourne",
-"says": "b. 1750 · Madeley, Staffordshire, England, United Kingdom",
-"source": "family tree",
-"link": "/people/william-blackbourne",
 "kind": "tree",
 "relative": true
 }
@@ -8729,6 +8764,47 @@
 ]
 },
 {
+"surname": "WRIGHT",
+"n": 5,
+"rows": [
+{
+"name": "John Wright",
+"says": "A MARRIAGE TO AGNES SCOTT, 12 MARCH 1858, AT DOUGLAS, LANARKSHIRE · the Scotland Modern and Civil Marriages 1855-2019 index has John Wright and Agnes Scott marrying at Douglas, Lanark, on 12 March 1858; the index gives no ages or parents · it falls four years before the birth at Douglas of Sarah Wright on this archive’s pages; read in the index transcript, not at the register",
+"source": "record · Scotland, Modern and Civil Marriages 1855-2019 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Sarah Wright",
+"says": "married James Atwell · 23 July 1879",
+"source": "record · Queensland marriage index 1879/C/320",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "Anges Wright",
+"says": "1496–1565 · Hartland, Devon, England, United Kingdom",
+"source": "family tree",
+"link": "/people/anges-wright",
+"kind": "tree"
+},
+{
+"name": "John Wright",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/john-wright",
+"kind": "tree"
+},
+{
+"name": "Sarah Wright",
+"says": "1862–1941 · Douglas, Lanarkshire, Scotland",
+"source": "family tree · direct line",
+"link": "/people/sarah-wright",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "D\"ARCY",
 "n": 4,
 "rows": [
@@ -8935,6 +9011,40 @@
 "says": "no dates, no place — a name and a position in the tree",
 "source": "family tree · direct line",
 "link": "/people/michele-angelo-maione",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "MATSON",
+"n": 4,
+"rows": [
+{
+"name": "Catherine Jane Matson",
+"says": "married William Murdoch · 26 December 1890",
+"source": "record · Queensland marriage index 1890/C/1616",
+"link": "https://www.familyhistory.bdm.qld.gov.au/",
+"kind": "record"
+},
+{
+"name": "William Matson",
+"says": "A MARRIAGE TO MARY ABBOTT, 1860, IN THE CASTLEBLAYNEY DISTRICT · the Irish Marriages 1845-1958 index has William Matson and Mary Abbott (the index’s spelling) in the Castleblayney registration district, County Monaghan, in 1860 (volume 3, page 359) · the index gives no day, age, parents or townland; it falls two years before the birth at Cornacrieve of Catherine Jane Matson on this archive’s pages, and a William Matson also married at Letterkenny in 1854, who is not counted · read in the index transcript, not at the register",
+"source": "record · Irish Marriages 1845-1958 (Findmypast; index © FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Catherine Jane Matson",
+"says": "1862–1914 · Cornacrieve Cornacreeve, Co. Monaghan, Ireland",
+"source": "family tree · direct line",
+"link": "/people/catherine-jane-matson",
+"kind": "tree"
+},
+{
+"name": "William Matson",
+"says": "Ireland",
+"source": "family tree · direct line",
+"link": "/people/william-matson",
 "kind": "tree"
 }
 ]
@@ -9186,40 +9296,6 @@
 ]
 },
 {
-"surname": "WRIGHT",
-"n": 4,
-"rows": [
-{
-"name": "Sarah Wright",
-"says": "married James Atwell · 23 July 1879",
-"source": "record · Queensland marriage index 1879/C/320",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Anges Wright",
-"says": "1496–1565 · Hartland, Devon, England, United Kingdom",
-"source": "family tree",
-"link": "/people/anges-wright",
-"kind": "tree"
-},
-{
-"name": "John Wright",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/john-wright",
-"kind": "tree"
-},
-{
-"name": "Sarah Wright",
-"says": "1862–1941 · Douglas, Lanarkshire, Scotland",
-"source": "family tree · direct line",
-"link": "/people/sarah-wright",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "—",
 "n": 4,
 "rows": [
@@ -9427,33 +9503,6 @@
 ]
 },
 {
-"surname": "MATSON",
-"n": 3,
-"rows": [
-{
-"name": "Catherine Jane Matson",
-"says": "married William Murdoch · 26 December 1890",
-"source": "record · Queensland marriage index 1890/C/1616",
-"link": "https://www.familyhistory.bdm.qld.gov.au/",
-"kind": "record"
-},
-{
-"name": "Catherine Jane Matson",
-"says": "1862–1914 · Cornacrieve Cornacreeve, Co. Monaghan, Ireland",
-"source": "family tree · direct line",
-"link": "/people/catherine-jane-matson",
-"kind": "tree"
-},
-{
-"name": "William Matson",
-"says": "Ireland",
-"source": "family tree · direct line",
-"link": "/people/william-matson",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "O'BRIEN",
 "n": 3,
 "rows": [
@@ -9590,6 +9639,34 @@
 ]
 },
 {
+"surname": "SCOTT",
+"n": 3,
+"rows": [
+{
+"name": "Agnes Isabel Scott?",
+"says": "A MARRIAGE TO JOHN WRIGHT, 12 MARCH 1858, AT DOUGLAS, LANARKSHIRE · the Scotland Modern and Civil Marriages 1855-2019 index has Agnes Scott and John Wright marrying at Douglas, Lanark, on 12 March 1858; it gives her as Agnes only, with no middle name, age or parents, so Isabel and her parents are not supported by any record read here; read in the index transcript, not at the register",
+"source": "record · Scotland, Modern and Civil Marriages 1855-2019 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Agnes Isabel Scott?",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/agnes-isabel-scott",
+"kind": "tree"
+},
+{
+"name": "Elsie Eileen Scott",
+"says": "b. 1907 · Queensland, Australia",
+"source": "family tree",
+"link": "/people/elsie-eileen-scott",
+"kind": "tree",
+"relative": true
+}
+]
+},
+{
 "surname": "SCREECH",
 "n": 3,
 "rows": [
@@ -9704,6 +9781,46 @@
 ]
 },
 {
+"surname": "ABBOT",
+"n": 2,
+"rows": [
+{
+"name": "Mary Abbot",
+"says": "A MARRIAGE TO WILLIAM MATSON, 1860, IN THE CASTLEBLAYNEY DISTRICT · the Irish Marriages 1845-1958 index has Mary Abbott (the index’s spelling) and William Matson in the Castleblayney registration district, County Monaghan, in 1860 (volume 3, page 359) · the index gives no day, age, parents or townland, so her own parents are not named by any record read here; read in the index transcript, not at the register",
+"source": "record · Irish Marriages 1845-1958 (Findmypast; index © FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Mary Abbot",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/mary-abbot",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "BEECHAM",
+"n": 2,
+"rows": [
+{
+"name": "Maria \"Beacham\" Beecham",
+"says": "HER MARRIAGE TO JAMES ROSSITER AT CLIFTON, 1817, INDEXED AS BEACHAM · the England Marriages 1538-1973 index has James Rossiter and Maria Beacham marrying at Clifton, Gloucestershire, in 1817, spelling her name Beacham as this page does in quotation marks; the index gives the year only, where the tree has 18 May 1817 at St Andrew’s, Clifton · no baptism of a Maria Beacham or Beecham of 1792 was found in the Somerset, Bristol or Gloucestershire indexes, so her parents are not named by any record read here; read in the index transcript, not at the register image",
+"source": "record · England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Maria \"Beacham\" Beecham",
+"says": "1792–1874 · Long Ashton, Somerset, England",
+"source": "family tree · direct line",
+"link": "/people/maria-beacham-beecham",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "BIDDULPH",
 "n": 2,
 "rows": [
@@ -9722,6 +9839,26 @@
 "link": "",
 "kind": "record",
 "page": "/sneyds/"
+}
+]
+},
+{
+"surname": "BOWEN",
+"n": 2,
+"rows": [
+{
+"name": "Mary Bowen",
+"says": "HER MARRIAGE TO WILLIAM KENT, 11 JANUARY 1799, AT ST JOHN’S, LIMERICK · the ffolliott transcript of the St John’s register has Mary Bowen, bride, and William Kent marrying on 11 January 1799 · the index gives no age, parents or place of origin, and no Bowen baptism of 1764 to 1776 was found in the Limerick indexes, so her parents are not named by any record read here; read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection (Findmypast; Limerick, St John, register of baptisms, marriages and burials, 1697-1837)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Mary Bowen",
+"says": "1770–1832 · Limerick, Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/mary-bowen",
+"kind": "tree"
 }
 ]
 },
@@ -9977,6 +10114,26 @@
 ]
 },
 {
+"surname": "DUNNING",
+"n": 2,
+"rows": [
+{
+"name": "Margaret Dunning",
+"says": "A MARRIAGE TO A WILLIAM SNEYD, 17 APRIL 1734, WHERE THE TREE HAS A RALPH · the Staffordshire Marriages and Banns index (archive reference D3251/1/5) has Margaret Dunning, of Madely, marrying William Sneyd, of Madely, on 17 April 1734 at St Giles, Newcastle-under-Lyme · this page gives her husband as Ralph Sneyd, born 10 December 1723, who would have been ten at the date; a William Sneyd of Madeley marrying her in 1734 would fit as the father of the William Sneyd born at Madeley in 1746 whom this page lists as her son, but no baptism of him in 1744 to 1748 appears in the Madeley index and no record read here joins them; read in the index transcript, not at the register image; this page and Ralph Sneyd’s are NOT changed",
+"source": "record · Staffordshire Marriages and Banns (Findmypast; transcriptions © Findmypast)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Margaret Dunning",
+"says": "b. 1712",
+"source": "family tree · direct line",
+"link": "/people/margaret-dunning",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "FALCONE",
 "n": 2,
 "rows": [
@@ -10033,6 +10190,26 @@
 "says": "b. 1563 · Forde Hall, Warwickshire, England",
 "source": "family tree · above the Keele graft",
 "link": "/people/john-fullwood",
+"kind": "tree"
+}
+]
+},
+{
+"surname": "GILLARD",
+"n": 2,
+"rows": [
+{
+"name": "Ellen Gillard",
+"says": "HER MARRIAGE IN BOYD’S INDEX, 1776, AT ALLER, SOMERSET · Boyd’s Marriage Index has Eln Gillard and Aron Rositer marrying at Aller in 1776, which reads as Ellen Gillard and Aaron Rossiter · the index gives the year only, where the tree has 10 April 1776, and names no parents; read in the index transcript, not at the register image",
+"source": "record · England, Boyd’s Marriage Indexes, 1538-1850 (Findmypast; Society of Genealogists)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Ellen Gillard",
+"says": "1751–1844 · of Aller, Som., Eng.",
+"source": "family tree · direct line",
+"link": "/people/ellen-gillard",
 "kind": "tree"
 }
 ]
@@ -10329,6 +10506,26 @@
 ]
 },
 {
+"surname": "PEEVERS",
+"n": 2,
+"rows": [
+{
+"name": "Ann Peevers",
+"says": "HER MARRIAGE, 16 AUGUST 1763, AT ST JOHN’S, LIMERICK · the ffolliott transcript of the St John’s register has Anne Peevers marrying Robbert Kent on 16 August 1763, and it is the only Peevers marriage in the Limerick indexes · William Kent’s baptism of 19 June 1767 at the same church names a father Robert, and the tree gives William a mother Ann Peevers · the index gives no age, parents or place of origin for either, and no baptism of Anne Peevers or of Robert Kent was found in the Limerick indexes (Peevers in any year; Kent for 1732 to 1748); read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection (Findmypast; Limerick, St John, register of baptisms, marriages and burials, 1697-1837)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Ann Peevers",
+"says": "1745–1808 · Limerick, County Limerick, Ireland",
+"source": "family tree · direct line",
+"link": "/people/ann-peevers",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "PERINA",
 "n": 2,
 "rows": [
@@ -10388,27 +10585,6 @@
 "says": "1692–1762 · St. James, Westminster Saint James the Less, London, England",
 "source": "family tree",
 "link": "/people/lady-maria-schomberg",
-"kind": "tree",
-"relative": true
-}
-]
-},
-{
-"surname": "SCOTT",
-"n": 2,
-"rows": [
-{
-"name": "Agnes Isabel Scott?",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/agnes-isabel-scott",
-"kind": "tree"
-},
-{
-"name": "Elsie Eileen Scott",
-"says": "b. 1907 · Queensland, Australia",
-"source": "family tree",
-"link": "/people/elsie-eileen-scott",
 "kind": "tree",
 "relative": true
 }
@@ -10633,19 +10809,6 @@
 ]
 },
 {
-"surname": "ABBOT",
-"n": 1,
-"rows": [
-{
-"name": "Mary Abbot",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/mary-abbot",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "ADELMANN VON ADELMANNSFELDEN",
 "n": 1,
 "rows": [
@@ -10795,19 +10958,6 @@
 ]
 },
 {
-"surname": "BEECHAM",
-"n": 1,
-"rows": [
-{
-"name": "Maria \"Beacham\" Beecham",
-"says": "1792–1874 · Long Ashton, Somerset, England",
-"source": "family tree · direct line",
-"link": "/people/maria-beacham-beecham",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "BELL",
 "n": 1,
 "rows": [
@@ -10899,19 +11049,6 @@
 "source": "record · Queensland death index 1927/B/2193",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
-}
-]
-},
-{
-"surname": "BOWEN",
-"n": 1,
-"rows": [
-{
-"name": "Mary Bowen",
-"says": "1770–1832 · Limerick, Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/mary-bowen",
-"kind": "tree"
 }
 ]
 },
@@ -11431,19 +11568,6 @@
 ]
 },
 {
-"surname": "DUNNING",
-"n": 1,
-"rows": [
-{
-"name": "Margaret Dunning",
-"says": "b. 1712",
-"source": "family tree · direct line",
-"link": "/people/margaret-dunning",
-"kind": "tree"
-}
-]
-},
-{
 "surname": "DYSON",
 "n": 1,
 "rows": [
@@ -11755,19 +11879,6 @@
 "link": "",
 "kind": "record",
 "page": "/saniger-place/"
-}
-]
-},
-{
-"surname": "GILLARD",
-"n": 1,
-"rows": [
-{
-"name": "Ellen Gillard",
-"says": "1751–1844 · of Aller, Som., Eng.",
-"source": "family tree · direct line",
-"link": "/people/ellen-gillard",
-"kind": "tree"
 }
 ]
 },
@@ -12962,19 +13073,6 @@
 "source": "record · New South Wales Marriages 1788-1945",
 "link": "https://www.findmypast.co.uk/",
 "kind": "record"
-}
-]
-},
-{
-"surname": "PEEVERS",
-"n": 1,
-"rows": [
-{
-"name": "Ann Peevers",
-"says": "1745–1808 · Limerick, County Limerick, Ireland",
-"source": "family tree · direct line",
-"link": "/people/ann-peevers",
-"kind": "tree"
 }
 ]
 },

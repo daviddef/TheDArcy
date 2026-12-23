@@ -10140,6 +10140,124 @@
         ]
       ],
       "logOnly": true
+    },
+    {
+      "src": "Findmypast records (signed in): marriage, baptism and burial indexes for the wives of the direct line whose parents are not in the tree, from Limerick, Somerset, Staffordshire, Monaghan and Lanarkshire",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The wives who are the end of a maternal line (their own mother is not in the tree), searched by maiden name, husband and place, and read from the index transcripts",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Irish Parish Register Marriages and Baptisms (Ffolliott), Boyd's Marriage Indexes, England Marriages and Baptisms, Staffordshire Marriages and Banns, Irish Marriages 1845-1958, Scotland Modern and Civil Marriages 1855-2019; 1734 to 1860",
+      "got": "**Fourteen record lines on twelve pages, all from index transcripts, none from register images.** Found: Anne Peevers and Robbert Kent married at St John's, Limerick, 16 August 1763; William Kent baptised there 19 June 1767, son of Robert, and married Mary Bowen there 11 January 1799; Eln Gillard and Aron Rositer married at Aller in 1776 (year only); James Rossiter and Maria Beacham married at Clifton in 1817 (year only, spelt Beacham); Mary Blackbourne baptised at Madeley 18 September 1748, daughter of Samuel, and married William Sneyd there 27 March 1769; William Matson and Mary Abbott married in the Castleblayney district in 1860; John Wright and Agnes Scott married at Douglas, Lanarkshire, 12 March 1858. **A conflict, not resolved and no page changed:** Margaret Dunning of Madely married a WILLIAM Sneyd of Madely at Newcastle-under-Lyme on 17 April 1734, where the tree gives her husband as Ralph Sneyd, born 1723. **Not found, so the line stays open:** a baptism for Anne Peevers, Robert Kent or Mary Bowen in Limerick; for Maria Beacham in 1792; and any marriage for Elizabeth Creech and Samuel Creech, Hannah Scanlan and Timothy O'Brien (the Cork marriages are of 1849 on, after the child), Ellen Regan and Thomas Mulcahy (the one Thomas Mulcahy marriage found is to a Lynch), Janet Walker and Claud Murdoch (three Ayrshire marriages of a Janet Walker, to a Ferguson and a Lees), Marion Fleming and William Watt (William Watt's marriages found are to a McKnight and a Menzies), Joseph Atwell and Elizabeth (the only Joseph Atwell marriage is another man's), and Maria Gardner and John Jarvis White. **Leads only, attached to nobody:** a George Keeling married Elz Drewett at St George Hanover Square in 1833, which would fit the tree's George Keeling if his wife Elizabeth was a Drewett, but Eliza Keeling's baptism of 1836 names a father Thomas. Not searched: Mary Love, Ellen Morris, Hannah Gautz, Sarah of Wotton, Martha Lewis (too many of the name without a place), Jean Ferrie, and the pre-1700 women.",
+      "tags": [
+        "kent",
+        "rossiter",
+        "sneyd",
+        "matson",
+        "wright",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "ev": [
+        [
+          "/people/ann-peevers/",
+          "Ann Peevers"
+        ],
+        [
+          "/people/william-kent/",
+          "William Kent"
+        ],
+        [
+          "/people/mary-bowen/",
+          "Mary Bowen"
+        ],
+        [
+          "/people/ellen-gillard/",
+          "Ellen Gillard"
+        ],
+        [
+          "/people/aaron-rossiter/",
+          "Aaron Rossiter"
+        ],
+        [
+          "/people/maria-beacham-beecham/",
+          "Maria \"Beacham\" Beecham"
+        ],
+        [
+          "/people/mary-blackbourne/",
+          "Mary Blackbourne"
+        ],
+        [
+          "/people/margaret-dunning/",
+          "Margaret Dunning"
+        ],
+        [
+          "/people/william-matson/",
+          "William Matson"
+        ],
+        [
+          "/people/mary-abbot/",
+          "Mary Abbot"
+        ],
+        [
+          "/people/john-wright/",
+          "John Wright"
+        ],
+        [
+          "/people/agnes-isabel-scott/",
+          "Agnes Isabel Scott?"
+        ]
+      ],
+      "for": [
+        [
+          "/people/ann-peevers/",
+          "Ann Peevers"
+        ],
+        [
+          "/people/william-kent/",
+          "William Kent"
+        ],
+        [
+          "/people/mary-bowen/",
+          "Mary Bowen"
+        ],
+        [
+          "/people/ellen-gillard/",
+          "Ellen Gillard"
+        ],
+        [
+          "/people/aaron-rossiter/",
+          "Aaron Rossiter"
+        ],
+        [
+          "/people/maria-beacham-beecham/",
+          "Maria \"Beacham\" Beecham"
+        ],
+        [
+          "/people/mary-blackbourne/",
+          "Mary Blackbourne"
+        ],
+        [
+          "/people/margaret-dunning/",
+          "Margaret Dunning"
+        ],
+        [
+          "/people/william-matson/",
+          "William Matson"
+        ],
+        [
+          "/people/mary-abbot/",
+          "Mary Abbot"
+        ],
+        [
+          "/people/john-wright/",
+          "John Wright"
+        ],
+        [
+          "/people/agnes-isabel-scott/",
+          "Agnes Isabel Scott?"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
