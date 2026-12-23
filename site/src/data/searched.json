@@ -9892,6 +9892,66 @@
           "George Abbas Kooli D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): marriage and death notices for the Atkinson and Keele Sneyd lines, 1856 to 1907",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "Exact-name searches for Paul Cole Atkinson, Louisa Georgina Sneyd and Richard Malone Sneyd, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name searches; 1856 to 1907",
+      "got": "**Five record lines on five pages, each worded as a text snippet, not read at the page image.** Paul Cole Atkinson's fourth daughter Jane married Charles James Parke, a surgeon, eldest son of the late Charles James Parke of Hougham near Grantham, at Plymouth on 3 June 1893 (three notices, 5 to 9 June 1893). Louisa Georgina Sneyd's wedding of October 1881 is reported in four papers, which give the groom's address and his father's family of Greystoke Castle (one of them prints the father as George, the register as Henry). The October 1856 marriage of Walter Sneyd is printed in six more papers as to Henrietta Elizabeth, eldest daughter of Richard Malone Sneyd, Esq., which prints her as a Sneyd where the family tree names her Judge; the line sits on Walter's page because her own page is held as a relative and takes no record lines. Richard Malone Sneyd's death notice gives his house (21 Clarendon Square, Leamington) and his age, 65, against the 1800 his page prints; his daughter Louisa Caroline Wise's death notice, from the Leamington Spa Courier of 29 November 1907, names Shrubland Hall.",
+      "tags": [
+        "atkinson",
+        "sneyd",
+        "findmypast",
+        "newspapers",
+        "leamington"
+      ],
+      "ev": [
+        [
+          "/people/jane-atkinson/",
+          "Jane Atkinson"
+        ],
+        [
+          "/people/louisa-georgina-sneyd/",
+          "Louisa Georgina Sneyd"
+        ],
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ],
+        [
+          "/people/louisa-caroline-sneyd/",
+          "Louisa Caroline Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/jane-atkinson/",
+          "Jane Atkinson"
+        ],
+        [
+          "/people/louisa-georgina-sneyd/",
+          "Louisa Georgina Sneyd"
+        ],
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ],
+        [
+          "/people/louisa-caroline-sneyd/",
+          "Louisa Caroline Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
