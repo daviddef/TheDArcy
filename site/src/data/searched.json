@@ -9975,6 +9975,42 @@
         ]
       ],
       "logOnly": true
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): death and legal notices for two sons of Lieutenant-Colonel D'Arcy, 1868 to 1883",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "An exact-name search for Joseph William D'Arcy, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name search; 1868 to 1883",
+      "got": "**Three record lines on two pages, from text snippets.** Eleven hits: five more notices of Joseph William D'Arcy's death on 19 October 1883 at Milford Lodge, Twickenham, R.N., two of them carrying his birth date, 5 January 1841; the page's Died row prints 1882 at Brentwood, which the notices contradict. Five notices to creditors of August 1868 name him, Anna Maria D'Arcy and George Jeremiah Stiles as the executors of a will proved that year, and a Chancery notice of February 1873 calls the creditors of Frank Hyde D'Arcy of Lymington in a cause against Joseph William and Stiles, which ties the executors to his brother's estate (Frank Hyde's own page, with his death at Worcester in June 1868). The brotherhood and Emily Lucy Blanche D'Arcy's relation to Frank Hyde are not stated in the notices.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "newspapers",
+        "lymington",
+        "twickenham"
+      ],
+      "ev": [
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-william-d-arcy/",
+          "Joseph William D'Arcy"
+        ],
+        [
+          "/people/frank-hyde-d-arcy/",
+          "Frank Hyde D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
