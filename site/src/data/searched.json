@@ -9865,6 +9865,33 @@
           "Richard Malone Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): full-text search for officers of the D'Arcy line",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "Exact-phrase searches on full names of the D'Arcy officers and their families, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name searches",
+      "got": "**One new record line.** A May 1843 Army-news paragraph has George Abbas Kooli D'Arcy newly appointed an extra aide-de-camp to the Governor of Bombay, the first printed date for that post. The rest was already held: all eight hits for the Major George Pitt D'Arcy (his 1820 marriage and seven 1849 death notices) and the Robert West D'Arcy notices (his 1846 marriage, the births of 1848 and 1852, his son's 1871 marriage and 1876 death, his daughter's 1877 marriage) are on their pages. The search reads the OCR text, so a single rare word matches garbled print (Saniger returns 6,349 articles, nearly all noise): only a quoted full name works, and the OCR often drops or garbles the apostrophe. Searched and found nothing: the full names Richard Wellesley D'Arcy, Margaret Maria Isabella D'Arcy, Emma Penelope Sneyd, John Braidwood Sneyd and Henrietta Elizabeth Judge (0 results), which says nothing about the people, only that those full names were not printed whole.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "newspapers",
+        "bombay"
+      ],
+      "ev": [
+        [
+          "/people/george-abbas-kooli-d-arcy/",
+          "George Abbas Kooli D'Arcy"
+        ]
+      ],
+      "for": [
+        [
+          "/people/george-abbas-kooli-d-arcy/",
+          "George Abbas Kooli D'Arcy"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
