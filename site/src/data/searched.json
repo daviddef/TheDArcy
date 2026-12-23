@@ -10118,6 +10118,28 @@
           "Rachel le Mesurier"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): the 1876 death notices for Lt-Col Thomas Anderson, and a search for Charles Augustus Davies",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "Exact-name searches for Thomas Anderson with Westward Ho, and for Charles Augustus Davies, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name searches; 1876",
+      "got": "**Logged only: his page is held as a relative (Josephine D'Arcy's husband), so it takes no record line.** Five papers of 17 to 24 February 1876 report the death at Ashton House, Westward Ho, of Col. Thomas Anderson, formerly captain in the 78th Highlanders and later adjutant-general of the New Brunswick militia, eldest son of the late Dr Andrew Anderson of the 92nd Highlanders. Three give 11 February and one 12 February; the printed age of 47 does not agree with the page's birth of 1827 (not reconciled). Fifty-seven hits in all; the rest are other men or ships' arrivals. The Charles Augustus Davies search (140 hits) returned only other men of the name (a ship's officer of 22 killed by lightning in 1900, a Stamford Hill man who died in 1892, solicitors and executors in London and Cardiff), and nothing that can be tied to the Brisbane man or his infant namesake.",
+      "tags": [
+        "anderson",
+        "davies",
+        "findmypast",
+        "newspapers"
+      ],
+      "for": [
+        [
+          "/people/lt-col-thomas-anderson/",
+          "Lt Col Thomas Anderson"
+        ]
+      ],
+      "logOnly": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
