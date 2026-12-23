@@ -10056,6 +10056,41 @@
           "Henry Atkinson"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): marriage and death notices for two surgeon brothers of the Atwell line, 1860 to 1889",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "Exact-name searches for Gregory Haines Atwell and James Buckley Falcon Atwell, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name searches; 1855 to 1889",
+      "got": "**Three record lines on two pages, from text snippets.** Gregory Haines Atwell, surgeon of Altrincham, married on 10 October 1868 at Lewisham (two more papers), died at Stoke, Devonport, on 10 May 1887 (two papers), and his widow Elizabeth Louisa married Colonel C. J. Ellis at Swindon on 11 July 1889 (two papers). James Buckley Falconer Atwell, surgeon, aged 27, is in a death notice of 14 December 1860 dated 'Dec. 9, at Lympstone', where his page has 6 December;. Each also appears in a list of names (25 to 27 April 1855; 26 August 1858) whose heading is cut off in the snippets, so nothing is claimed from those lists.",
+      "tags": [
+        "atwell",
+        "findmypast",
+        "newspapers",
+        "surgeons"
+      ],
+      "ev": [
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ]
+      ],
+      "for": [
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
