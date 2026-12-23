@@ -1,10 +1,10 @@
 {
-"entries": 1642,
+"entries": 1643,
 "distinct": 945,
-"records": 839,
+"records": 840,
 "tree": 803,
 "grafted": 98,
-"linked": 1605,
+"linked": 1606,
 "surnames": 371,
 "groups": [
 {
@@ -10225,6 +10225,26 @@
 ]
 },
 {
+"surname": "MESURIER",
+"n": 2,
+"rows": [
+{
+"name": "Rachel le Mesurier",
+"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Rachel le Mesurier",
+"says": "A BURIAL AT THE TOWN CHURCH SEVEN DAYS AFTER HER LAST CHILD’S BAPTISM, 1790 · the St Peter Port Town Church burial register has Rachel Le Mesurier buried on 26 September 1790 (page 157); the baptism register has Jean Ludlam, son of Jean Pierre Ludlam and Rachel le Mesurier, baptised there on 19 September 1790 (page 181), the same day as his birth · the burial index names no husband and no age, so it is not stated that she is this Rachel; the week between the two entries makes it likely, and she is not marked here as dead on that ground · the index holds other Rachel le Mesuriers buried in other parishes (St Pierre du Bois and St Saviour in 1747, Castel in 1792 and 1832), which this entry is kept apart from; read in the index transcripts, not at the register images",
+"source": "record · Bailiwick of Guernsey, Parish Burials and Parish Baptisms (FindMyPast; La Société Guernesiaise transcripts of the St Peter Port Town Church registers, Priaulx Library)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+}
+]
+},
+{
 "surname": "MORGILLO",
 "n": 2,
 "rows": [
@@ -12617,19 +12637,6 @@
 "link": "/people/annie-melville",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "MESURIER",
-"n": 1,
-"rows": [
-{
-"name": "Rachel le Mesurier",
-"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
-"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
 }
 ]
 },

@@ -2243,6 +2243,26 @@
 "slug": "j-a-mcintyre",
 "n": 1
 },
+"rachel-le-mesurier": {
+"name": "Rachel le Mesurier",
+"surname": "MESURIER",
+"rows": [
+{
+"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
+"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "A BURIAL AT THE TOWN CHURCH SEVEN DAYS AFTER HER LAST CHILD’S BAPTISM, 1790 · the St Peter Port Town Church burial register has Rachel Le Mesurier buried on 26 September 1790 (page 157); the baptism register has Jean Ludlam, son of Jean Pierre Ludlam and Rachel le Mesurier, baptised there on 19 September 1790 (page 181), the same day as his birth · the burial index names no husband and no age, so it is not stated that she is this Rachel; the week between the two entries makes it likely, and she is not marked here as dead on that ground · the index holds other Rachel le Mesuriers buried in other parishes (St Pierre du Bois and St Saviour in 1747, Castel in 1792 and 1832), which this entry is kept apart from; read in the index transcripts, not at the register images",
+"source": "record · Bailiwick of Guernsey, Parish Burials and Parish Baptisms (FindMyPast; La Société Guernesiaise transcripts of the St Peter Port Town Church registers, Priaulx Library)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "rachel-le-mesurier",
+"n": 2
+},
 "james-joseph-newell": {
 "name": "James Joseph Newell",
 "surname": "NEWELL",
@@ -3149,21 +3169,6 @@
 "slug": "vivian-maynard",
 "n": 1
 },
-"rachel-le-mesurier": {
-"name": "Rachel le Mesurier",
-"surname": "MESURIER",
-"rows": [
-{
-"says": "married Pierre Ludlam at St Peter Port Town Church, Guernsey, 25 September 1776 · mother of William Henry (1783), Marie (1785), Marthe (1786) and Jean (1790), baptised there",
-"source": "record · Bailiwick of Guernsey, Parish Marriages (FindMyPast; La Société Guernesiaise transcript of the St Peter Port Town Church register, Priaulx Library)",
-"link": "https://www.findmypast.com/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "rachel-le-mesurier",
-"n": 1
-},
 "mary-millard": {
 "name": "Mary Millard",
 "surname": "MILLARD",
@@ -3906,6 +3911,6 @@
 "named": 401,
 "withTreePage": 165,
 "ownPage": 237,
-"mentions": 839
+"mentions": 840
 }
 }
