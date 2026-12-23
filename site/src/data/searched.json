@@ -10091,6 +10091,33 @@
           "James Buckley Falcon Atwell"
         ]
       ]
+    },
+    {
+      "src": "Findmypast Guernsey parish registers and land records (signed in): all Ludlam entries, and Rachel le Mesurier's burial of 1790",
+      "url": "https://www.findmypast.com/search/results?lastname=ludlam&keywordsplace=guernsey",
+      "what": "Every Ludlam entry in Guernsey (28 results), then the le Mesurier burials, read from the index transcripts",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Bailiwick of Guernsey, Parish Baptisms, Marriages and Burials, and Guernsey Land Records; 1776 to 1850",
+      "got": "**One new record line on one dossier page.** The 28 Ludlam hits are the ones the archive already holds (the 1776 marriage, the baptisms of 1783, 1785, 1786 and 1790, Peter Ludlam's burial and will of 1807, and the land conveyances of 1815 to 1850), with nothing new about Mary's siblings or a D'Arcy child. New: the Town Church burial register has Rachel Le Mesurier buried on 26 September 1790 (page 157), seven days after Jean Ludlam's baptism on 19 September 1790 (page 181); the burial index names no husband, so it is stated as likely, not as fact. The baptism index names the father as Jean Pierre Ludlam. Not searched: the Guernsey Priaulx Library's own pages.",
+      "tags": [
+        "ludlam",
+        "darcy",
+        "guernsey",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/who/rachel-le-mesurier/",
+          "Rachel le Mesurier"
+        ]
+      ],
+      "for": [
+        [
+          "/who/rachel-le-mesurier/",
+          "Rachel le Mesurier"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
