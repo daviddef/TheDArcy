@@ -10294,6 +10294,42 @@
           "Mary Love"
         ]
       ]
+    },
+    {
+      "src": "Findmypast records (signed in): Ayrshire marriages, baptisms and censuses for the Murdoch and Watt line, 1827 to 1861",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The Murdoch and Watt couple and the wives of the Ayrshire generation above them, read from the index transcripts",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Marriages & Banns 1561-1893 (Mauchline, Sorn, Leith); 1841 and 1861 England, Wales & Scotland Census; 1727 to 1861",
+      "got": "**Three record lines on two pages, from index transcripts.** Francis Murdoch (residing Mauchline) and Marion Watt (residing Strathaven): banns 6 May 1854 and marriage 26 May 1854 in the Mauchline register, so the page's 6 May is the banns date. A Marion Murdoch, wife, aged 28, born Strathaven, at Fort Street, Ayr in 1861 is shown as a candidate for her only, with a birth about 1833 where the page has 1840. **Not joined to the tree, and no page changed:** a Claud Murdoch, labourer, born at Sorn about 1801, married a Janet Walker of Languhan at Sorn on 16 December 1831 (OPR 613/4); the name pair is the one the tree gives Claud and Janet, but this man is a labourer at Sorn and Auchinleck in 1841 to 1861, where the page's Claud is a farmer who died at Ayr in 1872, and a marriage in 1831 is seven years after the tree's Francis (born about 1824). A Francis Murdoch aged 14 lived at North Logan, Sorn in 1841, not in Claud's household as the index shows it. **Held already:** William Gairden and Jean Ferrie at South Leith, 1727. **Not found:** a baptism of Francis Murdoch, a Catherine Mulcahy of 1812 in Cork, or a marriage for Sarah and William Jones, Martha Lewis and William Ward.",
+      "tags": [
+        "murdoch",
+        "watt",
+        "walker",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "ev": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ]
+      ],
+      "for": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
