@@ -150,7 +150,8 @@
     "_why": "THREE of the name in the tree: the labourer born about 1824 who died at Ayr in 1909, his son born at Ayr in 1863, and a third with no dates. The births of 1863 are the son's.",
     "default": null,
     "rules": [
-      { "match": "BORN 1863 AT AYR", "slug": "francis-murdoch-1863" }
+      { "match": "BORN 1863 AT AYR", "slug": "francis-murdoch-1863" },
+      { "match": "26 MAY 1854", "slug": "francis-murdoch-1824" }
     ]
   },
   "john atwell": {

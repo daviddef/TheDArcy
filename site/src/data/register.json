@@ -1,10 +1,10 @@
 {
-"entries": 1659,
+"entries": 1662,
 "distinct": 945,
-"records": 856,
+"records": 859,
 "tree": 803,
 "grafted": 98,
-"linked": 1622,
+"linked": 1625,
 "surnames": 371,
 "groups": [
 {
@@ -5858,7 +5858,7 @@
 },
 {
 "surname": "MURDOCH",
-"n": 40,
+"n": 41,
 "rows": [
 {
 "name": "Annie Kathleen Murdoch",
@@ -5892,6 +5892,13 @@
 "name": "Francis Murdoch",
 "says": "BORN 1863 AT AYR, in the civil birth index · father Francis Murdoch, mother Marion Watt, registered at Ayr",
 "source": "record · Scotland, Modern and Civil Births 1855-2019 (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Francis Murdoch",
+"says": "HIS MARRIAGE TO MARION WATT, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLEY · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Francis Murdoch, residing at Mauchline, and Marion Watt, residing at Strathaven, with banns on 6 May 1854 and the marriage on 26 May 1854 · this page’s date of 6 May 1854 is therefore the date of the banns in this index, and the marriage itself 26 May; the place the FamilySearch index gave, Avondale, is where Strathaven stands, and this index puts the entry in the Mauchline register, where he lived · the index gives no ages or parents; read in the index transcript, not at the register",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
@@ -8771,6 +8778,47 @@
 ]
 },
 {
+"surname": "WATT",
+"n": 5,
+"rows": [
+{
+"name": "Marion Watt",
+"says": "HER MARRIAGE TO FRANCIS MURDOCH, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLINE · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Marion Watt, residing at Strathaven, and Francis Murdoch, residing at Mauchline, with banns on 6 May 1854 and the marriage on 26 May 1854; the index gives no ages or parents · read in the index transcript, not at the register",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "A MARION MURDOCH BORN AT STRATHAVEN IN 1861, AGED 28, AT FORT STREET, AYR · the 1861 census index has Marion Murdoch, wife, aged 28, born at Strathaven, Lanarkshire, living in Fort Street, Ayr, and recorded as a labourer’s wife · she fits the Marion Watt who lived at Strathaven in 1854 and married a labourer, but the transcript does not show her husband, so she is not counted as this woman; if she is, she was born about 1833, not in 1840 as this page has it, and was about twenty-one at the marriage · read in the index transcript, not at the census page",
+"source": "record · 1861 England, Wales & Scotland Census (Findmypast; Ayr, Ayrshire, Fort Street)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Keith Watt",
+"says": "d. 1945",
+"source": "family tree",
+"link": "/people/keith-watt",
+"kind": "tree"
+},
+{
+"name": "Marion Watt",
+"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
+"source": "family tree · direct line",
+"link": "/people/marion-watt",
+"kind": "tree"
+},
+{
+"name": "William Watt",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/william-watt",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "WRIGHT",
 "n": 5,
 "rows": [
@@ -9756,33 +9804,6 @@
 "says": "1641–1719 · militair in portugal samen met zijn vader · Köln",
 "source": "family tree · above the Hornby graft",
 "link": "/people/meinhard-von-schonburg",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "WATT",
-"n": 3,
-"rows": [
-{
-"name": "Keith Watt",
-"says": "d. 1945",
-"source": "family tree",
-"link": "/people/keith-watt",
-"kind": "tree"
-},
-{
-"name": "Marion Watt",
-"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
-"source": "family tree · direct line",
-"link": "/people/marion-watt",
-"kind": "tree"
-},
-{
-"name": "William Watt",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/william-watt",
 "kind": "tree"
 }
 ]
