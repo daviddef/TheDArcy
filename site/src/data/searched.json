@@ -10011,6 +10011,51 @@
           "Frank Hyde D'Arcy"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): exact-name searches for the Saniger and D'Arcy lines, with nothing to attach",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "Exact-name searches for Thomas Saniger and for D'Arcy names in Brighton, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "logOnly": true,
+      "nobody": true,
+      "pages": "British and Irish Newspapers (Findmypast), exact-name searches; 1827 to 1836",
+      "got": "**Logged, attached to no page.** Three papers (Cheltenham Chronicle, 10 March 1836, p.4; Bristol Mercury and Gloucestershire Chronicle, 19 March 1836, p.3) print the death at Beachley, Gloucestershire, aged 93, of Mary, widow of Mr. Thomas Saniger. The family tree's Thomas Saniger of 1744 married Catherine Cotton, not a Mary, and no Mary in the tree fits a woman born about 1743, so the widow is not attached to anyone. The 1744 man's burial is the one of 24 January 1819 already held. Searches for the full names of a number of other people on the site, and for Jane and Charlotte D'Arcy with Brighton, returned nothing that can be tied to them: the hits were other people of the same names.",
+      "tags": [
+        "saniger",
+        "darcy",
+        "findmypast",
+        "newspapers",
+        "beachley"
+      ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): Somerton notices for Henry Atkinson, 1875 and 1898",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "An exact-name search for Henry Atkinson with Somerton, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name search with Somerton; 1875 to 1898",
+      "got": "**Two record lines on one page, from text snippets.** The Western Gazette of 7 May 1875 reports the burial at Somerton of the male twin infants of Mr. Henry Atkinson, of that town (the match rests on the place and the name). Pulman's Weekly News of 9 August 1898 reports the wedding of Mr. Henry Atkinson, of Broad Street, Somerton, to Miss A. M. Smith, of Stamford Brook Road, which is the second marriage the 1901 census implies (wife Annie M., born at St Albans). Seventy-two hits in all; the rest are Somerton society and building-society reports naming a Mr. Henry Atkinson between 1879 and 1891, not put on the page.",
+      "tags": [
+        "atkinson",
+        "findmypast",
+        "newspapers",
+        "somerton"
+      ],
+      "ev": [
+        [
+          "/people/henry-atkinson/",
+          "Henry Atkinson"
+        ]
+      ],
+      "for": [
+        [
+          "/people/henry-atkinson/",
+          "Henry Atkinson"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
