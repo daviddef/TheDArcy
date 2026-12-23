@@ -9952,6 +9952,29 @@
           "Louisa Caroline Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Findmypast British and Irish Newspapers (signed in): the Bath marriage notices of October 1817",
+      "url": "https://www.findmypast.com/search-newspapers",
+      "what": "An exact-name search for Lady Catherine Georgiana West, read from the result snippets",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "British and Irish Newspapers (Findmypast), exact-name search; October 1817",
+      "got": "**Logged, not put on a page.** Nine hits, eight read: from 20 October 1817 the papers print the marriage at Bath, at the house of the Dowager Countess Delawarr, of Lieutenant-Colonel D'Arcy, Royal Artillery, to Lady Catherine Georgiana West, daughter of the late and sister of the present Earl De La Warr (Morning Post 20 October; Oxford University and City Herald, Oxford Journal and Lancaster Gazette 25 October; Anti-Gallican Monitor and Englishman 26 October; Flindell's Western Luminary 28 October; Stamford Mercury 31 October). The archive's pages and the family tree put this marriage in November 1817, and the notices put it in October at the latest. Joseph D'Arcy's page is at the 100 KB limit of the deep-link gate, so a line there would fail it for two earlier rows; the conflict is left for the author to settle in the narrative pages, which are not changed here.",
+      "tags": [
+        "darcy",
+        "findmypast",
+        "newspapers",
+        "bath",
+        "west"
+      ],
+      "for": [
+        [
+          "/people/joseph-d-arcy/",
+          "Joseph D'Arcy"
+        ]
+      ],
+      "logOnly": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
