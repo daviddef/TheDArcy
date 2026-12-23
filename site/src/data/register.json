@@ -1,10 +1,10 @@
 {
-"entries": 1657,
+"entries": 1659,
 "distinct": 945,
-"records": 854,
+"records": 856,
 "tree": 803,
 "grafted": 98,
-"linked": 1620,
+"linked": 1622,
 "surnames": 371,
 "groups": [
 {
@@ -5048,7 +5048,7 @@
 },
 {
 "surname": "ATKINSON",
-"n": 59,
+"n": 60,
 "rows": [
 {
 "name": "Ann Creech Atkinson",
@@ -5278,6 +5278,13 @@
 "name": "Richard Atkinson",
 "says": "BURIED 24 JANUARY 1826 at St Munchin's, Limerick · the transcript gives the name and the day and no age or parents, so it is taken to be him because the day is the tree's day of death, which this is probably the burial day of; it is not proved",
 "source": "record · Irish Parish Register Burials, Ffolliott Collection (via FindMyPast; a transcript of Limerick St Munchin burials)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Richard Atkinson",
+"says": "HIS MARRIAGE TO MARY LOVE, 14 MAY 1750, IN THE LIMERICK MARRIAGE INDEX · the ffolliott marriage index (Diocese of Limerick, 1600 to 1845) has Richard Atkinson, groom, and Mary Love marrying on 14 May 1750; it names no parish, age or parents · it is read as the tree’s Richard of 1725 and the mother of the Richard of 1765, because the names fit, the groom would have been about twenty-five, and it is the only Atkinson and Love marriage in the Limerick indexes; read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection (Findmypast; Diocese of Limerick, marriage index 1600-1845)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
@@ -10340,6 +10347,26 @@
 ]
 },
 {
+"surname": "LOVE",
+"n": 2,
+"rows": [
+{
+"name": "Mary Love",
+"says": "HER MARRIAGE TO RICHARD ATKINSON, 14 MAY 1750, IN THE LIMERICK MARRIAGE INDEX · the ffolliott marriage index (Diocese of Limerick, 1600 to 1845) has Mary Love, bride, and Richard Atkinson marrying on 14 May 1750; it names no parish, age or parents, so her own parents are not named by any record read here; it is the only Atkinson and Love marriage in the Limerick indexes; read in the index transcript, not at the register image",
+"source": "record · Irish Parish Register Marriages, Ffolliott Collection (Findmypast; Diocese of Limerick, marriage index 1600-1845)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Mary Love",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/mary-love",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "MARTONE",
 "n": 2,
 "rows": [
@@ -12531,19 +12558,6 @@
 "link": "/people/louisa",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "LOVE",
-"n": 1,
-"rows": [
-{
-"name": "Mary Love",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/mary-love",
-"kind": "tree"
 }
 ]
 },

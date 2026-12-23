@@ -10258,6 +10258,42 @@
           "Agnes Isabel Scott?"
         ]
       ]
+    },
+    {
+      "src": "Findmypast records (signed in): the Limerick marriage index for the Atkinson line, 1750",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The wife of the earliest Atkinson in the tree, searched by maiden name and place, read from the index transcript",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "Irish Parish Register Marriages, Ffolliott Collection (Diocese of Limerick marriage index); 1750",
+      "got": "**Two record lines on two pages, from an index transcript.** Richard Atkinson, groom, and Mary Love married on 14 May 1750 in the Limerick marriage index, which names no parish, age or parents; it is the only Atkinson and Love marriage in the Limerick indexes. No baptism for Mary Love was searched, since the tree gives her no year or place.",
+      "tags": [
+        "atkinson",
+        "love",
+        "findmypast",
+        "limerick",
+        "maternal-lines"
+      ],
+      "ev": [
+        [
+          "/people/richard-atkinson-1725/",
+          "Richard Atkinson"
+        ],
+        [
+          "/people/mary-love/",
+          "Mary Love"
+        ]
+      ],
+      "for": [
+        [
+          "/people/richard-atkinson-1725/",
+          "Richard Atkinson"
+        ],
+        [
+          "/people/mary-love/",
+          "Mary Love"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
