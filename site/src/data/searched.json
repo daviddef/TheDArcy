@@ -9828,6 +9828,43 @@
           "Samuel Charles Sneyd"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the England and Wales probate index for two Keele Sneyds who died in 1861 and 1888",
+      "url": "https://www.findmypast.com/",
+      "what": "Probate entries for two Keele brothers, with the death days the pages lack or print differently",
+      "when": "23 Dec 2026",
+      "outcome": "yield",
+      "pages": "England & Wales Government Probate Death Index 1858-2019 (1861 Birmingham registry; 1888 London registry)",
+      "got": "**Two record lines on two pages.** Walter Sneyd of Stafford died on 2 July 1888 and probate was granted at London on 14 December 1888: the page prints the year only. Richard Malone Sneyd of Warwick died on 22 October 1861, probate at Birmingham on 11 November 1861, with Walter Sneyd linked as the other person named; the page prints the 23rd and The Sun's death notice of 24 October, so three days are in play and none is chosen. Searched for a probate entry in the same index and found none for Joseph William D'Arcy (1883), Catherine Lucy Jane D'Arcy (1877), Josephine D'Arcy (1903) or Geraldine D'Arcy (1937) under the D'Arcy spellings typed (Darcy, which the index folds with D'Arcy); a woman's entry is often under a married name, so this is not a nil for any of them.",
+      "tags": [
+        "sneyd",
+        "darcy",
+        "findmypast",
+        "probate",
+        "staffordshire",
+        "warwickshire"
+      ],
+      "ev": [
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/walter-sneyd-1809/",
+          "Walter Sneyd"
+        ],
+        [
+          "/people/richard-malone-sneyd/",
+          "Richard Malone Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
