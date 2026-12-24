@@ -10577,6 +10577,102 @@
         "findmypast",
         "maternal-lines"
       ]
+    },
+    {
+      "src": "Findmypast Irish and Shropshire parish indexes (signed in): wives at the end of the Limerick, Cork and Shropshire maternal lines",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The marriage of Rose Cole to Richard Atkinson at Limerick, the baptisms of Lydia Lyon and Ann Kent, and the burial of Elizabeth Creech",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Irish Parish Register Marriages, Ffolliott Collection (Limerick diocese, 1791); Shropshire Baptisms (Drayton in Hales, 1683); Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (St Munchin, Limerick, 1805); Irish Parish Register Burials, Ffolliott Collection (Ballymodan, 1844)",
+      "got": "**Four index entries, each worded as an index entry on the page it belongs to.** (1) Rose Cole and Richard Atkinson married on 18 August 1791 in the Limerick diocese (no parish, ages or parents; a Rose Cole of Dublin born 1738 is a different woman). (2) Lydia Lyon was baptised on 3 March 1683 at Drayton in Hales, father Richard, no mother named (register P97/A/1/2, page 91); the date is the one her page gives. (3) Ann Kent was baptised on 30 August 1805 at St Munchin, Limerick, father William, mother Mary, which agree with the parents her page names; a second 1805 Ann Kent entry was not opened. (4) An Elizabeth Creech was buried at Ballymodan on 5 January 1844, with no age or husband given, so the match rests on name and parish. Searched without a result: Elizabeth Oliver's baptism at Oswestry (the list gives only burials and later marriages), Jean Ward at South Leith (already held), Sarah's baptism and her marriage to William Jones at Bisley, Margaret Richards's marriage to a Thomas Saniger, Hannah Gautz and Blum.",
+      "tags": [
+        "atkinson",
+        "kent",
+        "cole",
+        "lyon",
+        "creech",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "ev": [
+        [
+          "/people/rose-cole/",
+          "Rose Cole"
+        ],
+        [
+          "/people/richard-atkinson-1765/",
+          "Richard Atkinson"
+        ],
+        [
+          "/people/lydia-lyon/",
+          "Lydia Lyon"
+        ],
+        [
+          "/people/elizabeth-creech/",
+          "Elizabeth Creech"
+        ],
+        [
+          "/people/ann-kent/",
+          "Ann Kent"
+        ]
+      ],
+      "for": [
+        [
+          "/people/rose-cole/",
+          "Rose Cole"
+        ],
+        [
+          "/people/richard-atkinson-1765/",
+          "Richard Atkinson"
+        ],
+        [
+          "/people/lydia-lyon/",
+          "Lydia Lyon"
+        ],
+        [
+          "/people/elizabeth-creech/",
+          "Elizabeth Creech"
+        ],
+        [
+          "/people/ann-kent/",
+          "Ann Kent"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast Scottish baptism and marriage indexes (signed in): a Francis Murdoch with a wife Janet Nimmo at Sorn, 1814 to 1817",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "Another man of the name Francis Murdoch in Sorn, whose wife was Janet Nimmo, and whose children Adam (1814) and David (1817) were baptised there",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Births & Baptisms 1564-1929 (Sorn, 1814 and 1817; both opened); Scotland, Parish Marriages & Banns 1561-1893 (1809 to 1821); 1841 and 1851 England, Wales & Scotland Census (Sorn)",
+      "got": "**There is a second Francis Murdoch with a family at Sorn.** Adam (born 1814) and David (born 1817) were baptised at Sorn to a Francis Murdoch and Janet Nimmo; the index gives no dates beyond the year. This is not the carrier Francis of the Mauchline marriage of 1821 (wife Jean Caldwell), though the Francis born about 1797 (head of Stopends in 1851) could be the father of Adam and David by an earlier wife, or a different man; no marriage to Janet Nimmo turned up (searched 1809 to 1821), and no Sorn baptism of a Francis Murdoch from 1795 to 1801 is in the index. The 1841 and 1851 censuses list one Francis of about 1796-1797 in Sorn. Nothing here joins any of these men to the tree's Francis or to Claud Murdoch; no page was changed.",
+      "tags": [
+        "murdoch",
+        "nimmo",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast English marriage and baptism indexes (signed in): Edward Cotton and Lydia Lyon, and a Putney baptism of Elizabeth Atwell",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The marriage of Edward Cotton and Lydia Lyon about 1712, and the baptism of Elizabeth Atwell at Putney about 1797",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "pages": "England marriage indexes (1702 to 1718); England and Surrey baptism indexes (Putney and Surrey, 1794 to 1800)",
+      "got": "**Neither turned up.** No marriage of an Edward Cotton and a Lydia Lyon in 1702 to 1718, though her page gives 15 May 1712 at Toddington. Terms typed: Edward Cotton; Lydia Lyon (the catalogue holds neither surname, so each was typed as written). No baptism of an Elizabeth Atwell at Putney from 1794 to 1800 (typed: Atwell); a search of Surrey gave only burials, deaths and marriages of other women, including a burial of an Elizabeth Atwell at Bermondsey in 1851 (born about 1800), which was not opened and is not joined to the tree. A marriage of a Joseph Atwell to an Elizabeth between 1808 and 1828 gave only the 1814 Dublin licence already logged.",
+      "tags": [
+        "cotton",
+        "lyon",
+        "atwell",
+        "findmypast",
+        "maternal-lines"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

@@ -515,6 +515,21 @@
 "slug": "richard-wakefield",
 "n": 2
 },
+"jane-atkinson-nee-creech": {
+"name": "Jane Atkinson, née Creech",
+"surname": "ATKINSON",
+"rows": [
+{
+"says": "died 16/08/1885 · parents: — · Samuel Creech",
+"source": "record · Queensland death index 1885/B/18064",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "jane-atkinson-nee-creech",
+"n": 1
+},
 "ann-saniger": {
 "name": "Ann Saniger",
 "surname": "SANIGER",
@@ -765,21 +780,6 @@
 "orphan": true,
 "slug": "thomas-saniger",
 "n": 4
-},
-"jane-atkinson-nee-creech": {
-"name": "Jane Atkinson, née Creech",
-"surname": "ATKINSON",
-"rows": [
-{
-"says": "died 16/08/1885 · parents: — · Samuel Creech",
-"source": "record · Queensland death index 1885/B/18064",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "jane-atkinson-nee-creech",
-"n": 1
 },
 "maria-atwell-nee-rossiter": {
 "name": "Maria Atwell, née Rossiter",
@@ -3908,9 +3908,9 @@
 }
 },
 "counts": {
-"named": 417,
-"withTreePage": 181,
+"named": 420,
+"withTreePage": 184,
 "ownPage": 237,
-"mentions": 867
+"mentions": 872
 }
 }
