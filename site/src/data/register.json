@@ -1,10 +1,10 @@
 {
-"entries": 1663,
+"entries": 1666,
 "distinct": 945,
-"records": 860,
+"records": 863,
 "tree": 803,
 "grafted": 98,
-"linked": 1626,
+"linked": 1629,
 "surnames": 371,
 "groups": [
 {
@@ -8291,6 +8291,55 @@
 ]
 },
 {
+"surname": "MULCAHY",
+"n": 6,
+"rows": [
+{
+"name": "Catherine Margaret Mulcahy",
+"says": "BAPTISED 9 JULY 1812 AT ST FINBARR'S (SOUTH), CORK CITY · written Catharine, father Thomas Mulcahy, mother Ellen Regan · the parents match the pair her death registration names, the year and the city match her page, so the entry is taken to be hers; the same register has an Eliza baptised on 4 September 1813 to a Thomas Mulcahy and an Ellen Roche, a different mother, so that child is not counted here",
+"source": "record · Ireland Roman Catholic Parish Baptisms (National Library of Ireland register, via Findmypast; an index transcript, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Thomas Mulcahy",
+"says": "NAMED AS FATHER IN THE BAPTISM OF CATHARINE MULCAHY, 9 JULY 1812, AT ST FINBARR'S (SOUTH), CORK CITY · the mother is Ellen Regan, as the daughter's death registration has it · the index gives no occupation, age or address, and the father's own birth year of 1780 is not tested by it",
+"source": "record · Ireland Roman Catholic Parish Baptisms (National Library of Ireland register, via Findmypast; an index transcript, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Catherine Margaret Mulcahy",
+"says": "1812–1858 · Housemaid · Cork, Cork City, Cork, Ireland",
+"source": "family tree · direct line",
+"link": "/people/catherine-margaret-mulcahy",
+"kind": "tree"
+},
+{
+"name": "Mathew Mulcahy",
+"says": "b. 1760",
+"source": "family tree · direct line",
+"link": "/people/mathew-mulcahy",
+"kind": "tree"
+},
+{
+"name": "Patrick Mulcahy",
+"says": "1803–1892 · Cork, County Cork, Ireland",
+"source": "family tree",
+"link": "/people/patrick-mulcahy",
+"kind": "tree",
+"relative": true
+},
+{
+"name": "Thomas Mulcahy",
+"says": "b. 1780",
+"source": "family tree · direct line",
+"link": "/people/thomas-mulcahy",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "ZU PFALZ",
 "n": 6,
 "rows": [
@@ -9107,41 +9156,6 @@
 "says": "Ireland",
 "source": "family tree · direct line",
 "link": "/people/william-matson",
-"kind": "tree"
-}
-]
-},
-{
-"surname": "MULCAHY",
-"n": 4,
-"rows": [
-{
-"name": "Catherine Margaret Mulcahy",
-"says": "1812–1858 · Housemaid · Cork, Cork City, Cork, Ireland",
-"source": "family tree · direct line",
-"link": "/people/catherine-margaret-mulcahy",
-"kind": "tree"
-},
-{
-"name": "Mathew Mulcahy",
-"says": "b. 1760",
-"source": "family tree · direct line",
-"link": "/people/mathew-mulcahy",
-"kind": "tree"
-},
-{
-"name": "Patrick Mulcahy",
-"says": "1803–1892 · Cork, County Cork, Ireland",
-"source": "family tree",
-"link": "/people/patrick-mulcahy",
-"kind": "tree",
-"relative": true
-},
-{
-"name": "Thomas Mulcahy",
-"says": "b. 1780",
-"source": "family tree · direct line",
-"link": "/people/thomas-mulcahy",
 "kind": "tree"
 }
 ]
@@ -10599,6 +10613,26 @@
 "link": "/people/george-henry-arthur-perina",
 "kind": "tree",
 "relative": true
+}
+]
+},
+{
+"surname": "REGAN",
+"n": 2,
+"rows": [
+{
+"name": "Ellen Regan",
+"says": "NAMED AS MOTHER IN THE BAPTISM OF CATHARINE MULCAHY, 9 JULY 1812, AT ST FINBARR'S (SOUTH), CORK CITY · written Ellen, mother's surname Regan, wife of Thomas Mulcahy · the index gives her no age or address",
+"source": "record · Ireland Roman Catholic Parish Baptisms (National Library of Ireland register, via Findmypast; an index transcript, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Ellen Regan",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/ellen-regan",
+"kind": "tree"
 }
 ]
 },
@@ -13238,19 +13272,6 @@
 "source": "record · Queensland death index 1898/B/30356",
 "link": "https://www.familyhistory.bdm.qld.gov.au/",
 "kind": "record"
-}
-]
-},
-{
-"surname": "REGAN",
-"n": 1,
-"rows": [
-{
-"name": "Ellen Regan",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/ellen-regan",
-"kind": "tree"
 }
 ]
 },
