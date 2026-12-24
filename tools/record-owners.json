@@ -151,7 +151,8 @@
     "default": null,
     "rules": [
       { "match": "BORN 1863 AT AYR", "slug": "francis-murdoch-1863" },
-      { "match": "26 MAY 1854", "slug": "francis-murdoch-1824" }
+      { "match": "26 MAY 1854", "slug": "francis-murdoch-1824" },
+      { "match": "THE 1861 CENSUS AT FORT STREET, AYR, THE HEAD", "slug": "francis-murdoch-1824" }
     ]
   },
   "john atwell": {

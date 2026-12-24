@@ -274,8 +274,13 @@ def stale_prose(pages, tr):
     return bad, len(live), n_needles
 
 
-# A person whose record line says the tree is wrong, left uncorrected ON PURPOSE. Name: reason. Empty today.
-UNRESOLVED = {}
+# A person whose record line says the tree is wrong, left uncorrected ON PURPOSE. Name: reason.
+UNRESOLVED = {
+    # The records disagree among themselves, so there is no one year to print: the 1861 census (Fort Street, Ayr) gives
+    # an age of 27 (about 1834), the 1851 census at Sorn a Francis Murdoch of 23 (about 1828) who is not joined to him,
+    # and the tree about 1824. The page keeps the tree's year, labelled as the tree's, until the baptism is read.
+    "Francis Murdoch": "the 1861 census age (about 1834) and the tree's year (about 1824) differ, and the 1851 Sorn Francis (about 1828) is not joined to him; no single year is settled",
+}
 TREE_CLAIM = re.compile(r"\bthe tree (?:says|puts|gives|said|has|had|wrote|dates|records|calls)\b([^;\u00b7\u2014]{0,100}?)(\b1[5-9]\d{2}\b)", re.I)
 
 
