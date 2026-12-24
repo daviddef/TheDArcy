@@ -10673,6 +10673,50 @@
         "findmypast",
         "maternal-lines"
       ]
+    },
+    {
+      "src": "Findmypast Limerick parish baptism index (signed in): the second Ann Kent baptism of 1805 at St Munchin",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The second of two 1805 baptisms of an Ann Kent at St Munchin, Limerick, left unopened in the earlier row",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (St Munchin, Limerick, 1805; second entry opened)",
+      "got": "**A second entry for an Ann Kent at St Munchin, dated 30 September 1805, father William, mother Mary** (the first is 30 August 1805, with the same parents). The index does not say whether the second is a repeat of the first or another child, so the page keeps the 30 August entry as the one it names and says the second exists.",
+      "tags": [
+        "kent",
+        "atkinson",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "ev": [
+        [
+          "/people/ann-kent/",
+          "Ann Kent"
+        ]
+      ],
+      "for": [
+        [
+          "/people/ann-kent/",
+          "Ann Kent"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast 1851 Scotland census (signed in): the Murdoch household at the Village, Sorn, with a widow Janet and her sons Adam and David",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The household at the Village, Sorn, of a widow named Janet Murdoch and her unmarried sons Adam and David, the Janet Nimmo family of the 1814 and 1817 baptisms",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1851 England, Wales & Scotland Census (Sorn, Kyle, enumeration district 4, schedule 10; three entries opened)",
+      "got": "**A third Murdoch household at Sorn in 1851.** Janet Murdoch, head, widow, 77, born Sorn (about 1774), lives at the Village with her sons Adam (37, unmarried, drainer, born Sorn) and David (34, unmarried, drainer, born Sorn); schedule 10. The sons' ages and birth place agree with the baptisms of Adam in 1814 and David in 1817 to a Francis Murdoch and Janet Nimmo, so this is probably that family with the father dead by 1851, but the return does not give her maiden name and the mother would have been about 40 at the births, so it is a likely match and not a proven one. The three Sorn households of the name in 1851 are therefore Francis of Stopends (a carrier, 54), the widow Janet at the Village, and Claud at Carleith Cottage. No page was changed.",
+      "tags": [
+        "murdoch",
+        "nimmo",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
