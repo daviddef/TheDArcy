@@ -1,10 +1,10 @@
 {
-"entries": 1666,
+"entries": 1670,
 "distinct": 945,
-"records": 863,
+"records": 867,
 "tree": 803,
 "grafted": 98,
-"linked": 1629,
+"linked": 1633,
 "surnames": 371,
 "groups": [
 {
@@ -5865,7 +5865,7 @@
 },
 {
 "surname": "MURDOCH",
-"n": 41,
+"n": 44,
 "rows": [
 {
 "name": "Annie Kathleen Murdoch",
@@ -5910,6 +5910,13 @@
 "kind": "record"
 },
 {
+"name": "Francis Murdoch",
+"says": "THE 1861 CENSUS AT FORT STREET, AYR, THE HEAD, 27 · LABOURER, born Sorn, Ayrshire, married, with his wife Marion (28, born Strathaven, Lanarkshire) and their son William (4, born St Quivox) and daughter Marion F (2, born Ayr) · schedule 11, enumeration district 13 · the wife, the son born at St Quivox in 1856 and the daughter born at Ayr in 1859 (each read on their own pages) settle the household as the tree's; the census gives his age as 27 (about 1834) and his birth place as Sorn, where the tree has about 1824 and 'of St Quivox', and the two are not reconciled here; a Francis Murdoch of Sorn born about 1828 is in the 1851 census as the son of a carrier of the same name (see the research log), which fits the birth place and the trade but is not joined to him here",
+"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
 "name": "George Murdoch",
 "says": "THE CIVIL BIRTH INDEX, 1868, AYR · father Francis Murdoch, mother Marion Watt, registered at Ayr",
 "source": "record · Scotland, Modern and Civil Births 1855-2019 (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
@@ -5948,6 +5955,13 @@
 "name": "Marion Fleming Murdoch",
 "says": "THE CIVIL BIRTH INDEX, 1859, AYR · father Francis Murdoch, mother Marion Watt, registered at Ayr · the tree's parents; the daughter bears the middle name Fleming that her brother William's 1918 death registration gives their mother",
 "source": "record · Scotland, Modern and Civil Births 1855-2019 (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Fleming Murdoch",
+"says": "THE 1861 CENSUS AT FORT STREET, AYR, THE DAUGHTER, WRITTEN MARION F, 2 · born Ayr, in the household of Francis Murdoch (27, labourer, born Sorn) and Marion (28, born Strathaven), with her brother William (4, born St Quivox) · the birth place and age agree with her birth at Ayr in 1859; the census abbreviates the middle name to F",
+"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
@@ -6004,6 +6018,13 @@
 "name": "William Murdoch",
 "says": "THE CIVIL BIRTH INDEX, 1856, ST QUIVOX AND NEWTON · father Francis Murdoch, mother Marion, her maiden name Watt, born at St Quivox and Newton, Ayrshire · it settles the parents the tree gives and the birth place the page prints; two other William Murdoch births in Ayrshire in 1856 (to a William and Euphemia Gray at Dundonald, and to a John and Agnes Drennan at Kilmarnock) are not his",
 "source": "record · Scotland, Modern and Civil Births 1855-2019 (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "William Murdoch",
+"says": "THE 1861 CENSUS AT FORT STREET, AYR, THE SON, 4 · born St Quivox, Ayrshire, in the household of Francis Murdoch (27, labourer, born Sorn) and Marion (28, born Strathaven), with his sister Marion F (2, born Ayr) · the birth place agrees with his birth at St Quivox in 1856, and an age of 4 at the census agrees with a birth in October 1856",
+"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
@@ -8340,6 +8361,54 @@
 ]
 },
 {
+"surname": "WATT",
+"n": 6,
+"rows": [
+{
+"name": "Marion Watt",
+"says": "HER MARRIAGE TO FRANCIS MURDOCH, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLINE · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Marion Watt, residing at Strathaven, and Francis Murdoch, residing at Mauchline, with banns on 6 May 1854 and the marriage on 26 May 1854; the index gives no ages or parents · read in the index transcript, not at the register",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "A MARION MURDOCH BORN AT STRATHAVEN IN 1861, AGED 28, AT FORT STREET, AYR · the 1861 census index has Marion Murdoch, wife, aged 28, born at Strathaven, Lanarkshire, living in Fort Street, Ayr, and recorded as a labourer’s wife · she fits the Marion Watt who lived at Strathaven in 1854 and married a labourer, but the transcript does not show her husband, so she is not counted as this woman; if she is, she was born about 1833, not in 1840 as this page has it, and was about twenty-one at the marriage · read in the index transcript, not at the census page",
+"source": "record · 1861 England, Wales & Scotland Census (Findmypast; Ayr, Ayrshire, Fort Street)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "THE 1861 CENSUS AT FORT STREET, AYR, AS MARION MURDOCH, 28 · a labourer's wife, born Strathaven, Lanarkshire, wife of Francis Murdoch (27, labourer, born Sorn), with their son William (4) and daughter Marion F (2) · the birth place agrees with the Strathaven the tree gives for the marriage (indexed at Avondale, the parish in which Strathaven stands); the age of 28 (about 1833) agrees with the doubt this page already holds about the tree's 1840 and not with it",
+"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Keith Watt",
+"says": "d. 1945",
+"source": "family tree",
+"link": "/people/keith-watt",
+"kind": "tree"
+},
+{
+"name": "Marion Watt",
+"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
+"source": "family tree · direct line",
+"link": "/people/marion-watt",
+"kind": "tree"
+},
+{
+"name": "William Watt",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/william-watt",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "ZU PFALZ",
 "n": 6,
 "rows": [
@@ -8830,47 +8899,6 @@
 "link": "/people/louise-von-der-pfalz",
 "kind": "tree",
 "relative": true
-}
-]
-},
-{
-"surname": "WATT",
-"n": 5,
-"rows": [
-{
-"name": "Marion Watt",
-"says": "HER MARRIAGE TO FRANCIS MURDOCH, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLINE · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Marion Watt, residing at Strathaven, and Francis Murdoch, residing at Mauchline, with banns on 6 May 1854 and the marriage on 26 May 1854; the index gives no ages or parents · read in the index transcript, not at the register",
-"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Marion Watt",
-"says": "A MARION MURDOCH BORN AT STRATHAVEN IN 1861, AGED 28, AT FORT STREET, AYR · the 1861 census index has Marion Murdoch, wife, aged 28, born at Strathaven, Lanarkshire, living in Fort Street, Ayr, and recorded as a labourer’s wife · she fits the Marion Watt who lived at Strathaven in 1854 and married a labourer, but the transcript does not show her husband, so she is not counted as this woman; if she is, she was born about 1833, not in 1840 as this page has it, and was about twenty-one at the marriage · read in the index transcript, not at the census page",
-"source": "record · 1861 England, Wales & Scotland Census (Findmypast; Ayr, Ayrshire, Fort Street)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Keith Watt",
-"says": "d. 1945",
-"source": "family tree",
-"link": "/people/keith-watt",
-"kind": "tree"
-},
-{
-"name": "Marion Watt",
-"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
-"source": "family tree · direct line",
-"link": "/people/marion-watt",
-"kind": "tree"
-},
-{
-"name": "William Watt",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/william-watt",
-"kind": "tree"
 }
 ]
 },
