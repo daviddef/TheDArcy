@@ -10386,6 +10386,38 @@
       ],
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast parish marriage and baptism indexes (signed in): the carrier Francis Murdoch of Mauchline and Sorn, 1796 to 1851",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The household of the Sorn Francis Murdoch born about 1828: his father, a carrier, and the father's marriage and a baptism at Mauchline",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Marriages & Banns 1561-1893 (Mauchline, 1821); Scotland, Parish Births & Baptisms 1564-1929 (Mauchline, 1822); 1851 England, Wales & Scotland Census (Sorn)",
+      "got": "**The Sorn Francis Murdoch of 1851 is the son of a carrier, Francis, and Jean Caldwell, who married at Mauchline in 1821.** The banns were read on 2 January and the marriage was on 2 February 1821 (Mauchline register, OPR 604/4, page 258): Francis Murdoch, residing Mossgul, and Jean Caldwell, residing Kilmains. Their son James was born on 3 January 1822 and baptised at Mauchline on 13 January 1822, the father a carrier and the mother written Jean Cardwell (page 16 of the same register). The 1851 head of Stopends, Sorn, is a carrier, Francis, aged 54, born Sorn about 1797, with a son Francis, 23, in the house. **What it does not show:** a baptism of the younger Francis. The Ayrshire index gives only two children to a father Francis and a Murdoch surname in 1817 to 1835 (a David in 1817, whose mother is not read here, and James in 1822), so the younger Francis, born about 1828, is not baptised in the Mauchline or Sorn entries the index holds. Nothing here joins him to the Mauchline marriage of 1854 or to the tree's Francis (about 1824). Nothing here ties Claud Murdoch and Janet Walker to this family either way. The tree's Francis and Claud are unchanged on every page.",
+      "tags": [
+        "murdoch",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast Irish Roman Catholic marriage index (signed in): a Hannah Scanlan marrying in Cork before 1846",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A marriage of a woman of the name Hannah Scanlan in Cork, between 1837 and 1849, as the wife of a man named O'Brien",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "pages": "Ireland Roman Catholic Parish Marriages, Cork, 1837 to 1849",
+      "got": "**No marriage of a Hannah Scanlan in the Cork Catholic index before 1849.** Terms typed: Hannah Scanlan, marriage 1843 with six years either way, location Cork. One entry came back, from 1849 at Aughadown, which is four years after the 1845 birth the tree's O'Brien daughter is given, so it cannot be the first marriage. The control: the same query returns that one Hannah Scanlan entry, and a search for the surname alone with the same years returns 48 Cork marriages, so the instrument sees the name. A Timothy O'Brien marriage at Charleville on 5 May 1842 was opened and is to a woman named Fisher, not Scanlan. Two other Timothy O'Brien marriages in Cork, both in 1846, were not opened. This says nothing about a marriage outside Cork, a marriage in a parish the index does not cover, or the Church of Ireland registers.",
+      "tags": [
+        "obrien",
+        "scanlan",
+        "findmypast",
+        "maternal-lines"
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
