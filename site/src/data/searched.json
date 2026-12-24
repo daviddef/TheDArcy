@@ -10370,6 +10370,22 @@
         "findmypast",
         "ayrshire"
       ]
+    },
+    {
+      "src": "Findmypast 1851 census (signed in): the Murdoch household at Stopends, Sorn, and a man of the same name born about 1828",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A man of the name Francis Murdoch, born about 1828, in the 1851 Sorn census, and the head of his household",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1851 England, Wales & Scotland Census (Sorn, Kyle, two returns opened); Scotland births and baptisms index (Sorn, 1824 to 1830)",
+      "got": "**The Francis Murdoch of Sorn, aged 23 in 1851, is not Claud Murdoch's son.** The 1851 return reads: Stopends, Sorn; son; unmarried; aged 23; born Sorn about 1828; agricultural labourer. The adjacent return (the next number) is the head of the same house: a man of the same name, married, aged 54, born Sorn about 1797, a carrier. Claud Murdoch, labourer, aged 50, is at Carleith Cottage, a different house, so the 1828 man is not in his household. He is probably the same man seen at North Logan, Sorn, aged 14, in 1841. The Sorn baptism index (1824 to 1830) holds no baptism for a Francis Murdoch; the control was the same query, which returns both census entries. **Not shown:** the transcripts do not list the rest of the household, and nothing here ties this man to the Mauchline marriage of 1854 or to the tree's Francis, born about 1824. The tree's Francis and Claud are unchanged on every page.",
+      "tags": [
+        "murdoch",
+        "findmypast",
+        "maternal-lines"
+      ],
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
