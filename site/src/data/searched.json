@@ -11040,6 +11040,37 @@
       "ctl": "named",
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast Staffordshire marriages, baptisms and burials (signed in): the William Sneyds of Madeley, 1762 to 1786",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The Madeley All Saints entries for William Sneyd as husband and father, 1762-1786, laid beside the baptism of Samuel Sneyd on 4 June 1781",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Staffordshire Marriages And Banns (Madeley All Saints, 1769 and 1779; both transcripts read); Staffordshire Burials (Madeley All Saints, 1780; the transcript read); Staffordshire Baptisms (Madeley All Saints, 1781 and 1784; both transcripts read)",
+      "got": "**More than one William Sneyd was marrying and having children at Madeley, which leaves the father of Samuel (baptised 4 June 1781) open.** The register entries read: William Sneyd to Mary Blackbourne, banns, 27 March 1769, both of Madeley (D3412/1/8, page 17; the pages already hold this one); William Sneyd to Ann Dissington of Eccleshall, 4 October 1779, at Madeley (D3412/1/8, page 33), which no page of the archive had; Ann Sneyd's burial, 25 June 1780, the transcript naming her father as William and her mother as Lydia (D3412/1/3); Samuel's baptism, 4 June 1781, father William and no mother in the transcript (D3412/1/3); and Lydia's baptism, 1 January 1784, father William and no mother. A third entry then fits the Lydia of the burial: a Lydia Sneyd, spouse William, was buried at Madeley on 10 November 1777 (D3412/1/3), so a William Sneyd with a wife Lydia, who died in 1777 and whose daughter Ann died in 1780, married Ann Dissington in October 1779; meanwhile the baptism of 1779 names a mother Mary, the weaver's wife of 1769. The mothers named at Madeley in those years are therefore Mary, Lydia and Ann, which reads as two men of the name William (one with Mary Blackbourne, one with Lydia and then Ann Dissington) more easily than one; the index lists no marriage of a William Sneyd to a Lydia and no burial of a Mary Sneyd between 1779 and 1800 that would be the weaver's wife. The thirteen baptisms 1769 to 1794 that the pages give to the one weaver (William, baptised 1742) may therefore belong to two men of the name, and Samuel of 1781 (twenty months after the October 1779 marriage) could be a son of either; the index alone cannot tell which. The printed register that the pages cite describes Samuel's father as a weaver, which fits both. What would settle it: the mother's name in the images of the 1781 and 1784 baptisms, the burial register of Madeley for 1780 to 1800 (a wife's burial), or a will. Samuel's 1851 return gives Madeley, Staffordshire, the same county as the baptism.",
+      "tags": [
+        "sneyd",
+        "findmypast"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast Somerset births, marriages and deaths (signed in): two Rossiter daughters of Long Ashton",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The later lives of Emma Rossiter (baptised 1836) and Charlotte Rossiter (baptised 1825), daughters of James Rossiter of Long Ashton",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "pages": "England & Wales Marriages, Deaths, and the Somerset 1841 to 1901 census indexes (the result lists read, no entry opened)",
+      "got": "**Neither can be told from the result list: the given names are too common among the Somerset Rossiters.** Emma Rossiter, born 1836: the list holds a dozen census and death entries for Emma Rossiters at Stoke Lane, Mells, Bath and Shepton Mallet, with marriages at Frome in 1855 and Keynsham in 1860, and nothing ties any of them to Long Ashton. Charlotte Rossiter, 1825: 1841 entries at Bridgwater and Taunton, a Bridgwater burial of 1853 and others, none placed at Long Ashton. Control: the same searches re-found Emma's 1836 baptism and 1851 Long Ashton census entry, and Charlotte's 1825 baptism. A marriage with a husband's name would be needed, or the 1861 and later returns for a household that names a Long Ashton birth.",
+      "tags": [
+        "rossiter",
+        "findmypast"
+      ],
+      "ctl": "named",
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
