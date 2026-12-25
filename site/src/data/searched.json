@@ -10857,6 +10857,64 @@
           "Gregory Haines Atwell"
         ]
       ]
+    },
+    {
+      "src": "Findmypast 1841 census and Surrey Marriages (signed in): the Atwell household at Wilmington Square, and a Wrecclesham marriage of 1859",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1841 census household in Clerkenwell of a Joseph Atwell born in Middlesex, and the 1859 Surrey marriage of a surgeon James Buckley Falcone Atwell, son of Joseph",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1841 England, Wales & Scotland Census (Clerkenwell, HO107/659, book 8, folio 7, page 7, schedule 1290; the household table read); Surrey Marriages (Wrecclesham, St Peter, 1859; the transcript read)",
+      "got": "**The 1841 household and the 1859 marriage both agree with the pages, and they settle James's year.** In 1841 at Wilmington Square: Joseph Atwell (55, born Middlesex), Elizabeth (45), Elizabeth Cath (20), John (15), William (15), James (7), Gregory (4) and two servants. James at 7 gives about 1834, agreeing with the Kennington baptism of 19 March 1834 and not with the 1832 on his page; Gregory at 4 gives 1837 and William at 15 gives 1826, both agreeing with their pages; adult ages in 1841 were rounded, so Joseph's 55 and Elizabeth's 45 do not settle the Teddington baptism of 1784 or Elizabeth's year. A John, also 15, is in the household. The marriage: James Buckley Falcone Atwell, surgeon, bachelor, 27, son of Joseph Atwell, gentleman, married Harriett Andrews (19, daughter of Frederick Andrews) by licence on 15 September 1859 at Wrecclesham, St Peter, Surrey (Surrey History Centre WREC/2/1, page 58). He died in December 1860 at Lympstone. The marriage age of 27 gives 1832, the same as the death notice's 27 and his page, against 1834 from the baptism and the 1841 census. Index entries of 1859 at Farnham and Haslemere were not opened.",
+      "tags": [
+        "atwell",
+        "findmypast",
+        "census"
+      ],
+      "ev": [
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ],
+        [
+          "/people/elizabeth-atwell/",
+          "Elizabeth Atwell"
+        ],
+        [
+          "/people/william-atwell-1826/",
+          "William Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ],
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ],
+        [
+          "/people/elizabeth-atwell/",
+          "Elizabeth Atwell"
+        ],
+        [
+          "/people/william-atwell-1826/",
+          "William Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ],
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
