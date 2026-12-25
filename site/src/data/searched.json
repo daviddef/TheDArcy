@@ -11334,6 +11334,39 @@
           "Marion Fleming"
         ]
       ]
+    },
+    {
+      "src": "Findmypast Lanarkshire baptisms (signed in): the children of William Watt and Marion Fleming at Avondale, and the baptism of Marion Watt of Strathaven",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The baptism of a daughter of William Watt, weaver, and Marion Fleming at Avondale in 1825, and a search for Marion Watt's own baptism about 1833",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Births & Baptisms 1564-1929 (Avondale, 1825; the transcript read, the 1815 and 1817 entries listed and not opened; a baptism of 1836 at Avondale and one of 1833 at Glasgow opened and set aside); result lists for Watt with a father William in Lanarkshire in 1831 to 1835 (read)",
+      "got": "**The couple had children at Avondale, and the father was a weaver.** The index lists three baptisms at Avondale with a father William Watt and a mother Marion Fleming: John (1815), Jean (1817) and Anne (14 March 1825, OPR 221/4, page 175; the father a weaver, the residence Strowan). The weaver is the \"late weaver, North Town End\" of the burial of 1851, so the marriage of 1815 and the burial are one couple, and they are of Avondale, the parish of Strathaven. A baptism for a Marion Watt born about 1833 to them was not found: the Avondale list for Marion, Mary and Maria Watt holds only a Mary of 1836 (parents John Watt and Sara Currie), and the Lanarkshire list for a father William in 1831 to 1835 holds no Marion; a Marion Watt baptised in 1833 at Glasgow is the daughter of a James and a Mary (McLea). The gap between Anne in 1825 and a daughter of 1833 is eight years, so a baptism may be unindexed, written with another spelling, or not theirs. So the couple are the names this archive gives as her parents, with a trade and a place, and nothing in a record names Marion. Two lines added (William Watt and Marion Fleming); Marion Watt's page is unchanged. Not done: the marriages of the daughters of Francis Murdoch (the narrow marriage searches returned nothing and the broad ones only unrelated Marions) and the later life of Frances Murdoch the engineer (the 1891 and 1901 lists hold no entry for him; the Francis born 1865 at Wallsend in Salford in 1901 is another man).",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ],
+      "for": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

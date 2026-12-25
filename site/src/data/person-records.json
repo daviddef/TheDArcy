@@ -4367,50 +4367,6 @@
 }
 ]
 },
-"jean-ward": {
-"name": "Jean Ward",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "buried as Jane D'Arcy, Chatham, 21 March 1823, entry 791 · AGE 66 · abode Chatham",
-"source": "FreeREG, Chatham St Mary the Virgin",
-"link": "https://www.freereg.org.uk/"
-},
-{
-"says": "married ROBERT D'ARCY at Portsea St Mary, 21 June 1779",
-"source": "Hampshire Marriages / Baptisms, Hampshire Genealogical Society (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-},
-{
-"says": "baptised at SOUTH LEITH, MIDLOTHIAN, 19 JULY 1754 · father JOSEPH WARD, mother MARTHA GARDEN — the parish this archive had repeatedly reported as untranscribed",
-"source": "Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-},
-{
-"says": "death notice · “At Chatham, MRS. D'ARCY, THE WIFE OF MAJOR-GEN. D'ARCY, OF THE ROYAL ENGINEERS”",
-"source": "Hampshire Chronicle, 24 March 1823, p.3",
-"link": "https://www.findmypast.co.uk/"
-}
-]
-},
-"joseph-ward": {
-"name": "Joseph Ward",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "of South Leith, Midlothian · father of Jean, baptised there 19 July 1754 — and the man her eldest son was named for",
-"source": "Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-},
-{
-"says": "married MARTH[A] GAIRDEN at SOUTH LEITH, 27 OCTOBER 1747 · her father WILLIAM GAIRDEN — seven years before their daughter Jean was christened in the same parish",
-"source": "Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-}
-]
-},
 "marion-watt": {
 "name": "Marion Watt",
 "shared": false,
@@ -4457,6 +4413,55 @@
 "says": "THE MARRIAGE OF WILLIAM WATT AND MARION FLEMING, 21 APRIL 1815, AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/2, item 2, page 199) has William Watt and Marion Fleming married there on 21 April 1815; Avondale is the parish in which Strathaven stands · the index gives no ages, parents or residences and names no child, so it does not join the pair to the Marion Watt of Strathaven who married Francis Murdoch; the names are those this archive gives as her parents, and her daughter Marion Fleming Murdoch bears the middle name Fleming",
 "source": "Scotland, Parish Marriages & Banns 1561-1893 (via FindMyPast; an index entry, the register not seen)",
 "link": "https://www.findmypast.com/"
+},
+{
+"says": "A DAUGHTER, ANNE, BAPTISED 14 MARCH 1825 AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/4, page 175) has Anne, daughter of William Watt, weaver, and Marion Fleming, residing at Strowan; the index lists two older children under the same parents, John (1815) and Jean (1817), which were not opened · the trade is that of the “late weaver” of the 1851 burial, which fits the couple of the marriage of 1815; none of these records names a Marion born about 1833, so they are not joined to Marion Watt of Strathaven",
+"source": "Scotland, Parish Births & Baptisms 1564-1929 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+}
+]
+},
+"jean-ward": {
+"name": "Jean Ward",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "buried as Jane D'Arcy, Chatham, 21 March 1823, entry 791 · AGE 66 · abode Chatham",
+"source": "FreeREG, Chatham St Mary the Virgin",
+"link": "https://www.freereg.org.uk/"
+},
+{
+"says": "married ROBERT D'ARCY at Portsea St Mary, 21 June 1779",
+"source": "Hampshire Marriages / Baptisms, Hampshire Genealogical Society (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "baptised at SOUTH LEITH, MIDLOTHIAN, 19 JULY 1754 · father JOSEPH WARD, mother MARTHA GARDEN — the parish this archive had repeatedly reported as untranscribed",
+"source": "Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "death notice · “At Chatham, MRS. D'ARCY, THE WIFE OF MAJOR-GEN. D'ARCY, OF THE ROYAL ENGINEERS”",
+"source": "Hampshire Chronicle, 24 March 1823, p.3",
+"link": "https://www.findmypast.co.uk/"
+}
+]
+},
+"joseph-ward": {
+"name": "Joseph Ward",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "of South Leith, Midlothian · father of Jean, baptised there 19 July 1754 — and the man her eldest son was named for",
+"source": "Scotland, Parish Births & Baptisms 1564-1929, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "married MARTH[A] GAIRDEN at SOUTH LEITH, 27 OCTOBER 1747 · her father WILLIAM GAIRDEN — seven years before their daughter Jean was christened in the same parish",
+"source": "Scotland, Parish Marriages & Banns 1561-1893, South Leith (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
 }
 ]
 },
@@ -4591,6 +4596,28 @@
 }
 ]
 },
+"marion-fleming": {
+"name": "Marion Fleming",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "THE MARRIAGE OF WILLIAM WATT AND MARION FLEMING, 21 APRIL 1815, AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/2, item 2, page 199) has William Watt and Marion Fleming married there on 21 April 1815; Avondale is the parish in which Strathaven stands · the index gives no ages, parents or residences and names no child, so it does not join the pair to the Marion Watt of Strathaven who married Francis Murdoch; the names are those this archive gives as her parents, and her daughter Marion Fleming Murdoch bears the middle name Fleming",
+"source": "Scotland, Parish Marriages & Banns 1561-1893 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE BURIAL OF MARION (FLEMING) WATT, 31 MAY 1851, AT AVONDALE · the Lanarkshire Family History Society index notes her as the widow of William Watt, late weaver, North Town End; it gives no age and names no child · it fits the Marion Fleming of the marriage of 1815 by her maiden name and her husband's, but no record read here names a daughter, so the pair are not yet joined to Marion Watt of Strathaven",
+"source": "Scotland, Parish Deaths & Burials 1564-2017 (Lanarkshire Family History Society, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "A DAUGHTER, ANNE, BAPTISED 14 MARCH 1825 AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/4, page 175) has Anne, daughter of William Watt, weaver, and Marion Fleming, residing at Strowan; the index lists two older children under the same parents, John (1815) and Jean (1817), which were not opened · the trade is that of the “late weaver” of the 1851 burial, which fits the couple of the marriage of 1815; none of these records names a Marion born about 1833, so they are not joined to Marion Watt of Strathaven",
+"source": "Scotland, Parish Births & Baptisms 1564-1929 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+}
+]
+},
 "eliza-keeling": {
 "name": "Eliza Keeling",
 "shared": false,
@@ -4623,23 +4650,6 @@
 {
 "says": "A MARRIAGE TO MARY ABBOTT, 1860, IN THE CASTLEBLAYNEY DISTRICT · the Irish Marriages 1845-1958 index has William Matson and Mary Abbott (the index’s spelling) in the Castleblayney registration district, County Monaghan, in 1860 (volume 3, page 359) · the index gives no day, age, parents or townland; it falls two years before the birth at Cornacrieve of Catherine Jane Matson on this archive’s pages, and a William Matson also married at Letterkenny in 1854, who is not counted · read in the index transcript, not at the register",
 "source": "Irish Marriages 1845-1958 (Findmypast; index © FamilySearch)",
-"link": "https://www.findmypast.com/"
-}
-]
-},
-"marion-fleming": {
-"name": "Marion Fleming",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "THE MARRIAGE OF WILLIAM WATT AND MARION FLEMING, 21 APRIL 1815, AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/2, item 2, page 199) has William Watt and Marion Fleming married there on 21 April 1815; Avondale is the parish in which Strathaven stands · the index gives no ages, parents or residences and names no child, so it does not join the pair to the Marion Watt of Strathaven who married Francis Murdoch; the names are those this archive gives as her parents, and her daughter Marion Fleming Murdoch bears the middle name Fleming",
-"source": "Scotland, Parish Marriages & Banns 1561-1893 (via FindMyPast; an index entry, the register not seen)",
-"link": "https://www.findmypast.com/"
-},
-{
-"says": "THE BURIAL OF MARION (FLEMING) WATT, 31 MAY 1851, AT AVONDALE · the Lanarkshire Family History Society index notes her as the widow of William Watt, late weaver, North Town End; it gives no age and names no child · it fits the Marion Fleming of the marriage of 1815 by her maiden name and her husband's, but no record read here names a daughter, so the pair are not yet joined to Marion Watt of Strathaven",
-"source": "Scotland, Parish Deaths & Burials 1564-2017 (Lanarkshire Family History Society, via FindMyPast; an index entry, the register not seen)",
 "link": "https://www.findmypast.com/"
 }
 ]
