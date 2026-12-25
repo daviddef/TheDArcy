@@ -165,7 +165,8 @@
   "william atwell": {
     "_why": "TWO men of the name in the tree: 1826 (a son of Joseph and Elizabeth Atwell) and 1864. The 1851 Clerkenwell household of Joseph and Elizabeth is the 1826 man's.",
     "rules": [
-      { "match": "THE 1851 CENSUS AT WILMINGTON SQUARE", "slug": "william-atwell-1826" }
+      { "match": "THE 1851 CENSUS AT WILMINGTON SQUARE", "slug": "william-atwell-1826" },
+      { "match": "THE 1841 CENSUS AT WILMINGTON SQUARE", "slug": "william-atwell-1826" }
     ]
   },
   "richard atkinson": {
