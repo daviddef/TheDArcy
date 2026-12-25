@@ -11139,6 +11139,38 @@
           "Elizabeth Margaret Oliver"
         ]
       ]
+    },
+    {
+      "src": "Findmypast Shropshire marriages and burials (signed in): the parents of Elizabeth Oliver of Oswestry",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A marriage for the David Oliver and Mary who baptised Elizabeth at Oswestry on 19 May 1782, and a burial for David",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Shropshire Marriages (Llanyblodwell, 1772; the transcript read); England Deaths & Burials 1538-1991 (Oswestry, 1808; the transcript read)",
+      "got": "**A candidate marriage for her parents.** David Oliver, residing at Oswestry, married Mary Owens of Llanyblodwell on 12 June 1772 at Llanyblodwell (Shropshire Archives P167/A/3/1, page 29). The names and Oswestry fit the parents named in Elizabeth's baptism of 1782 (David and Mary, P214/A/2/1), and the date leaves ten years for the children, but the transcript gives no ages or parents and the Oswestry registers hold other Davids (baptised 1764 and 1789, not opened), so it is a candidate, not proved. A David Oliver was buried at Oswestry on 21 June 1808 (an index entry with no age or parents; it may be the father, or one of the other Davids). The Wales probate index also lists a David Oliver in 1777 and 1787 (not opened). No page was changed: the parents have no pages here.",
+      "tags": [
+        "oliver",
+        "sneyd",
+        "findmypast"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast Scottish records (signed in): the death of Francis Murdoch of Ayr in 1909, and two other Francis Murdochs of Sorn",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A death entry for the Francis Murdoch born about 1834 at Sorn who is retired at Ayr in 1901, and the households of two other Sorn Francis Murdochs",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "pages": "The result lists for Francis Murdoch with a death year of 1909 (read; none opened); the 1841 and 1851 Sorn Francis Murdoch entries for children born 1839 and 1840 (both households read)",
+      "got": "**No 1909 death for him in the first results, and neither of the other Sorn Francis Murdochs is his.** The death-year filter does not isolate a Scottish death: a query on the name and 1909 returns 420 results, mostly baptisms and marriages, with a Salisbury (North Carolina) grave of 1909 the only entry with that year, so a death age is not available from this list. Control: the same name search re-found the 1891 (Newton on Ayr) and 1901 (Ayr) census entries. The two other Sorn Francis Murdochs: the child of 2 in 1841 is the son of a William and Jannet Murdoch at Catrine Mill Street (with Elizabeth, Marrion, Hugh, Margaret, Robert and James), and the Francis of 11 in 1851 is the son of a Janet Murdoch at Cowan Place, Catrine, born Catrine; neither household has a Claud, and neither is the Francis of the 1841 Stepends household. A Francis Murdoch of 60 York Lane, Newton, appears in the Ayr Observer of 29 April 1881 (an agricultural-association award list); Newton is where the 1891 return puts the man, but nothing there ties them.",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ctl": "named",
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
