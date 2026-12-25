@@ -29,7 +29,12 @@ import EraNote from "@daviddef/archive-kit/components/EraNote.astro";
 import FamilyLinkNotes from "../../components/FamilyLinkNotes.astro";
 import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
-import { familyOf, famNode, storyOf, hasStory, chaptersOf, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
+import { familyOf, famNode, storyOf, hasStory, chaptersOf, eventsAroundStops, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
+import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
+import atlasSlice from "../../../../data/tree-page/atlas-data.json";
+import atlasEvents from "../../data/atlas-events.json";
+import snapshots from "../../data/snapshots.json";
 import { TREE_BY } from "../../lib/storyTree.js";
 import rootsLinks from "../../../public/roots-links.json";
 /* "On our direct line · generation n": the kit's band, for the people of src/data/direct-line.json (made from the story) and nobody else */
@@ -352,6 +357,28 @@ if (FAM && FAM.spouses.some((n) => !n.unknown)) {
   STORY.splice(at < 0 ? STORY.length : at, 0, stop);
 }
 const STORYMODE = !alive && !dup && hasStory(STORY);
+
+/* WHAT WAS HAPPENING AROUND THEM (kit #world, standard of 25 December 2026): the Record Atlas's mass-death events at the places this person is DATED at,
+   in the years the record can place them there. The tree dates two things: a birth (and its place) and a death (and its place). So the stops are the birthplace
+   (reached at the birth year) and, where it differs, the place of death, whose arrival year is not recorded: the Kit then marks what begins after the birth year
+   «may overlap». With no birth year nothing is claimed; with a birth year and no death year the window is the birth year alone, never «to today». Never for a
+   living person, and never for a copy page. */
+const _stopName = (pl) => String(pl || "").replace(/^\s*\(about\)\s*/i, "").split(",")[0].trim();
+const WORLD = (() => {
+  if (alive || dup || !STORYMODE) return [];
+  const born = parseInt(bY, 10) || null, died = parseInt(yr(val("died", p.died)), 10) || null;
+  const bp = _stopName(bornPlace), dp = _stopName(diedPlace);
+  if (bp && born) {
+    const stops = [{ name: bp, from: null }];
+    if (dp && dp !== bp && died) stops.push({ name: dp, from: null });
+    return eventsAroundStops(stops, born, died || born, atlasSlice, atlasEvents);
+  }
+  if (dp && died) return eventsAroundStops([{ name: dp, from: null }], died, died, atlasSlice, atlasEvents);
+  return [];
+})();
+/* THE PAGES KEPT FOR THIS PERSON (data/snapshots.json: bySlug -> ids -> rows). D'Arcy holds none today, so nothing is drawn; the section is wired so the
+   first kept page appears without another change. Never for a living person. */
+const SNAPS = alive || dup ? [] : (snapshots.bySlug[p.slug] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean);
 const rootsId = String(p.id).replace(/@/g, "");
 const inRoots = STORYMODE && (rootsLinks.people || []).includes(rootsId);
 const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -461,6 +488,7 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
               directLine={directLine} storyHref={u("/story/")} stubNote="the family tree">
 
     {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={mdPlain} gradeSay={GRADE_SAY} u={u} /></Fragment>}
+    {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
     {inRoots && <Fragment slot="where"><PersonRootsViews pid={rootsId} u={u} /></Fragment>}
 
     {/* THE CHART'S OWN NOTES: what the marks mean here, the two rejected grafts, and the same name twice in one row */}
@@ -626,6 +654,13 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
           <figcaption class="cap" style="margin-top:.6rem">{portrait.cap}
             {portrait.note && <> <strong>{portrait.note}</strong></>}</figcaption>
         </figure>
+      </Fragment>
+    )}
+
+    {SNAPS.length > 0 && (
+      <Fragment slot="media">
+        <p class="dek">{SNAPS.length === 1 ? "The page kept for this person" : `${SNAPS.length} pages kept for this person`}, as it was read, with the film and where it is. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
+        {SNAPS.map((s) => <Snapshot s={s} compact u={u} />)}
       </Fragment>
     )}
 
