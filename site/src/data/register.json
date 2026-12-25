@@ -1,10 +1,10 @@
 {
-"entries": 1692,
+"entries": 1693,
 "distinct": 945,
-"records": 889,
+"records": 890,
 "tree": 803,
 "grafted": 98,
-"linked": 1655,
+"linked": 1656,
 "surnames": 371,
 "groups": [
 {
@@ -7071,7 +7071,7 @@
 },
 {
 "surname": "ROSSITER",
-"n": 16,
+"n": 17,
 "rows": [
 {
 "name": "Aaron Rossiter",
@@ -7098,6 +7098,13 @@
 "name": "Emma Rossiter",
 "says": "BAPTISED 21 FEBRUARY 1836 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the page dates her birth to 1836 only",
 "source": "record · England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "James Rossiter",
+"says": "THE 1881 CENSUS AT ARCHGROVE, LONG ASHTON, THE HEAD, 87 · a widower, formerly a gardener, born Aller, Somerset, with his daughter Sarah Stephens (60, a widowed laundress born Long Ashton) and two boarders · RG11/2459, folio 44, page 7, schedule 300 · the age gives 1794 and the birth place is this page's Aller, so it is the man the page describes",
+"source": "record · 1881 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
