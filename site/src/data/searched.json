@@ -11236,6 +11236,104 @@
       "ctl": "named",
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast Scottish census (signed in): the household of Francis Murdoch at Newton on Ayr in 1881, written Frances",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1881 census household of the Francis Murdoch born about 1834 at Sorn, found under the spelling Frances; it corrects the 1881 nil of the 24 December rows",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1881 England, Wales & Scotland Census (60 York Street Lane, Newton on Ayr; the household read)",
+      "got": "**The 1881 return is in the index, and an earlier nil of this archive was wrong.** The row of the same week that said no 1881 census entry could be found for Francis Murdoch typed the name Francis; the transcript writes the head and his son Frances, and a list read as \"Francis\" does not show it. At 60 York Street Lane, Newton on Ayr: Frances Murdoch, 47, general labourer, born Sorn, with his wife Marion Watt Murdoch (48, born Lanarkshire) and the children Marion (21, dressmaker), James (19, millwright), Frances (17, engineer (fitter)) and Janet (14, scholar), all born Ayr. The address is the one the Ayr Observer of April 1881 prints for a Francis Murdoch (60 York Lane, Newton). They are the Murdochs of the 1861 and 1891 returns: the wife's name and birth place, and the four children's names, ages and Ayr births, agree. The 1881 return names no parents of his own, so Claud or the carrier Francis of Stepends is not decided. The Janet of 14 (about 1867) is the Janet of the civil birth of 1867, not the Janet W of 1891 (21, about 1870), who may be the Jeanie of 1870. Six lines were added to the pages (the head, his wife, and four of the children). The spelling Frances was added to the Atlas given-name catalogue locally as a case-by-case form (not published).",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ],
+        [
+          "/people/marion-fleming-murdoch/",
+          "Marion Fleming Murdoch"
+        ],
+        [
+          "/people/james-murdoch/",
+          "James Murdoch"
+        ],
+        [
+          "/people/francis-murdoch-1863/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/janet-murdoch/",
+          "Janet Murdoch"
+        ]
+      ],
+      "for": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ],
+        [
+          "/people/marion-fleming-murdoch/",
+          "Marion Fleming Murdoch"
+        ],
+        [
+          "/people/james-murdoch/",
+          "James Murdoch"
+        ],
+        [
+          "/people/francis-murdoch-1863/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/janet-murdoch/",
+          "Janet Murdoch"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast Lanarkshire marriages and burials (signed in): William Watt and Marion Fleming at Avondale, for the parents of Marion Watt of Strathaven",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A marriage at Avondale in 1815 and a burial in 1851 for a William Watt and a Marion Fleming",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Marriages & Banns 1561-1893 (Avondale, 1815; the transcript read); Scotland, Parish Deaths & Burials 1564-2017 (Avondale, 1851; the transcript read); the 1854 Lanarkshire banns entry for Marion Watt and Francis Murdoch (read)",
+      "got": "**The names the archive gives as Marion Watt's parents are in the Avondale register.** William Watt and Marion Fleming married at Avondale on 21 April 1815 (OPR 221/2, item 2, page 199; Avondale is the parish in which Strathaven stands), and a Marion (Fleming) Watt, widow of William Watt, late weaver, North Town End, was buried at Avondale on 31 May 1851 (Lanarkshire Family History Society index; no age, no child named). Marion Watt of the 1854 banns lived at Strathaven, and the Lanarkshire index lists the same 6 May 1854 banns as the Mauchline entry already on her page. Neither record names a daughter, so they are a candidate pair and no more: a baptism naming William and Marion for a Marion born about 1833 was not found (the Marion Watt baptised in 1833 at Glasgow, daughter of James and Mary, is another family). Her daughter Marion Fleming Murdoch bears the middle name. Two lines were added, to William Watt and Marion Fleming; the Marion Watt page is unchanged.",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ],
+      "for": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
