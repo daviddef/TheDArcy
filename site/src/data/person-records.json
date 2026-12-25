@@ -3833,6 +3833,11 @@
 "says": "THE 1901 CENSUS AT 4 ELMBANK STREET, AYR, THE HEAD, 67 · retired, born Sorn, Ayrshire, married, with his wife Marion Watt (68, born Strathaven, Lanarkshire) and a granddaughter Janet M W W Fraser (6, born Ayr) · the wife's name and birth place are those of the Fort Street household of 1861, so it is the same man; the age gives about 1834, as the 1861 return does, and not the earlier year this page has",
 "source": "1901 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1891 CENSUS AT 6 ELMBANK ROAD, NEWTON ON AYR, THE HEAD, 57 · a stevedore, born Sorn, Ayrshire, married, with his wife Marion (57, born Strathaven, Lanarkshire) and their daughters Marion F (25, born Ayr) and Janet W (21, born Ayr) · the wife's name and birth place are those of the 1861 and 1901 returns, and his age gives about 1834, as they do",
+"source": "1891 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
 }
 ],
 "settled": true
@@ -4381,28 +4386,6 @@
 }
 ]
 },
-"mary-blackbourne": {
-"name": "Mary Blackbourne",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "married William Sneyd, weaver · Madeley All Saints, 27 March 1769",
-"source": "FreeREG, Madeley All Saints parish register",
-"link": "https://www.freereg.org.uk/"
-},
-{
-"says": "HER BAPTISM, 18 SEPTEMBER 1748, AT MADELEY · the England Births and Baptisms index has Mary, daughter of Samuel Blackbourne, baptised at Madeley, Staffordshire, on 18 September 1748; the mother is not named · the date, place and father agree with this page’s birth of 18 September 1748 and its father Samuel Blackbourne; read in the index transcript, not at the register image",
-"source": "England Births and Baptisms 1538-1975 (Findmypast; index © IRI, used by permission of FamilySearch)",
-"link": "https://www.findmypast.com/"
-},
-{
-"says": "HER MARRIAGE TO WILLIAM SNEYD, 27 MARCH 1769, AT MADELEY · the England Marriages 1538-1973 index and the Staffordshire Marriages and Banns index have Mary Blackbourne and William Sneyd marrying at Madeley (All Saints) on 27 March 1769; the index gives no ages or residences · read in the index transcripts, not at the register image",
-"source": "England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch); Staffordshire Marriages and Banns (Findmypast)",
-"link": "https://www.findmypast.com/"
-}
-]
-},
 "marion-watt": {
 "name": "Marion Watt",
 "shared": false,
@@ -4426,6 +4409,33 @@
 {
 "says": "THE 1901 CENSUS AT 4 ELMBANK STREET, AYR, THE WIFE, 68 · born Strathaven, Lanarkshire (about 1833, where this page has 1840), married to Francis Murdoch, retired, born Sorn, with a granddaughter Janet M W W Fraser (6, born Ayr)",
 "source": "1901 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1891 CENSUS AT 6 ELMBANK ROAD, NEWTON ON AYR, THE WIFE, 57 · born Strathaven, Lanarkshire (about 1834, where this page has 1840), married to Francis Murdoch, a stevedore, born Sorn, with their daughters Marion F (25) and Janet W (21), both born Ayr",
+"source": "1891 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+}
+]
+},
+"mary-blackbourne": {
+"name": "Mary Blackbourne",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "married William Sneyd, weaver · Madeley All Saints, 27 March 1769",
+"source": "FreeREG, Madeley All Saints parish register",
+"link": "https://www.freereg.org.uk/"
+},
+{
+"says": "HER BAPTISM, 18 SEPTEMBER 1748, AT MADELEY · the England Births and Baptisms index has Mary, daughter of Samuel Blackbourne, baptised at Madeley, Staffordshire, on 18 September 1748; the mother is not named · the date, place and father agree with this page’s birth of 18 September 1748 and its father Samuel Blackbourne; read in the index transcript, not at the register image",
+"source": "England Births and Baptisms 1538-1975 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "HER MARRIAGE TO WILLIAM SNEYD, 27 MARCH 1769, AT MADELEY · the England Marriages 1538-1973 index and the Staffordshire Marriages and Banns index have Mary Blackbourne and William Sneyd marrying at Madeley (All Saints) on 27 March 1769; the index gives no ages or residences · read in the index transcripts, not at the register image",
+"source": "England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch); Staffordshire Marriages and Banns (Findmypast)",
 "link": "https://www.findmypast.com/"
 }
 ]

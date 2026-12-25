@@ -11171,6 +11171,71 @@
       "ctl": "named",
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast Scottish censuses and civil births (signed in): Francis Murdoch of Ayr in 1891, and the household of 1861",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1891 census household of the Francis Murdoch born about 1834 at Sorn, and a second look at his 1861 household",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1861 England, Wales & Scotland Census (Fort Street, Ayr; the household read); 1891 England, Wales & Scotland Census (Newton on Ayr; the household read); Scotland, Modern And Civil Births 1855-2019 (1856, St Quivox and Newton; the transcript read)",
+      "got": "**The 1891 return is found and agrees with 1861 and 1901.** At 6 Elmbank Road, Newton on Ayr, Francis Murdoch, 57, stevedore, born Sorn, with his wife Marion (57, born Strathaven) and their daughters Marion F (25) and Janet W (21), both born Ayr. The wife's name and birth place, and the age (about 1834), are those of the 1861 household (Fort Street: Francis 27, labourer, Marion 28, William 4 born St Quivox, Marion F 2) and the 1901 one, so the three returns are one man. The civil birth of 1856 at St Quivox and Newton names the parents Francis Murdoch and Marion Watt, as the page has it. Nothing here names his own parents, so it does not decide between Claud Murdoch and the carrier Francis Murdoch of Stepends; the 1841 and 1851 entries are still read from age and Sorn alone. Two lines were added to the pages (1891, Francis and Marion Watt).",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ]
+      ],
+      "for": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ],
+        [
+          "/people/marion-watt/",
+          "Marion Watt"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast Shropshire burials and Welsh probate (signed in): Oswestry Marys and Davids Oliver, for the parents of Elizabeth Oliver",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "Burials of a Mary Oliver at Oswestry and the two David Oliver entries in the Wales probate index",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Shropshire Burials (Oswestry St Oswald's, 1818 and 1827; both transcripts read); Wales Probate Records 1544-1858 (David Oliver, 1777 and 1787; both transcripts read)",
+      "got": "**Nothing that settles her parents.** Two women named Mary Oliver were buried at Oswestry (St Oswald's): one on 19 April 1818 aged 64 (born about 1754) and one on 6 February 1827 aged 75 (born about 1752). Mary Owens, who married David Oliver in 1772, would be of that age, but neither entry names a husband or a parent, so neither can be called her. The two Wales probate entries are not wills of a David Oliver: in 1777 a David Oliver of Oswestry is a secondary name in the will of Benjamin Chipp (the St Asaph consistory court), and in 1787 a David Oliver is a debtor named in the will of John Davies. The first shows a David Oliver living at Oswestry in 1777, five years before the baptism of 1782, which the candidate marriage allows but does not prove. No page was changed.",
+      "tags": [
+        "oliver",
+        "sneyd",
+        "findmypast"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast Scottish census indexes (signed in): Francis Murdoch of Newton on Ayr in 1881",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1881 census household of the Francis Murdoch born about 1834 at Sorn",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "pages": "Result lists for Francis Murdoch, born 1831 to 1837, with an event year of 1881 and with Ayr as the place (both read; none opened)",
+      "got": "**No 1881 Scottish census entry in the Findmypast index for this name.** With the event year 1881 the lists hold directories, the Scottish Post Office directory images for Ayr, an Army list and Court records, and no census transcript; the Ayr place search (41 results) holds the censuses of 1841, 1851, 1861, 1891 and 1901 and none of 1881. The 1881 Scottish census is not among Findmypast's Scottish record sets as searched here, so the household of 1881 is not available from this site. Control: the same name and place search re-found the 1861, 1891 and 1901 households. The Ayr directory of 1881 is listed as an image browse and was not opened.",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ctl": "named",
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

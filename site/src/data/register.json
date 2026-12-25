@@ -1,10 +1,10 @@
 {
-"entries": 1705,
+"entries": 1707,
 "distinct": 945,
-"records": 902,
+"records": 904,
 "tree": 803,
 "grafted": 98,
-"linked": 1668,
+"linked": 1670,
 "surnames": 371,
 "groups": [
 {
@@ -5991,7 +5991,7 @@
 },
 {
 "surname": "MURDOCH",
-"n": 47,
+"n": 48,
 "rows": [
 {
 "name": "Annie Kathleen Murdoch",
@@ -6060,6 +6060,13 @@
 "name": "Francis Murdoch",
 "says": "THE 1901 CENSUS AT 4 ELMBANK STREET, AYR, THE HEAD, 67 · retired, born Sorn, Ayrshire, married, with his wife Marion Watt (68, born Strathaven, Lanarkshire) and a granddaughter Janet M W W Fraser (6, born Ayr) · the wife's name and birth place are those of the Fort Street household of 1861, so it is the same man; the age gives about 1834, as the 1861 return does, and not the earlier year this page has",
 "source": "record · 1901 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Francis Murdoch",
+"says": "THE 1891 CENSUS AT 6 ELMBANK ROAD, NEWTON ON AYR, THE HEAD, 57 · a stevedore, born Sorn, Ayrshire, married, with his wife Marion (57, born Strathaven, Lanarkshire) and their daughters Marion F (25, born Ayr) and Janet W (21, born Ayr) · the wife's name and birth place are those of the 1861 and 1901 returns, and his age gives about 1834, as they do",
+"source": "record · 1891 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/",
 "kind": "record"
 },
@@ -8305,6 +8312,68 @@
 ]
 },
 {
+"surname": "WATT",
+"n": 8,
+"rows": [
+{
+"name": "Marion Watt",
+"says": "HER MARRIAGE TO FRANCIS MURDOCH, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLINE · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Marion Watt, residing at Strathaven, and Francis Murdoch, residing at Mauchline, with banns on 6 May 1854 and the marriage on 26 May 1854; the index gives no ages or parents · read in the index transcript, not at the register",
+"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "A MARION MURDOCH BORN AT STRATHAVEN IN 1861, AGED 28, AT FORT STREET, AYR · the 1861 census index has Marion Murdoch, wife, aged 28, born at Strathaven, Lanarkshire, living in Fort Street, Ayr, and recorded as a labourer’s wife · she fits the Marion Watt who lived at Strathaven in 1854 and married a labourer, but the transcript does not show her husband, so she is not counted as this woman; if she is, she was born about 1833, not in 1840 as this page has it, and was about twenty-one at the marriage · read in the index transcript, not at the census page",
+"source": "record · 1861 England, Wales & Scotland Census (Findmypast; Ayr, Ayrshire, Fort Street)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "THE 1861 CENSUS AT FORT STREET, AYR, AS MARION MURDOCH, 28 · a labourer's wife, born Strathaven, Lanarkshire, wife of Francis Murdoch (27, labourer, born Sorn), with their son William (4) and daughter Marion F (2) · the birth place agrees with the Strathaven the tree gives for the marriage (indexed at Avondale, the parish in which Strathaven stands); the age of 28 (about 1833) agrees with the doubt this page already holds about the tree's 1840 and not with it",
+"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "THE 1901 CENSUS AT 4 ELMBANK STREET, AYR, THE WIFE, 68 · born Strathaven, Lanarkshire (about 1833, where this page has 1840), married to Francis Murdoch, retired, born Sorn, with a granddaughter Janet M W W Fraser (6, born Ayr)",
+"source": "record · 1901 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Marion Watt",
+"says": "THE 1891 CENSUS AT 6 ELMBANK ROAD, NEWTON ON AYR, THE WIFE, 57 · born Strathaven, Lanarkshire (about 1834, where this page has 1840), married to Francis Murdoch, a stevedore, born Sorn, with their daughters Marion F (25) and Janet W (21), both born Ayr",
+"source": "record · 1891 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/",
+"kind": "record"
+},
+{
+"name": "Keith Watt",
+"says": "d. 1945",
+"source": "family tree",
+"link": "/people/keith-watt",
+"kind": "tree"
+},
+{
+"name": "Marion Watt",
+"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
+"source": "family tree · direct line",
+"link": "/people/marion-watt",
+"kind": "tree"
+},
+{
+"name": "William Watt",
+"says": "no dates, no place — a name and a position in the tree",
+"source": "family tree · direct line",
+"link": "/people/william-watt",
+"kind": "tree"
+}
+]
+},
+{
 "surname": "BLACKBOURNE",
 "n": 7,
 "rows": [
@@ -8468,61 +8537,6 @@
 "source": "Berkeley Castle Muniments, via TNA Discovery",
 "link": "https://discovery.nationalarchives.gov.uk/",
 "kind": "record"
-}
-]
-},
-{
-"surname": "WATT",
-"n": 7,
-"rows": [
-{
-"name": "Marion Watt",
-"says": "HER MARRIAGE TO FRANCIS MURDOCH, BANNS 6 MAY 1854 AND MARRIAGE 26 MAY 1854, AT MAUCHLINE · the Findmypast index of the Mauchline register (OPR 604/4, page 338) has Marion Watt, residing at Strathaven, and Francis Murdoch, residing at Mauchline, with banns on 6 May 1854 and the marriage on 26 May 1854; the index gives no ages or parents · read in the index transcript, not at the register",
-"source": "record · Scotland, Parish Marriages & Banns 1561-1893 (Findmypast; Mauchline, Ayrshire, parish register OPR 604/4, page 338)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Marion Watt",
-"says": "A MARION MURDOCH BORN AT STRATHAVEN IN 1861, AGED 28, AT FORT STREET, AYR · the 1861 census index has Marion Murdoch, wife, aged 28, born at Strathaven, Lanarkshire, living in Fort Street, Ayr, and recorded as a labourer’s wife · she fits the Marion Watt who lived at Strathaven in 1854 and married a labourer, but the transcript does not show her husband, so she is not counted as this woman; if she is, she was born about 1833, not in 1840 as this page has it, and was about twenty-one at the marriage · read in the index transcript, not at the census page",
-"source": "record · 1861 England, Wales & Scotland Census (Findmypast; Ayr, Ayrshire, Fort Street)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Marion Watt",
-"says": "THE 1861 CENSUS AT FORT STREET, AYR, AS MARION MURDOCH, 28 · a labourer's wife, born Strathaven, Lanarkshire, wife of Francis Murdoch (27, labourer, born Sorn), with their son William (4) and daughter Marion F (2) · the birth place agrees with the Strathaven the tree gives for the marriage (indexed at Avondale, the parish in which Strathaven stands); the age of 28 (about 1833) agrees with the doubt this page already holds about the tree's 1840 and not with it",
-"source": "record · 1861 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Marion Watt",
-"says": "THE 1901 CENSUS AT 4 ELMBANK STREET, AYR, THE WIFE, 68 · born Strathaven, Lanarkshire (about 1833, where this page has 1840), married to Francis Murdoch, retired, born Sorn, with a granddaughter Janet M W W Fraser (6, born Ayr)",
-"source": "record · 1901 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
-"link": "https://www.findmypast.com/",
-"kind": "record"
-},
-{
-"name": "Keith Watt",
-"says": "d. 1945",
-"source": "family tree",
-"link": "/people/keith-watt",
-"kind": "tree"
-},
-{
-"name": "Marion Watt",
-"says": "1840–1910 · of St Quivox, Ayrshire, Scotland",
-"source": "family tree · direct line",
-"link": "/people/marion-watt",
-"kind": "tree"
-},
-{
-"name": "William Watt",
-"says": "no dates, no place — a name and a position in the tree",
-"source": "family tree · direct line",
-"link": "/people/william-watt",
-"kind": "tree"
 }
 ]
 },
