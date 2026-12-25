@@ -10799,6 +10799,64 @@
           "Joseph Atwell"
         ]
       ]
+    },
+    {
+      "src": "Findmypast 1851 England census (signed in): the Atwell household at Wilmington Square, Clerkenwell",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1851 census household in Clerkenwell of a Joseph Atwell born at Teddington, with a wife born at Putney and sons William, J B and Gregory",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1851 England, Wales & Scotland Census (Clerkenwell, HO107/1517, folio 215, page 10, schedule 28; the household table and four entries read); England Births & Baptisms 1538-1975 (Kennington, 1834)",
+      "got": "**The household is the Atwell family on the pages, with three disagreements.** Joseph Atwell, head, 64, principal accountant in the Inland Revenue (Excise), born Teddington, Middlesex; his wife Elizabeth, 58, born Putney, Surrey; sons William Q Aswell (25, born Ireland as transcribed), J B Falar Atwell (17, born Lambeth) and Gregory H Aswell (14, born Lambeth); two house servants. Joseph's and Elizabeth's birth places agree with their pages; Elizabeth's age gives about 1793 where her page has about 1797. William's birth place is Ireland in the transcript and Middlesex on his page. J B is James Buckley Falcon on his page, born 1832 in Devonshire, where the census gives about 1834 at Lambeth, so that match rests on the household and the initials; an index entry then gives a James Buckley Falconer Atwell baptised at Kennington on 19 March 1834 to Joseph and Elizabeth, which agrees with the census and makes 1834 at Kennington the likelier birth. Gregory's Kennington is in Lambeth. The Teddington baptism of 1784 (read earlier) is three years before the 1787 that the age gives, so it stays a candidate. The 1841 Clerkenwell entries for Joseph (born about 1786) and William (about 1826) were not opened.",
+      "tags": [
+        "atwell",
+        "findmypast",
+        "census"
+      ],
+      "ev": [
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ],
+        [
+          "/people/elizabeth-atwell/",
+          "Elizabeth Atwell"
+        ],
+        [
+          "/people/william-atwell-1826/",
+          "William Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ],
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ]
+      ],
+      "for": [
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ],
+        [
+          "/people/elizabeth-atwell/",
+          "Elizabeth Atwell"
+        ],
+        [
+          "/people/william-atwell-1826/",
+          "William Atwell"
+        ],
+        [
+          "/people/james-buckley-falcon-atwell/",
+          "James Buckley Falcon Atwell"
+        ],
+        [
+          "/people/gregory-haines-atwell/",
+          "Gregory Haines Atwell"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

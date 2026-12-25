@@ -530,6 +530,36 @@
 "slug": "jane-atkinson-nee-creech",
 "n": 1
 },
+"maria-atwell-nee-rossiter": {
+"name": "Maria Atwell, née Rossiter",
+"surname": "ATWELL",
+"rows": [
+{
+"says": "died 24/03/1889 · parents: Maria Beecham · James Rossiter",
+"source": "record · Queensland death index 1889/B/21863",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "maria-atwell-nee-rossiter",
+"n": 1
+},
+"sarah-atwell-nee-wright": {
+"name": "Sarah Atwell, née Wright",
+"surname": "ATWELL",
+"rows": [
+{
+"says": "died 12/05/1941 · parents: Agnes Scott · John Wright",
+"source": "record · Queensland death index 1941/C/2242",
+"link": "https://www.familyhistory.bdm.qld.gov.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "sarah-atwell-nee-wright",
+"n": 1
+},
 "ann-saniger": {
 "name": "Ann Saniger",
 "surname": "SANIGER",
@@ -780,36 +810,6 @@
 "orphan": true,
 "slug": "thomas-saniger",
 "n": 4
-},
-"maria-atwell-nee-rossiter": {
-"name": "Maria Atwell, née Rossiter",
-"surname": "ATWELL",
-"rows": [
-{
-"says": "died 24/03/1889 · parents: Maria Beecham · James Rossiter",
-"source": "record · Queensland death index 1889/B/21863",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "maria-atwell-nee-rossiter",
-"n": 1
-},
-"sarah-atwell-nee-wright": {
-"name": "Sarah Atwell, née Wright",
-"surname": "ATWELL",
-"rows": [
-{
-"says": "died 12/05/1941 · parents: Agnes Scott · John Wright",
-"source": "record · Queensland death index 1941/C/2242",
-"link": "https://www.familyhistory.bdm.qld.gov.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "sarah-atwell-nee-wright",
-"n": 1
 },
 "barbara-murdoch-nee-atwell": {
 "name": "Barbara Murdoch, née Atwell",
@@ -3908,9 +3908,9 @@
 }
 },
 "counts": {
-"named": 425,
-"withTreePage": 189,
+"named": 427,
+"withTreePage": 191,
 "ownPage": 237,
-"mentions": 877
+"mentions": 883
 }
 }
