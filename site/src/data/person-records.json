@@ -3983,18 +3983,6 @@
 }
 ]
 },
-"catherine-cotton": {
-"name": "Catherine Cotton",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "married Thomas Saniger at Berkeley, 10 April 1769",
-"source": "Berkeley St Mary the Virgin, after 1677 (FindMyPast — England Births & Baptisms / Marriages; National Burial Index, Gloucestershire FHS)",
-"link": "https://www.findmypast.com.au/"
-}
-]
-},
 "aaron-rossiter": {
 "name": "Aaron Rossiter",
 "shared": false,
@@ -4040,6 +4028,11 @@
 "says": "BAPTISED 21 FEBRUARY 1836 AT LONG ASHTON, SOMERSET · father James, a labourer, mother Maria · the page dates her birth to 1836 only",
 "source": "England Births & Baptisms 1538-1975, Long Ashton (FamilySearch index, via FindMyPast; an index entry, the register not seen)",
 "link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, A DAUGHTER, 15 · a laundress, unmarried, born Long Ashton, Somerset, in the household of James and Maria Rossiter · HO107/1946, folio 44, page 3, schedule 10 · the age gives about 1836, as this page has",
+"source": "1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
 }
 ]
 },
@@ -4053,6 +4046,31 @@
 {
 "says": "THE 1881 CENSUS AT ARCHGROVE, LONG ASHTON, THE HEAD, 87 · a widower, formerly a gardener, born Aller, Somerset, with his daughter Sarah Stephens (60, a widowed laundress born Long Ashton) and two boarders · RG11/2459, folio 44, page 7, schedule 300 · the age gives 1794 and the birth place is this page's Aller, so it is the man the page describes",
 "source": "1881 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, THE HEAD, 57 · a quarrier, born Aller, Somerset, married, with his wife Maria (59, born Long Ashton), their daughters Ann Waterson (29, married, a laundress), Matilda (20) and Emma (15, a laundress), their son James (17, a labourer) and a grandson Charles Waterman (6) · HO107/1946, folio 44, page 3, schedule 10 · the age gives 1794 and the birth place is this page's Aller",
+"source": "1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1871 CENSUS AT ARCH GROVE, LONG ASHTON, THE HEAD, 77 · written as a ruarry man (a quarryman), born Aller, Somerset, with his wife Maria (78) alone in the household · RG10/2511, folio 44, page 8, schedule 47 · the age gives 1794, as this page has",
+"source": "1871 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+}
+],
+"settled": true
+},
+"james-rossiter-1834": {
+"name": "James Rossiter",
+"shared": false,
+"alsoNamed": [
+"james-rossiter-1794"
+],
+"rows": [
+{
+"says": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, A SON, 17 · a labourer, unmarried, born Long Ashton, Somerset, in the household of James and Maria Rossiter · HO107/1946, folio 44, page 3, schedule 10 · the age gives about 1834",
+"source": "1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
 "link": "https://www.findmypast.com/"
 }
 ],
@@ -4084,6 +4102,18 @@
 "says": "SHE CAME TO QUEENSLAND IN 1874 · the Queensland Register of Immigrants lists Maria Atwell, 48 (born about 1826), arriving 4 September 1874, the applicant or depositor named as William Atwell · a William Atwell is the eldest son in the 1851 household, so the applicant may be her son, but the register does not say so; her age is two years off the page's 1824, which is the family tree's",
 "source": "Queensland Register of Immigrants 1864-1878 (Queensland State Archives, via FindMyPast; an index entry)",
 "link": "https://www.findmypast.com/"
+}
+]
+},
+"catherine-cotton": {
+"name": "Catherine Cotton",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "married Thomas Saniger at Berkeley, 10 April 1769",
+"source": "Berkeley St Mary the Virgin, after 1677 (FindMyPast — England Births & Baptisms / Marriages; National Burial Index, Gloucestershire FHS)",
+"link": "https://www.findmypast.com.au/"
 }
 ]
 },
@@ -4457,6 +4487,28 @@
 }
 ]
 },
+"maria-beacham-beecham": {
+"name": "Maria \"Beacham\" Beecham",
+"shared": false,
+"alsoNamed": [],
+"rows": [
+{
+"says": "HER MARRIAGE TO JAMES ROSSITER AT CLIFTON, 1817, INDEXED AS BEACHAM · the England Marriages 1538-1973 index has James Rossiter and Maria Beacham marrying at Clifton, Gloucestershire, in 1817, spelling her name Beacham as this page does in quotation marks; the index gives the year only, where the tree has 18 May 1817 at St Andrew’s, Clifton · no baptism of a Maria Beacham or Beecham of 1792 was found in the Somerset, Bristol or Gloucestershire indexes, so her parents are not named by any record read here; read in the index transcript, not at the register image",
+"source": "England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, THE WIFE, 59 · born Long Ashton, Somerset (about 1792, as this page has), married to James Rossiter, a quarrier, with their daughters Ann, Matilda and Emma, son James and a grandson Charles Waterman · HO107/1946, folio 44, page 3, schedule 10",
+"source": "1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+},
+{
+"says": "THE 1871 CENSUS AT ARCH GROVE, LONG ASHTON, THE WIFE, 78 · born at Ashton, Somerset, as transcribed (about 1793, where this page has 1792), with her husband James Rossiter, a quarryman, in a household of two · RG10/2511, folio 44, page 8, schedule 47",
+"source": "1871 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+}
+]
+},
 "eliza-keeling": {
 "name": "Eliza Keeling",
 "shared": false,
@@ -4537,18 +4589,6 @@
 {
 "says": "A MARRIAGE TO WILLIAM MATSON, 1860, IN THE CASTLEBLAYNEY DISTRICT · the Irish Marriages 1845-1958 index has Mary Abbott (the index’s spelling) and William Matson in the Castleblayney registration district, County Monaghan, in 1860 (volume 3, page 359) · the index gives no day, age, parents or townland, so her own parents are not named by any record read here; read in the index transcript, not at the register",
 "source": "Irish Marriages 1845-1958 (Findmypast; index © FamilySearch)",
-"link": "https://www.findmypast.com/"
-}
-]
-},
-"maria-beacham-beecham": {
-"name": "Maria \"Beacham\" Beecham",
-"shared": false,
-"alsoNamed": [],
-"rows": [
-{
-"says": "HER MARRIAGE TO JAMES ROSSITER AT CLIFTON, 1817, INDEXED AS BEACHAM · the England Marriages 1538-1973 index has James Rossiter and Maria Beacham marrying at Clifton, Gloucestershire, in 1817, spelling her name Beacham as this page does in quotation marks; the index gives the year only, where the tree has 18 May 1817 at St Andrew’s, Clifton · no baptism of a Maria Beacham or Beecham of 1792 was found in the Somerset, Bristol or Gloucestershire indexes, so her parents are not named by any record read here; read in the index transcript, not at the register image",
-"source": "England Marriages 1538-1973 (Findmypast; index © IRI, used by permission of FamilySearch)",
 "link": "https://www.findmypast.com/"
 }
 ]
