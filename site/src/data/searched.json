@@ -10740,6 +10740,65 @@
       ],
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast Staffordshire, Middlesex and Irish parish baptism indexes (signed in): siblings and a husband at the ends of the Sneyd, Creech and Atwell lines",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The Madeley baptisms of Dinah, Theodosia and Sarah Sneyd, William Creech's baptism at Ballymodan, and a candidate baptism for Joseph Atwell at Teddington",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Staffordshire Baptisms (Madeley All Saints, 1772, 1773 and 1776; three opened); Irish Parish Register Baptisms & Confirmations, Ffolliott Collection (Ballymodan, 1832); Middlesex Baptisms (Teddington, 1784)",
+      "got": "**Five index entries, each worded as one.** Dinah Sneyd was baptised on 21 February 1772 (register D3412/1/2; the surname is transcribed Sneyd Junior), Theodosia on 29 December 1773 (D3412/1/2) and Sarah on 3 November 1776 (D3412/1/3), all at Madeley All Saints with a father William and no mother named; which William Sneyd is the father stays the open question the archive already holds. William Creech was baptised at Ballymodan on 6 June 1832 to Samuel and Elizabeth, the date and parents his page gives. A Joseph Atwell was baptised at Teddington on 19 October 1784, son of Joseph and Catherine, three years before the 1787 his page prints; it is a candidate only. Searched without a result: Elizabeth Mary Atkinson of Limerick (1838), Anna Maria D'Arcy of Portsmouth (1792) and Thomas D'Arcy of Yorkshire (1750), where the Yorkshire list gave only other men's deaths and the browse sets of the Yorkshire registers.",
+      "tags": [
+        "sneyd",
+        "creech",
+        "atwell",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/dinah-sneyd/",
+          "Dinah Sneyd"
+        ],
+        [
+          "/people/theodosia-sneyd/",
+          "Theodosia Sneyd"
+        ],
+        [
+          "/people/sarah-sneyd/",
+          "Sarah Sneyd"
+        ],
+        [
+          "/people/william-creech/",
+          "William Creech"
+        ],
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ]
+      ],
+      "for": [
+        [
+          "/people/dinah-sneyd/",
+          "Dinah Sneyd"
+        ],
+        [
+          "/people/theodosia-sneyd/",
+          "Theodosia Sneyd"
+        ],
+        [
+          "/people/sarah-sneyd/",
+          "Sarah Sneyd"
+        ],
+        [
+          "/people/william-creech/",
+          "William Creech"
+        ],
+        [
+          "/people/joseph-atwell/",
+          "Joseph Atwell"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
