@@ -172,7 +172,10 @@
   "james rossiter": {
     "_why": "TWO men of the name in the tree: 1794 (the gardener of Long Ashton, died 1883) and 1834 (his son). The 1881 return at Archgrove is the father's.",
     "rules": [
-      { "match": "THE 1881 CENSUS AT ARCHGROVE", "slug": "james-rossiter-1794" }
+      { "match": "THE 1881 CENSUS AT ARCHGROVE", "slug": "james-rossiter-1794" },
+      { "match": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, THE HEAD", "slug": "james-rossiter-1794" },
+      { "match": "THE 1871 CENSUS AT ARCH GROVE, LONG ASHTON, THE HEAD", "slug": "james-rossiter-1794" },
+      { "match": "THE 1851 CENSUS AT ARCH GROVE COTTAGES, LONG ASHTON, A SON", "slug": "james-rossiter-1834" }
     ]
   },
   "richard atkinson": {

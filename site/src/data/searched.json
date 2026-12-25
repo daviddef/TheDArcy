@@ -10958,6 +10958,88 @@
           "James Rossiter"
         ]
       ]
+    },
+    {
+      "src": "Findmypast 1851 and 1871 England censuses (signed in): the Rossiter household at Arch Grove, Long Ashton",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1851 and 1871 census households of James Rossiter, born at Aller, a quarrier at Long Ashton, with his wife Maria and their children",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1851 England, Wales & Scotland Census (Long Ashton, HO107/1946, folio 44, page 3, schedule 10; the household table read); 1871 England, Wales & Scotland Census (Long Ashton, RG10/2511, folio 44, page 8, schedule 47; the household table read)",
+      "got": "**The Rossiter household of Arch Grove, Long Ashton, in 1851 and 1871, agreeing with the pages.** 1851: James Rossiter, 57, quarrier, born Aller; his wife Maria, 59, born Long Ashton; daughters Ann Waterson (29, married, laundress), Matilda (20) and Emma (15, laundress); son James (17, labourer); grandson Charles Waterman (6). 1871: James, 77, a quarryman (written ruarry man), born Aller, and Maria, 78, born Ashton, alone. The ages give 1794 for James, 1792 for Maria in 1851 (1793 in 1871, where her page has 1792), 1836 for Emma and 1834 for James the son, as the pages have. Ann Waterson is Ann Waterman on the tree and Matilda is Matilda Wilkins there, both relatives' pages, so neither takes a record line. The household is the one the pages describe; by 1881 James is a widower and Maria is not in the household, consistent with her page's 1874 death.",
+      "tags": [
+        "rossiter",
+        "findmypast",
+        "census"
+      ],
+      "ev": [
+        [
+          "/people/james-rossiter-1794/",
+          "James Rossiter"
+        ],
+        [
+          "/people/maria-beacham-beecham/",
+          "Maria \"Beacham\" Beecham"
+        ],
+        [
+          "/people/james-rossiter-1834/",
+          "James Rossiter"
+        ],
+        [
+          "/people/emma-rossiter/",
+          "Emma Rossiter"
+        ]
+      ],
+      "for": [
+        [
+          "/people/james-rossiter-1794/",
+          "James Rossiter"
+        ],
+        [
+          "/people/maria-beacham-beecham/",
+          "Maria \"Beacham\" Beecham"
+        ],
+        [
+          "/people/james-rossiter-1834/",
+          "James Rossiter"
+        ],
+        [
+          "/people/emma-rossiter/",
+          "Emma Rossiter"
+        ]
+      ]
+    },
+    {
+      "src": "Findmypast 1861, 1871 and 1889 Purdon records (signed in): the Kensington engineer Wellington Purdon",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "Wellington Purdon, civil engineer of Kensington, his death notice of 1889, and the places his children were born",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "British Newspaper Death & In Memoriam Notices (St. James's Budget, 23 February 1889; the transcript read); 1861 England, Wales & Scotland Census (Kensington, RG09/19, folio 105, page 15, schedule 80; the transcript read for Frederick Purdon, a pupil at a school)",
+      "got": "**The Purdon family of Kensington, a second look at the probable husband of the Atwell daughter, and nothing yet that settles the match.** A Wellington Purdon, aged 73, died at Kensington on 14 February 1889 (the notice in St. James's Budget of 23 February gives only his name, age, date and place). Frederick Purdon, 7, born at Dublin, is a pupil at a school in Kensington Square in 1861; Henry Atwell Purdon's birth is indexed at Kensington in 1857; the index also lists a Wellington Arthur Purdon in the death duty registers of 1889 and a Henry Atwell Purdon marrying at Kensington in 1889. The Purdons therefore came from Ireland to Kensington between 1854 and 1857, and Elizabeth C Purdon's 1871 birth place of Ireland is not contradicted by anything here. The 1851 and 1861 households of Wellington and Elizabeth themselves, the death duty register entry and the Brompton burials were not opened. Still a probable match only: no record names her as an Atwell's daughter beyond the son's middle name and the 1847 marriage index.",
+      "tags": [
+        "atwell",
+        "purdon",
+        "findmypast"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast death index (signed in): Sarah Stephens of Long Ashton",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A death entry for the Sarah Stephens, born about 1821 at Long Ashton, who is a widowed laundress in the 1881 census",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "pages": "England & Wales Deaths 1837-2007 (Bedminster district, 1881-1882; the result list read, no entry opened)",
+      "got": "**No death entry in the result list for a Sarah Stephens of about 60 at Bedminster in 1881 or 1882.** Control: the same search re-found her 1881 census entry, the only 1881 entry for the name. Her page ends in 1881, which may be the census year and not a death; the list does show a Sarah Stephens death at Bedminster in 1841 and 1846, both too early to be her.",
+      "tags": [
+        "rossiter",
+        "findmypast"
+      ],
+      "ctl": "named",
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
