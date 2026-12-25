@@ -1,0 +1,57 @@
+{
+ "cholera-second": {
+  "name": "Second cholera pandemic",
+  "type": "epidemic",
+  "from": 1829,
+  "to": 1851,
+  "says": "Cholera spread from India across Western Asia to Russia, Europe, Britain and the Americas, and east to China and Japan, reaching Britain in October 1831.",
+  "toll": "No overall total is given; the article describes hundreds of thousands of deaths in Europe, with local figures such as about 100,000 each in Russia and France and 6,536 in London.",
+  "open": "The dates are not agreed (1826-1837 versus 1829-1849 or later), and the sources give no overall toll, only national and city counts.",
+  "wiki": "1826–1837 cholera pandemic",
+  "url": "https://en.wikipedia.org/wiki/1826%E2%80%931837_cholera_pandemic"
+ },
+ "covid-19": {
+  "name": "The COVID-19 pandemic",
+  "type": "epidemic",
+  "from": 2020,
+  "to": 2023,
+  "says": "Global pandemic of the coronavirus SARS-CoV-2, first detected in Wuhan, China, in December 2019; WHO assessed it as a pandemic on 11 March 2020 and ended the health emergency in May 2023.",
+  "toll": "As of 18 Sept 2026, 7.1 million confirmed deaths; modelled excess-death estimates run from 18.5 to 35.2 million. WHO put excess deaths in 2020-21 alone at 14.9 million (range 13.3-16.6).",
+  "open": "Official counts are widely held to undercount. Excess-death estimates differ by method and source, and the share caused directly by the virus is debated. The end date depends on the definition used.",
+  "wiki": "COVID-19 pandemic",
+  "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic"
+ },
+ "holocaust": {
+  "name": "The Holocaust",
+  "type": "genocide",
+  "from": 1941,
+  "to": 1945,
+  "says": "The systematic murder of European Jews by Nazi Germany and its collaborators, carried out by mass shootings in eastern Europe and by gassing at extermination camps, mainly in occupied Poland.",
+  "toll": "The Nazi German regime and its allies and collaborators murdered about six million Jews in 1941-45; the Wikipedia article gives 5.7 million as a conservative lower figure. Non-Jewish victims are counted separately.",
+  "open": "The six million is a rounded total built from several kinds of records; lower tallies near 5.7 million exist. Whether non-Jewish victims fall under the term Holocaust varies by author.",
+  "wiki": "The Holocaust",
+  "url": "https://en.wikipedia.org/wiki/The_Holocaust"
+ },
+ "influenza-1918": {
+  "name": "The 1918 influenza pandemic",
+  "type": "epidemic",
+  "from": 1918,
+  "to": 1920,
+  "says": "Influenza A (H1N1) pandemic that spread worldwide in several waves from spring 1918 to 1920, infecting about a third of humanity, with notably high mortality among young adults.",
+  "toll": "Estimates run from about 17 million (a 2018 reassessment) through at least 50 million (CDC) to figures above 100 million; about 500 million were infected. Covers 1918-1920, worldwide.",
+  "open": "The global toll is uncertain by a factor of six, and the 17 million figure is itself contested. The name 'Spanish flu' is misleading: the place where it began is unknown.",
+  "wiki": "Spanish flu",
+  "url": "https://en.wikipedia.org/wiki/Spanish_flu"
+ },
+ "irish-famine": {
+  "name": "The Great Irish Famine",
+  "type": "famine",
+  "from": 1845,
+  "to": 1852,
+  "says": "Famine in Ireland after repeated potato blight failure, 1845-1852, worst in 1847, causing about a million deaths and over a million emigrants; the population fell by a fifth to a quarter by 1871.",
+  "toll": "The most accepted figure is about 1 million excess deaths in 1845-1852; other estimates range from half a million to 1.5 million (Cousens 800,000; Mokyr 1.1-1.5 million). Disease killed more than starvation.",
+  "open": "The toll is an informed estimate. The label is contested: the article records that most historians reject calling the British response a genocide, while some scholars and campaigners argue it was one.",
+  "wiki": "Great Famine (Ireland)",
+  "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)"
+ }
+}
