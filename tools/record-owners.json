@@ -169,6 +169,12 @@
       { "match": "THE 1841 CENSUS AT WILMINGTON SQUARE", "slug": "william-atwell-1826" }
     ]
   },
+  "james rossiter": {
+    "_why": "TWO men of the name in the tree: 1794 (the gardener of Long Ashton, died 1883) and 1834 (his son). The 1881 return at Archgrove is the father's.",
+    "rules": [
+      { "match": "THE 1881 CENSUS AT ARCHGROVE", "slug": "james-rossiter-1794" }
+    ]
+  },
   "richard atkinson": {
     "_why": "THREE men of the name in the tree: 1725, 1765 (buried 24 January 1826) and 1801 (the music teacher, died 1865). The Limerick parish registers separate them on a date: the 1802 baptism and the 1826 marriage are the son's; the 1826 burial is the father's.",
     "rules": [

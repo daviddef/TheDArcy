@@ -10915,6 +10915,49 @@
           "Gregory Haines Atwell"
         ]
       ]
+    },
+    {
+      "src": "Findmypast England marriages and the 1871 census (signed in): a Clerkenwell marriage of 1847 and the Purdon household at Kensington",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1847 marriage of an Elizabeth Catherine Atwell to a Wellington Arthur Purdon, Esquire, and the Purdon household at Essex Villas, Kensington in 1871",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "England Marriages 1538-1973 (1847; the index entry read); 1871 England, Wales & Scotland Census (Kensington, RG10/35, folio 41, page 74, schedule 270; the household table read)",
+      "got": "**A probable marriage and household for the relative on the tree as Elizabeth Catherine Purdon, left as research-log only because her page is a relative's.** Elizabeth Catherine Atwell married Wellington Arthur Purdon, Esquire, on 16 September 1847 (no place or age in the index; the GRO index lists it at Clerkenwell). In 1871 at Essex Villas, Kensington: Wellington Purdon, 55, civil engineer, born Ireland; his wife Elizabeth C, 54, born Ireland; Kate, 20, and Frederick, 17 (a scholar and engineer), both born Ireland; Henry Atwell Purdon, 14, born Kensington; two servants. The son's middle name Atwell and the Clerkenwell marriage tie her to the Atwell family of Wilmington Square (the 1841 return there has an Elizabeth Cath, 20). The ages do not agree: 54 in 1871 gives about 1817, 20 in 1841 about 1821, her page about 1822; and the 1871 return gives Ireland as her birth place where the Atwell household of 1841 and 1851 is in Clerkenwell (the 1851 transcript also gives Ireland for her brother William). So the match is probable, not proven. The 1861 and 1851 Purdon households, and a Brompton burial of 1860 for a Wellington Purdon, were not opened.",
+      "tags": [
+        "atwell",
+        "purdon",
+        "findmypast",
+        "census"
+      ],
+      "logOnly": true,
+      "nobody": true
+    },
+    {
+      "src": "Findmypast 1881 England census (signed in): James Rossiter, formerly a gardener, at Archgrove, Long Ashton",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The 1881 census household of a James Rossiter born at Aller, Somerset, aged 87, at Long Ashton, with a daughter Sarah Stephens",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1881 England, Wales & Scotland Census (Long Ashton, RG11/2459, folio 44, page 7, schedule 300; the household table read)",
+      "got": "**James Rossiter of Aller, a widower and former gardener, aged 87, at Archgrove, Long Ashton, with his daughter Sarah Stephens (60, widowed laundress, born Long Ashton) and two boarders.** The age gives 1794 and the birth place is Aller, both as his page has them. His page already gives his death as 1883; the index lists a James Rossiter, 1794, in the death index for Bedminster in 1883, and 1851 and 1871 Long Ashton entries (not opened). A James Rossiter baptism at Aller in the 1790s did not come up in the index, and the Aller baptism indexed for the Rossiters in those years is an Elizabeth of 1788 to a father Aaron. Sarah Stephens's page gives her years as 1821 to 1881; the census puts her alive at the count of 1881.",
+      "tags": [
+        "rossiter",
+        "findmypast",
+        "census"
+      ],
+      "ev": [
+        [
+          "/people/james-rossiter-1794/",
+          "James Rossiter"
+        ]
+      ],
+      "for": [
+        [
+          "/people/james-rossiter-1794/",
+          "James Rossiter"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
