@@ -11425,6 +11425,22 @@
           "Lewis Sneyd"
         ]
       ]
+    },
+    {
+      "src": "FamilySearch historical record index (signed in): Murdoch baptisms at Sorn, 1829 to 1839, and Sneyd baptisms at Madeley, 1776 to 1783",
+      "url": "https://www.familysearch.org/search/record/results",
+      "what": "Whether the FamilySearch index holds a Sorn baptism for the Francis Murdoch of the 1861 to 1901 households, and which William Sneyd fathered the Madeley Samuel of 1781 (research week, FamilySearch signed in)",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Births and Baptisms 1564-1950 (the Sorn entry of 20 October 1839 read in full); Scotland, Marriages 1561-1910 (Avondale, 6 May 1854, as the pages already hold it); England, Births and Christenings 1538-1975 and Staffordshire Church Records 1538-1944 (Madeley, 4 June 1781; the result list read)",
+      "got": "**Nothing new that changes a page; one namesake set aside.** Exact searches for Francis Murdoch with a birth from 1829 to 1839 in Scotland return 37 entries and one Sorn baptism: a Francis Murdoch born 30 September 1839 and christened 20 October 1839, the son of William Murdoch and Janet McGaan. He is not joined to the man of the Newton on Ayr households: those give about 1834 (47 in 1881, 57 in 1891), a father Francis or Claud is the question the pages already hold open, and a father William appears in no return of this archive. The other entries are a Kirkcudbrightshire baptism of 1838, American, New Zealand and Alloa entries, and the Avondale marriage entry of 6 May 1854 that the pages already hold; none names Claud as a father (a father filter was ignored by the search and is not used). Madeley: the index gives Samuel Sneyd's christening of 4 June 1781 and the Staffordshire church-records copy of it, each naming a father William Sneyd and no mother, which the archive already holds; it does not say which William, so that question stays with the Madeley register. This is an index search: the Sorn register images were not opened, so it is not a statement that no other Francis was baptised there.",
+      "tags": [
+        "murdoch",
+        "sneyd",
+        "familysearch"
+      ],
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
