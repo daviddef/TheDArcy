@@ -3,12 +3,15 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "2553e5b2cc95e5e3",
+"site/src/data/searched.json": "cd44531888c88e35",
 "site/src/data/ancestors.json": "0becf0ff7aa0bfe3",
 "site/src/data/relatives.json": "444b13008e3aaa2e",
 "site/src/data/families.json": "cbbdd34d8099bc3f",
 "data/tree-page/atlas-data.json": "10d754f098adcdf6",
 "data/tree-page/place_map.json": "7cbb78f9ee54a7b3"
+},
+"living": {
+"names": 656
 },
 "surnameKey": {
 "atkinson": "atkinson",
