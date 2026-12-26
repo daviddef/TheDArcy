@@ -367,7 +367,7 @@ const STORYMODE = !alive && !dup && hasStory(STORY);
    outside the repository), so it is a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet. Most of this archive's searches are of
    national databases (FindMyPast, Trove, TNA) and name no single place, so a minority of pages have the section. */
 const LOOKED = STORYMODE ? makeLookedFor(looked, {
-  places: (x) => [x.bornPlace, x.diedPlace, x.place, x.burial, ...(x.spouses || []).map((s) => (s && !s.living ? s.marriedPlace : ""))],
+  places: (x) => [x.bornPlace, x.diedPlace, x.place, x.burial, ...(x.spouses || []).map((s) => (s && !isLiving(s) ? s.marriedPlace : ""))],
 }).lookedFor(p) : null;
 
 /* WHAT WAS HAPPENING AROUND THEM (kit #world, standard of 25 December 2026): the Record Atlas's mass-death events at the places this person is DATED at,

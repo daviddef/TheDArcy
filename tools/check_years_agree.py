@@ -252,6 +252,20 @@ def stale_prose(pages, tr):
             s = s[:em.start()] + s[em.end():]
         # The kit's PersonPage (4 November 2026) draws the same excerpts as <section data-section="more">.
         s = re.sub(r'<section[^>]*data-section="more".*?</section>', " ", s, flags=re.S)
+        # THE «WHERE WE HAVE LOOKED» SECTION (26 December 2026) prints the search register's own rows (the
+        # kit's #looked, built from searched.json). /searched holds them in full and is in NARRATING, so this
+        # is excerpts of a narrating page, like the section above: a book title may carry the tree's year
+        # on purpose («The gallant Major George Pitt D'Arcy 1783–1849», Macqueen 2020), and the register
+        # row is checked in its own right.
+        lm = re.search(r'<section[^>]*id="looked"[^>]*>', s)
+        if lm:                                # the section holds a nested <section>: close at its own end tag
+            depth, pos = 1, lm.end()
+            for tm in re.finditer(r"<(/?)section\b", s[pos:]):
+                depth += -1 if tm.group(1) else 1
+                if depth == 0:
+                    end = s.find(">", pos + tm.end())
+                    s = s[:lm.start()] + " " + s[end + 1:]
+                    break
         t = _fold(re.sub(r"<[^>]+>", " ", re.sub(r"<style.*?</style>|<script.*?</script>", " ", s, flags=re.S)))
         for sl, (nm, needles, names) in live.items():
             for nd in needles:
