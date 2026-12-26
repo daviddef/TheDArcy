@@ -4803,5 +4803,14 @@
   "iso": "IE",
   "atlas_id": null,
   "how": "data/era-ground.tsv town and data/era-towns.tsv point; country by the Atlas's geo.country_of"
+ },
+ "Lambeth, Surrey — baptised at Kennington": {
+  "name": "Kennington",
+  "lat": 51.49,
+  "lon": -0.11,
+  "country": "United Kingdom",
+  "iso": "GB",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town and data/era-towns.tsv point; country by the Atlas's geo.country_of"
  }
 }
