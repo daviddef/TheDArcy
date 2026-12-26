@@ -811,6 +811,21 @@
 "slug": "thomas-saniger",
 "n": 4
 },
+"agness-murdoch": {
+"name": "Agness Murdoch",
+"surname": "MURDOCH",
+"rows": [
+{
+"says": "A DAUGHTER, 6, IN THE 1851 CENSUS AT CARLEITH COTTAGE, SORN · Agness, daughter of Claud Murdoch, labourer, and of his wife Jannet, unmarried, born Galston about 1845, written as a labourer’s daughter (schedule 3, Kyle district) · a name read from a census return; nothing found for her after it, and not joined to any other Agnes Murdoch",
+"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "agness-murdoch",
+"n": 1
+},
 "barbara-murdoch-nee-atwell": {
 "name": "Barbara Murdoch, née Atwell",
 "surname": "MURDOCH",
@@ -839,6 +854,21 @@
 "inTree": false,
 "treeLink": "",
 "slug": "catherine-jane-murdoch-nee-matson",
+"n": 1
+},
+"margaret-murdoch": {
+"name": "Margaret Murdoch",
+"surname": "MURDOCH",
+"rows": [
+{
+"says": "A DAUGHTER, 8, IN THE 1851 CENSUS AT CARLEITH COTTAGE, SORN · Margaret, daughter of Claud Murdoch, labourer, and of his wife Jannet, unmarried, born Sorn about 1843, written as a labourer’s daughter (schedule 3, Kyle district) · a name read from a census return; nothing found for her after it, and not joined to any other Margaret Murdoch",
+"source": "record · 1851 England, Wales & Scotland Census (via FindMyPast; a transcript of the household)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "margaret-murdoch",
 "n": 1
 },
 "william-james-frazer-murdoch": {
@@ -3953,9 +3983,9 @@
 }
 },
 "counts": {
-"named": 434,
-"withTreePage": 195,
-"ownPage": 240,
-"mentions": 924
+"named": 438,
+"withTreePage": 197,
+"ownPage": 242,
+"mentions": 932
 }
 }

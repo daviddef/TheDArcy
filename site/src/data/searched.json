@@ -11441,6 +11441,55 @@
       ],
       "logOnly": true,
       "nobody": true
+    },
+    {
+      "src": "Findmypast Scottish censuses of 1841, 1851 and 1861 and the Sorn marriage index of 1831 (signed in): a Murdoch of Sorn, Muirkirk and Auchinleck",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The direct-line Murdoch whose page had no record at all, found in a marriage of 1831 and three censuses",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Marriages & Banns 1561-1893 (Sorn, 16 December 1831; the entry read); 1841 England, Wales & Scotland Census (Muirkirk; the household read); 1851 (Carleith Cottage, Sorn; the household read); 1861 (Upper Tredock, Auchinleck; the household read)",
+      "got": "**A marriage of 1831, and a household of 1851 that has daughters and no Francis.** Claud Murdoch, residing Sorn, married Janet Walker, residing ‘Languhan’ as indexed, on 16 December 1831 (OPR 613/4, item 2). The marriage matters for the line: the page has Francis Murdoch born about 1824, before it, while the censuses give about 1834, after it. In 1851 Claud (50, labourer, born Sorn) is the head at Carleith Cottage, Sorn, with Jannet, 47, born Kilmarnock, and daughters Margaret, 8, and Agness, 6; no Francis is in the household, so a son of seventeen is neither joined nor excluded. In 1841 a Claud Murdoch of 40, labourer, is one of ten names at the Lime Kiln, Muirkirk, with no wife or child of the name; in 1861 a Claud of 60, married, thatcher, born Sorn, is the brother of the head William Murdoch (74, born Sorn) at Upper Tredock, Auchinleck. The index returns no baptism of a Francis to Claud and Janet (searched earlier), so the link from Francis to this pair is not made. The brother William Murdoch and his household of 1861 are named in the return but are not given pages: the name William Murdoch is already on other pages of this archive. Margaret and Agness have pages as the daughters the return names. Eight lines on four pages.",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/claud-murdoch/",
+          "Claud Murdoch"
+        ],
+        [
+          "/people/janet-walker/",
+          "Janet Walker"
+        ],
+        [
+          "/who/margaret-murdoch/",
+          "Margaret Murdoch"
+        ],
+        [
+          "/who/agness-murdoch/",
+          "Agness Murdoch"
+        ]
+      ],
+      "for": [
+        [
+          "/people/claud-murdoch/",
+          "Claud Murdoch"
+        ],
+        [
+          "/people/janet-walker/",
+          "Janet Walker"
+        ],
+        [
+          "/who/margaret-murdoch/",
+          "Margaret Murdoch"
+        ],
+        [
+          "/who/agness-murdoch/",
+          "Agness Murdoch"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
