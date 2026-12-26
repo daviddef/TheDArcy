@@ -3,7 +3,7 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "f40385d2c1aaf85f",
+"site/src/data/searched.json": "01fea49b977d54b8",
 "site/src/data/ancestors.json": "0becf0ff7aa0bfe3",
 "site/src/data/relatives.json": "444b13008e3aaa2e",
 "site/src/data/families.json": "cbbdd34d8099bc3f",
@@ -2675,11 +2675,11 @@
 },
 "stats": {
 "no surname tag": 399,
-"a surname but no place the people records name": 144,
+"a surname but no place the people records name": 145,
 "shown on person pages (by tag)": 111
 },
 "totals": {
-"register": 654,
+"register": 655,
 "shown": 111
 }
 }
