@@ -3,7 +3,7 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "cd44531888c88e35",
+"site/src/data/searched.json": "01fea49b977d54b8",
 "site/src/data/ancestors.json": "0becf0ff7aa0bfe3",
 "site/src/data/relatives.json": "444b13008e3aaa2e",
 "site/src/data/families.json": "cbbdd34d8099bc3f",
@@ -18,44 +18,146 @@
 "atwell": "atwell",
 "blum": "blum",
 "chambers": "chambers",
+"cole": "cole",
+"cotton": "cotton",
+"creech": "creech",
 "darcy": "darcy",
 "ferrie": "ferrie",
+"fleming": "fleming",
 "garden": "garden",
+"kent": "kent",
 "love": "love",
+"lyon": "lyon",
+"matson": "matson",
 "mcdougall": "mcdougall",
+"mulcahy": "mulcahy",
 "murdoch": "murdoch",
+"obrien": "obrien",
 "oliver": "oliver",
+"purdon": "purdon",
+"regan": "regan",
 "rossiter": "rossiter",
 "sanigar": "saniger",
 "saniger": "saniger",
+"scanlan": "scanlan",
 "sneyd": "sneyd",
 "wakefield": "wakefield",
 "ward": "ward",
 "watt": "watt",
-"west": "west"
+"west": "west",
+"wright": "wright"
 },
 "labels": {
 "atkinson": "Atkinson",
 "atwell": "Atwell",
 "blum": "Blum",
 "chambers": "Chambers",
+"cole": "Cole",
+"cotton": "Cotton",
+"creech": "Creech",
 "darcy": "D'Arcy",
 "ferrie": "Ferrie",
+"fleming": "Fleming",
 "garden": "Garden",
+"kent": "Kent",
 "love": "Love",
+"lyon": "Lyon",
+"matson": "Matson",
 "mcdougall": "McDougall",
+"mulcahy": "Mulcahy",
 "murdoch": "Murdoch",
+"obrien": "O'Brien",
 "oliver": "Oliver",
+"purdon": "Purdon",
+"regan": "Regan",
 "rossiter": "Rossiter",
 "saniger": "Saniger",
+"scanlan": "Scanlan",
 "sneyd": "Sneyd",
 "wakefield": "Wakefield",
 "ward": "Ward",
 "watt": "Watt",
-"west": "West"
+"west": "West",
+"wright": "Wright"
 },
 "placeAlias": {},
 "rows": [
+{
+"id": 619,
+"src": "Findmypast Irish Roman Catholic marriage index (signed in): a Hannah Scanlan marrying in Cork before 1846",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A marriage of a woman of the name Hannah Scanlan in Cork, between 1837 and 1849, as the wife of a man named O'Brien",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"obrien",
+"scanlan"
+],
+"places": [
+"cork"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"obrien": [
+"covered"
+],
+"scanlan": [
+"covered"
+]
+}
+},
+{
+"id": 621,
+"src": "Findmypast Irish Roman Catholic marriage index (signed in): the three Cork marriages of a man named Timothy O'Brien…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The three Cork marriages of a man named Timothy O'Brien between 1842 and 1846, read for the bride's surname",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"obrien",
+"scanlan"
+],
+"places": [
+"cork"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"obrien": [
+"covered"
+],
+"scanlan": [
+"unknown"
+]
+}
+},
+{
+"id": 622,
+"src": "Findmypast Irish Roman Catholic parish baptism index (signed in): the Mulcahy baptisms at St Finbarr's (South), Cork…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A baptism of a daughter of Thomas Mulcahy and Ellen Regan at Cork City in 1812, the year the tree gives for Catherine Margaret Mulcahy",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"mulcahy",
+"regan"
+],
+"places": [
+"corkcity"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
 {
 "id": 623,
 "src": "Findmypast 1861 Scotland census (signed in): the Murdoch household at Fort Street, Ayr",
@@ -74,6 +176,419 @@
 "ayr"
 ],
 "href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 624,
+"src": "Findmypast Irish Roman Catholic marriage index (signed in): the Ellen Regan marriages at Cork City, 1810 to 1814, and…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A marriage of Thomas Mulcahy and Ellen Regan before the baptism of their daughter at Cork City in July 1812",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"mulcahy",
+"regan"
+],
+"places": [
+"corkcity"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"mulcahy": [
+"covered"
+],
+"regan": [
+"covered"
+]
+}
+},
+{
+"id": 625,
+"src": "Findmypast Scottish baptisms (signed in): a Marion Watt baptised about 1833 at Strathaven or Avondale, parents William…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The baptism of Marion Watt, born about 1833 at Strathaven, with the parents the tree gives, William Watt and Marion Fleming",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"fleming",
+"watt"
+],
+"places": [
+"avondale"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"fleming": [
+"covered"
+],
+"watt": [
+"covered"
+]
+}
+},
+{
+"id": 626,
+"src": "Findmypast Irish and Shropshire parish indexes (signed in): wives at the end of the Limerick, Cork and Shropshire…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The marriage of Rose Cole to Richard Atkinson at Limerick, the baptisms of Lydia Lyon and Ann Kent, and the burial of Elizabeth Creech",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"cole",
+"creech",
+"kent",
+"lyon"
+],
+"places": [
+"cork",
+"limerick"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 628,
+"src": "Findmypast English marriage and baptism indexes (signed in): Edward Cotton and Lydia Lyon, and a Putney baptism of…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The marriage of Edward Cotton and Lydia Lyon about 1712, and the baptism of Elizabeth Atwell at Putney about 1797",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"atwell",
+"cotton",
+"lyon"
+],
+"places": [
+"putney"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"atwell": [
+"covered"
+],
+"cotton": [
+"covered"
+],
+"lyon": [
+"covered"
+]
+}
+},
+{
+"id": 629,
+"src": "Findmypast Limerick parish baptism index (signed in): the second Ann Kent baptism of 1805 at St Munchin",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The second of two 1805 baptisms of an Ann Kent at St Munchin, Limerick, left unopened in the earlier row",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"kent"
+],
+"places": [
+"limerick"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 632,
+"src": "Findmypast 1851 England census (signed in): the Atwell household at Wilmington Square, Clerkenwell",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1851 census household in Clerkenwell of a Joseph Atwell born at Teddington, with a wife born at Putney and sons William, J B and Gregory",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"atwell"
+],
+"places": [
+"clerkenwell"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 634,
+"src": "Findmypast England marriages and the 1871 census (signed in): a Clerkenwell marriage of 1847 and the Purdon household…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1847 marriage of an Elizabeth Catherine Atwell to a Wellington Arthur Purdon, Esquire, and the Purdon household at Essex Villas, Kensington in 1871",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"atwell",
+"purdon"
+],
+"places": [
+"clerkenwell"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 635,
+"src": "Findmypast 1881 England census (signed in): James Rossiter, formerly a gardener, at Archgrove, Long Ashton",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1881 census household of a James Rossiter born at Aller, Somerset, aged 87, at Long Ashton, with a daughter Sarah Stephens",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"rossiter"
+],
+"places": [
+"longashton"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 636,
+"src": "Findmypast 1851 and 1871 England censuses (signed in): the Rossiter household at Arch Grove, Long Ashton",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1851 and 1871 census households of James Rossiter, born at Aller, a quarrier at Long Ashton, with his wife Maria and their children",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"rossiter"
+],
+"places": [
+"longashton"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 638,
+"src": "Findmypast death index (signed in): Sarah Stephens of Long Ashton",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A death entry for the Sarah Stephens, born about 1821 at Long Ashton, who is a widowed laundress in the 1881 census",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"rossiter"
+],
+"places": [
+"longashton"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"rossiter": [
+"unknown"
+]
+}
+},
+{
+"id": 639,
+"src": "Findmypast Staffordshire marriages, baptisms and burials (signed in): the William Sneyds of Madeley, 1762 to 1786",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Madeley All Saints entries for William Sneyd as husband and father, 1762-1786, laid beside the baptism of Samuel Sneyd on 4 June 1781",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"madeley"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 640,
+"src": "Findmypast Somerset births, marriages and deaths (signed in): two Rossiter daughters of Long Ashton",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The later lives of Emma Rossiter (baptised 1836) and Charlotte Rossiter (baptised 1825), daughters of James Rossiter of Long Ashton",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "nothing",
+"surnames": [
+"rossiter"
+],
+"places": [
+"longashton"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"rossiter": [
+"covered"
+]
+}
+},
+{
+"id": 642,
+"src": "Findmypast Cheshire parish marriages (signed in): Samuel Sneyd and Elizabeth Oliver at Audlem, 22 October 1809",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Audlem marriage of 22 October 1809, found under the spelling Sneede after two earlier nils under Sneyd",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"oliver",
+"sneyd"
+],
+"places": [
+"audlem"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 643,
+"src": "Findmypast Shropshire marriages and burials (signed in): the parents of Elizabeth Oliver of Oswestry",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A marriage for the David Oliver and Mary who baptised Elizabeth at Oswestry on 19 May 1782, and a burial for David",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"oliver",
+"sneyd"
+],
+"places": [
+"oswestry"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 646,
+"src": "Findmypast Shropshire burials and Welsh probate (signed in): Oswestry Marys and Davids Oliver, for the parents of…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Burials of a Mary Oliver at Oswestry and the two David Oliver entries in the Wales probate index",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"oliver",
+"sneyd"
+],
+"places": [
+"oswestry"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 649,
+"src": "Findmypast Lanarkshire marriages and burials (signed in): William Watt and Marion Fleming at Avondale, for the parents…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A marriage at Avondale in 1815 and a burial in 1851 for a William Watt and a Marion Fleming",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"murdoch"
+],
+"places": [
+"avondale"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 650,
+"src": "Findmypast Lanarkshire baptisms (signed in): the children of William Watt and Marion Fleming at Avondale, and the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The baptism of a daughter of William Watt, weaver, and Marion Fleming at Avondale in 1825, and a search for Marion Watt's own baptism about 1833",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"murdoch"
+],
+"places": [
+"avondale"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 651,
+"src": "Findmypast Lanarkshire baptisms and Ayrshire baptism lists (signed in): John and Jean Watt of Avondale, and the baptism…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Avondale baptisms of 1815 and 1817 for the children of William Watt and Marion Fleming, and a search for the Sorn baptism of the Francis Murdoch born about 1834",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"murdoch"
+],
+"places": [
+"avondale"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 653,
+"src": "FamilySearch historical record index (signed in): Murdoch baptisms at Sorn, 1829 to 1839, and Sneyd baptisms at…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Whether the FamilySearch index holds a Sorn baptism for the Francis Murdoch of the 1861 to 1901 households, and which William Sneyd fathered the Madeley Samuel of 1781 (research week, FamilySearch signed in)",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"murdoch",
+"sneyd"
+],
+"places": [
+"madeley"
+],
+"href": "https://www.familysearch.org/search/record/results",
 "volumes": []
 },
 {
@@ -134,6 +649,26 @@
 "volumes": []
 },
 {
+"id": 598,
+"src": "Findmypast (signed in): the Queensland marriage index and Government Gazette, and the 1881, 1891 and 1901 censuses at…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A Queensland marriage for a Sneyd son and the three census households between Henry Atkinson's 1871 and 1911 ones",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"sneyd"
+],
+"places": [
+"somerton"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
 "id": 599,
 "src": "Findmypast (signed in): the 1841 census at Milford, Hampshire, and the New South Wales marriage index, for a Royal…",
 "volume": "",
@@ -147,7 +682,8 @@
 "darcy"
 ],
 "places": [
-"hampshire"
+"hampshire",
+"milford"
 ],
 "href": "https://www.findmypast.com/",
 "volumes": []
@@ -273,6 +809,29 @@
 "somerton"
 ],
 "href": "https://www.findmypast.com/search-newspapers",
+"volumes": []
+},
+{
+"id": 612,
+"src": "Findmypast records (signed in): marriage, baptism and burial indexes for the wives of the direct line whose parents are…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The wives who are the end of a maternal line (their own mother is not in the tree), searched by maiden name, husband and place, and read from the index transcripts",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"kent",
+"matson",
+"rossiter",
+"sneyd",
+"wright"
+],
+"places": [
+"limerick"
+],
+"href": "https://www.findmypast.com/search/results",
 "volumes": []
 },
 {
@@ -497,6 +1056,29 @@
 "volumes": []
 },
 {
+"id": 586,
+"src": "Findmypast (signed in): the Irish parish register collection for Bandon and Limerick, and the Berkeley baptism indexes…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The first records behind the Creech family of Bandon, and one more Limerick baptism for the Atkinsons",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"creech",
+"saniger"
+],
+"places": [
+"bandon",
+"berkeley",
+"limerick"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
 "id": 587,
 "src": "Findmypast (signed in): the Somerset baptism indexes and the Somerset Archives register for Long Ashton",
 "volume": "",
@@ -511,6 +1093,7 @@
 "rossiter"
 ],
 "places": [
+"longashton",
 "somerset"
 ],
 "href": "https://www.findmypast.com/",
@@ -549,6 +1132,7 @@
 "darcy"
 ],
 "places": [
+"lymington",
 "twickenham"
 ],
 "href": "https://www.findmypast.com/",
@@ -569,6 +1153,25 @@
 ],
 "places": [
 "somerset"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 592,
+"src": "Findmypast (signed in): the 1891 census and the Southwark poor rate books, for a daughter of the D'Arcy family at…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A vocation and a home in Southwark for a D'Arcy daughter whose page held none",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"lymington"
 ],
 "href": "https://www.findmypast.com/",
 "volumes": []
@@ -606,7 +1209,8 @@
 "darcy"
 ],
 "places": [
-"hampshire"
+"hampshire",
+"milford"
 ],
 "href": "https://www.findmypast.com/",
 "volumes": []
@@ -628,7 +1232,8 @@
 "wakefield"
 ],
 "places": [
-"brisbane"
+"brisbane",
+"brisbanecity"
 ],
 "href": "https://brisbane.discovereverafter.com/",
 "volumes": []
@@ -670,6 +1275,26 @@
 "brisbane"
 ],
 "href": "https://trove.nla.gov.au/newspaper/article/39308362",
+"volumes": []
+},
+{
+"id": 556,
+"src": "Trove, Australian newspapers: wedding, administration and funeral notices for the Sneyd family of Brisbane, 1914 to…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The held-back leads from the full-name sweep, read in the article text: weddings of three Sneyd brothers, an estate notice and a cremation notice",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"sneyd"
+],
+"places": [
+"brisbane"
+],
+"href": "https://trove.nla.gov.au/newspaper/article/20732770",
 "volumes": []
 },
 {
@@ -840,6 +1465,25 @@
 "volumes": []
 },
 {
+"id": 571,
+"src": "Papers Past (National Library of New Zealand), newspapers 1860 to 1930: Sneyd, with Baptist and Auckland, for the man…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The New Zealand end of a tree man who died in Auckland in August 1908: the day of his death, his church, when he came",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"auckland"
+],
+"href": "https://paperspast.natlib.govt.nz/newspapers?query=Sneyd&start_date=01-07-1908&end_date=31-12-1908",
+"volumes": []
+},
+{
 "id": 541,
 "src": "Trove, Australian newspapers: the Sydney Morning Herald, Maitland Mercury and Colonial Times of July and August 1849…",
 "volume": "",
@@ -930,6 +1574,7 @@
 "darcy"
 ],
 "places": [
+"brisbane",
 "parramatta"
 ],
 "href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22&l-decade=184",
@@ -1179,6 +1824,32 @@
 }
 },
 {
+"id": 514,
+"src": "The National Archives, PROB 11/1544/305",
+"volume": "a D'Arcy will, Bath, proved 1813, re-read page by page for the 1783 Down deed's terms",
+"years": "",
+"span": null,
+"what": "Major Francis D'Arcy of the 48th Foot (Registry of Deeds memorial 242468, deed of 6 February 1783, lands of Coldrena, Barony of Newcastle, Co. Down): is he the Francis D'Arcy, Esquire, of the City of Bath whose will was proved in London on…",
+"when": "3 Dec 2026",
+"ord": 20261203,
+"outcome": "nothing",
+"surnames": [
+"darcy"
+],
+"places": [
+"bath"
+],
+"href": "https://discovery.nationalarchives.gov.uk/details/r/D320009",
+"volumes": [],
+"nil": {
+"darcy": [
+"missed",
+"D'Arcey",
+"Dosey"
+]
+}
+},
+{
 "id": 493,
 "src": "FindMyPast newspapers",
 "volume": "London Courier and Evening Gazette, 6 August 1816, page 2, text only",
@@ -1211,7 +1882,8 @@
 "darcy"
 ],
 "places": [
-"hampshire"
+"hampshire",
+"milford"
 ],
 "href": "https://www.milfordhistory.org.uk/content/history/families-and-personalities/joseph-darcy",
 "volumes": []
@@ -1430,6 +2102,51 @@
 "volumes": []
 },
 {
+"id": 454,
+"src": "The National Archives, PROB 11/2071/55",
+"volume": "the will of Joseph D'Arcy of Priestlands, read on the page image",
+"years": "",
+"span": null,
+"what": "What the will of Joseph D'Arcy, son of Major-General Robert D'Arcy, gives, and to whom",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"priestlands"
+],
+"href": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
+"volumes": []
+},
+{
+"id": 455,
+"src": "The National Archives, PROB 11/2071/55",
+"volume": "the will of Joseph D'Arcy of Priestlands, read on the page image",
+"years": "",
+"span": null,
+"what": "Whether Joseph D'Arcy's will names any child, brother, sister or parent, George Pitt D'Arcy, Richard D'Arcy or the General's settlement",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "nothing",
+"surnames": [
+"darcy"
+],
+"places": [
+"priestlands"
+],
+"href": "https://discovery.nationalarchives.gov.uk/details/r/D138095",
+"volumes": [],
+"nil": {
+"darcy": [
+"missed",
+"D'Arcey",
+"Dosey"
+]
+}
+},
+{
 "id": 475,
 "src": "London Lives",
 "volume": "search page",
@@ -1529,9 +2246,79 @@
 "saniger"
 ],
 "places": [
+"berkeley",
 "gloucestershire"
 ],
 "href": "https://archive.org/details/berkeleymanuscri03smyt",
+"volumes": []
+},
+{
+"id": 423,
+"src": "Internet Archive full-text search",
+"volume": "printed Keele (Staffordshire) parish registers and the Bagot–Sneyd marriage",
+"years": "",
+"span": null,
+"what": "Whether any printed register or pedigree prints the Keele baptisms of 1793 and 1809 or the marriage of Walter Sneyd and Louisa Bagot",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "nothing",
+"surnames": [
+"sneyd"
+],
+"places": [
+"keele"
+],
+"href": "https://archive.org/advancedsearch.php",
+"volumes": [],
+"nil": {
+"sneyd": [
+"missed",
+"Sneede"
+]
+}
+},
+{
+"id": 421,
+"src": "Internet Archive full-text search",
+"volume": "four natural-language queries for the Keele baptisms of Ralph (1793) and Walter (1809) Sneyd",
+"years": "",
+"span": null,
+"what": "Whether the printed record gives the parents of the two Keele Sneyds the tree hangs on Samuel Sneyd and Elizabeth Oliver",
+"when": "17 Oct 2026",
+"ord": 20261017,
+"outcome": "nothing",
+"surnames": [
+"sneyd"
+],
+"places": [
+"keele"
+],
+"href": "https://archive.org/advancedsearch.php",
+"volumes": [],
+"nil": {
+"sneyd": [
+"missed",
+"Sneede"
+]
+}
+},
+{
+"id": 422,
+"src": "Wolstanton: (Wolstan's Town)",
+"volume": "a brief history of the ancient church, parish and village (1908), page headed «Ralph Sneyd of Keele Hall, Esquire, D.L.»",
+"years": "",
+"span": null,
+"what": "Who the parents of Ralph Sneyd, born 1793 and died 1870, of Keele, actually were — the tree hangs a Ralph Sneyd of exactly those years on Samuel Sneyd and Elizabeth Oliver",
+"when": "17 Oct 2026",
+"ord": 20261017,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"wolstanton"
+],
+"href": "https://archive.org/details/wolstanton-wolstans-town-1908",
 "volumes": []
 },
 {
@@ -1615,6 +2402,24 @@
 }
 ],
 "places": {
+"auckland": {
+"name": "Auckland",
+"atlas": "auckland",
+"volumes": [],
+"catalogued": 0
+},
+"audlem": {
+"name": "Audlem",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"avondale": {
+"name": "Avondale",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
 "ayr": {
 "name": "Ayr",
 "atlas": "ayr",
@@ -1624,6 +2429,12 @@
 "ayrshire": {
 "name": "Ayrshire",
 "atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"bandon": {
+"name": "Bandon",
+"atlas": "bandon",
 "volumes": [],
 "catalogued": 0
 },
@@ -1639,11 +2450,23 @@
 "volumes": [],
 "catalogued": 0
 },
+"berkeley": {
+"name": "Berkeley",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
 "brisbane": {
 "name": "Brisbane",
 "atlas": "brisbane",
 "volumes": [],
 "catalogued": 2
+},
+"brisbanecity": {
+"name": "Brisbane City",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
 },
 "ceylon": {
 "name": "Ceylon",
@@ -1657,9 +2480,21 @@
 "volumes": [],
 "catalogued": 0
 },
+"clerkenwell": {
+"name": "Clerkenwell",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
 "cork": {
 "name": "Cork",
 "atlas": "cork",
+"volumes": [],
+"catalogued": 0
+},
+"corkcity": {
+"name": "Cork City",
+"atlas": null,
 "volumes": [],
 "catalogued": 0
 },
@@ -1702,6 +2537,12 @@
 "london": {
 "name": "London",
 "atlas": "london",
+"volumes": [],
+"catalogued": 0
+},
+"longashton": {
+"name": "Long Ashton",
+"atlas": "long-ashton",
 "volumes": [],
 "catalogued": 0
 },
@@ -1759,6 +2600,18 @@
 "volumes": [],
 "catalogued": 0
 },
+"priestlands": {
+"name": "Priestlands",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"putney": {
+"name": "Putney",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
 "queensland": {
 "name": "Queensland",
 "atlas": "queensland",
@@ -1812,15 +2665,21 @@
 "atlas": "warwickshire",
 "volumes": [],
 "catalogued": 0
+},
+"wolstanton": {
+"name": "Wolstanton",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
 }
 },
 "stats": {
 "no surname tag": 399,
-"a surname but no place the people records name": 177,
-"shown on person pages (by tag)": 77
+"a surname but no place the people records name": 145,
+"shown on person pages (by tag)": 111
 },
 "totals": {
-"register": 653,
-"shown": 77
+"register": 655,
+"shown": 111
 }
 }
