@@ -11367,6 +11367,39 @@
           "Marion Fleming"
         ]
       ]
+    },
+    {
+      "src": "Findmypast Lanarkshire baptisms and Ayrshire baptism lists (signed in): John and Jean Watt of Avondale, and the baptism of Francis Murdoch born about 1834",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The Avondale baptisms of 1815 and 1817 for the children of William Watt and Marion Fleming, and a search for the Sorn baptism of the Francis Murdoch born about 1834",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "Scotland, Parish Births & Baptisms 1564-1929 (Avondale, 1815 and 1817; both transcripts read); result lists for Murdoch in Sorn and Ayrshire in 1831 to 1837, for Francis and for Frances, and for a father Francis with a mother Jean or a father Claud, 1818 to 1842 (read; none opened)",
+      "got": "**The Watt couple's first two children.** John was born 16 September 1815 (OPR 221/2, page 114) and Jean on 13 March 1817 (page 124), each the child of William Watt, weaver, and Marion Fleming: a son five months after the marriage of 21 April 1815. Two lines added to the pages (William Watt and Marion Fleming). **The baptism of the Francis Murdoch of Sorn born about 1834 is not in the lists.** The Murdoch list for Sorn in 1832 to 1836 holds baptisms of an Elizabeth (1836) and a Robert (1833) and the censuses of 1841, 1851 and 1861; searched as Francis and as Frances for Ayrshire, 1831 to 1837, it holds no baptism for him. The only child indexed to a father Francis and a mother Jean in 1818 to 1842 is a James, baptised at Mauchline in 1822, and no child at all is indexed to a father Claud. So the baptism that would name his parents is not in this index, and Claud against the carrier Francis of Stepends is not decided. Not run as a nil: the given-name catalogue lists forms of Francis (the Latin and the continental ones) that were not typed here, so this is a record of what was searched, not a statement of absence. No page of Francis Murdoch was changed.",
+      "tags": [
+        "murdoch",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ],
+      "for": [
+        [
+          "/people/william-watt/",
+          "William Watt"
+        ],
+        [
+          "/people/marion-fleming/",
+          "Marion Fleming"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
