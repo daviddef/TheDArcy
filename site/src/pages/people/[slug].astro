@@ -31,6 +31,9 @@ import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
 import { familyOf, famNode, storyOf, hasStory, chaptersOf, eventsAroundStops, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
+import looked from "../../data/looked.json";
+import { makeLookedFor, DEFAULT_OUTCOMES as LOOKED_OUTCOMES } from "@daviddef/archive-kit/lib/lookedfor.js";
 import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import atlasSlice from "../../../../data/tree-page/atlas-data.json";
 import atlasEvents from "../../data/atlas-events.json";
@@ -358,6 +361,15 @@ if (FAM && FAM.spouses.some((n) => !n.unknown)) {
 }
 const STORYMODE = !alive && !dup && hasStory(STORY);
 
+/* WHERE WE HAVE LOOKED (kit #looked, ArchiveKit#58): the searches in the search register made for this person's surname at the places the people records name, with each verdict,
+   and the volumes the Record Atlas lists there that nobody has opened for the name. By tag, never by person. Story mode only, so never a living person's page, and never a copy page.
+   site/src/data/looked.json is built by tools/looked_adapter.py through the kit's tools/build_looked.py (it needs the Record Atlas checkout and tools/looked_living.py's file, which is
+   outside the repository), so it is a committed snapshot, rebuilt by hand: a register row newer than its `built` date is simply not in it yet. Most of this archive's searches are of
+   national databases (FindMyPast, Trove, TNA) and name no single place, so a minority of pages have the section. */
+const LOOKED = STORYMODE ? makeLookedFor(looked, {
+  places: (x) => [x.bornPlace, x.diedPlace, x.place, x.burial, ...(x.spouses || []).map((s) => (s && !isLiving(s) ? s.marriedPlace : ""))],
+}).lookedFor(p) : null;
+
 /* WHAT WAS HAPPENING AROUND THEM (kit #world, standard of 25 December 2026): the Record Atlas's mass-death events at the places this person is DATED at,
    in the years the record can place them there. The tree dates two things: a birth (and its place) and a death (and its place). So the stops are the birthplace
    (reached at the birth year) and, where it differs, the place of death, whose arrival year is not recorded: the Kit then marks what begins after the birth year
@@ -489,6 +501,7 @@ const dupKids = dupes(RELATIONS.children), dupSibs = dupes(RELATIONS.siblings);
 
     {STORYMODE && <Fragment slot="story"><PersonStory stages={STORY} md={mdPlain} gradeSay={GRADE_SAY} u={u} /></Fragment>}
     {WORLD.length > 0 && <Fragment slot="world"><PersonWorldAround events={WORLD} name={p.name.split(" ")[0]} /></Fragment>}
+    {LOOKED && <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched" moreLabel="the search register" /></Fragment>}
     {inRoots && <Fragment slot="where"><PersonRootsViews pid={rootsId} u={u} /></Fragment>}
 
     {/* THE CHART'S OWN NOTES: what the marks mean here, the two rejected grafts, and the same name twice in one row */}

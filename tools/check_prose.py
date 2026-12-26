@@ -123,6 +123,7 @@ GENERATED = {
     "era-places.json",                                                   # build_era.py, from data/era-ground.tsv and era-towns.tsv: place strings and a region id, no names
     "era-snapshot.json",                                                 # build_era.py --snapshot, from the Record Atlas's context.json: region eras and regime labels, no names
     "atlas-events.json",                                                 # the kit's build_atlas_events.py, from the Record Atlas's mass-death-events.json filtered to the places in atlas-data.json: event ids and years, no names
+    "looked.json",                                                       # the kit's build_looked.py through tools/looked_adapter.py: register source lines, surname keys and places; a row whose text names a living person is refused
     "direct-line.json",                                                  # the kit's directline.py, from story.json's ribbon (check:directline); the story's living cards by name, no dates
     "family-ribbons.json", "family-no-ribbon.json",                      # build_family_ribbons.mjs, from the pedigree, provenance, lines and story (check:family-data); the dead only
     "ribbon-flags.json",                                                 # build_ribbon_flags.py (the kit's ribbonflags.py), from the ribbons' cards, the era snapshot and the two flag tables (check:ribbonflags-data); a living card's flags carry no year
