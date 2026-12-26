@@ -11400,6 +11400,31 @@
           "Marion Fleming"
         ]
       ]
+    },
+    {
+      "src": "Findmypast English censuses, baptisms and death notices (signed in): Lewis Sneyd, Warden of All Souls College, Oxford",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "A person page with no record line, Lewis Sneyd of Keele and East Lockinge, found in the 1841 and 1851 censuses, two baptisms of 1788 and a death notice of 1858",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1841 England, Wales & Scotland Census (East Lockinge; the entry read); 1851 England, Wales & Scotland Census (High Street, St Mary the Virgin, Oxford; the household read); England, Newspaper Death Notices (Hereford Journal, 1858; the entry read); Staffordshire Baptisms (Keele, 1788) and England Births & Baptisms 1538-1975 (St Marylebone, 1788; both read); Global Christian Leaders Index (East Lockinge, 1827 to 1858; read)",
+      "got": "**The man of the page was Warden of All Souls College.** In 1851 Lewis Sneyd, 62, unmarried, head, is recorded at the High Street, St Mary the Virgin, Oxford, as Warden of All Souls College, born London, Middlesex, with eight servants (HO107/1728, folio 90, page 31). In 1841 a Lewis Sneyd of 50 is at the Village, East Lockinge, Berkshire, and the Global Christian Leaders Index lists a Lewis Sneyd, Anglican, at East Lockinge for 1827 to 1858. A death notice in the Hereford Journal of 3 March 1858 gives him as aged 70 (the page has 21 February 1858, ten days earlier). **Two baptisms of 1788 name the same parents:** at Keele on 14 July 1788 (the date the page prints as his birth) and at St Marylebone on 10 August 1788, to Ralph Sneyd and Penelope; the census says London. One child baptised twice, or two children, is not settled from the indexes, so the page's place of birth is not changed. The Global Christian Leaders entry gives only a place (East Lockinge), the years 1827 to 1858 and the category \"administration\", so what office he held there is not stated. Four lines added to his page.",
+      "tags": [
+        "sneyd",
+        "findmypast"
+      ],
+      "ev": [
+        [
+          "/people/lewis-sneyd/",
+          "Lewis Sneyd"
+        ]
+      ],
+      "for": [
+        [
+          "/people/lewis-sneyd/",
+          "Lewis Sneyd"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
