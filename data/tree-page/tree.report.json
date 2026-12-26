@@ -6,7 +6,7 @@
  "undated_dropped": 6,
  "birth_year_estimated": 153,
  "death_year_estimated": 272,
- "placed_from_relative": 269,
+ "placed_from_relative": 270,
  "dropped_unplaced": 14,
  "unresolved_places": {
   "Ireland": 8,
@@ -85,14 +85,14 @@
   "dead, unplaced (a declared copy)": 16,
   "dead, unplaced": 34,
   "living (named on their bare page)": 41,
-  "record only (a /who/ page, not in the tree)": 224,
-  "total": 349
+  "record only (a /who/ page, not in the tree)": 231,
+  "total": 356
  },
  "declared_copies_folded_into_primary": 16,
  "export": {
-  "corrected_years": 25,
+  "corrected_years": 27,
   "corrected_places": 5,
-  "withdrawn_places": 4
+  "withdrawn_places": 5
  },
  "not_living_exported": 803
 }
