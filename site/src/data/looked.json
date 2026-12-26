@@ -1,0 +1,1823 @@
+{
+"_note": "Built by the kit's tools/build_looked.py from the search register, the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue; do not edit by hand. Read by the kit's lookedfor.js for the #looked section.",
+"built": "2026-12-26",
+"catalogueBuilt": "2026-12-26",
+"inputs": {
+"site/src/data/searched.json": "2553e5b2cc95e5e3",
+"site/src/data/ancestors.json": "0becf0ff7aa0bfe3",
+"site/src/data/relatives.json": "444b13008e3aaa2e",
+"site/src/data/families.json": "cbbdd34d8099bc3f",
+"data/tree-page/atlas-data.json": "10d754f098adcdf6",
+"data/tree-page/place_map.json": "7cbb78f9ee54a7b3"
+},
+"surnameKey": {
+"atkinson": "atkinson",
+"atwell": "atwell",
+"blum": "blum",
+"chambers": "chambers",
+"darcy": "darcy",
+"ferrie": "ferrie",
+"garden": "garden",
+"love": "love",
+"mcdougall": "mcdougall",
+"murdoch": "murdoch",
+"oliver": "oliver",
+"rossiter": "rossiter",
+"sanigar": "saniger",
+"saniger": "saniger",
+"sneyd": "sneyd",
+"wakefield": "wakefield",
+"ward": "ward",
+"watt": "watt",
+"west": "west"
+},
+"labels": {
+"atkinson": "Atkinson",
+"atwell": "Atwell",
+"blum": "Blum",
+"chambers": "Chambers",
+"darcy": "D'Arcy",
+"ferrie": "Ferrie",
+"garden": "Garden",
+"love": "Love",
+"mcdougall": "McDougall",
+"murdoch": "Murdoch",
+"oliver": "Oliver",
+"rossiter": "Rossiter",
+"saniger": "Saniger",
+"sneyd": "Sneyd",
+"wakefield": "Wakefield",
+"ward": "Ward",
+"watt": "Watt",
+"west": "West"
+},
+"placeAlias": {},
+"rows": [
+{
+"id": 623,
+"src": "Findmypast 1861 Scotland census (signed in): the Murdoch household at Fort Street, Ayr",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1861 census household at Fort Street, Ayr, of a labourer named Francis Murdoch with a wife Marion born at Strathaven, read against the tree's Francis Murdoch and Marion Watt",
+"when": "24 Dec 2026",
+"ord": 20261224,
+"outcome": "yield",
+"surnames": [
+"murdoch",
+"watt"
+],
+"places": [
+"ayr"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 595,
+"src": "Findmypast (signed in): the Queensland marriage index, the New South Wales death index, the Warwickshire marriage index…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A husband for Richard Malone Sneyd's daughter, and a marriage and a death that fit another Sneyd son's page",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"warwickshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 596,
+"src": "Findmypast (signed in): the British newspaper death notices and the Staffordshire monumental inscriptions, for a Sneyd…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The first records behind the Ceylon judge, and a namesake kept apart from him",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"ceylon"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 597,
+"src": "Findmypast (signed in): the 1856 marriage notice, the 1888 death and burial indexes and the 1911 census, for a…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The marriage, death and a later census for the Keele branch's Walter and his daughter",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"marylebone"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 599,
+"src": "Findmypast (signed in): the 1841 census at Milford, Hampshire, and the New South Wales marriage index, for a Royal…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The colonel's own place in the 1841 census and a New South Wales index entry for a granddaughter's marriage",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"hampshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 600,
+"src": "Findmypast (signed in): an 1862 Queensland passenger list, the Queensland inquest index, Staffordshire registers and…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Chatsworth passenger list of 1862, an 1868 inquest file, the Keele registers and censuses for two Keele Sneyds, and an 1846 Parramatta marriage index entry",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"sneyd",
+"wakefield"
+],
+"places": [
+"queensland",
+"staffordshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 601,
+"src": "Findmypast (signed in): the New South Wales births index for the children of a gaoler's family, 1844 to 1855",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The New South Wales birth registrations for four children of the Sneyd gaoler and his wife",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"newsouthwales",
+"queensland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 602,
+"src": "Findmypast (signed in): the England and Wales probate index for two Keele Sneyds who died in 1861 and 1888",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Probate entries for two Keele brothers, with the death days the pages lack or print differently",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"sneyd"
+],
+"places": [
+"staffordshire",
+"warwickshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 605,
+"src": "Findmypast British and Irish Newspapers (signed in): the Bath marriage notices of October 1817",
+"volume": "",
+"years": "",
+"span": null,
+"what": "An exact-name search for Lady Catherine Georgiana West, read from the result snippets",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"west"
+],
+"places": [
+"bath"
+],
+"href": "https://www.findmypast.com/search-newspapers",
+"volumes": []
+},
+{
+"id": 606,
+"src": "Findmypast British and Irish Newspapers (signed in): death and legal notices for two sons of Lieutenant-Colonel D'Arcy…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "An exact-name search for Joseph William D'Arcy, read from the result snippets",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"lymington",
+"twickenham"
+],
+"href": "https://www.findmypast.com/search-newspapers",
+"volumes": []
+},
+{
+"id": 608,
+"src": "Findmypast British and Irish Newspapers (signed in): Somerton notices for Henry Atkinson, 1875 and 1898",
+"volume": "",
+"years": "",
+"span": null,
+"what": "An exact-name search for Henry Atkinson with Somerton, read from the result snippets",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"atkinson"
+],
+"places": [
+"somerton"
+],
+"href": "https://www.findmypast.com/search-newspapers",
+"volumes": []
+},
+{
+"id": 613,
+"src": "Findmypast records (signed in): the Limerick marriage index for the Atkinson line, 1750",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The wife of the earliest Atkinson in the tree, searched by maiden name and place, read from the index transcript",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"love"
+],
+"places": [
+"limerick"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": []
+},
+{
+"id": 616,
+"src": "Findmypast parish baptism and census indexes (signed in): Francis Murdoch of Ayrshire, born about 1824 to 1829…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A baptism of Francis Murdoch, born between 1819 and 1829, in Mauchline, St Quivox, Ayr, Muirkirk, Auchinleck, Old Cumnock, Tarbolton, Monkton and Sorn",
+"when": "23 Dec 2026",
+"ord": 20261223,
+"outcome": "nothing",
+"surnames": [
+"murdoch"
+],
+"places": [
+"ayrshire"
+],
+"href": "https://www.findmypast.com/search/results",
+"volumes": [],
+"nil": {
+"murdoch": [
+"covered"
+]
+}
+},
+{
+"id": 575,
+"src": "Trove (newspapers) and Wikipedia: the architect and the Rockhampton mayor in the Atkinson and Wakefield lines, from the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Henry Wallace Atkinson's career and death, his father-in-law the Mayor of Brisbane, and Jabez Wakefield's Rockhampton mayoralty of 1885 and death at Emu Park",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"wakefield"
+],
+"places": [
+"brisbane",
+"rockhampton"
+],
+"href": "https://trove.nla.gov.au/newspaper/article/39750314",
+"volumes": []
+},
+{
+"id": 576,
+"src": "The AIF Project (UNSW Canberra): a son of the architect in the Atkinson line, found from his father's 1938 obituary…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The architect Henry Wallace Atkinson's son, a Captain of the 49th Battalion AIF, killed on 5 April 1918",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atkinson"
+],
+"places": [
+"brisbane"
+],
+"href": "https://aif.adfa.edu.au/showPerson?pid=8992",
+"volumes": []
+},
+{
+"id": 578,
+"src": "Findmypast (signed in): the New South Wales Government Gazette index, the Queensland Intestacies and Wills index, the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Index and transcript entries the free indexes did not show: a surveyor's insolvencies in Queensland, a Bombay marriage the archive had called paywalled, and a death duty entry",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 580,
+"src": "Findmypast (signed in): New South Wales marriages, Queensland Early Pioneers and Chelsea pension records for the Sneyd…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A marriage index entry that conflicts with the tree's place, a Chief Constable entry of 1850, and two Chelsea pensioners of the same name that are other men",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"newsouthwales",
+"queensland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 581,
+"src": "Findmypast (signed in): Limerick parish registers, Irish civil indexes and Queensland records for the Atkinson family",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Limerick baptisms, marriage and burial that stand behind the tree's Atkinson generations, a Lisburn death and a Wexford marriage, and three Queensland index entries",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atkinson"
+],
+"places": [
+"limerick"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 582,
+"src": "Findmypast (signed in): the 1851 census and the Queensland Register of Immigrants for the Atwell household",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A railway-works household of 1851 that names the wife, two sons and an age conflict, and an 1874 immigrant entry",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atwell"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 583,
+"src": "Findmypast (signed in): the Scottish civil birth index for the Murdoch children of Ayr, 1856 to 1870",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Seven civil births at St Quivox and Ayr that name the parents, matching the tree's family of seven and no more",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"murdoch"
+],
+"places": [
+"ayrshire",
+"scotland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 584,
+"src": "Findmypast (signed in): the Staffordshire parish baptism transcripts for the Keele Hall Sneyds, 1793 and 1809",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Two Keele baptisms that name the parents, and a second register that carries the 1793 entry",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"keele",
+"staffordshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 585,
+"src": "Findmypast (signed in): the Queensland burial, licence and brand indexes for the Blum family, and a New South Wales…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A burial that settles a conditional death date, two licence and brand index entries taken to be the same man, and a baptism that names a surveyor as father",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"blum",
+"darcy"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 587,
+"src": "Findmypast (signed in): the Somerset baptism indexes and the Somerset Archives register for Long Ashton",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Four Long Ashton baptisms of the Rossiter sisters, the first records behind them",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atwell",
+"rossiter"
+],
+"places": [
+"somerset"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 589,
+"src": "Findmypast (signed in): the 1871 and 1911 censuses for a Limerick-born Atkinson who settled in Somerset",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A trade, a family and a second marriage for an Atkinson son, none of which the archive held",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"atkinson"
+],
+"places": [
+"somerset"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 590,
+"src": "Findmypast (signed in): the General Register Office indexes and the British newspaper death notices, for a D'Arcy son…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A death date and place that disagree with the page, and a marriage that fits it",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"twickenham"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 591,
+"src": "Findmypast (signed in): the Somerset bishop's transcripts and the British newspaper death notices, for a D'Arcy son of…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A baptism and a second newspaper death notice for the son whose death date the page already corrects",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"somerset"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 593,
+"src": "Findmypast (signed in): the Staffordshire baptism index and the General Register Office birth index, for two Sneyd…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A Keele baptism that confirms one page and a Kingswinford baptism that may belong to another family",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"staffordshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 594,
+"src": "Findmypast (signed in): the 1841 census at Milford, Hampshire, for the household of the Royal Artillery colonel's family",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The first census record of five D'Arcy children, with the household around them",
+"when": "22 Dec 2026",
+"ord": 20261222,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"hampshire"
+],
+"href": "https://www.findmypast.com/",
+"volumes": []
+},
+{
+"id": 572,
+"src": "Brisbane City Council Memorial Search (EverAfter), the council cemetery database: name search for Sneyd, Wakefield…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Burial days and family plots at the Brisbane council cemeteries (Toowong, Lutwyche, South Brisbane, Nundah, Balmoral) for the Sneyd, D'Arcy, Wakefield and Atkinson lines",
+"when": "18 Dec 2026",
+"ord": 20261218,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"sneyd",
+"wakefield"
+],
+"places": [
+"brisbane"
+],
+"href": "https://brisbane.discovereverafter.com/",
+"volumes": []
+},
+{
+"id": 573,
+"src": "Trove (newspapers): the funeral, death and election notices for one Brisbane plumber and member of the Assembly, 1885…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1905 funeral, the 1885 by-election returns and the 1888 mayoral re-election of Hiram Wakefield, with two local-history mentions of him as a plumber",
+"when": "18 Dec 2026",
+"ord": 20261218,
+"outcome": "yield",
+"surnames": [
+"wakefield"
+],
+"places": [
+"brisbane"
+],
+"href": "https://trove.nla.gov.au/newspaper/article/19354631",
+"volumes": []
+},
+{
+"id": 553,
+"src": "A private family interview (undated transcript, read in full) set against Trove: the Morning Bulletin and Longreach…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Whether an uncle named in the interview was the Queensland National Bank manager at Muttaburra, and in which years; and what else the interview adds or tests on the Brisbane line",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"sneyd"
+],
+"places": [
+"brisbane"
+],
+"href": "https://trove.nla.gov.au/newspaper/article/39308362",
+"volumes": []
+},
+{
+"id": 559,
+"src": "Queensland BDM family history index: births, marriages and deaths of the Sneyd, Atkinson, Wakefield, Murdoch, Atwell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every Queensland-linked, published, dead person of those families who fell in the index's years, looked up by full name with a one-year event window (131 people; 123 birth searches, 109 death searches), and each result compared with the…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"murdoch",
+"sneyd",
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.familyhistory.bdm.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 560,
+"src": "Queensland BDM family history index: marriages 1859 to 1944 of the Sneyd, Atkinson, Wakefield, Murdoch, Atwell, Blum…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The tree's 69 Queensland marriages of published, dead people, each looked up by the husband's full name with a one-year window either side, and the result compared with the tree's date and spouse",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"murdoch",
+"sneyd",
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.familyhistory.bdm.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 561,
+"src": "Queensland BDM family history index: births and deaths of the Eales, Weaber and Rode families, read to settle three men…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The three relatives whose Trove notices were placed on /who/ pages on 17 December 2026, each looked up by full name for the birth and the death",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"sneyd"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.familyhistory.bdm.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 562,
+"src": "Queensland State Archives, ArchivesSearch: keyword Sneyd, all 42 results over five pages, the items that name the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The free ArchivesSearch catalogue searched on the one word Sneyd, every result read, and each item that names a person of the tree opened for its series, dates and file number. Only the catalogue entry is read: no file was ordered, and…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.archivessearch.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 563,
+"src": "Queensland State Archives, ArchivesSearch: keyword pairs (surname with a given name) for the Wakefield, Atkinson…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The free ArchivesSearch catalogue searched on a surname plus a given name for Aaron and Ephraim Wakefield, Paul Cole and Henry Wallace Atkinson, George Lindsay, Edwin Francis and Lindesay Atkinson D'Arcy, James Atwell and John Blum. The…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.archivessearch.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 564,
+"src": "Queensland State Archives, ArchivesSearch: keyword pairs for the Wakefield, Davies and Chambers people of Queensland…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The free ArchivesSearch catalogue searched on a surname plus a given name for Hiram, Jabez and Miriam Wakefield, Charles Augustus Davies and Ebenezer Charles Chambers. The keyword search is fuzzy and returns many modern namesakes, so only…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"chambers",
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.archivessearch.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 565,
+"src": "Internet Archive: the Statistical Registers of Queensland for 1859 to 1867, full text, civil-establishment lists and…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Brisbane Gaol and Lunatic Asylum staff lists, 1860 to 1867: Samuel Sneyd is Gaoler, appointed by the Sheriff, in every volume from 1860 to 1867 (salary about £270 in 1864), and Superintendent of the Lunatic Asylum from November 1860…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"murdoch",
+"sneyd"
+],
+"places": [
+"queensland"
+],
+"href": "https://archive.org/details/1862-statistical-register-1862",
+"volumes": []
+},
+{
+"id": 566,
+"src": "Internet Archive: the Queensland Blue Books for 1869 to 1902, full text, searched for the D'Arcy, Atkinson, Wakefield…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The civil establishment lists, volumes 1869 to 1902 (1897 is not on the Archive): George Lindsay D'Arcy is a Colonial Secretary's Office clerk in every volume to 1901 (first appointed 1 April 1863, in his post from 1 March 1864, £350 then…",
+"when": "17 Dec 2026",
+"ord": 20261217,
+"outcome": "yield",
+"surnames": [
+"atkinson",
+"darcy",
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://archive.org/details/blue-book-1884_202305",
+"volumes": []
+},
+{
+"id": 541,
+"src": "Trove, Australian newspapers: the Sydney Morning Herald, Maitland Mercury and Colonial Times of July and August 1849…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The death notice of July 1849 as printed (research week, Trove): which papers ran it, and whether the printings agree",
+"when": "14 Dec 2026",
+"ord": 20261214,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta",
+"volumes": []
+},
+{
+"id": 542,
+"src": "Trove, Australian newspapers: the Queenslander (1931) and The Australian (1846), found by «daughter of Major D'Arcy»",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A descendant's account of the Major (research week, Trove): what the McDougall family of Milton House, Brisbane, said of him in 1931",
+"when": "14 Dec 2026",
+"ord": 20261214,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"mcdougall"
+],
+"places": [
+"queensland"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22daughter%20of%20Major%20D%27Arcy%22",
+"volumes": []
+},
+{
+"id": 543,
+"src": "Internet Archive full-text search: «George Pitt D'Arcy», 1849 to 2016 (Annual Register, Gentleman's Magazine, Albion…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Printed mentions of the Major in books and journals (research week, Internet Archive): who else names him, and who the Kinchela at his inquest was",
+"when": "14 Dec 2026",
+"ord": 20261214,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://archive.org/search?query=%22George+Pitt+D%27Arcy%22&sin=TXT",
+"volumes": []
+},
+{
+"id": 544,
+"src": "National Library of Australia digitised e-books (nla.obj-2873593270, nla.obj-3584382512): a 2020 study and its 2025…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Andy Macqueen, «A Gentle Jester? The gallant Major George Pitt D'Arcy 1783-1849» (2020): what a descendant's study adds and what it cites (research week, free source)",
+"when": "14 Dec 2026",
+"ord": 20261214,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://nla.gov.au/nla.obj-2873593270/view",
+"volumes": []
+},
+{
+"id": 545,
+"src": "Trove newspapers, 1840s: the unread hits for a Major D'Arcy at Parramatta and the Wollondilly, read in full, plus…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Major D'Arcy of Parramatta: the 1840s results not yet on the page, and the Queensland namesake (research week, free source)",
+"when": "14 Dec 2026",
+"ord": 20261214,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22&l-decade=184",
+"volumes": []
+},
+{
+"id": 525,
+"src": "The Internet Archive's full-text search of its digitised books, magazines and parliamentary papers: «Major-General…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Robert D'Arcy of the Royal Engineers in the printed sources of his own time, read in the scans without a subscription index (research week, free sources only): the 1793 to 1797 gap, his Chatham commands, the Walcheren siege, the 1827…",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"chatham",
+"lymeregis"
+],
+"href": "https://archive.org/search?query=%22Colonel+D%27Arcy%22+%22Royal+Engineers%22&sin=TXT",
+"volumes": []
+},
+{
+"id": 526,
+"src": "The Spectator (5 November 1831, 19 January 1839), the Examiner (13 July 1834) and the Gentleman's Magazine (February…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The dates and places of the births of Lieutenant-Colonel Joseph D'Arcy's children at Milford, Madeira and Priestlands, against the family tree and the Milford history society (the Milford questions, second answers)",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"lymington",
+"madeira",
+"milford"
+],
+"href": "https://archive.org/search?query=%22Lieut.-Col.+D%27Arcy%22+Lymington&sin=TXT",
+"volumes": []
+},
+{
+"id": 529,
+"src": "The Internet Archive's full-text search, with the page text of the Spectator (15 December 1849), the Albion (5 January…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "George Pitt D'Arcy of the 39th Foot at Parramatta: how his death in 1849 was printed in Britain, and what the Sydney papers of 1846 and 1847 say of him, while Trove's search was down (research week)",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://archive.org/search?query=%22Pitt+D%27Arcy%22&sin=TXT",
+"volumes": []
+},
+{
+"id": 531,
+"src": "Trove, Australian newspapers: the New South Wales Government Gazette, the Maitland Mercury, the Sydney Morning Herald…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Trove's search came back after being down (research week): George Pitt D'Arcy's insolvency of 1847, and the notices of his own death and of his brother's, read as plain article text",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Pitt%20D%27Arcy%22",
+"volumes": []
+},
+{
+"id": 532,
+"src": "Trove, Australian newspapers: the Sydney Morning Herald (5 August 1846, 25 July 1849) and the Maitland Mercury (2…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A Major D'Arcy at Parramatta, 1828 to 1849 (research week, Trove working again): the marriage of his youngest daughter, and the inquest on his death, as printed",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta",
+"volumes": []
+},
+{
+"id": 533,
+"src": "Trove, Australian newspapers: the Sydney Gazette, The Australian, the Sydney Monitor and the New South Wales Government…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A Major D'Arcy in New South Wales before the insolvency of 1847, from his first Sydney years (research week): what office he held and where, as the papers of the time print it",
+"when": "12 Dec 2026",
+"ord": 20261212,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"parramatta"
+],
+"href": "https://trove.nla.gov.au/search/category/newspapers?keyword=%22Major%20D%27Arcy%22%20Parramatta&sortBy=dateAsc",
+"volumes": []
+},
+{
+"id": 519,
+"src": "Historical record of the Thirty-ninth Regiment of Foot (1853), on the Internet Archive, with the distribution of the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Where the 39th Foot was in July and August 1816, when a death «at Duval, in France» was printed (lead 2 of the research list)",
+"when": "11 Dec 2026",
+"ord": 20261211,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"france"
+],
+"href": "https://archive.org/details/cihm_48355",
+"volumes": []
+},
+{
+"id": 520,
+"src": "Archives départementales du Pas-de-Calais: the digitised civil registers and indexes",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The 1816 death register of a commune near Saint-Pol (Diéval or another), for the wife of a Major of the 39th (lead 2 of the research list)",
+"when": "11 Dec 2026",
+"ord": 20261211,
+"outcome": "blocked",
+"surnames": [
+"darcy"
+],
+"places": [
+"france"
+],
+"href": "https://www.archivespasdecalais.fr/archives-numerisees",
+"volumes": []
+},
+{
+"id": 521,
+"src": "FreeBMD",
+"volume": "civil registration, deaths, D'Arcy, Darcy and Anderson: five of the Milford family, 1852 to 1903",
+"years": "",
+"span": null,
+"what": "The deaths the Milford history society and the family tree disagree about: John Hyde, Josephine, Joseph William, Richard Wellesley (the Milford questions of 2 December 2026)",
+"when": "11 Dec 2026",
+"ord": 20261211,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"hampshire",
+"milford"
+],
+"href": "https://www.freebmd.org.uk/cgi/search.pl",
+"volumes": []
+},
+{
+"id": 518,
+"src": "The National Archives' catalogue: MPH 1/173 and the rank labels on plans signed by a D'Arcy of the Royal Engineers…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "MPH 1/173 (named in the research list but not found on 2 December) and the conflicting rank labels on Robert D'Arcy's plans, laid against Connolly's Roll (lead 16, second pass)",
+"when": "4 Dec 2026",
+"ord": 20261204,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"barbados",
+"chatham"
+],
+"href": "https://beta.nationalarchives.gov.uk/catalogue/id/C4561980/",
+"volumes": []
+},
+{
+"id": 510,
+"src": "Scottish Court of Session Papers, University of Virginia School of Law",
+"volume": "the explore and full-text search page",
+"years": "",
+"span": null,
+"what": "Full-text search of the Session Papers for a D'Arcy and Veitch lawsuit, perhaps over Eliock (lead 29 of the research list)",
+"when": "3 Dec 2026",
+"ord": 20261203,
+"outcome": "blocked",
+"surnames": [
+"darcy"
+],
+"places": [
+"scotland"
+],
+"href": "https://scos.law.virginia.edu/explore",
+"volumes": []
+},
+{
+"id": 512,
+"src": "Writers to the Signet Society",
+"volume": "Index to Session Papers 1713-1820, volume 1 (parties A to K), on archive.org",
+"years": "1713–1820",
+"span": [
+1713,
+1820
+],
+"what": "A D'Arcy among the parties to any printed Session Paper, 1713 to 1820 (lead 29 of the research list)",
+"when": "3 Dec 2026",
+"ord": 20261203,
+"outcome": "nothing",
+"surnames": [
+"darcy"
+],
+"places": [
+"scotland"
+],
+"href": "https://archive.org/details/WSSocietySessionPapersIndexAtoK",
+"volumes": [],
+"nil": {
+"darcy": [
+"missed",
+"D'Arcey",
+"Dosey"
+]
+}
+},
+{
+"id": 493,
+"src": "FindMyPast newspapers",
+"volume": "London Courier and Evening Gazette, 6 August 1816, page 2, text only",
+"years": "",
+"span": null,
+"what": "A second printing of the death notice of Major D'Arcy's wife at «Duval, in France», 1816",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"france"
+],
+"href": "https://www.findmypast.com.au/search-newspapers/results?keywords=%22D%27Arcy%22%20%2239th%22%20France&startdate=1816-06-01&enddate=1816-12-31",
+"volumes": []
+},
+{
+"id": 497,
+"src": "Milford History society website",
+"volume": "a page on a colonel's life and a page on a family in the village, read in Chrome",
+"years": "",
+"span": null,
+"what": "What the local history society says about Joseph D'Arcy and his second wife's family (lead 22 of the research list)",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"hampshire"
+],
+"href": "https://www.milfordhistory.org.uk/content/history/families-and-personalities/joseph-darcy",
+"volumes": []
+},
+{
+"id": 498,
+"src": "Milford History society website",
+"volume": "baptism, marriage, burial, names, archive and research-library searches for the surname",
+"years": "",
+"span": null,
+"what": "Everything the society's searchable indexes hold on the surname, after the two pages on the colonel were read (2 Dec 2026)",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"milford"
+],
+"href": "https://www.milfordhistory.org.uk/names?st=Arcy",
+"volumes": []
+},
+{
+"id": 500,
+"src": "The National Archives catalogue",
+"volume": "plans signed by a Royal Engineers officer: Barbados, Bahamas, Minorca, Chatham, Copenhagen and Walcheren, 1785 to 1821",
+"years": "",
+"span": null,
+"what": "Plans and letters signed by Robert D'Arcy, Royal Engineers, to date his stations (lead 16 of the research list)",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"barbados",
+"chatham"
+],
+"href": "https://beta.nationalarchives.gov.uk/catalogue/search/?q=%22D%27Arcy%22+Barbados+Royal+Engineers&group=tna",
+"volumes": []
+},
+{
+"id": 504,
+"src": "National Library of Wales archives catalogue",
+"volume": "the Berta Ruck papers, including a draft of her 1972 family history",
+"years": "",
+"span": null,
+"what": "The draft of Ancestral Voices (NLW MS 23726D) and what it holds beyond the printed book (lead 23 of the research list)",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "blocked",
+"surnames": [
+"darcy"
+],
+"places": [
+"wales"
+],
+"href": "https://archives.library.wales/index.php/ancestral-voices",
+"volumes": []
+},
+{
+"id": 507,
+"src": "State Library of Queensland",
+"volume": "the catalogue record and image viewer for a photograph of a colonial gaol governor's family home, Newmarket, Brisbane",
+"years": "",
+"span": null,
+"what": "Likenesses of Samuel Sneyd said to be at the State Library of Queensland (lead 26 of the research list)",
+"when": "2 Dec 2026",
+"ord": 20261202,
+"outcome": "yield",
+"surnames": [
+"sneyd"
+],
+"places": [
+"brisbane",
+"queensland"
+],
+"href": "https://collections.slq.qld.gov.au/viewer/IE260293",
+"volumes": []
+},
+{
+"id": 483,
+"src": "Alumni Oxonienses (1715–1886), volume 4, on Wikisource, and Wikipedia: Henry George John Veitch",
+"volume": "",
+"years": "1715–1886",
+"span": [
+1715,
+1886
+],
+"what": "Where the Rev. William Douglas Veitch, who fits «the Rev Douglas» of the 1881 family memorandum, was living when D'Arcys were at Milford",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"hampshire"
+],
+"href": "https://en.wikisource.org/wiki/Page:Alumni_Oxoniensis_(1715-1886)_volume_4.djvu/264",
+"volumes": []
+},
+{
+"id": 485,
+"src": "FamilySearch",
+"volume": "Scotland, Births and Baptisms 1564–1950 and Marriages 1561–1910 (index, signed in)",
+"years": "1561–1950",
+"span": [
+1561,
+1950
+],
+"what": "The mother of Martha Garden, who married Joseph Ward at South Leith in 1747; the family tree names her Jean Veitch",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"darcy",
+"ferrie",
+"garden",
+"ward"
+],
+"places": [
+"scotland"
+],
+"href": "https://www.familysearch.org/ark:/61903/1:1:FQM8-DLQ",
+"volumes": []
+},
+{
+"id": 486,
+"src": "FamilySearch",
+"volume": "Scotland, Births and Baptisms 1564–1950 (index, signed in): one exact child and mother search",
+"years": "1564–1950",
+"span": [
+1564,
+1950
+],
+"what": "The baptism of Jean Ferrie, whom a sheet in T.A.'s tree makes the child of Agnes Veitch",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "nothing",
+"surnames": [
+"ferrie",
+"garden"
+],
+"places": [
+"scotland"
+],
+"href": "https://www.familysearch.org/en/search/record/results?q.givenName=Jean&q.surname=Ferrie&q.motherSurname=Veitch&q.motherSurname.exact=on&q.birthLikePlace=Scotland&q.birthLikeDate.from=1680&q.birthLikeDate.to=1715",
+"volumes": [],
+"nil": {
+"ferrie": [
+"covered"
+],
+"garden": [
+"unknown"
+]
+}
+},
+{
+"id": 489,
+"src": "FindMyPast newspapers",
+"volume": "Hampshire Chronicle, 12 August 1816, page 3, the page image",
+"years": "",
+"span": null,
+"what": "What happened to the first wife of George Pitt D'Arcy",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"france"
+],
+"href": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000230%2F18160812&page=3&article=031",
+"volumes": []
+},
+{
+"id": 490,
+"src": "FindMyPast newspapers",
+"volume": "Southern Reporter and Cork Commercial Courier, 19 May 1825, page 3, the page image",
+"years": "",
+"span": null,
+"what": "Where and when a daughter of George Pitt D'Arcy and Maria was born",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"cork"
+],
+"href": "https://www.findmypast.com.au/image-viewer?issue=BL%2F0000876%2F18250519&page=3&article=026",
+"volumes": []
+},
+{
+"id": 491,
+"src": "FindMyPast newspapers",
+"volume": "search results on the General at Chatham, 1821 and 1827, text only",
+"years": "",
+"span": null,
+"what": "The General's last command and the notices of his death",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"chatham"
+],
+"href": "https://www.findmypast.com.au/search-newspapers",
+"volumes": []
+},
+{
+"id": 475,
+"src": "London Lives",
+"volume": "search page",
+"years": "",
+"span": null,
+"what": "Parish records for «Margaret D., widow, of Devereaux Court» and the boy of the 1768 school entry",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "blocked",
+"surnames": [
+"darcy"
+],
+"places": [
+"london"
+],
+"href": "https://www.londonlives.org/search",
+"volumes": []
+},
+{
+"id": 476,
+"src": "Queensland historical records index",
+"volume": "deaths and births (free search)",
+"years": "",
+"span": null,
+"what": "G Norman D'Arcy, whom the family tree has dying in 1870 and marrying in 1871",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.familyhistory.bdm.qld.gov.au/",
+"volumes": []
+},
+{
+"id": 477,
+"src": "Queensland historical records index",
+"volume": "marriages (free search)",
+"years": "",
+"span": null,
+"what": "The marriage of George Norman Joseph D'Arcy and Deborah Fitzgerald",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "nothing",
+"surnames": [
+"darcy"
+],
+"places": [
+"queensland"
+],
+"href": "https://www.familyhistory.bdm.qld.gov.au/",
+"volumes": [],
+"nil": {
+"darcy": [
+"missed",
+"D'Arcey",
+"Dosey"
+]
+}
+},
+{
+"id": 478,
+"src": "FreeBMD",
+"volume": "marriages, 1855–1861",
+"years": "1855–1861",
+"span": [
+1855,
+1861
+],
+"what": "The marriage of Josephine D'Arcy and Lt Col Thomas Anderson, which the family tree dates 18 November 1958",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "yield",
+"surnames": [
+"darcy"
+],
+"places": [
+"england"
+],
+"href": "https://www.freebmd.org.uk/",
+"volumes": []
+},
+{
+"id": 481,
+"src": "Smyth, A Description of the Hundred of Berkeley (The Berkeley Manuscripts vol. 3, 1885)",
+"volume": "the pages its indexes give for Swanhunger and Saniger",
+"years": "",
+"span": null,
+"what": "Pages 7, 71, 130, 208–213, 220–232, 253, 280, 286–289, 303, 315, 351, 363–366, 370–375 and 379–383, gone through again to close a request that said most were unread",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "yield",
+"surnames": [
+"saniger"
+],
+"places": [
+"gloucestershire"
+],
+"href": "https://archive.org/details/berkeleymanuscri03smyt",
+"volumes": []
+},
+{
+"id": 411,
+"src": "Shropshire Parish Registers, Diocese of St Asaph",
+"volume": "eight printed volumes, read entire",
+"years": "",
+"span": null,
+"what": "The Oliver family of Oswestry, and the marriage of Samuel Sneyd to Elizabeth Oliver about 1809",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"oliver",
+"sneyd"
+],
+"places": [
+"oswestry"
+],
+"href": "https://archive.org/details/shropshireparish06asapshro",
+"volumes": []
+},
+{
+"id": 412,
+"src": "Slater's and Pugh's Queensland Almanacs, and the Aldine History of Queensland",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Wakefield brothers, Hiram and Jabez, in the Queensland printed record",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"wakefield"
+],
+"places": [
+"queensland"
+],
+"href": "https://archive.org/details/SlatersQueenslandAlmanac1904",
+"volumes": []
+},
+{
+"id": 414,
+"src": "Staffordshire Parish Register Society",
+"volume": "the printed Madeley register",
+"years": "",
+"span": null,
+"what": "The family of William Sneyd, weaver of Madeley — father of Samuel, and the start of this archive's Staffordshire line",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "blocked",
+"surnames": [
+"sneyd"
+],
+"places": [
+"madeley",
+"staffordshire"
+],
+"href": "https://archive.org/details/staffordshirepar0000mrnw",
+"volumes": []
+},
+{
+"id": 415,
+"src": "Shropshire Parish Registers, Diocese of St Asaph",
+"volume": "every David Oliver marriage in eight volumes",
+"years": "",
+"span": null,
+"what": "The mother of Elizabeth Margaret Oliver, who married Samuel Sneyd — the Oswestry baptisms give her only as «Mary»",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"oliver",
+"sneyd"
+],
+"places": [
+"oswestry"
+],
+"href": "https://archive.org/details/shropshireparish03asapshro",
+"volumes": []
+}
+],
+"places": {
+"ayr": {
+"name": "Ayr",
+"atlas": "ayr",
+"volumes": [],
+"catalogued": 0
+},
+"ayrshire": {
+"name": "Ayrshire",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"barbados": {
+"name": "Barbados",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"bath": {
+"name": "Bath",
+"atlas": "bath",
+"volumes": [],
+"catalogued": 0
+},
+"brisbane": {
+"name": "Brisbane",
+"atlas": "brisbane",
+"volumes": [],
+"catalogued": 2
+},
+"ceylon": {
+"name": "Ceylon",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"chatham": {
+"name": "Chatham",
+"atlas": "chatham",
+"volumes": [],
+"catalogued": 0
+},
+"cork": {
+"name": "Cork",
+"atlas": "cork",
+"volumes": [],
+"catalogued": 0
+},
+"england": {
+"name": "England",
+"atlas": "england",
+"volumes": [],
+"catalogued": 0
+},
+"france": {
+"name": "France",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"gloucestershire": {
+"name": "Gloucestershire",
+"atlas": "gloucestershire",
+"volumes": [],
+"catalogued": 0
+},
+"hampshire": {
+"name": "Hampshire",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"keele": {
+"name": "Keele",
+"atlas": "keele",
+"volumes": [],
+"catalogued": 0
+},
+"limerick": {
+"name": "Limerick",
+"atlas": "limerick",
+"volumes": [],
+"catalogued": 0
+},
+"london": {
+"name": "London",
+"atlas": "london",
+"volumes": [],
+"catalogued": 0
+},
+"lymeregis": {
+"name": "Lyme Regis",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"lymington": {
+"name": "Lymington",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"madeira": {
+"name": "Madeira",
+"atlas": "madeira",
+"volumes": [],
+"catalogued": 0
+},
+"madeley": {
+"name": "Madeley",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"marylebone": {
+"name": "Marylebone",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"milford": {
+"name": "Milford",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"newsouthwales": {
+"name": "New South Wales",
+"atlas": "new-south-wales",
+"volumes": [],
+"catalogued": 0
+},
+"oswestry": {
+"name": "Oswestry",
+"atlas": "oswestry",
+"volumes": [],
+"catalogued": 0
+},
+"parramatta": {
+"name": "Parramatta",
+"atlas": "parramatta",
+"volumes": [],
+"catalogued": 0
+},
+"queensland": {
+"name": "Queensland",
+"atlas": "queensland",
+"volumes": [],
+"catalogued": 0
+},
+"rockhampton": {
+"name": "Rockhampton",
+"atlas": "rockhampton",
+"volumes": [],
+"catalogued": 0
+},
+"scotland": {
+"name": "Scotland",
+"atlas": "scotland",
+"volumes": [],
+"catalogued": 0
+},
+"somerset": {
+"name": "Somerset",
+"atlas": "somerset",
+"volumes": [],
+"catalogued": 0
+},
+"somerton": {
+"name": "Somerton",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"staffordshire": {
+"name": "Staffordshire",
+"atlas": "staffordshire",
+"volumes": [],
+"catalogued": 0
+},
+"twickenham": {
+"name": "Twickenham",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"wales": {
+"name": "Wales",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"warwickshire": {
+"name": "Warwickshire",
+"atlas": "warwickshire",
+"volumes": [],
+"catalogued": 0
+}
+},
+"stats": {
+"no surname tag": 399,
+"a surname but no place the people records name": 177,
+"shown on person pages (by tag)": 77
+},
+"totals": {
+"register": 653,
+"shown": 77
+}
+}
