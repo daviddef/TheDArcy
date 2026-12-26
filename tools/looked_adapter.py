@@ -26,6 +26,9 @@ that this archive's own people records hold (a comma-separated part of a birth, 
 narrow, and each rule below exists because a row broke it (26 Dec 2026):
   * ONLY the source line is read, never `what`: that line narrates who was sought («born at Teddington», «a woman born at Aller»), a person's place and not the place searched.
   * Countries, nations, states and continents are not places for this purpose (England, Queensland, Ireland, India, America, New Zealand, Victoria...): a row «at Queensland» is not a search at one place.
+  * Counties and other region-sized names are not places for this purpose either (Staffordshire, Somerset, Surrey, Midlothian, County Limerick, a province, a Kreis, a council or shire area, the Caribbean):
+    a row searched «in Staffordshire» is a search of a whole county, which says nothing about any one parish a person page names. A town, parish or city that is ALSO a county's name (Limerick, Cork, Dublin) stays,
+    unless the source line writes it as the county («County Limerick», «the County of Gloucester»). (David, 26 Dec 2026: the county tags were the loosest matches.)
   * A place that is the name of a PERIODICAL, MUSEUM, SCHOOL or COLLEGE is not a place searched (The London Gazette, the Dublin Journal, the Sydney Herald, St Paul's School, the Victoria and Albert
     Museum): a periodical word within three words before it or six after it rules the match out. A street named for a place («Fort Street») is not the place, and neither is where someone
     was BORN («a Limerick-born Atkinson»): the row was not searched there.
@@ -58,6 +61,25 @@ _BROAD = {_f(x) for x in (
     "Italy", "Italia", "Campania", "Germany", "Deutschland", "Deutschland(HRR)", "Baden", "Baden-Württemberg", "Pfalz", "Brandenburg", "France", "Spain", "Portugal",
     "United States", "USA", "America", "Canada", "India", "Ceylon", "Persia", "Gambia", "Europe", "Africa", "Asia", "Barbados", "Madeira", "Minorca", "Jamaica",
     "North Riding", "West Riding", "East Riding")}
+# counties, shires, provinces and other region-sized names that a place string holds (the «-shire» counties, and every name below, are also caught by _regional)
+_COUNTY = {_f(x) for x in (
+    "Cornwall", "Devon", "Dorset", "Essex", "Fife", "Gwynedd", "Lothian", "Midlothian", "Middlesex", "Northumberland", "Somerset", "Surrey", "Sussex", "East Sussex", "West Sussex",
+    "Tyrone", "Rathdown", "Yorks", "Yorks Co", "Leics", "Kent", "Norfolk", "Suffolk", "Cumberland", "Westmorland", "Rutland", "Durham", "Berkshire", "West Berkshire", "Caribbean",
+    "Darling Downs", "Picardie", "Somme", "Hessen", "Bayern", "Thüringen", "Kärnten", "Rheinhessen", "Böhmen", "Prussia", "Upper Palatinate", "South Holland", "Zuid Holland",
+    "Western Province", "Northern Ceylon", "Southern Ceylon", "Western Ceylon", "Maharashtra", "National Capital District", "Terra Di Lavoro", "Bailiwick of Jersey",
+    "Connecticut", "Georgia", "Indiana", "Maine", "Maryland", "Pennsylvania", "New York", "Washington", "Norway", "Greece", "Russia", "Iran", "Austria", "Wuertt", "Wurtemburg")}
+_REGIONAL_WORDS = {_f(x) for x in ("County", "Co", "Province", "Provincia", "Region", "Regional", "Council", "District", "Kreis", "Bailiwick", "Kingdom", "Shire", "Riding")}
+
+
+def _regional(part):
+    """True for a county, shire, province or other region-sized name: a name ending in «shire» (Staffordshire, Ayrshire), a name on the _COUNTY list, or one that carries a word like
+    County, Province, Regional or Council («County Limerick», «Toowoomba Region», «Bega Valley Shire Council»)"""
+    f = _f(part)
+    if f in _COUNTY or (f.endswith("shire") and f != "shire"):
+        return True
+    return any(_f(w) in _REGIONAL_WORDS for w in re.findall(r"[^\W_]+", str(part or "")))
+
+
 # a place that is also the name of a periodical, museum, school or college is not a place searched
 _TITLE = {_f(x) for x in (
     "Gazette", "Gazettes", "Journal", "Herald", "Monitor", "Chronicle", "Courier", "Courant", "Times", "Magazine", "Magazines", "Review", "Observer", "Advertiser", "Telegraph",
@@ -101,7 +123,7 @@ def place_vocabulary(people):
             for part in str(s).split(","):
                 part = re.sub(r"\d+", "", part).strip()
                 f = _f(part)
-                if len(f) >= 4 and f not in _BROAD and f not in _GENERIC and f not in surnames and f not in out and not re.match(r"(?i)^(st\b|saint\b)", part):
+                if len(f) >= 4 and f not in _BROAD and f not in _GENERIC and f not in surnames and f not in out and not _regional(part) and not re.match(r"(?i)^(st\b|saint\b)", part):
                     out[f] = (part, [x[1] for x in _toks(part)])
     return out
 
@@ -132,6 +154,8 @@ def place_tags(source, vocab, nametoks):
                 continue                                                   # the name of a periodical, museum, school or college
             if i + n < len(toks) and folded[i + n] in _STREET:
                 continue                                                   # a street or building named for it
+            if (i > 0 and folded[i - 1] in ("county", "co")) or (i > 1 and folded[i - 1] == "of" and folded[i - 2] == "county"):
+                continue                                                   # «County Limerick», «Co. Cork», «the County of Gloucester»: the county, not the town of that name
             if (i > 0 and folded[i - 1] == "born") or (i > 1 and folded[i - 2] == "born") or (i + n < len(toks) and folded[i + n] == "born"):
                 continue                                                   # «Limerick-born», «born at Aller»: where someone was born, not where the search was
             if n == 1:

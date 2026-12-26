@@ -3,7 +3,7 @@
 "built": "2026-12-26",
 "catalogueBuilt": "2026-12-26",
 "inputs": {
-"site/src/data/searched.json": "11f6a633a88fc86d",
+"site/src/data/searched.json": "f40385d2c1aaf85f",
 "site/src/data/ancestors.json": "0becf0ff7aa0bfe3",
 "site/src/data/relatives.json": "444b13008e3aaa2e",
 "site/src/data/families.json": "cbbdd34d8099bc3f",
@@ -42,7 +42,6 @@
 "scanlan": "scanlan",
 "sneyd": "sneyd",
 "wakefield": "wakefield",
-"walker": "walker",
 "ward": "ward",
 "watt": "watt",
 "west": "west",
@@ -76,7 +75,6 @@
 "scanlan": "Scanlan",
 "sneyd": "Sneyd",
 "wakefield": "Wakefield",
-"walker": "Walker",
 "ward": "Ward",
 "watt": "Watt",
 "west": "West",
@@ -111,25 +109,6 @@
 "covered"
 ]
 }
-},
-{
-"id": 620,
-"src": "Findmypast census, marriage and newspaper notice indexes (signed in): men named Francis Murdoch in Ayrshire and…",
-"volume": "",
-"years": "",
-"span": null,
-"what": "Other men of the name Francis Murdoch born about 1824 to 1828, the Avondale marriage entry of 1854, and an 1890 Ayr death notice for a Francis Murdoch",
-"when": "24 Dec 2026",
-"ord": 20261224,
-"outcome": "yield",
-"surnames": [
-"murdoch"
-],
-"places": [
-"ayrshire"
-],
-"href": "https://www.findmypast.com/search/results",
-"volumes": []
 },
 {
 "id": 621,
@@ -274,8 +253,7 @@
 ],
 "places": [
 "cork",
-"limerick",
-"shropshire"
+"limerick"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -333,28 +311,6 @@
 "volumes": []
 },
 {
-"id": 631,
-"src": "Findmypast Staffordshire, Middlesex and Irish parish baptism indexes (signed in): siblings and a husband at the ends of…",
-"volume": "",
-"years": "",
-"span": null,
-"what": "The Madeley baptisms of Dinah, Theodosia and Sarah Sneyd, William Creech's baptism at Ballymodan, and a candidate baptism for Joseph Atwell at Teddington",
-"when": "24 Dec 2026",
-"ord": 20261224,
-"outcome": "yield",
-"surnames": [
-"atwell",
-"creech",
-"sneyd"
-],
-"places": [
-"middlesex",
-"staffordshire"
-],
-"href": "https://www.findmypast.com/search/results",
-"volumes": []
-},
-{
 "id": 632,
 "src": "Findmypast 1851 England census (signed in): the Atwell household at Wilmington Square, Clerkenwell",
 "volume": "",
@@ -369,25 +325,6 @@
 ],
 "places": [
 "clerkenwell"
-],
-"href": "https://www.findmypast.com/search/results",
-"volumes": []
-},
-{
-"id": 633,
-"src": "Findmypast 1841 census and Surrey Marriages (signed in): the Atwell household at Wilmington Square, and a Wrecclesham…",
-"volume": "",
-"years": "",
-"span": null,
-"what": "The 1841 census household in Clerkenwell of a Joseph Atwell born in Middlesex, and the 1859 Surrey marriage of a surgeon James Buckley Falcone Atwell, son of Joseph",
-"when": "24 Dec 2026",
-"ord": 20261224,
-"outcome": "yield",
-"surnames": [
-"atwell"
-],
-"places": [
-"surrey"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -488,8 +425,7 @@
 "sneyd"
 ],
 "places": [
-"madeley",
-"staffordshire"
+"madeley"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -508,8 +444,7 @@
 "rossiter"
 ],
 "places": [
-"longashton",
-"somerset"
+"longashton"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": [],
@@ -534,8 +469,7 @@
 "sneyd"
 ],
 "places": [
-"audlem",
-"cheshire"
+"audlem"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -555,8 +489,7 @@
 "sneyd"
 ],
 "places": [
-"oswestry",
-"shropshire"
+"oswestry"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -576,8 +509,7 @@
 "sneyd"
 ],
 "places": [
-"oswestry",
-"shropshire"
+"oswestry"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -596,8 +528,7 @@
 "murdoch"
 ],
 "places": [
-"avondale",
-"lanarkshire"
+"avondale"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -616,8 +547,7 @@
 "murdoch"
 ],
 "places": [
-"avondale",
-"lanarkshire"
+"avondale"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -636,9 +566,7 @@
 "murdoch"
 ],
 "places": [
-"avondale",
-"ayrshire",
-"lanarkshire"
+"avondale"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -696,8 +624,7 @@
 "sneyd"
 ],
 "places": [
-"ceylon",
-"staffordshire"
+"ceylon"
 ],
 "href": "https://www.findmypast.com/",
 "volumes": []
@@ -902,10 +829,7 @@
 "wright"
 ],
 "places": [
-"lanarkshire",
-"limerick",
-"somerset",
-"staffordshire"
+"limerick"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -926,27 +850,6 @@
 ],
 "places": [
 "limerick"
-],
-"href": "https://www.findmypast.com/search/results",
-"volumes": []
-},
-{
-"id": 614,
-"src": "Findmypast records (signed in): Ayrshire marriages, baptisms and censuses for the Murdoch and Watt line, 1827 to 1861",
-"volume": "",
-"years": "",
-"span": null,
-"what": "The Murdoch and Watt couple and the wives of the Ayrshire generation above them, read from the index transcripts",
-"when": "23 Dec 2026",
-"ord": 20261223,
-"outcome": "yield",
-"surnames": [
-"murdoch",
-"walker",
-"watt"
-],
-"places": [
-"ayrshire"
 ],
 "href": "https://www.findmypast.com/search/results",
 "volumes": []
@@ -2363,8 +2266,7 @@
 "sneyd"
 ],
 "places": [
-"keele",
-"staffordshire"
+"keele"
 ],
 "href": "https://archive.org/advancedsearch.php",
 "volumes": [],
@@ -2434,8 +2336,7 @@
 "sneyd"
 ],
 "places": [
-"oswestry",
-"shropshire"
+"oswestry"
 ],
 "href": "https://archive.org/details/shropshireparish06asapshro",
 "volumes": []
@@ -2494,8 +2395,7 @@
 "sneyd"
 ],
 "places": [
-"oswestry",
-"shropshire"
+"oswestry"
 ],
 "href": "https://archive.org/details/shropshireparish03asapshro",
 "volumes": []
@@ -2580,12 +2480,6 @@
 "volumes": [],
 "catalogued": 0
 },
-"cheshire": {
-"name": "Cheshire",
-"atlas": null,
-"volumes": [],
-"catalogued": 0
-},
 "clerkenwell": {
 "name": "Clerkenwell",
 "atlas": null,
@@ -2634,12 +2528,6 @@
 "volumes": [],
 "catalogued": 0
 },
-"lanarkshire": {
-"name": "Lanarkshire",
-"atlas": null,
-"volumes": [],
-"catalogued": 0
-},
 "limerick": {
 "name": "Limerick",
 "atlas": "limerick",
@@ -2685,12 +2573,6 @@
 "marylebone": {
 "name": "Marylebone",
 "atlas": null,
-"volumes": [],
-"catalogued": 0
-},
-"middlesex": {
-"name": "Middlesex",
-"atlas": "middlesex",
 "volumes": [],
 "catalogued": 0
 },
@@ -2748,12 +2630,6 @@
 "volumes": [],
 "catalogued": 0
 },
-"shropshire": {
-"name": "Shropshire",
-"atlas": null,
-"volumes": [],
-"catalogued": 0
-},
 "somerset": {
 "name": "Somerset",
 "atlas": "somerset",
@@ -2769,12 +2645,6 @@
 "staffordshire": {
 "name": "Staffordshire",
 "atlas": "staffordshire",
-"volumes": [],
-"catalogued": 0
-},
-"surrey": {
-"name": "Surrey",
-"atlas": null,
 "volumes": [],
 "catalogued": 0
 },
@@ -2805,11 +2675,11 @@
 },
 "stats": {
 "no surname tag": 399,
-"a surname but no place the people records name": 140,
-"shown on person pages (by tag)": 115
+"a surname but no place the people records name": 144,
+"shown on person pages (by tag)": 111
 },
 "totals": {
 "register": 654,
-"shown": 115
+"shown": 111
 }
 }
