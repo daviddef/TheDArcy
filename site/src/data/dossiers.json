@@ -1216,6 +1216,51 @@
 "slug": "r-kent",
 "n": 1
 },
+"anne-watt": {
+"name": "Anne Watt",
+"surname": "WATT",
+"rows": [
+{
+"says": "BAPTISED 14 MARCH 1825 AT AVONDALE, RESIDING AT STROWAN · the Findmypast index of the Avondale register (OPR 221/4, page 175) has Anne as the daughter of William Watt, weaver, and Marion Fleming, residing at Strowan · the youngest of the three children of this pair that the index holds, with John of 1815 and Jean of 1817; a name read from an index entry, with nothing found after the baptism",
+"source": "record · Scotland, Parish Births & Baptisms 1564-1929 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "anne-watt",
+"n": 1
+},
+"jean-watt": {
+"name": "Jean Watt",
+"surname": "WATT",
+"rows": [
+{
+"says": "BORN 13 MARCH 1817 AND BAPTISED AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/2, page 124) has Jean as the child of William Watt, weaver, and Marion Fleming · the second of the three children of this pair that the index holds, with John of 1815 and Anne of 1825; a name read from an index entry, with nothing found after the baptism",
+"source": "record · Scotland, Parish Births & Baptisms 1564-1929 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "jean-watt",
+"n": 1
+},
+"john-watt": {
+"name": "John Watt",
+"surname": "WATT",
+"rows": [
+{
+"says": "BORN 16 SEPTEMBER 1815 AND BAPTISED AT AVONDALE · the Findmypast index of the Avondale register (OPR 221/2, page 114) has John as the child of William Watt, weaver, and Marion Fleming, five months after their marriage of 21 April 1815 · the eldest of the three children of this pair that the index holds, with Jean of 1817 and Anne of 1825; a name read from an index entry, not joined to anyone else of the name, and not the Marion Watt of Strathaven, who was born about 1833",
+"source": "record · Scotland, Parish Births & Baptisms 1564-1929 (via FindMyPast; an index entry, the register not seen)",
+"link": "https://www.findmypast.com/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "john-watt",
+"n": 1
+},
 "david-oliver": {
 "name": "David Oliver",
 "surname": "OLIVER",
@@ -3908,9 +3953,9 @@
 }
 },
 "counts": {
-"named": 431,
+"named": 434,
 "withTreePage": 195,
-"ownPage": 237,
-"mentions": 921
+"ownPage": 240,
+"mentions": 924
 }
 }
