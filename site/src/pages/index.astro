@@ -26,6 +26,12 @@ import changes from "../data/changes.json";
 import graves from "../data/graves.json";
 import atlas from "../../public/atlas-data.json";
 import living from "../data/living.json";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import questionsData from "../data/questions.json";
+import placeMap from "../../../data/tree-page/place_map.json";
+/* The people file the /roots/ viewer is built from (tools/build-tree-page.py: the dead who can be placed and dated; the living are left out
+   before it is written). HomeViews draws one star for each person in it, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
 
 const published = people.length;
 const nLivingPages = countLiving(people);
@@ -120,6 +126,23 @@ const more = [
    a wife by name in a file like that would be the merge those slugs exist
    to prevent. All thirteen resolve. */
 const SLUG_BY_ID = new Map(people.map((q) => [q.id, q.slug]));
+
+/* The pictures under the doors (Kit HomeViews, 27 December 2026). THE MOVES are the two this archive documents for the line it defends, no more:
+   the 39th Foot detachment under Major George Pitt D'Arcy, whose child was christened at Chatham before the convict ship England sailed, reached
+   Port Jackson on 18 September 1826 (surgeon's journal, TNA ADM 101/26/1: /australia/), and George Lindsay D'Arcy, born at Parramatta, who came to Queensland in 1863 and married
+   at Brisbane that June (/brisbane/). Nothing above Major-General Robert D'Arcy is drawn as a move: the archive defends nothing above him
+   (the Hornby claim is refused, /hornby/). The coordinates are the tree page's own place table, so a place the table does not hold stops the build. */
+const at = (key) => {
+  const p = placeMap[key];
+  if (!p) throw new Error(`index.astro: no place in data/tree-page/place_map.json for "${key}"`);
+  return { name: p.name, lat: p.lat, lon: p.lon };
+};
+const spineLegs = [
+  { from: at("Chatham, Kent, England"), to: at("Parramatta, New South Wales, Australia"), when: "1826", grade: "doc" },
+  { from: at("Parramatta, New South Wales, Australia"), to: at("Brisbane, Queensland, Australia"), when: "1863", grade: "doc" },
+];
+/* questions.json carries `state`; the band reads `status` */
+const planQuestions = questionsData.rows.map((r) => ({ q: r.q, status: r.state }));
 
 /* THE LAST TWO ROWS OF THIS SPINE ARE WHERE THE ESTATE JOINS UP. They were
    dead ends until the doors below were written in by hand: both are living,
@@ -343,6 +366,10 @@ const familyDoors = famData.map((f) => ({
     { href: u("/hornby/"), name: "Where it stops being evidence", blurb: "The Hornby claim, tested and refused. Ninety-eight people in this archive hang off grafts it does not accept, and they are marked rather than quietly dropped.", cta: "Read the test →" },
     { href: u("/atlas/"), name: "Where it happened", blurb: `${atlas.stats.places + atlas.stats.unplaced} places from Limerick and Bedfordshire to Sandgate, with the people this archive can put in each one — ${atlas.stats.places} of them on the map.`, cta: "Open the atlas →" },
   ]} />
+
+  <HomeViews archive="darcy" legs={spineLegs} tree={treeFile} rows={spineRows} questions={planQuestions}
+             planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
+
   <section class="feat">
     <h2 style="margin-top:6px">Where this family can actually be put</h2>
     <p class="dek" style="margin-top:10px">England and Ireland, a regiment to Parramatta, and four generations afterwards in Brisbane. <strong>Every dot is a place this archive can put a named person in, and its size is how many stand there.</strong> The biggest are labelled; the colours are this archive's own regions. The coast and the borders under them are real — Natural Earth, clipped to this frame — so a dot can be read as somewhere rather than as a position in an empty box.</p>

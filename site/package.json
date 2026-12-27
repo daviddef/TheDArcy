@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "astro dev --port 4323",
     "atlas": "python3 ../tools/atlas.py",
-    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:given-names && npm run check:lines-data && npm run check:directline && npm run check:family-data && npm run check:ribbonflags-data && npm run check:era-ground && npm run check:who-fold-data && npm run atlas && npm run correction-places && astro build && npm run autolink && npm run sourcelink && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:row-pages && npm run check:story && npm run check:familyribbon && npm run check:ribbonflags && npm run check:living && npm run check:kin && npm run check:living:tree && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:sources && npm run check:pages && npm run check:inline && npm run check:rows && npm run check:searchtext && npm run check:years && npm run check:archive && npm run check:nav && npm run check:prose && npm run check:names && npm run check:namesakes && npm run check:who-fold && npm run check:standard && npm run check:lines && npm run check:era && npm run check:era-expect && npm run check:era:selftest && npm run typeset",
+    "build": "npm run check:pin && npm run check:records && npm run check:snapshots && npm run check:atlas-events && npm run check:given-names && npm run check:looked && npm run check:lines-data && npm run check:directline && npm run check:family-data && npm run check:ribbonflags-data && npm run check:era-ground && npm run check:who-fold-data && npm run atlas && npm run correction-places && astro build && npm run autolink && npm run sourcelink && npm run sitemap && npm run check:book && npm run check:pulse && npm run check:row-pages && npm run check:story && npm run check:familyribbon && npm run check:ribbonflags && npm run check:living && npm run check:kin && npm run check:living:tree && npm run check:templates && npm run check:kit && npm run check:worklist && npm run check:covers && npm run check:sources && npm run check:pages && npm run check:inline && npm run check:rows && npm run check:searchtext && npm run check:years && npm run check:archive && npm run check:nav && npm run check:prose && npm run check:names && npm run check:namesakes && npm run check:who-fold && npm run check:standard && npm run check:lines && npm run check:era && npm run check:era-expect && npm run check:era:selftest && npm run typeset",
     "preview": "astro preview --port 4323",
     "correction-places": "python3 ../tools/build_correction_places.py",
     "autolink": "python3 ../tools/autolink_pass.py",
@@ -20,6 +20,7 @@
     "check:snapshots": "python3 node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .. --check",
     "check:records": "python3 ../tools/check_records.py",
     "check:given-names": "python3 ../tools/given_names.py --check",
+    "check:looked": "python3 node_modules/@daviddef/archive-kit/kit/tools/build_looked.py --lint --root .. --adapter tools/looked_adapter.py",
     "given-names": "python3 ../tools/given_names.py --refresh",
     "check:lines-data": "python3 ../tools/build_lines.py --check",
     "check:lines": "python3 ../tools/build_lines.py --living-slugs && python3 node_modules/@daviddef/archive-kit/kit/tools/checklines.py --lines src/data/lines.json --dist dist --config standard.json --living \"$(python3 ../tools/build_lines.py --living-path)\" && python3 node_modules/@daviddef/archive-kit/kit/tools/checklines.py --selftest",
@@ -44,6 +45,7 @@
     "check:sources": "python3 node_modules/@daviddef/archive-kit/kit/tools/checksources.py --root . --max-unreachable 0",
     "check:pages": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkpages.py --root . --estate ../.. --max-bespoke 4",
     "check:pin": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkpin.py --root .",
+    "check:atlas-events": "python3 ../tools/check_atlas_events.py",
     "check:nav": "python3 node_modules/@daviddef/archive-kit/kit/tools/checknav.py --dist dist --canon menu-canon.json",
     "check:inline": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkinline.py --root . --max-inline 6",
     "check:rows": "python3 node_modules/@daviddef/archive-kit/kit/tools/checkrows.py --root .",
@@ -57,7 +59,7 @@
     "check:era:selftest": "python3 node_modules/@daviddef/archive-kit/kit/tools/era_selftest.py"
   },
   "dependencies": {
-    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#e491f708516563da937d93499a597804c6a5f85d",
+    "@daviddef/archive-kit": "github:daviddef/TheArchiveKit#dee78ac46b2c67aa5b3b21bd2908bfa8c9cd3a01",
     "astro": "^5.18.2"
   },
   "devDependencies": {

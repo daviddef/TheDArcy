@@ -37,6 +37,13 @@ export const CORRECTIONS = {
     born: ["about October 1890", "the tree says between 1890 and 1892. He gave his age as 25 years 2 months on 4 December 1915", "/great-war"],
     died: ["16 February 1920", "the tree says between 1919 and 1921. Queensland death registration 1920/B/31382", "/great-war"],
   },
+  "james-buckley-falcon-atwell": {
+    born: ["about 1834", "the tree says 1832. He was baptised as James Buckley Falconer Atwell at Kennington on 19 March 1834, to Joseph and Elizabeth; the census of 1841 gives him 7 and that of 1851 gives him 17, both in his parents\u2019 household, which agree with the baptism. Two later sources point earlier: his marriage licence of September 1859 gives his age as 27, and the death notice of December 1860 gives 27 as well, which would put his birth in 1832 or 1833. A baptism and two census ages against two stated ages: the first is the better evidence, and the year is printed as about 1834, the tree\u2019s 1832 being left as it stands below", "/families/atwell"],
+    bornPlace: ["Lambeth, Surrey \u2014 baptised at Kennington", "the tree says Devonshire. The census of 1851 gives Lambeth, Surrey, and the baptism is at Kennington, in that parish; nothing read puts him in Devon until the death notice of 1860, which is dated Lympstone", "/families/atwell"],
+  },
+  "francis-murdoch-1824": {
+    born: ["about 1834", "the tree says about 1824. Five census returns give his age: 16 in 1851, 27 in 1861, 47 in 1881, 57 in 1891 and 67 in 1901, which put his birth about 1834 or 1835, the Sorn he gave as his birthplace in every one that gives it. A man\u2019s age on a census can be a year or two out, not ten. Whether he was a son of Claud Murdoch, who married Janet Walker at Sorn on 16 December 1831, is not settled: a birth about 1834 would fall after that marriage, and the Sorn baptism has not been found", "/murdoch"],
+  },
   "francis-claudius-frank-murdoch": {
     born: ["29 October 1891", "the tree says 29 October 1892. The Queensland birth index registers him as Francis Claudious Murdock, mother Katherine Jane Matson, father William Murdock, born 29 October 1891 (registration 1891/C/5677): the same day and month, a year earlier, and the same parents the tree gives him", "/searched"],
   },
@@ -173,6 +180,11 @@ export const CAUTIONS = {
   "joseph-william-d-arcy": {
     head: "The place and the year of death may be wrong.",
     text: "The family tree gives Brentwood, in Middlesex, in 1882; Brentwood is in Essex. The GRO index of deaths, as read on FreeBMD on 11 December 2026, has one Joseph William D\u2019Arcy, aged 42, in the December quarter of 1883, in the Brentford district of Middlesex (volume 3a, page 44), and none of that name from 1880 to 1884 under D\u2019Arcy besides it. The tree\u2019s birth, 5 January 1840, would make him 43 that December; with the birth corrected to 5 January 1841 (a printed birth notice, above) the age fits. It is probably this man, and \u00abBrentwood\u00bb may be a slip for \u00abBrentford\u00bb; neither is shown. No certificate has been read. The page prints the tree\u2019s year and place.",
+    links: [["/joseph-darcy", "The family"]],
+  },
+  "catherine-georgiana-west": {
+    head: "The marriage was in October 1817, not November.",
+    text: "The family tree gives November 1817 at Bath. The newspapers print the marriage from 20 October 1817: the Morning Post of that day, then the Oxford and Lancaster papers of 25 October and others to 31 October, naming Lieutenant-Colonel D\u2019Arcy of the Royal Artillery and Lady Catherine Georgiana West, daughter of the late and sister of the present Earl De La Warr, at the house of the Dowager Countess Delawarr at Bath. A marriage cannot follow its own notice, so October is the latest it can have been; the date above is the tree\u2019s and is left as it stands. Read from the search results\u2019 text on Findmypast, not from the page images.",
     links: [["/joseph-darcy", "The family"]],
   },
   "anna-maria-d-arcy-1792": {

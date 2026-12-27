@@ -252,6 +252,20 @@ def stale_prose(pages, tr):
             s = s[:em.start()] + s[em.end():]
         # The kit's PersonPage (4 November 2026) draws the same excerpts as <section data-section="more">.
         s = re.sub(r'<section[^>]*data-section="more".*?</section>', " ", s, flags=re.S)
+        # THE «WHERE WE HAVE LOOKED» SECTION (26 December 2026) prints the search register's own rows (the
+        # kit's #looked, built from searched.json). /searched holds them in full and is in NARRATING, so this
+        # is excerpts of a narrating page, like the section above: a book title may carry the tree's year
+        # on purpose («The gallant Major George Pitt D'Arcy 1783–1849», Macqueen 2020), and the register
+        # row is checked in its own right.
+        lm = re.search(r'<section[^>]*id="looked"[^>]*>', s)
+        if lm:                                # the section holds a nested <section>: close at its own end tag
+            depth, pos = 1, lm.end()
+            for tm in re.finditer(r"<(/?)section\b", s[pos:]):
+                depth += -1 if tm.group(1) else 1
+                if depth == 0:
+                    end = s.find(">", pos + tm.end())
+                    s = s[:lm.start()] + " " + s[end + 1:]
+                    break
         t = _fold(re.sub(r"<[^>]+>", " ", re.sub(r"<style.*?</style>|<script.*?</script>", " ", s, flags=re.S)))
         for sl, (nm, needles, names) in live.items():
             for nd in needles:
@@ -274,8 +288,13 @@ def stale_prose(pages, tr):
     return bad, len(live), n_needles
 
 
-# A person whose record line says the tree is wrong, left uncorrected ON PURPOSE. Name: reason. Empty today.
-UNRESOLVED = {}
+# A person whose record line says the tree is wrong, left uncorrected ON PURPOSE. Name: reason.
+UNRESOLVED = {
+    # The records disagree among themselves, so there is no one year to print: the 1861 census (Fort Street, Ayr) gives
+    # an age of 27 (about 1834), the 1851 census at Sorn a Francis Murdoch of 23 (about 1828) who is not joined to him,
+    # and the tree about 1824. The page keeps the tree's year, labelled as the tree's, until the baptism is read.
+    "Francis Murdoch": "the 1861 census age (about 1834) and the tree's year (about 1824) differ, and the 1851 Sorn Francis (about 1828) is not joined to him; no single year is settled",
+}
 TREE_CLAIM = re.compile(r"\bthe tree (?:says|puts|gives|said|has|had|wrote|dates|records|calls)\b([^;\u00b7\u2014]{0,100}?)(\b1[5-9]\d{2}\b)", re.I)
 
 
