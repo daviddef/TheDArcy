@@ -11490,6 +11490,53 @@
           "Agness Murdoch"
         ]
       ]
+    },
+    {
+      "src": "Findmypast 1841 and 1851 Scottish censuses (signed in): the households at Stepends and North Logan, Sorn, and a Janet Murdoch of 1851",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "Whose household the Francis Murdoch aged 6 at Stepends in 1841 belongs to: the carrier Francis Murdoch's, or Claud Murdoch's wife's",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "1841 England, Wales & Scotland Census (Stepends, Sorn; North Logan, Sorn; both household tables read); 1851 England, Wales & Scotland Census (Saigh Burnoneed, Sorn; the household table read)",
+      "got": "**The 1841 household at Stepends is not the carrier Francis Murdoch's, so the earlier reading of it is withdrawn; it fits Claud Murdoch's wife better, and it is probable, not proved.** At North Logan, Sorn, in 1841 a Francis Murdoch of 45, born in the county (the carrier of 1851, aged 54, by name, age and parish, not by a statement), is the head of eight: his wife Margaret (40), Margaret (20), Francis (14), Agnes (11), Jean (9), Hugh (6) and Neal (4). So that Francis already has a son Francis, aged 14, and a wife named Margaret, not Jean as in the Mauchline marriage of 1821 (a second wife, or a clerk's choice of name, would explain it; the return does not say); the earlier row of the same week that took the Stepends household for his, with a mother 'Jean Caldwell rounded', did not test this. At Stepends, Sorn, the same year, on schedule 4, five names and no adult man: Janet Murdoch (35), Janet (8), Francis (6), James (3) and George (1), all born in the county. A mother given as 35 (adult ages were rounded down, so 35 to 39) agrees with Claud Murdoch's wife Jannet, 47 and born at Kilmarnock in 1851 (so about 37 in 1841); the children's years (1833, 1835, 1838, 1840) all fall after the Sorn marriage of Claud and Janet Walker on 16 December 1831; and Claud, 40, is at the Lime Kiln, Muirkirk, that year, one of ten names with no wife or child, as the pages say, so the family at Stepends has no father in the house for the same reason. In 1851 a Janet Murdoch, 18, born Sorn, is a house servant at Saigh Burnoneed, Sorn, which agrees with the Janet of 8 in 1841 (the household is a farmer's, Howat; nothing joins her to Claud). James and George were not found in a Sorn 1851 return (the lists hold the 1841 entries only). **Not shown:** no return names Claud as the husband of the Janet at Stepends or Francis as their son; the 1841 return has no relationships; and the mother's name and age agree with Jannet, they are not proved to be hers. The pages keep their wording (a child of the 1831 marriage 'could be' Francis); this row only removes the carrier as the alternative. Not opened: the Sorn baptisms of 1833 to 1840 as images.",
+      "tags": [
+        "murdoch",
+        "findmypast",
+        "census"
+      ],
+      "ev": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ]
+      ],
+      "for": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ]
+      ]
+    },
+    {
+      "src": "FamilySearch historical record index (signed in): Murdoch baptisms at Sorn, 1832 to 1841",
+      "url": "https://www.familysearch.org/search/record/results",
+      "what": "Whether the index holds a Sorn baptism for any of the four children of the 1841 Stepends household (Janet, Francis, James, George), as children of Claud Murdoch",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "pages": "Scotland, Births and Baptisms, 1564-1950, index lists only (the register images were not opened)",
+      "got": "**Nothing for these four children: the six Murdoch baptisms the index holds at Sorn from 1832 to 1841 name other fathers.** Terms typed: Murdoch (the surname search with the spellings the index folds), birth place Sorn, Ayrshire, Scotland on exact place, with the birth years 1832 to 1841; then Janet (1832 to 1834), James (1837 to 1839) and George (1839 to 1841) on the same place, each with no result. The six are Elizabeth (13 September 1836) and William Campbell (14 May 1841) to William Murdoch and Mary Lees, Margaret Stevenson (1 September 1838) to William and Marion Lees, Robert (3 December 1833) and Francis (30 September 1839) to William Murdoch and Janet McGaan, and a Francis (2 September 1841) to Thomas Murdoch and Janet Struthers, a third Sorn namesake of the same name, for whom the index gives a birth and no christening. **Control:** the same search for Francis from 1838 to 1840 returns the Francis of 30 September 1839, so the instrument finds a Sorn Murdoch baptism that is there. **Not established:** no baptism of the Francis of the 1841 Stepends household (about 1835), of Janet, James or George to Claud and Janet Murdoch is in this index; that is a statement about the index, not the register, and the children may have been baptised in another parish (the 1851 census gives Claud's daughter Agness a birth at Galston about 1845 and his wife a birth at Kilmarnock), or not recorded. The register images of Sorn for 1832 to 1841 were not opened.",
+      "tags": [
+        "murdoch",
+        "familysearch"
+      ],
+      "ev": [
+        [
+          "/people/francis-murdoch-1824/",
+          "Francis Murdoch"
+        ]
+      ],
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
