@@ -587,6 +587,8 @@ header.site nav.topnav .tcbtn:focus-visible{outline:2px solid var(--ink);outline
 .topnav .panel.tools a small{font-size:12px;color:var(--ink-3)}
 .topnav .panel.tools a::before{content:"";position:absolute;left:10px;top:14px;width:9px;height:9px;border-radius:50%;background:#C4721F}
 .topnav .panel.tools a.t-compass::before{background:#2E62B0} .topnav .panel.tools a.t-orbit::before{background:#6B4FC8} .topnav .panel.tools a.t-atlas::before{background:#3F8A33}
+/* in the drawer (phone and tablet) the four tool links are touch targets: 44px high */
+.drawer .dtools a{display:inline-flex;align-items:center;min-height:44px;padding-right:18px}
 .burger{display:none!important;align-items:center;gap:9px;font-family:var(--sans);font-size:13px;
   background:none;border:1px solid var(--rule-strong);border-radius:999px;padding:7px 14px;
   color:var(--ink);cursor:pointer}
