@@ -1,3 +1,6 @@
+/* What's new v3: metric-matched fallbacks so the page does not re-wrap when the web fonts arrive (kit/docs/whats-new.md, layout shift) */
+@font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:86.6%}
+@font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%}
 :root{
   --ground:#F2F0EA; --panel:#FBFAF6; --panel-2:#E6E6DE;
   --ink:#1B1F26; --ink-2:#4A525E; --ink-3:#606871;
@@ -9,8 +12,8 @@
   --r-medieval:#6B6152; --r-tudor:#8A3A3A;
   --band-label:#F1F0EA;
   --paper:var(--panel); /* the kit's person-tree nodes read --paper; unset, they fell back to #fff, so in the dark scheme pale text sat on white (1.2:1) */
-  --serif:"EB Garamond",Georgia,"Times New Roman",serif;
-  --sans:"Libre Franklin","Helvetica Neue",Arial,sans-serif;
+  --serif:"EB Garamond","EB Garamond Fallback",Georgia,"Times New Roman",serif;
+  --sans:"Libre Franklin","Libre Franklin Fallback","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
   --maxw:1080px;
   --bk-width:var(--maxw); /* the book's running head and Previous / Next (kit BookHead, BookFoot) share the page column */
