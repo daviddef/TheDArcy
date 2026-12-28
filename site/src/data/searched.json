@@ -11537,6 +11537,32 @@
         ]
       ],
       "nobody": true
+    },
+    {
+      "src": "Findmypast (signed in): British Army officer promotions 1800 to 1815, overseas burials and the death duty index, for the Major of the Royal Denbigh Militia of Ruabon",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "What the army, consular and probate indexes add for John Maddock Jones, who married Robert D'Arcy's eldest daughter at Chatham in 1806 and died near Le Havre in 1843",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "British Army Officer Promotions 1800-1815 (the Gazette entry of 14 January 1804); British Armed Forces and Overseas Deaths and Burials (RG 33/57); Index to Death Duty Registers 1796-1903 (IR 27/269); the three index transcripts read, none of the images",
+      "got": "**Three index entries, each worded on his page as an index entry.** (1) The London Gazette of 14 January 1804 (issue 15666, page 63) announces John Maddock Jones, Esq., as promoted Captain in the Royal Denbighshire Regiment, the commission dated 10 March 1803 and signed by the Lord Lieutenant: he was already a Captain three years before the Chatham marriage, and the notice of 1806 calls him Captain J. M. Jones of the Royal Denbigh Militia, the one link made. (2) The consular and overseas register RG 33/57, page 4, has a John Maddock Jones, Esq., of Sanvic, buried at Le Havre on 23 March 1843, two days after the death of 21 March that the French act enters at Ingouville; the index gives no age, parents or rank, and Sanvic is not Ingouville. (3) The index to the death duty registers for 1844 has John Maddock Jones resident at \\u2018House De Grace\\u2019, France, in the register IR 27/269, which would name the executors and the estate and has not been seen. **Not joined to him, and left unread:** a John Maddock Jones who died at Liverpool in 1840 and one at Newtown, Montgomeryshire, in 1843 are indexed in the national death indexes; the French act and the burial put this man at Le Havre in March 1843, so neither is he, and neither was opened. **Not established:** no baptism or birth for him, and no parents; no burial or other entry was found for his wife Margaret at Le Havre (the place filter returned nothing even for his own entry, so that is no evidence either way); the Denbighshire baptism registers 1770 to 1809 remain the gap the FreeREG rows recorded.",
+      "tags": [
+        "jones",
+        "findmypast",
+        "army-list"
+      ],
+      "ev": [
+        [
+          "/who/john-maddock-jones/",
+          "John Maddock Jones (record page)"
+        ]
+      ],
+      "for": [
+        [
+          "/people/maj-john-maddock-jones/",
+          "Maj. John Maddock Jones"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

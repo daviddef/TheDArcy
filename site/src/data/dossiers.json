@@ -1291,6 +1291,56 @@
 "slug": "john-watt",
 "n": 1
 },
+"john-maddock-jones": {
+"name": "John Maddock Jones",
+"surname": "JONES",
+"rows": [
+{
+"says": "bachelor, Esq., of Penybryn in the parish of Ruabon, Denbighshire · married Margarett Maria Isabella D'Arcy at Chatham, 23 October 1806",
+"source": "record · FreeREG, Chatham St Mary the Virgin",
+"link": "https://www.freereg.org.uk/"
+},
+{
+"says": "of Ruabon, Denbighshire · will proved 24 January 1844, TNA PROB 11/1991/312 · and “of Penybryn esq” in a Shropshire deed of 18 February 1829, SRO 2847/7/173",
+"source": "record · TNA PROB 11/1991/312",
+"link": "https://discovery.nationalarchives.gov.uk/"
+},
+{
+"says": "PROMOTED CAPTAIN, ROYAL DENBIGHSHIRE REGIMENT, 10 MARCH 1803 · John Maddock Jones, Esq., commission signed by the Lord Lieutenant and announced in the London Gazette of 14 January 1804 (issue 15666, page 63) · from the Findmypast index of army officer promotions, 1800 to 1815; the Gazette page itself was not opened; the regiment, the rank and the name are those of the Captain J. M. Jones of the Royal Denbigh Militia who married at Chatham in 1806, which is the only link made",
+"source": "record · London Gazette, 14 January 1804, issue 15666, p.63 (via the Findmypast index British Army Officer Promotions 1800-1815)",
+"link": "https://www.thegazette.co.uk/London/issue/15666/page/63"
+},
+{
+"says": "BURIED AT LE HAVRE, 23 MARCH 1843 · Esq., residence written Sanvic, in the consular and overseas register RG 33/57, page 4 · two days after the death of 21 March 1843 that the French act enters at Ingouville; the index gives no age and no parents, and Sanvic is a different commune name from the Ingouville of that act, which it does not explain",
+"source": "record · TNA RG 33/57 p.4, British Armed Forces and Overseas Deaths and Burials (via the Findmypast index)",
+"link": "https://discovery.nationalarchives.gov.uk/"
+},
+{
+"says": "THE INDEX TO DEATH DUTY REGISTERS, GRANT YEAR 1844 · resident at ‘House De Grace’, France (as indexed, for Havre de Grace), court PCC and Country Courts, TNA IR 27/269 · an index entry only: the register behind it would give the estate and the executors, and has not been seen",
+"source": "record · TNA IR 27/269, Index to Death Duty Registers 1796-1903 (via the Findmypast index)",
+"link": "https://discovery.nationalarchives.gov.uk/"
+},
+{
+"says": "“21st, at Ingonville, near Havre, MAJOR MADDOCK JONES, late of the ROYAL DENBIGH MILITIA, and PEN-Y-BRYN, RUABON” · Argus, 1 April 1843 — he died within weeks of his wife, both in Normandy",
+"source": "record · Argus, or Broad-sheet of the Empire, 1 April 1843, p.15",
+"link": "https://www.findmypast.com.au/search-newspapers"
+},
+{
+"says": "DEATH ACT N° 113, Ingouville, 21 MARCH 1843 · “John Maddack Jones (Major), vivant de son revenu”, died that day at eight in the morning at his home, RUE DU CHAMP DE FOIRE · AGED SIXTY-EIGHT — born about 1774 · his birthplace and both his parents entered as unknown · “veuf de Marguéritta Maria Elisabella Darcy” · declared the same day at three in the afternoon by Généreux Edouard Laillet, appariteur de police, 22, and Jean Philippe Hébert, cultivateur, 48, both of Ingouville and neither a relative",
+"source": "record · Archives départementales de la Seine-Maritime, 4 E 9077 — Le Havre, ancienne commune d'Ingouville, registre des décès 1843, view 58",
+"link": "https://www.archivesdepartementales76.net/ark:/50278/f6143f182c7c35627e8998be27632806"
+},
+{
+"says": "marriage notice · “CAPTAIN J. M. JONES, of the ROYAL DENBIGH MILITIA” — married at Chatham Church by the Rev. I. T. Jones, November 1806",
+"source": "record · Chester Courant, 11 Nov 1806, p.3",
+"link": "https://www.findmypast.co.uk/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "john-maddock-jones",
+"n": 8
+},
 "david-oliver": {
 "name": "David Oliver",
 "surname": "OLIVER",
@@ -1320,41 +1370,6 @@
 "treeLink": "",
 "slug": "david-oliver",
 "n": 4
-},
-"john-maddock-jones": {
-"name": "John Maddock Jones",
-"surname": "JONES",
-"rows": [
-{
-"says": "bachelor, Esq., of Penybryn in the parish of Ruabon, Denbighshire · married Margarett Maria Isabella D'Arcy at Chatham, 23 October 1806",
-"source": "record · FreeREG, Chatham St Mary the Virgin",
-"link": "https://www.freereg.org.uk/"
-},
-{
-"says": "of Ruabon, Denbighshire · will proved 24 January 1844, TNA PROB 11/1991/312 · and “of Penybryn esq” in a Shropshire deed of 18 February 1829, SRO 2847/7/173",
-"source": "record · TNA PROB 11/1991/312",
-"link": "https://discovery.nationalarchives.gov.uk/"
-},
-{
-"says": "“21st, at Ingonville, near Havre, MAJOR MADDOCK JONES, late of the ROYAL DENBIGH MILITIA, and PEN-Y-BRYN, RUABON” · Argus, 1 April 1843 — he died within weeks of his wife, both in Normandy",
-"source": "record · Argus, or Broad-sheet of the Empire, 1 April 1843, p.15",
-"link": "https://www.findmypast.com.au/search-newspapers"
-},
-{
-"says": "DEATH ACT N° 113, Ingouville, 21 MARCH 1843 · “John Maddack Jones (Major), vivant de son revenu”, died that day at eight in the morning at his home, RUE DU CHAMP DE FOIRE · AGED SIXTY-EIGHT — born about 1774 · his birthplace and both his parents entered as unknown · “veuf de Marguéritta Maria Elisabella Darcy” · declared the same day at three in the afternoon by Généreux Edouard Laillet, appariteur de police, 22, and Jean Philippe Hébert, cultivateur, 48, both of Ingouville and neither a relative",
-"source": "record · Archives départementales de la Seine-Maritime, 4 E 9077 — Le Havre, ancienne commune d'Ingouville, registre des décès 1843, view 58",
-"link": "https://www.archivesdepartementales76.net/ark:/50278/f6143f182c7c35627e8998be27632806"
-},
-{
-"says": "marriage notice · “CAPTAIN J. M. JONES, of the ROYAL DENBIGH MILITIA” — married at Chatham Church by the Rev. I. T. Jones, November 1806",
-"source": "record · Chester Courant, 11 Nov 1806, p.3",
-"link": "https://www.findmypast.co.uk/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "john-maddock-jones",
-"n": 5
 },
 "alice-de-stone": {
 "name": "Alice de Stone",
@@ -3986,6 +4001,6 @@
 "named": 438,
 "withTreePage": 197,
 "ownPage": 242,
-"mentions": 932
+"mentions": 935
 }
 }
