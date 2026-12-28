@@ -414,6 +414,12 @@ rec("Francis D'Arcy", "listed in a half-pay section of the same 1778 Army List �
     "record · A List of the Officers of the Army, 1778", "https://archive.org/details/alistofficersar00offigoog")
 rec("John Maddock Jones", "of Ruabon, Denbighshire · will proved 24 January 1844, TNA PROB 11/1991/312 · and “of Penybryn esq” in a Shropshire deed of 18 February 1829, SRO 2847/7/173",
     "record · TNA PROB 11/1991/312", "https://discovery.nationalarchives.gov.uk/")
+rec("John Maddock Jones", "PROMOTED CAPTAIN, ROYAL DENBIGHSHIRE REGIMENT, 10 MARCH 1803 \u00b7 John Maddock Jones, Esq., commission signed by the Lord Lieutenant and announced in the London Gazette of 14 January 1804 (issue 15666, page 63) \u00b7 from the Findmypast index of army officer promotions, 1800 to 1815; the Gazette page itself was not opened; the regiment, the rank and the name are those of the Captain J. M. Jones of the Royal Denbigh Militia who married at Chatham in 1806, which is the only link made",
+    "record \u00b7 London Gazette, 14 January 1804, issue 15666, p.63 (via the Findmypast index British Army Officer Promotions 1800-1815)", "https://www.thegazette.co.uk/London/issue/15666/page/63")
+rec("John Maddock Jones", "BURIED AT LE HAVRE, 23 MARCH 1843 \u00b7 Esq., residence written Sanvic, in the consular and overseas register RG 33/57, page 4 \u00b7 two days after the death of 21 March 1843 that the French act enters at Ingouville; the index gives no age and no parents, and Sanvic is a different commune name from the Ingouville of that act, which it does not explain",
+    "record \u00b7 TNA RG 33/57 p.4, British Armed Forces and Overseas Deaths and Burials (via the Findmypast index)", "https://discovery.nationalarchives.gov.uk/")
+rec("John Maddock Jones", "THE INDEX TO DEATH DUTY REGISTERS, GRANT YEAR 1844 \u00b7 resident at \u2018House De Grace\u2019, France (as indexed, for Havre de Grace), court PCC and Country Courts, TNA IR 27/269 \u00b7 an index entry only: the register behind it would give the estate and the executors, and has not been seen",
+    "record \u00b7 TNA IR 27/269, Index to Death Duty Registers 1796-1903 (via the Findmypast index)", "https://discovery.nationalarchives.gov.uk/")
 
 FC = "record · 1851 census, HO107/1954, 7 Oxford Road, St Philip and Jacob Out, Bristol"
 FC_L = "https://www.freecen.org.uk/"
