@@ -11621,6 +11621,22 @@
           "Daniel Wakefield"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): baptisms at Stroud and across Gloucestershire, 1760 to 1776, for the Wakefield who married at Stroud in 1794",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "Whether the England Births & Baptisms index holds the baptism of the Richard Wakefield who married Elizabeth Webb at Stroud on 29 July 1794 (his father written James), in the parish of Stroud or anywhere in Gloucestershire",
+      "when": "24 Dec 2026",
+      "outcome": "null",
+      "ctl": "named",
+      "pages": "England Births & Baptisms 1538-1975, search lists and one transcript (Sherborne, 1741); the register images were not opened",
+      "got": "**No baptism of a Richard Wakefield at Stroud from 1760 to 1776, and none in Gloucestershire that fits a man marrying in 1794.** Terms typed: Richard and Wakefield with the birth years 1760 to 1776, place Stroud, first as written and then with the wildcards Rich* and Wake* (which take in Richard, Richarde, Richardi, Richardo, Richardum); then Richard and Wakefield with place Gloucestershire for 1760 to 1766, 1768 to 1776 and 1760 to 1776, and the same name with the father James for 1745 to 1781 over the whole of England. The wildcard Stroud list holds five rows (the 1794 marriage, the 1831 burial, the 1832 death duty entry and a death of 1857) and no baptism. Gloucestershire holds three Richard Wakefield baptisms in all that the lists show: Chedworth, 21 December 1770 (parents John and Sarah, the candidate the marriage index already puts in doubt, since it names Richard's father as James); Bristol, 1764 (Richard Cupid Wakefield, two index rows); and Sherborne, 4 March 1741 (parents William and Mary, buried 24 April 1742, an infant, so not the husband of 1794; opened, one record). The search for a father James returns only the 1794 marriage and a James Richard baptised at Finsbury, London, in 1781. **Controls:** the same kind of search by name, place and year finds the baptism of James Wakefield at Stroud in 1806 and, earlier, that of Elizabeth Webb at Stroud in 1772, so the index does hold Stroud baptisms of those years; the father filter does NOT: it missed James of 1806, so its empty answers count for nothing here. **Not established:** where Richard was born. This index reads parish registers and leaves out most nonconformist ones; he may have been born outside Gloucestershire (his father's county is not given), or in a Stroud register not indexed under this spelling. A second death candidate turned up in Bristol and Bedminster (burials at Bedminster, St John, in 1831 and 1832, and Bristol marriages of a Richard Wakefield in 1796, 1824 and 1831), and is not joined to him. Findmypast's Gloucestershire wills set for 1829 to 1833 returned nothing for the surname under the category filter used, which is not a search of the set.",
+      "tags": [
+        "wakefield",
+        "findmypast",
+        "stroud"
+      ],
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
