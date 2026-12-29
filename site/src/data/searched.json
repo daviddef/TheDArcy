@@ -11637,6 +11637,72 @@
         "stroud"
       ],
       "nobody": true
+    },
+    {
+      "src": "FamilySearch historical record index (signed in): the Stroud christenings of the children of a Wakefield who married at Stroud in 1794, and the search for his own baptism",
+      "url": "https://www.familysearch.org/search/record/results",
+      "what": "The Stroud christenings 1795 to 1811 that name Richard Wakefield as father, and a search of the England Births and Christenings index for Richard's own baptism, 1745 to 1776",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "England, Births and Christenings 1538-1975 (the same index Findmypast carries), England Marriages 1538-1973 and England, Deaths and Burials 1538-1991: result lists and one burial record; the register images were not opened",
+      "got": "**Eight children, not three.** The Stroud index lists, to Richard Wakefield (written Richd) and an Elizabeth, William (19 July 1795), Anne (15 April 1797, died 23 April 1797), Susanna (22 April 1798), Joseph (8 March 1801), Sarah (21 August 1803), James (6 April 1806), Daniel (25 December 1808) and Eliza (11 August 1811); the mother is written Elizabeth Webb on the last three and Elizth or Eliz on the others, so the first five join the family by the father's name, the parish and the run of years. Findmypast's father filter had shown only three of them. **Richard's own baptism is still not found.** The index holds fourteen christenings of a Richard Wakefield for 1745 to 1776 in all of England (the surname also written Wakfield, Weakfilde and Wakefeild): Chedworth 1770 (parents John and Sarah), Bristol 1764 (Richard Cupid), Owlpen, Gloucestershire, 1747 (parents Thomas and Hester), Charlbury 1764 (buried 1765), Coleshill, Carlton le Moorland, Belaugh, Garstang, Burton upon Trent, Hemingford Abbots, an unplaced entry of 1749, another in Norfolk and one in Staffordshire; none is at Stroud and none names a father James. **Fathers named James:** of the 236 Wakefield baptisms in Gloucestershire from 1735 to 1785, only two families name one, a James and Eliz at Sherborne (Ann 1761, Wm 1763) and a James and Margt at Saintbury (John 1765, Mary 1767, Edw 1769, Sarah 1771, Ann 1776, James 1778); neither has a Richard, and neither is joined to this family. **The burial of 14 October 1831** at Stroud, opened, gives no age; the Family Tree profile it is attached to estimates a birth of 1772 to 1774 with no source for it, which is not evidence. **Not established:** where Richard was born, who his father James was, and whether the 1831 burial is his; the Bedminster burial of a Richard Wakefield born about 1766, on 11 November 1831, is a different man. The father filter on this site is a relevance boost and returned 959 results, so it was not used; the lists were read page by page. **People:** William, Anne, Susanna, Joseph and Sarah have record pages; Eliza and the 1851 census namesakes William, Susanna and Mary Wakefield are not joined to them.",
+      "tags": [
+        "wakefield",
+        "familysearch",
+        "stroud"
+      ],
+      "ev": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/william-wakefield/",
+          "William Wakefield"
+        ],
+        [
+          "/who/anne-wakefield/",
+          "Anne Wakefield"
+        ],
+        [
+          "/who/susanna-wakefield/",
+          "Susanna Wakefield"
+        ],
+        [
+          "/who/joseph-wakefield/",
+          "Joseph Wakefield"
+        ],
+        [
+          "/who/sarah-wakefield/",
+          "Sarah Wakefield"
+        ]
+      ],
+      "for": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/william-wakefield/",
+          "William Wakefield"
+        ],
+        [
+          "/who/anne-wakefield/",
+          "Anne Wakefield"
+        ],
+        [
+          "/who/susanna-wakefield/",
+          "Susanna Wakefield"
+        ],
+        [
+          "/who/joseph-wakefield/",
+          "Joseph Wakefield"
+        ],
+        [
+          "/who/sarah-wakefield/",
+          "Sarah Wakefield"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
