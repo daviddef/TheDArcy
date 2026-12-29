@@ -430,6 +430,21 @@
 "slug": "maria-d-arcy-nee-white",
 "n": 1
 },
+"ann-wakefield": {
+"name": "Ann Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "NAMED AS EXECUTOR FOR RICHARD WAKEFIELD OF STROUD IN THE 1832 DEATH DUTY INDEX · written Ann Wakefield, Stroud, Glos'; how she was related to him is not stated, and no Ann Wakefield is held here as his wife or daughter (the wife named at the marriage of 1794 is Elizabeth Webb, and the Anne of 1797 died at eight days old)",
+"source": "record · TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/C15637120"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "ann-wakefield",
+"n": 1
+},
 "anne-wakefield": {
 "name": "Anne Wakefield",
 "surname": "WAKEFIELD",
@@ -568,12 +583,17 @@
 "says": "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED · a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry",
 "source": "record · England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)",
 "link": "https://www.findmypast.com.au/"
+},
+{
+"says": "THE 1832 DEATH DUTY INDEX, READ ON THE PAGE · under Wakefield, Richard, the index names as executor ANN WAKEFIELD of Stroud, Glos', the court written C Glos' (the Consistory Court of Gloucester), register 4, folio 631 (the folio is read from a hand-written figure, and the line above reads 635, so one of the two may be misread) · the Findmypast index of the same line prints the place as the residence of the testator; on the page it is the executor's · the entry gives no age, trade, wife or son, and does not say which Richard Wakefield of Stroud this is; his burial there on 14 October 1831 fits it in time and place, no more",
+"source": "record · TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/C15637120"
 }
 ],
 "inTree": false,
 "treeLink": "",
 "slug": "richard-wakefield",
-"n": 5
+"n": 6
 },
 "sarah-wakefield": {
 "name": "Sarah Wakefield",
@@ -4138,9 +4158,9 @@
 }
 },
 "counts": {
-"named": 446,
+"named": 447,
 "withTreePage": 197,
-"ownPage": 250,
-"mentions": 947
+"ownPage": 251,
+"mentions": 949
 }
 }
