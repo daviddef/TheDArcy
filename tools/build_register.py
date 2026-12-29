@@ -574,9 +574,17 @@ rec("David Oliver", "of Oswestry \u00b7 father of Elizabeth, baptised there 19 M
 
 STR = "record \u00b7 England Births & Baptisms 1538-1975, Stroud (FindMyPast)"
 FMP_L4 = "https://www.findmypast.com.au/"
+MAR_ST = "record \u00b7 England Marriages 1538-1973, Stroud (FindMyPast; the index of FamilySearch)"
+BUR_ST = "record \u00b7 England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)"
 rec("James Wakefield", "baptised at STROUD 6 APRIL 1806 \u00b7 father RICHARD WAKEFIELD, mother ELIZABETH WEBB \u2014 matching the birthplace the 1851 census gives him, and naming a generation this archive did not have", STR, FMP_L4)
 rec("Richard Wakefield", "of Stroud \u00b7 father of James, baptised there 6 April 1806", STR, FMP_L4)
 rec("Elizabeth Webb", "of Stroud \u00b7 mother of James Wakefield \u2014 and a Matilda WEBB, aged two, is living in James's house at Drivers Fields in 1841", STR, FMP_L4)
+rec("Richard Wakefield", "HIS MARRIAGE TO ELIZABETH WEBB AT STROUD, 29 JULY 1794 \u00b7 the index of the Stroud register has Richard Wakefield, his father named James, and Elizabeth Webb, her father named Daniel Webb, married at Stroud on 29 July 1794, twelve years before the baptism of James Wakefield there with the same two names as his parents \u00b7 an index entry only, with no ages or trades; the Richard Wakefield baptised at Chedworth on 21 December 1770, whom this archive held as the one candidate, is the son of a John and a Sarah, so unless the index misreads the father he is not this man", MAR_ST, FMP_L4)
+rec("Elizabeth Webb", "HER MARRIAGE TO RICHARD WAKEFIELD AT STROUD, 29 JULY 1794, AND A BAPTISM OF 1772 \u00b7 married as above, her father written Daniel Webb \u00b7 an Elizabeth Webb was baptised at Stroud on 20 September 1772, her father Daniel Webb and her mother Betty, the only baptism of that name at Stroud in the index list for 1764 to 1776 (eighteen results, read), which agrees with the father named in the marriage; the marriage entry states no age, so the match rests on the name of the father and the parish", STR, FMP_L4)
+rec("Daniel Webb", "NAMED AS THE FATHER OF ELIZABETH WEBB \u00b7 in the index of her baptism at Stroud on 20 September 1772 (with a mother Betty) and in the index of her marriage there to Richard Wakefield on 29 July 1794; nothing else is known of him here", STR, FMP_L4)
+rec("Betty Webb", "NAMED AS THE MOTHER OF ELIZABETH WEBB \u00b7 in the index of the baptism at Stroud on 20 September 1772, the mother written Betty, the father Daniel Webb; the name Betty is a form of Elizabeth, and nothing else is known of her here", STR, FMP_L4)
+rec("Daniel Wakefield", "baptised at STROUD 25 DECEMBER 1808 \u00b7 father RICHARD WAKEFIELD, mother ELIZABETH WEBB, the same parents as James Wakefield of 1806; a brother of James, not followed beyond the index entry", STR, FMP_L4)
+rec("Richard Wakefield", "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED \u00b7 a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry", BUR_ST, FMP_L4)
 rec("Jabez Wakefield", "birth registered at Bristol, 1843", "record \u00b7 England & Wales Births 1837-2006 (FindMyPast)", FMP_L4)
 
 

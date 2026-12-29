@@ -430,6 +430,21 @@
 "slug": "maria-d-arcy-nee-white",
 "n": 1
 },
+"daniel-wakefield": {
+"name": "Daniel Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "baptised at STROUD 25 DECEMBER 1808 · father RICHARD WAKEFIELD, mother ELIZABETH WEBB, the same parents as James Wakefield of 1806; a brother of James, not followed beyond the index entry",
+"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "daniel-wakefield",
+"n": 1
+},
 "ephraim-wakefield": {
 "name": "Ephraim Wakefield",
 "surname": "WAKEFIELD",
@@ -508,12 +523,22 @@
 "says": "of Stroud · father of James, baptised there 6 April 1806",
 "source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
 "link": "https://www.findmypast.com.au/"
+},
+{
+"says": "HIS MARRIAGE TO ELIZABETH WEBB AT STROUD, 29 JULY 1794 · the index of the Stroud register has Richard Wakefield, his father named James, and Elizabeth Webb, her father named Daniel Webb, married at Stroud on 29 July 1794, twelve years before the baptism of James Wakefield there with the same two names as his parents · an index entry only, with no ages or trades; the Richard Wakefield baptised at Chedworth on 21 December 1770, whom this archive held as the one candidate, is the son of a John and a Sarah, so unless the index misreads the father he is not this man",
+"source": "record · England Marriages 1538-1973, Stroud (FindMyPast; the index of FamilySearch)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED · a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry",
+"source": "record · England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)",
+"link": "https://www.findmypast.com.au/"
 }
 ],
 "inTree": false,
 "treeLink": "",
 "slug": "richard-wakefield",
-"n": 2
+"n": 4
 },
 "maria-atwell-nee-rossiter": {
 "name": "Maria Atwell, née Rossiter",
@@ -1832,6 +1857,71 @@
 "slug": "william-douglas-veitch",
 "n": 1
 },
+"betty-webb": {
+"name": "Betty Webb",
+"surname": "WEBB",
+"rows": [
+{
+"says": "NAMED AS THE MOTHER OF ELIZABETH WEBB · in the index of the baptism at Stroud on 20 September 1772, the mother written Betty, the father Daniel Webb; the name Betty is a form of Elizabeth, and nothing else is known of her here",
+"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "betty-webb",
+"n": 1
+},
+"daniel-webb": {
+"name": "Daniel Webb",
+"surname": "WEBB",
+"rows": [
+{
+"says": "NAMED AS THE FATHER OF ELIZABETH WEBB · in the index of her baptism at Stroud on 20 September 1772 (with a mother Betty) and in the index of her marriage there to Richard Wakefield on 29 July 1794; nothing else is known of him here",
+"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "daniel-webb",
+"n": 1
+},
+"elizabeth-webb": {
+"name": "Elizabeth Webb",
+"surname": "WEBB",
+"rows": [
+{
+"says": "of Stroud · mother of James Wakefield — and a Matilda WEBB, aged two, is living in James's house at Drivers Fields in 1841",
+"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+},
+{
+"says": "HER MARRIAGE TO RICHARD WAKEFIELD AT STROUD, 29 JULY 1794, AND A BAPTISM OF 1772 · married as above, her father written Daniel Webb · an Elizabeth Webb was baptised at Stroud on 20 September 1772, her father Daniel Webb and her mother Betty, the only baptism of that name at Stroud in the index list for 1764 to 1776 (eighteen results, read), which agrees with the father named in the marriage; the marriage entry states no age, so the match rests on the name of the father and the parish",
+"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
+"link": "https://www.findmypast.com.au/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "elizabeth-webb",
+"n": 2
+},
+"matilda-webb": {
+"name": "Matilda Webb",
+"surname": "WEBB",
+"rows": [
+{
+"says": "aged 2 · born in Gloucestershire · in the household, relationship not recorded — the 1841 census records none",
+"source": "record · 1841 census, HO107/374, ED 13 p.10, Drivers Fields, St Paul, Bristol",
+"link": "https://www.freecen.org.uk/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "matilda-webb",
+"n": 1
+},
 "francis-edgar-eales": {
 "name": "Francis Edgar Eales",
 "surname": "EALES",
@@ -2501,36 +2591,6 @@
 "inTree": false,
 "treeLink": "",
 "slug": "isabel-swonhunger",
-"n": 1
-},
-"elizabeth-webb": {
-"name": "Elizabeth Webb",
-"surname": "WEBB",
-"rows": [
-{
-"says": "of Stroud · mother of James Wakefield — and a Matilda WEBB, aged two, is living in James's house at Drivers Fields in 1841",
-"source": "record · England Births & Baptisms 1538-1975, Stroud (FindMyPast)",
-"link": "https://www.findmypast.com.au/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "elizabeth-webb",
-"n": 1
-},
-"matilda-webb": {
-"name": "Matilda Webb",
-"surname": "WEBB",
-"rows": [
-{
-"says": "aged 2 · born in Gloucestershire · in the household, relationship not recorded — the 1841 census records none",
-"source": "record · 1841 census, HO107/374, ED 13 p.10, Drivers Fields, St Paul, Bristol",
-"link": "https://www.freecen.org.uk/"
-}
-],
-"inTree": false,
-"treeLink": "",
-"slug": "matilda-webb",
 "n": 1
 },
 "ahern": {
@@ -3998,9 +4058,9 @@
 }
 },
 "counts": {
-"named": 438,
+"named": 441,
 "withTreePage": 197,
-"ownPage": 242,
-"mentions": 935
+"ownPage": 245,
+"mentions": 941
 }
 }
