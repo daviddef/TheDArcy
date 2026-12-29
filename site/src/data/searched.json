@@ -11563,6 +11563,64 @@
           "Maj. John Maddock Jones"
         ]
       ]
+    },
+    {
+      "src": "Findmypast (signed in): the Stroud marriage, baptism and burial indexes for Richard Wakefield and Elizabeth Webb, the parents of James Wakefield",
+      "url": "https://www.findmypast.com/search/results",
+      "what": "The marriage of the parents of James Wakefield (baptised at Stroud in 1806), the baptism of the mother, two brothers and sisters, and the candidates for the father's death",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "England Marriages 1538-1973 (Stroud, 1794); England Births & Baptisms 1538-1975 (Stroud, 1772, 1808 and 1811; Chedworth, 1770); England Deaths & Burials 1538-1991 (Stroud, 1831); Index to Death Duty Registers 1796-1903 (IR 27/223, 1832); index transcripts only, no images",
+      "got": "**The parents' marriage: Richard Wakefield and Elizabeth Webb, at Stroud, 29 July 1794, his father named James and hers Daniel Webb.** The index of the Stroud register gives the date and the two fathers and nothing else (no ages, trades or witnesses). Elizabeth Webb was baptised at Stroud on 20 September 1772, her father Daniel Webb and her mother Betty, the only baptism of the name at Stroud in the list for 1764 to 1776 (eighteen results read), so the father agrees; the match rests on that and the parish. **The old candidate for Richard is probably not him:** the Richard Wakefield baptised at Chedworth on 21 December 1770, whom this archive held as the only Gloucestershire candidate, is the son of a John and a Sarah, where the marriage index names Richard's father James. **Two more children:** Daniel was baptised at Stroud on 25 December 1808 and Eliza on 11 August 1811, each to Richard Wakefield and Elizabeth Webb; the father filter on the search returned only these two of the family, so it is not a full list (James's own baptism of 1806 was not among them). **Two entries for the father's death, not joined to him:** a Richard Wakefield buried at Stroud on 14 October 1831 and a Richard Wakefield of Stroud in the death duty index with a grant year of 1832 (IR 27/223); neither gives an age, a wife or a son. **People:** Daniel Webb, Betty Webb and Daniel Wakefield have record pages; the father James Wakefield and the sister Eliza Wakefield are held out, because pages of those names already stand for other people, and the father's name is on Richard's line. **Not established:** Richard's own baptism and parents (his father is written James in a marriage index; the Gloucestershire list of 37 results for births from 1764 to 1772 was read only to its first 21 rows, and holds the Chedworth entry and a Bristol baptism of 1764 for a Richard Cupid Wakefield, neither shown to be his), the death of Elizabeth, and any burial of Daniel Webb; the register images of Stroud were not opened.",
+      "tags": [
+        "wakefield",
+        "findmypast",
+        "stroud"
+      ],
+      "ev": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/elizabeth-webb/",
+          "Elizabeth Webb"
+        ],
+        [
+          "/who/daniel-webb/",
+          "Daniel Webb"
+        ],
+        [
+          "/who/betty-webb/",
+          "Betty Webb"
+        ],
+        [
+          "/who/daniel-wakefield/",
+          "Daniel Wakefield"
+        ]
+      ],
+      "for": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/elizabeth-webb/",
+          "Elizabeth Webb"
+        ],
+        [
+          "/who/daniel-webb/",
+          "Daniel Webb"
+        ],
+        [
+          "/who/betty-webb/",
+          "Betty Webb"
+        ],
+        [
+          "/who/daniel-wakefield/",
+          "Daniel Wakefield"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
