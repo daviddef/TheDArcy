@@ -430,6 +430,21 @@
 "slug": "maria-d-arcy-nee-white",
 "n": 1
 },
+"anne-wakefield": {
+"name": "Anne Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "christened at STROUD 15 APRIL 1797, and died on 23 APRIL 1797 · daughter of Richd Wakefield and Elizth; an infant who lived eight days, by the dates the index gives",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "anne-wakefield",
+"n": 1
+},
 "daniel-wakefield": {
 "name": "Daniel Wakefield",
 "surname": "WAKEFIELD",
@@ -495,6 +510,21 @@
 "slug": "hannah-wakefield",
 "n": 3
 },
+"joseph-wakefield": {
+"name": "Joseph Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "christened at STROUD 8 MARCH 1801 · son of Richd Wakefield and Elizth, a brother of James; nothing further is known of him here",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "joseph-wakefield",
+"n": 1
+},
 "marion-wakefield": {
 "name": "Marion Wakefield",
 "surname": "WAKEFIELD",
@@ -530,6 +560,11 @@
 "link": "https://www.findmypast.com.au/"
 },
 {
+"says": "EIGHT CHILDREN CHRISTENED AT STROUD, 1795 TO 1811 · the index of the Stroud christenings has, to a Richard Wakefield (written Richd) and an Elizabeth (Elizth, Eliz, and Elizabeth Webb on the later three), William 19 July 1795, Anne 15 April 1797, Susanna 22 April 1798, Joseph 8 March 1801, Sarah 21 August 1803, James 6 April 1806, Daniel 25 December 1808 and Eliza 11 August 1811; the first five name the mother only as Elizabeth and join the later three by the father's name, the parish and the run of years, not by a maiden name · index entries, the register images not opened",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+},
+{
 "says": "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED · a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry",
 "source": "record · England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)",
 "link": "https://www.findmypast.com.au/"
@@ -538,7 +573,52 @@
 "inTree": false,
 "treeLink": "",
 "slug": "richard-wakefield",
-"n": 4
+"n": 5
+},
+"sarah-wakefield": {
+"name": "Sarah Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "christened at STROUD 21 AUGUST 1803 · daughter of Richd Wakefield and Elizth, a sister of James; nothing further is known of her here",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "sarah-wakefield",
+"n": 1
+},
+"susanna-wakefield": {
+"name": "Susanna Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "christened at STROUD 22 APRIL 1798 · daughter of Richd Wakefield and Elizth, a sister of James; a Susanna Wakefield born at Stroud about 1798 in the 1851 census is not joined to her",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "susanna-wakefield",
+"n": 1
+},
+"william-wakefield": {
+"name": "William Wakefield",
+"surname": "WAKEFIELD",
+"rows": [
+{
+"says": "christened at STROUD 19 JULY 1795 · indexed Will, son of Richd Wakefield and Eliz, the eldest child in the Stroud list of Richard and Elizabeth; a brother of James; nothing further is known of him here, and a William Wakefield born at Stroud about 1798 in the 1851 census is not joined to him",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/"
+}
+],
+"inTree": false,
+"treeLink": "",
+"slug": "william-wakefield",
+"n": 1
 },
 "maria-atwell-nee-rossiter": {
 "name": "Maria Atwell, née Rossiter",
@@ -4058,9 +4138,9 @@
 }
 },
 "counts": {
-"named": 441,
+"named": 446,
 "withTreePage": 197,
-"ownPage": 245,
-"mentions": 941
+"ownPage": 250,
+"mentions": 947
 }
 }

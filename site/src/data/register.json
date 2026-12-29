@@ -1,10 +1,10 @@
 {
-"entries": 1744,
-"distinct": 953,
-"records": 941,
+"entries": 1750,
+"distinct": 958,
+"records": 947,
 "tree": 803,
 "grafted": 98,
-"linked": 1707,
+"linked": 1713,
 "surnames": 371,
 "groups": [
 {
@@ -4110,7 +4110,7 @@
 },
 {
 "surname": "WAKEFIELD",
-"n": 81,
+"n": 87,
 "rows": [
 {
 "name": "Aaron Wakefield",
@@ -4159,6 +4159,13 @@
 "says": "obituary · a plumber in Elizabeth Street for thirty-two years; died about 1 a.m. on 21 Sep 1896 at his home in Ann Street, off Cooksley Street, Breakfast Creek, aged 56, “a sufferer from Bright's disease”; came to Brisbane in the General Hewitt in 1854 · Telegraph (Brisbane), 21 Sep 1896, p.4",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article172145224",
+"kind": "record"
+},
+{
+"name": "Anne Wakefield",
+"says": "christened at STROUD 15 APRIL 1797, and died on 23 APRIL 1797 · daughter of Richd Wakefield and Elizth; an infant who lived eight days, by the dates the index gives",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
 "kind": "record"
 },
 {
@@ -4491,6 +4498,13 @@
 "kind": "record"
 },
 {
+"name": "Joseph Wakefield",
+"says": "christened at STROUD 8 MARCH 1801 · son of Richd Wakefield and Elizth, a brother of James; nothing further is known of him here",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
+"kind": "record"
+},
+{
 "name": "Marion Wakefield",
 "says": "aged 14 · DOMESTIC · native place BRISTOL · entered among the single women — this is Miriam",
 "source": "record · QSA S13086/ITM18474, passenger register, image DR38490",
@@ -4576,9 +4590,37 @@
 },
 {
 "name": "Richard Wakefield",
+"says": "EIGHT CHILDREN CHRISTENED AT STROUD, 1795 TO 1811 · the index of the Stroud christenings has, to a Richard Wakefield (written Richd) and an Elizabeth (Elizth, Eliz, and Elizabeth Webb on the later three), William 19 July 1795, Anne 15 April 1797, Susanna 22 April 1798, Joseph 8 March 1801, Sarah 21 August 1803, James 6 April 1806, Daniel 25 December 1808 and Eliza 11 August 1811; the first five name the mother only as Elizabeth and join the later three by the father's name, the parish and the run of years, not by a maiden name · index entries, the register images not opened",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
+"kind": "record"
+},
+{
+"name": "Richard Wakefield",
 "says": "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED · a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry",
 "source": "record · England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)",
 "link": "https://www.findmypast.com.au/",
+"kind": "record"
+},
+{
+"name": "Sarah Wakefield",
+"says": "christened at STROUD 21 AUGUST 1803 · daughter of Richd Wakefield and Elizth, a sister of James; nothing further is known of her here",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
+"kind": "record"
+},
+{
+"name": "Susanna Wakefield",
+"says": "christened at STROUD 22 APRIL 1798 · daughter of Richd Wakefield and Elizth, a sister of James; a Susanna Wakefield born at Stroud about 1798 in the 1851 census is not joined to her",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
+"kind": "record"
+},
+{
+"name": "William Wakefield",
+"says": "christened at STROUD 19 JULY 1795 · indexed Will, son of Richd Wakefield and Eliz, the eldest child in the Stroud list of Richard and Elizabeth; a brother of James; nothing further is known of him here, and a William Wakefield born at Stroud about 1798 in the 1851 census is not joined to him",
+"source": "record · England, Births and Christenings 1538-1975, Stroud (FamilySearch index)",
+"link": "https://www.familysearch.org/",
 "kind": "record"
 },
 {
