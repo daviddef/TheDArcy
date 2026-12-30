@@ -11737,6 +11737,22 @@
           "Ann Wakefield"
         ]
       ]
+    },
+    {
+      "src": "The National Archives Discovery catalogue, IR 26 death duty will registers of 1832: which volume holds the Wakefield entry",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/C3340459",
+      "what": "The register behind the 1832 death duty index entry for Richard Wakefield of Stroud (IR 27/223/3, register 4, folio about 631)",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "The catalogue entries for the 1832 will registers IR 26/1279 to IR 26/1310 (listed by title); the volume itself is not digitised and was not seen",
+      "got": "**Found (the catalogue entry only): the volume is IR 26/1310, 'Will register: surnames U - Z, folios 603-737', dated 1832.** The 1832 will registers are listed by surname letters and folio ranges, and the U to Z ones are four volumes (folios 1-199, 201-409, 411-601 and 603-737); folio 631 lies in the last, which is why it is taken to be the index's 'register 4' (an inference from the folio range; the catalogue does not number them). **Not digitised:** the catalogue says the volume 'has not been digitised and cannot be downloaded', is stored off site, and can be seen at Kew or copied by quotation (not free). So the abstract itself, which the series description says gives the date of the will, the place and date of probate and the executors' names and addresses, has not been read, and nothing new about the man is known from this row. The folio 631 against the neighbouring 635 (see the earlier row) can be settled only from that volume. **Not done:** no copy was asked for and no quotation requested. A FamilySearch index search for the same man in 1830 to 1834 returned nothing, but the Chrome tab showed FamilySearch's signed-out banner and a control (his 1831 Stroud burial) was not found, so it is not a search and is not logged as a nil.",
+      "tags": [
+        "wakefield",
+        "tna",
+        "stroud"
+      ],
+      "logOnly": true,
+      "nobody": true
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",
