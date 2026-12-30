@@ -11703,6 +11703,40 @@
           "Sarah Wakefield"
         ]
       ]
+    },
+    {
+      "src": "The National Archives, Index to Death Duty Registers IR 27/223/3 (1832), the free download read at the page: the Wakefield entries for Stroud",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/C15637120",
+      "what": "The 1832 death duty index entry for the Richard Wakefield of Stroud whom Findmypast's index lists with the grant year 1832 (IR 27/223)",
+      "when": "24 Dec 2026",
+      "outcome": "yield",
+      "pages": "IR 27/223/3 (TOW to WEN), image 22 of 42, the page headed Wai to Wak; the other 41 images not read. A private copy, kept out of the repository",
+      "got": "**Found: Wakefield, Richard — executor Ann Wakefield, Stroud, Glos' — court C Glos' (Consistory Court of Gloucester) — register 4, folio 631.** Read at 360 dpi on the page. The folio is a hand-written figure and the row above it (Wainwright) reads 635, which breaks the order of the folios, so one of the two numbers is probably misread: say 'register 4, folio about 631' if it is quoted. The court sign is printed C Glos' by the same hand as Wakefield, Thomas, of West Littleton on the same page (a Gloucester Consistory entry too). **What it adds:** a will or administration was dealt with at Gloucester for a Richard Wakefield of Stroud, and an Ann Wakefield of Stroud was the executor; Findmypast's index of this line prints 'Wakefield Stroud' as the residence, which on the page is the executor's. **What it does not say:** his age, trade, wife, any son, or which Richard Wakefield of Stroud he was; his burial there on 14 October 1831 fits the year (the entry is under the grant year 1832) and the place, which is all. Ann is not shown to be his wife (the 1794 bride was Elizabeth Webb), a daughter (the Anne of 1797 died at eight days) or a daughter-in-law. **Not done:** the register entry itself (IR 26, register 4, folio about 631) and the will at Gloucestershire Archives were not looked for; Findmypast's Stroud lists show no will for him (not a search of its Gloucestershire wills set). The other Wakefield lines on the page (Mary, Thomas, John, Mary, Joseph, and Thomas of West Littleton) are not joined to this family.",
+      "tags": [
+        "wakefield",
+        "tna",
+        "stroud"
+      ],
+      "ev": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/ann-wakefield/",
+          "Ann Wakefield"
+        ]
+      ],
+      "for": [
+        [
+          "/who/richard-wakefield/",
+          "Richard Wakefield"
+        ],
+        [
+          "/who/ann-wakefield/",
+          "Ann Wakefield"
+        ]
+      ]
     }
   ],
   "ctlNote": "**Every null on this page should name a control — a test that could have failed and did not.** {named} do. **{unstated} do not**, and are marked rather than quietly left to look better-evidenced than they are. An unstated control does not make a row wrong; it makes it **untested**.\n\nThe field is set by the author, not guessed from the prose. It was bootstrapped by pattern on 15 September and the first pattern under-read badly — it demanded a digit, so it missed «returns TWO entries», «transcribed in full — 7,967 records» and «loose enough to return SCHONSWAR and SMOOKER». A wider pattern still left thirty-nine marked unstated. All of those were then read one by one, and thirty-one of them turned out to state a control in words.",

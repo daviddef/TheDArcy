@@ -52,7 +52,7 @@ reason) raises EX, which is ratcheted too, and a floor goes up only by a person'
   earlier); a name two men could bear on one page, a name another page already bears, and the twentieth-century people on /great-war/ are
   held out. `site/src/data/names-aliases.json` lists the spellings the data itself STATES for a page's person; the generator checks each.
 - **Scans.** L4 is 0 and stays 0: the 1902 inquest scan is link-only (`.gitignore`: images of a sensitive original), and the one Trove crop
-  on /great-war/ is shown beside its passage. FamilySearch, NAA, TNA, FindMyPast images are link-only until David rules.
+  on /great-war/ is shown beside its passage. FamilySearch, NAA, TNA, FindMyPast images are link-only until David rules. David ruled once, on 30 December 2026: ONE cropped line of TNA IR 27/223/3 (Richard Wakefield's entry in the 1832 death duty index) is shown on his `/who/` page, through the row's optional `snap` field (`rec(..., snap=...)`); the page and the rest of the volume stay private (`sources/wills/`, ignored). That ruling covers that line only; any other crop needs his word again.
 - **CI** builds from committed data only (no GEDCOM, no feed): the names index comes from the built pages and `names-aliases.json`, the
   living list from the noindex pages, the records table is checked against `register.json`, and the kit's self-test of the gate runs first.
 

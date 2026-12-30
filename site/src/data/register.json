@@ -1,10 +1,10 @@
 {
-"entries": 1750,
-"distinct": 958,
-"records": 947,
+"entries": 1752,
+"distinct": 959,
+"records": 949,
 "tree": 803,
 "grafted": 98,
-"linked": 1713,
+"linked": 1715,
 "surnames": 371,
 "groups": [
 {
@@ -4110,7 +4110,7 @@
 },
 {
 "surname": "WAKEFIELD",
-"n": 87,
+"n": 89,
 "rows": [
 {
 "name": "Aaron Wakefield",
@@ -4159,6 +4159,13 @@
 "says": "obituary · a plumber in Elizabeth Street for thirty-two years; died about 1 a.m. on 21 Sep 1896 at his home in Ann Street, off Cooksley Street, Breakfast Creek, aged 56, “a sufferer from Bright's disease”; came to Brisbane in the General Hewitt in 1854 · Telegraph (Brisbane), 21 Sep 1896, p.4",
 "source": "record · Trove, Australian newspapers",
 "link": "https://nla.gov.au/nla.news-article172145224",
+"kind": "record"
+},
+{
+"name": "Ann Wakefield",
+"says": "NAMED AS EXECUTOR FOR RICHARD WAKEFIELD OF STROUD IN THE 1832 DEATH DUTY INDEX · written Ann Wakefield, Stroud, Glos'; how she was related to him is not stated, and no Ann Wakefield is held here as his wife or daughter (the wife named at the marriage of 1794 is Elizabeth Webb, and the Anne of 1797 died at eight days old)",
+"source": "record · TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/C15637120",
 "kind": "record"
 },
 {
@@ -4601,6 +4608,20 @@
 "source": "record · England Deaths & Burials 1538-1991, Stroud (FindMyPast; the index of FamilySearch)",
 "link": "https://www.findmypast.com.au/",
 "kind": "record"
+},
+{
+"name": "Richard Wakefield",
+"says": "THE 1832 DEATH DUTY INDEX, READ ON THE PAGE · under Wakefield, Richard, the index names as executor ANN WAKEFIELD of Stroud, Glos', the court written C Glos' (the Consistory Court of Gloucester), register 4, folio 631 (the folio is read from a hand-written figure, and the line above reads 635, so one of the two may be misread) · the Findmypast index of the same line prints the place as the residence of the testator; on the page it is the executor's · the entry gives no age, trade, wife or son, and does not say which Richard Wakefield of Stroud this is; his burial there on 14 October 1831 fits it in time and place, no more",
+"source": "record · TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)",
+"link": "https://discovery.nationalarchives.gov.uk/details/r/C15637120",
+"kind": "record",
+"snap": {
+"src": "/img/ir-27-223-3-richard-wakefield-1832.jpg",
+"w": 2310,
+"h": 84,
+"alt": "One line of a handwritten ledger. It reads: Wakefield, Richard; Ann Wakefield, Stroud, Glos; C Glos; a ditto mark; 631.",
+"cap": "The one line, cropped by this archive from the National Archives' free download of IR 27/223/3, image 22 (the Wai to Wak page of the 1832 index). Left to right: the testator, the executor and where she lived, the court (Gloucester Consistory), the register (a ditto mark for the 4 above) and the folio. The rest of the page is not shown; the folio is hand-written and may be misread."
+}
 },
 {
 "name": "Sarah Wakefield",
