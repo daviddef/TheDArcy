@@ -52,6 +52,8 @@ def main():
             row = {"says": r["says"], "source": r["source"], "link": r["link"]}
             if r.get("page"):
                 row["page"] = r["page"]       # the narrative page that reads this name in running prose (18 October 2026)
+            if r.get("snap"):
+                row["snap"] = r["snap"]       # a cropped line of a held image (30 December 2026)
             e["rows"].append(row)
 
     # Records this archive has decided belong to NOBODY in the family tree,

@@ -29,7 +29,7 @@ OUT = os.path.join(ROOT, "site", "src", "data", "register.json")
 # name, what the source says, source label, link (or "" when there is none)
 R = []
 
-def rec(name, says, source, link="", page=None, sur=None):
+def rec(name, says, source, link="", page=None, sur=None, snap=None):
     """`page` (optional) is the narrative page on which this archive reads the name in running prose; the person's /who/ page
     links back to it. Rows made before 18 October 2026 have none."""
     row = {"name": name, "says": says, "source": source, "link": link, "kind": "record"}
@@ -37,6 +37,8 @@ def rec(name, says, source, link="", page=None, sur=None):
         row["page"] = page
     if sur:
         row["sur"] = sur          # only where the last word of the name is not the surname («Robert, 4th Earl of ... Darcy»)
+    if snap:
+        row["snap"] = snap        # one cropped line of a held image, shown on the person's /who/ page (30 December 2026, David's ruling for IR 27/223/3)
     R.append(row)
 
 QBDM = "Queensland death index"
@@ -591,7 +593,12 @@ rec("Joseph Wakefield", "christened at STROUD 8 MARCH 1801 \u00b7 son of Richd W
 rec("Sarah Wakefield", "christened at STROUD 21 AUGUST 1803 \u00b7 daughter of Richd Wakefield and Elizth, a sister of James; nothing further is known of her here", "record \u00b7 England, Births and Christenings 1538-1975, Stroud (FamilySearch index)", "https://www.familysearch.org/")
 rec("Daniel Wakefield", "baptised at STROUD 25 DECEMBER 1808 \u00b7 father RICHARD WAKEFIELD, mother ELIZABETH WEBB, the same parents as James Wakefield of 1806; a brother of James, not followed beyond the index entry", STR, FMP_L4)
 rec("Richard Wakefield", "TWO STROUD ENTRIES OF 1831 AND 1832, NOT JOINED \u00b7 a Richard Wakefield buried at Stroud on 14 October 1831 (England Deaths & Burials index, no age given) and a Richard Wakefield of Stroud in the index to the death duty registers, grant year 1832 (TNA IR 27/223); either could be the father of James and the husband of Elizabeth Webb, and neither says so: no age, wife or son is named in either index entry", BUR_ST, FMP_L4)
-rec("Richard Wakefield", "THE 1832 DEATH DUTY INDEX, READ ON THE PAGE \u00b7 under Wakefield, Richard, the index names as executor ANN WAKEFIELD of Stroud, Glos', the court written C Glos' (the Consistory Court of Gloucester), register 4, folio 631 (the folio is read from a hand-written figure, and the line above reads 635, so one of the two may be misread) \u00b7 the Findmypast index of the same line prints the place as the residence of the testator; on the page it is the executor's \u00b7 the entry gives no age, trade, wife or son, and does not say which Richard Wakefield of Stroud this is; his burial there on 14 October 1831 fits it in time and place, no more", "record \u00b7 TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)", "https://discovery.nationalarchives.gov.uk/details/r/C15637120")
+SNAP_IR27_1832 = {
+    "src": "/img/ir-27-223-3-richard-wakefield-1832.jpg", "w": 2310, "h": 84,
+    "alt": "One line of a handwritten ledger. It reads: Wakefield, Richard; Ann Wakefield, Stroud, Glos; C Glos; a ditto mark; 631.",
+    "cap": "The one line, cropped by this archive from the National Archives' free download of IR 27/223/3, image 22 (the Wai to Wak page of the 1832 index). Left to right: the testator, the executor and where she lived, the court (Gloucester Consistory), the register (a ditto mark for the 4 above) and the folio. The rest of the page is not shown; the folio is hand-written and may be misread.",
+}
+rec("Richard Wakefield", "THE 1832 DEATH DUTY INDEX, READ ON THE PAGE \u00b7 under Wakefield, Richard, the index names as executor ANN WAKEFIELD of Stroud, Glos', the court written C Glos' (the Consistory Court of Gloucester), register 4, folio 631 (the folio is read from a hand-written figure, and the line above reads 635, so one of the two may be misread) \u00b7 the Findmypast index of the same line prints the place as the residence of the testator; on the page it is the executor's \u00b7 the entry gives no age, trade, wife or son, and does not say which Richard Wakefield of Stroud this is; his burial there on 14 October 1831 fits it in time and place, no more", "record \u00b7 TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)", "https://discovery.nationalarchives.gov.uk/details/r/C15637120", snap=SNAP_IR27_1832)
 rec("Ann Wakefield", "NAMED AS EXECUTOR FOR RICHARD WAKEFIELD OF STROUD IN THE 1832 DEATH DUTY INDEX \u00b7 written Ann Wakefield, Stroud, Glos'; how she was related to him is not stated, and no Ann Wakefield is held here as his wife or daughter (the wife named at the marriage of 1794 is Elizabeth Webb, and the Anne of 1797 died at eight days old)", "record \u00b7 TNA IR 27/223/3, Index to Death Duty Registers, 1832 (digitised, free download)", "https://discovery.nationalarchives.gov.uk/details/r/C15637120")
 rec("Jabez Wakefield", "birth registered at Bristol, 1843", "record \u00b7 England & Wales Births 1837-2006 (FindMyPast)", FMP_L4)
 

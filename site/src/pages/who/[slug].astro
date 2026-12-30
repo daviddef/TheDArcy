@@ -56,6 +56,13 @@ const others = Object.values(d.people)
         return (
           <div style="border-left:2px solid var(--accent);padding:2px 0 2px 16px">
             <p>{r.says}</p>
+            {r.snap && (
+              <figure style="margin:.7rem 0 .2rem;max-width:760px">
+                <img src={u(r.snap.src)} width={r.snap.w} height={r.snap.h} loading="lazy" decoding="async"
+                  style="display:block;width:100%;height:auto;border:1px solid var(--rule)" alt={r.snap.alt} />
+                <figcaption class="cap" style="margin-top:.4rem">{r.snap.cap}</figcaption>
+              </figure>
+            )}
             <p class="small" style="margin-top:.4rem;color:var(--ink-2)">
               <span class="chip doc">record</span> {r.source.replace(/^record · /, "")}
               {r.link && <> · <a href={r.link}>the source ↗</a></>}
